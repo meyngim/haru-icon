@@ -37,7 +37,7 @@ export default function IconShow({ icon, prev, next }: Props) {
           All icons
         </Link>
 
-        <div className="mt-6 grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+        <div className="mt-6 grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
           <section aria-label="Preview">
             <div className="card flex aspect-square max-h-96 w-full items-center justify-center">
               {isDrawable(icon) ? (

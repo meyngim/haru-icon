@@ -27,12 +27,12 @@ export default function ThemeToggle() {
     <button
       type="button"
       onClick={toggle}
-      className="haru-group inline-flex items-center gap-1.5 rounded-lg px-2 py-1.5 text-sm text-zinc-600 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100"
+      className="haru-group inline-flex items-center gap-1.5 rounded-lg px-1.5 py-1.5 text-sm sm:px-2 text-zinc-600 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100"
       aria-pressed={dark}
       title={dark ? 'Switch to light theme' : 'Switch to dark theme'}
     >
       <Haruicon name="eye" size={18} trigger="group" state={dark ? 'active' : 'idle'} />
-      <span>{dark ? 'Dark' : 'Light'}</span>
+      <span className="sr-only sm:not-sr-only">{dark ? 'Dark' : 'Light'}</span>
     </button>
   );
 }
