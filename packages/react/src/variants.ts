@@ -144,7 +144,7 @@ export interface SvgStringOptions {
 /** A standalone SVG file for any icon definition, in any style. */
 export function svgString(def: IconDef, opts: SvgStringOptions = {}): string {
   const { size = 24, accent = '#e4572e', ...rest } = opts;
-  const inner = nodesToString(iconNodes(def, { ...rest, accent, uid: 'svg' }).map((n) => stripClass(n)));
+  const inner = nodesToString(iconNodes(def, { ...rest, accent, uid: rest.variant && rest.variant !== 'outline' ? rest.variant : 'svg' }).map((n) => stripClass(n)));
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none">${inner}</svg>`;
 }
 
