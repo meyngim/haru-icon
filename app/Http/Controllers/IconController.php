@@ -3,7 +3,6 @@
 namespace App\Http\Controllers;
 
 use App\Services\IconCatalog;
-use Illuminate\Http\Request;
 use Inertia\Inertia;
 use Inertia\Response;
 
@@ -11,16 +10,16 @@ class IconController extends Controller
 {
     public function __construct(private readonly IconCatalog $catalog) {}
 
-    public function index(Request $request): Response
+    public function index(): Response
     {
         return Inertia::render('Icons/Index', [
-            'icons' => $this->catalog->all($request->user()),
+            'icons' => $this->catalog->all(),
         ]);
     }
 
-    public function show(Request $request, string $name): Response
+    public function show(string $name): Response
     {
-        $found = $this->catalog->find($name, $request->user());
+        $found = $this->catalog->find($name);
 
         abort_if($found === null, 404);
 

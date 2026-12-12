@@ -23,8 +23,6 @@ function NavLink({ href, children }: { href: string; children: ReactNode }) {
 }
 
 export default function Layout({ children }: { children: ReactNode }) {
-  const { auth, flash } = usePage().props;
-
   return (
     <div className="flex min-h-screen flex-col">
       <a
@@ -48,28 +46,10 @@ export default function Layout({ children }: { children: ReactNode }) {
               </NavLink>
             ))}
             <span className="mx-1 hidden h-5 w-px bg-zinc-200 sm:block dark:bg-zinc-800" aria-hidden />
-            {auth.user ? (
-              <NavLink href="/account">Account</NavLink>
-            ) : (
-              <>
-                <NavLink href="/login">Log in</NavLink>
-                <span className="hidden sm:inline">
-                  <Link href="/register" className="btn-primary">
-                    Sign up
-                  </Link>
-                </span>
-              </>
-            )}
             <ThemeToggle />
           </nav>
         </div>
       </header>
-
-      {flash.status ? (
-        <div role="status" className="border-b border-zinc-200 bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-900">
-          <p className="container-page py-2.5 text-sm text-zinc-700 dark:text-zinc-300">{flash.status}</p>
-        </div>
-      ) : null}
 
       <main id="main" className="flex-1">
         {children}

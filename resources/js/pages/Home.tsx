@@ -1,27 +1,65 @@
 import { Head, Link } from '@inertiajs/react';
-import { Haruicon, type IconName, type HaruiconState } from '@haruicon/react';
-import { useState } from 'react';
+import { Haruicon, type HaruiconState, type IconName } from '@haruicon/react';
+import { useEffect, useState, type CSSProperties } from 'react';
 import CodeBlock from '@/components/CodeBlock';
+import IconGlyph from '@/components/IconGlyph';
 import Layout from '@/components/Layout';
 import StateSwitcher from '@/components/StateSwitcher';
-
-const demo: IconName[] = ['check', 'bell', 'download', 'heart', 'loader', 'send'];
-
-const features = [
-  { icon: 'refresh' as IconName, title: 'Five states', text: 'Idle, active, loading, success and error. Each one moves, then settles.' },
-  { icon: 'settings' as IconName, title: 'Pure CSS motion', text: 'No animation runtime. Works in Server Components and respects reduced motion.' },
-  { icon: 'share' as IconName, title: 'Everywhere you ship', text: 'React, Next.js, Flutter, plain SVG and video, all from one source.' },
-];
+import { STATE_NOTES, type IconData } from '@/types';
 
 interface Props {
-  iconCount: number;
+  icons: IconData[];
 }
 
-export default function Home({ iconCount }: Props) {
+/** The order the wall plays through on its own. */
+const TOUR: HaruiconState[] = ['active', 'loading', 'success', 'error', 'idle'];
+const TOUR_MS = 2400;
+
+const steps: Array<{ icon: IconName; title: string; text: string; code: string }> = [
+  {
+    icon: 'search',
+    title: '1. Pick an icon',
+    text: 'Browse, set the colour and stroke, and copy the component.',
+    code: "import { SaveIcon } from '@haruicon/react';",
+  },
+  {
+    icon: 'refresh',
+    title: '2. Give it a state',
+    text: 'Pass what is happening right now. The icon plays the matching motion.',
+    code: "<SaveIcon state={saving ? 'loading' : 'success'} />",
+  },
+  {
+    icon: 'check',
+    title: '3. It plays once and settles',
+    text: 'No timers to clean up. Loading loops until the state changes.',
+    code: "@import '@haruicon/react/haruicon.css';",
+  },
+];
+
+const features: Array<{ icon: IconName; title: string; text: string }> = [
+  { icon: 'settings', title: 'Pure CSS motion', text: 'No animation runtime. Works in Server Components and respects reduced motion.' },
+  { icon: 'share', title: 'Everywhere you ship', text: 'React, Next.js, Flutter, plain SVG and video, all from one source.' },
+  { icon: 'heart', title: 'Free to use', text: 'MIT code and CC0 artwork, in any project, with no attribution needed.' },
+];
+
+export default function Home({ icons }: Props) {
   const [state, setState] = useState<HaruiconState>('active');
   const [replay, setReplay] = useState(0);
+  const [touring, setTouring] = useState(true);
+
+  // Walk through the states until someone picks one.
+  useEffect(() => {
+    if (!touring) return;
+    const id = window.setInterval(() => {
+      if (document.hidden) return;
+      setState((s) => TOUR[(TOUR.indexOf(s) + 1) % TOUR.length]);
+      setReplay((n) => n + 1);
+    }, TOUR_MS);
+    return () => window.clearInterval(id);
+  }, [touring]);
 
   function pick(next: HaruiconState) {
+    setTouring(false);
     setState(next);
     setReplay((n) => n + 1);
   }
@@ -30,47 +68,82 @@ export default function Home({ iconCount }: Props) {
     <Layout>
       <Head title="Animated state icons" />
 
-      <section className="container-page pt-20 pb-16 sm:pt-28">
+      <section className="container-page pt-20 pb-14 sm:pt-28">
         <div className="max-w-3xl">
           <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-6xl">
             Icons that show what&rsquo;s happening.
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-zinc-600 dark:text-zinc-400">
-            State icons that animate idle, active, loading, success and error, then settle. Ship them to React,
+            {icons.length} icons that animate idle, active, loading, success and error, then settle. Ship them to React,
             Next.js, Flutter and video.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/icons" className="btn-primary haru-group">
               <Haruicon name="search" size={18} trigger="group" accent="currentColor" />
-              Browse {iconCount > 0 ? `${iconCount} icons` : 'icons'}
+              Browse {icons.length} icons
             </Link>
-            <Link href="/pricing" className="btn-secondary">
-              Pricing
-            </Link>
+            <a href="#how" className="btn-secondary">
+              How it works
+            </a>
           </div>
         </div>
       </section>
 
-      <section className="container-page pb-16" aria-labelledby="demo-heading">
-        <div className="card p-6 sm:p-10">
+      <section className="container-page pb-20" aria-labelledby="demo-heading">
+        <div className="card p-5 sm:p-8">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-            <h2 id="demo-heading" className="text-sm font-medium text-zinc-500 dark:text-zinc-400">
-              Try a state
-            </h2>
+            <div>
+              <h2 id="demo-heading" className="font-medium">
+                <span className="capitalize">{state}</span>
+                <span className="font-normal text-zinc-500 dark:text-zinc-400"> &middot; {STATE_NOTES[state]}</span>
+              </h2>
+              <p className="mt-1 text-xs text-zinc-500 dark:text-zinc-400" aria-live="off">
+                {touring ? 'Playing every state. Pick one to stop.' : (
+                  <button type="button" className="link" onClick={() => setTouring(true)}>
+                    Play every state again
+                  </button>
+                )}
+              </p>
+            </div>
             <StateSwitcher value={state} onChange={pick} label="Demo state" />
           </div>
-          <ul className="mt-10 grid grid-cols-3 gap-y-10 sm:grid-cols-6">
-            {demo.map((name) => (
-              <li key={name} className="flex flex-col items-center gap-3">
-                <Haruicon key={`${name}-${replay}`} name={name} state={state} size={44} title={name} />
-                <span className="text-xs text-zinc-500 dark:text-zinc-400">{name}</span>
+          <ul className="haru-wave mt-8 grid grid-cols-5 gap-x-2 gap-y-6 sm:grid-cols-8 lg:grid-cols-10">
+            {icons.map((icon, i) => (
+              <li key={icon.name} style={{ '--wave': `${(i % 10) * 35 + Math.floor(i / 10) * 35}ms` } as CSSProperties}>
+                <Link
+                  href={`/icons/${icon.name}`}
+                  className="flex flex-col items-center gap-2 rounded-lg py-2 text-zinc-800 hover:bg-zinc-50 dark:text-zinc-200 dark:hover:bg-zinc-800/60"
+                  title={icon.name}
+                >
+                  <IconGlyph key={`${icon.name}-${replay}`} icon={icon} state={state} size={32} trigger="none" />
+                  <span className="hidden w-full truncate px-1 text-center text-[11px] text-zinc-500 sm:block dark:text-zinc-400">{icon.name}</span>
+                  <span className="sr-only sm:hidden">{icon.name}</span>
+                </Link>
               </li>
             ))}
           </ul>
         </div>
       </section>
 
-      <section className="container-page grid gap-10 pb-16 sm:grid-cols-3">
+      <section id="how" className="container-page scroll-mt-8 pb-20" aria-labelledby="how-heading">
+        <h2 id="how-heading" className="text-2xl font-semibold tracking-tight">
+          How it works
+        </h2>
+        <ol className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-3">
+          {steps.map((s) => (
+            <li key={s.title} className="haru-group card flex flex-col p-6">
+              <Haruicon name={s.icon} size={28} trigger="group" />
+              <h3 className="mt-4 font-medium">{s.title}</h3>
+              <p className="mt-1.5 mb-4 text-sm text-zinc-600 dark:text-zinc-400">{s.text}</p>
+              <pre className="code mt-auto pt-4 text-xs break-words whitespace-pre-wrap">
+                <code>{s.code}</code>
+              </pre>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="container-page grid gap-10 pb-20 sm:grid-cols-3">
         {features.map((f) => (
           <div key={f.title} className="haru-group">
             <Haruicon name={f.icon} size={28} trigger="group" />
@@ -94,7 +167,7 @@ export default function Home({ iconCount }: Props) {
             <CodeBlock code="npm i @haruicon/react" />
           </div>
           <p className="mt-3 text-sm text-zinc-500 dark:text-zinc-400">
-            Until then, copy any icon as SVG from its page.
+            Until then, copy any icon as SVG or PNG from its page.
           </p>
         </div>
       </section>

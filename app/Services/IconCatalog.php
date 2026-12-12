@@ -3,32 +3,22 @@
 namespace App\Services;
 
 use App\Models\Icon;
-use App\Models\User;
 use Illuminate\Support\Collection;
 
 /**
- * Turns icons into Inertia props and decides what each visitor may see.
- *
- * Every icon is listed, so locked ones can show as "Early access" cards.
- * The drawing (path data and dot) of an early access icon is only sent to
- * users on the early plan.
+ * Turns icons into Inertia props. Every icon is free and fully drawn.
  */
 class IconCatalog
 {
-    public function canUse(Icon $icon, ?User $user): bool
-    {
-        return ! $icon->is_early_access || ($user?->hasEarlyAccess() ?? false);
-    }
-
     /**
      * All icons, in library order, ready for the browse grid.
      *
      * @return list<array<string, mixed>>
      */
-    public function all(?User $user): array
+    public function all(): array
     {
         return $this->ordered()
-            ->map(fn (Icon $icon) => $this->present($icon, $user))
+            ->map(fn (Icon $icon) => $this->present($icon))
             ->values()
             ->all();
     }
@@ -36,9 +26,9 @@ class IconCatalog
     /**
      * One icon with its neighbours, ready for the detail page.
      *
-     * @return array{icon: array<string, mixed>, prev: string|null, next: string|null}|null
+     * @return array{icon: array<string, mixed>, prev: string|null, next: string|null, related: list<array<string, mixed>>}|null
      */
-    public function find(string $name, ?User $user): ?array
+    public function find(string $name): ?array
     {
         $icons = $this->ordered();
         $index = $icons->search(fn (Icon $icon) => $icon->name === $name);
@@ -47,33 +37,37 @@ class IconCatalog
             return null;
         }
 
+        $icon = $icons[$index];
+
         return [
-            'icon' => $this->present($icons[$index], $user),
+            'icon' => $this->present($icon),
             'prev' => $icons->get($index - 1)?->name,
             'next' => $icons->get($index + 1)?->name,
+            'related' => $icons
+                ->filter(fn (Icon $other) => $other->group === $icon->group && $other->name !== $icon->name)
+                ->take(8)
+                ->map(fn (Icon $other) => $this->present($other))
+                ->values()
+                ->all(),
         ];
     }
 
     /**
-     * The props for one icon. Locked icons carry no drawing.
+     * The props for one icon.
      *
      * @return array<string, mixed>
      */
-    public function present(Icon $icon, ?User $user): array
+    public function present(Icon $icon): array
     {
-        $unlocked = $this->canUse($icon, $user);
-
         return [
             'name' => $icon->name,
             'group' => $icon->group,
             'hint' => $icon->hint,
             'gesture' => $icon->gesture,
             'loop' => $icon->loop,
-            'earlyAccess' => $icon->is_early_access,
-            'locked' => ! $unlocked,
-            'origin' => $unlocked ? $icon->origin : null,
-            'd' => $unlocked ? $icon->d : null,
-            'dot' => $unlocked ? $icon->dot : null,
+            'origin' => $icon->origin,
+            'd' => $icon->d,
+            'dot' => $icon->dot,
         ];
     }
 

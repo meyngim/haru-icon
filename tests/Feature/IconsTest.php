@@ -3,7 +3,6 @@
 namespace Tests\Feature;
 
 use App\Models\Icon;
-use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Inertia\Testing\AssertableInertia as Assert;
 use Tests\TestCase;
@@ -16,81 +15,65 @@ class IconsTest extends TestCase
     {
         parent::setUp();
 
-        Icon::factory()->create(['name' => 'bell', 'sort' => 1]);
-        Icon::factory()->early()->create(['name' => 'rocket', 'sort' => 2, 'd' => 'M1 1 L2 2']);
+        Icon::factory()->create(['name' => 'bell', 'group' => 'Feedback', 'sort' => 1]);
+        Icon::factory()->create(['name' => 'heart', 'group' => 'Feedback', 'sort' => 2]);
+        Icon::factory()->create(['name' => 'rocket', 'group' => 'Everyday', 'sort' => 3, 'd' => 'M1 1 L2 2']);
     }
 
-    public function test_guests_see_locked_cards_without_drawings(): void
+    public function test_home_lists_every_icon_for_the_live_demo(): void
+    {
+        $this->get('/')
+            ->assertOk()
+            ->assertInertia(fn (Assert $page) => $page
+                ->component('Home')
+                ->has('icons', 3)
+                ->where('icons.0.name', 'bell')
+            );
+    }
+
+    public function test_browse_lists_every_icon_with_its_drawing(): void
     {
         $this->get('/icons')
             ->assertOk()
             ->assertInertia(fn (Assert $page) => $page
                 ->component('Icons/Index')
-                ->has('icons', 2)
-                ->where('icons.0.name', 'bell')
-                ->where('icons.0.locked', false)
-                ->whereNot('icons.0.d', null)
-                ->where('icons.1.name', 'rocket')
-                ->where('icons.1.locked', true)
-                ->where('icons.1.earlyAccess', true)
-                ->where('icons.1.d', null)
-                ->where('icons.1.dot', null)
+                ->has('icons', 3)
+                ->where('icons.2.name', 'rocket')
+                ->where('icons.2.d', 'M1 1 L2 2')
+                ->has('icons.2.dot', 2)
+                ->missing('icons.2.locked')
             );
     }
 
-    public function test_free_users_do_not_get_early_drawings(): void
+    public function test_browse_accepts_settings_in_the_query_string(): void
     {
-        $this->actingAs(User::factory()->create())
-            ->get('/icons')
-            ->assertInertia(fn (Assert $page) => $page
-                ->where('icons.1.locked', true)
-                ->where('icons.1.d', null)
-            );
+        $this->get('/icons?q=bell&group=Feedback&state=loading&size=48&stroke=2&accent=4c8dff')
+            ->assertOk()
+            ->assertInertia(fn (Assert $page) => $page->component('Icons/Index')->has('icons', 3));
     }
 
-    public function test_early_users_get_early_drawings(): void
+    public function test_detail_page_has_the_drawing_neighbours_and_related_icons(): void
     {
-        $this->actingAs(User::factory()->early()->create())
-            ->get('/icons')
-            ->assertInertia(fn (Assert $page) => $page
-                ->where('icons.1.locked', false)
-                ->where('icons.1.d', 'M1 1 L2 2')
-            );
-    }
-
-    public function test_detail_page_hides_locked_drawing_and_links_neighbours(): void
-    {
-        $this->get('/icons/rocket')
+        $this->get('/icons/heart')
             ->assertOk()
             ->assertInertia(fn (Assert $page) => $page
                 ->component('Icons/Show')
-                ->where('icon.locked', true)
-                ->where('icon.d', null)
+                ->where('icon.name', 'heart')
                 ->where('prev', 'bell')
-                ->where('next', null)
+                ->where('next', 'rocket')
+                ->has('related', 1)
+                ->where('related.0.name', 'bell')
             );
+    }
 
-        $this->assertStringNotContainsString('M1 1 L2 2', $this->get('/icons/rocket')->getContent());
+    public function test_first_and_last_icons_have_one_neighbour(): void
+    {
+        $this->get('/icons/bell')->assertInertia(fn (Assert $page) => $page->where('prev', null)->where('next', 'heart'));
+        $this->get('/icons/rocket')->assertInertia(fn (Assert $page) => $page->where('prev', 'heart')->where('next', null)->has('related', 0));
     }
 
     public function test_unknown_icon_is_not_found(): void
     {
         $this->get('/icons/nope')->assertNotFound();
-    }
-
-    public function test_command_marks_and_releases_icons(): void
-    {
-        $this->artisan('icons:early', ['names' => ['bell']])->assertSuccessful();
-        $this->assertTrue(Icon::query()->where('name', 'bell')->value('is_early_access'));
-
-        $this->artisan('icons:early', ['names' => ['bell', 'rocket'], '--release' => true])->assertSuccessful();
-
-        $this->assertSame(0, Icon::query()->where('is_early_access', true)->count());
-        $this->assertNotNull(Icon::query()->where('name', 'rocket')->value('released_at'));
-    }
-
-    public function test_command_fails_for_unknown_names(): void
-    {
-        $this->artisan('icons:early', ['names' => ['nope']])->assertFailed();
     }
 }

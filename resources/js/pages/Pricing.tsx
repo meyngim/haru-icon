@@ -1,4 +1,4 @@
-import { Head, Link, usePage } from '@inertiajs/react';
+import { Head, Link } from '@inertiajs/react';
 import { Haruicon, type IconName } from '@haruicon/react';
 import type { ReactNode } from 'react';
 import Layout from '@/components/Layout';
@@ -52,30 +52,6 @@ function Plan({
 }
 
 export default function Pricing() {
-  const { auth } = usePage().props;
-  const user = auth.user;
-
-  let earlyAction: ReactNode;
-  if (!user) {
-    earlyAction = (
-      <Link href="/register" className="btn-primary w-full">
-        Create an account
-      </Link>
-    );
-  } else if (user.plan === 'early') {
-    earlyAction = (
-      <button type="button" className="btn-secondary w-full" disabled>
-        You have early access
-      </button>
-    );
-  } else {
-    earlyAction = (
-      <button type="button" className="btn-primary w-full" disabled aria-describedby="payments-note">
-        Payments coming soon
-      </button>
-    );
-  }
-
   return (
     <Layout>
       <Head title="Pricing" />
@@ -116,12 +92,12 @@ export default function Pricing() {
             ]}
             action={
               <>
-                {earlyAction}
-                {user && user.plan !== 'early' ? (
-                  <p id="payments-note" className="mt-2 text-center text-xs text-zinc-500 dark:text-zinc-400">
-                    We are not taking payments yet.
-                  </p>
-                ) : null}
+                <button type="button" className="btn-primary w-full" disabled aria-describedby="payments-note">
+                  Coming soon
+                </button>
+                <p id="payments-note" className="mt-2 text-center text-xs text-zinc-500 dark:text-zinc-400">
+                  We are not taking sign-ups or payments yet.
+                </p>
               </>
             }
           />

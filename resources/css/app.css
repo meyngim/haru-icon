@@ -71,3 +71,9 @@
 @utility link {
   @apply font-medium text-accent-ink underline-offset-4 hover:underline dark:text-accent-soft;
 }
+
+/* Home page icon wall: each icon starts its motion a little after the one before. */
+.haru-wave .haru :is(.haru-b, .haru-p, .haru-d) {
+  animation-delay: var(--wave, 0ms) !important;
+  animation-fill-mode: backwards !important;
+}

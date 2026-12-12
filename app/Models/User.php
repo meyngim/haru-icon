@@ -13,10 +13,6 @@ class User extends Authenticatable
     /** @use HasFactory<UserFactory> */
     use HasFactory, Notifiable;
 
-    public const PLAN_FREE = 'free';
-
-    public const PLAN_EARLY = 'early';
-
     /**
      * The attributes that are mass assignable.
      *
@@ -26,7 +22,6 @@ class User extends Authenticatable
         'name',
         'email',
         'password',
-        'plan',
     ];
 
     /**
@@ -50,13 +45,5 @@ class User extends Authenticatable
             'email_verified_at' => 'datetime',
             'password' => 'hashed',
         ];
-    }
-
-    /**
-     * Whether this user can see icons that are still in early access.
-     */
-    public function hasEarlyAccess(): bool
-    {
-        return $this->plan === self::PLAN_EARLY;
     }
 }

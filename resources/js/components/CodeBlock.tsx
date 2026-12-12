@@ -8,7 +8,7 @@ interface Props {
 export default function CodeBlock({ code, label }: Props) {
   return (
     <div className="relative">
-      <pre className="code pr-28">
+      <pre className="code pr-24 whitespace-pre-wrap [overflow-wrap:anywhere]">
         <code>{code}</code>
       </pre>
       <div className="absolute top-2.5 right-2.5">

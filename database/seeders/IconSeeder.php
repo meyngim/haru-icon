@@ -11,9 +11,7 @@ class IconSeeder extends Seeder
     /**
      * Load the generated icon data into the icons table.
      *
-     * Existing rows are updated by name. Their early access flag and
-     * release date are left alone, so re-seeding never unlocks or locks
-     * an icon by accident. New rows start free.
+     * Existing rows are updated by name, so re-seeding is safe.
      */
     public function run(): void
     {
@@ -38,7 +36,6 @@ class IconSeeder extends Seeder
             'd' => $icon['d'],
             'dot' => json_encode($icon['dot']),
             'sort' => $icon['sort'] ?? $index,
-            'is_early_access' => false,
             'created_at' => $now,
             'updated_at' => $now,
         ], $data, array_keys($data));
