@@ -2,27 +2,27 @@
 
 Laravel 13 + Inertia 3 + React 19 + Tailwind 4. Pages live in `resources/js/pages`. Icons render from the local package in `packages/react` (aliased as `@haruicon/react`), with path data from the `icons` table.
 
+Right now the site is the core product: browse and preview every icon. There are no accounts and no payments yet, and every icon is free. The pricing page is static.
+
 ## Routes
 
 | Route | What |
 | --- | --- |
-| `GET /` | Home, live state demo |
-| `GET /icons` | Browse: search, group, state, size, accent |
-| `GET /icons/{name}` | Detail: preview, React / Flutter / SVG code, download |
-| `GET /pricing` | Free and early access plans |
-| `GET /login`, `GET /register` (+ `POST`) | Guests only. Login is limited to 5 tries a minute |
-| `POST /logout`, `GET /account` | Signed-in users only |
+| `GET /` | Home: a live wall of every icon that plays each state, how it works, install |
+| `GET /icons` | Browse: search, group, state, size, stroke, accent |
+| `GET /icons/{name}` | Detail: large preview, every state, colour/stroke/size, React / Flutter / SVG code, SVG and PNG download, related icons |
+| `GET /pricing` | Static plans page (no sign-up or payment behind it) |
 | `GET /up` | Health check |
 
-## Gating
+## Shareable links
 
-Icons with `is_early_access = true` are listed for everyone as locked cards. `App\Services\IconCatalog` leaves out their drawing (`d`, `dot`, `origin`) from the Inertia props unless the user's `plan` is `early`. Locked detail pages show an upgrade panel. There is no payment integration yet: set a user's plan by hand (`php artisan tinker`, `User::where('email', ...)->update(['plan' => 'early'])`).
+Browse and detail settings live in the query string, so a link opens the same view:
 
-## Early access command
+- `/icons?q=bell&group=Feedback&state=loading&size=48&stroke=2&accent=4c8dff`
+- `/icons/bell?state=success&color=111111&accent=4c8dff&stroke=2.25&size=48`
 
-```bash
-php artisan icons:early rocket comet        # put icons in early access
-php artisan icons:early rocket --release    # make them free, set released_at
-```
+Colours are 6-digit hex without `#`. Values at their default are left out. On a detail page, the left and right arrow keys move to the neighbouring icons.
 
-`php artisan db:seed --class=IconSeeder` reloads `database/data/icons.json` by name and keeps each icon's early access flag. The seeded demo user is `demo@example.com` / `password` on the early plan.
+## Data
+
+`php artisan db:seed --class=IconSeeder` reloads `database/data/icons.json` by name. The `users.plan`, `icons.is_early_access` and `icons.released_at` columns are still in the schema for the paid plan later, but nothing reads them now.

@@ -28,7 +28,9 @@ npm run dev          # keep this running
 php artisan serve    # in a second terminal, then open http://127.0.0.1:8000
 ```
 
-Demo login: demo@example.com / password (early access plan). If your MySQL root user has a password, put it in DB_PASSWORD in `.env` first. More in SITE.md.
+If your MySQL root user has a password, put it in DB_PASSWORD in `.env` first. More in SITE.md.
+
+After `git pull`, run `composer install` and `npm install && npm run build` again. Composer also clears compiled views, so pages never use a template from an older version (a blank page in the browser is the sign of a stale one; `php artisan view:clear` fixes it by hand).
 
 If an `artisan` command fails with no message, your PHP may have `display_errors` off (Herd Lite ships that way). `artisan` now prints startup errors anyway; for any other PHP script, run it as `php -d display_errors=stderr ...` to see the error.
 
@@ -50,8 +52,6 @@ If an `artisan` command fails with no message, your PHP may have `display_errors
 2. `npm run icons:build`
 3. `php artisan db:seed --class=IconSeeder`
 4. Videos: `cd video && npm install && node render.mjs --icons name`
-
-Early access: `php artisan icons:early bell heart` locks icons to paid users, `--release` makes them free.
 
 ## License
 
