@@ -22,3 +22,5 @@ yarn-error.log
 /.vscode
 /.zed
 *.tsbuildinfo
+/packages/react/dist
+/packages/react/node_modules
