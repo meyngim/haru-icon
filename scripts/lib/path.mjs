@@ -1,4 +1,4 @@
-// Parse an SVG path into absolute M / L / C / Z segments.
+// Parse an SVG path (M L H V C S Q T A Z, absolute or relative) into absolute M / L / C / Z segments.
 // Arcs become cubic curves, so every target (Flutter, video, length) needs only these four.
 
 const ARGS = { M: 2, L: 2, H: 1, V: 1, C: 6, S: 4, Q: 4, T: 2, A: 7, Z: 0 };
@@ -52,19 +52,40 @@ export function toSegments(d) {
   const t = tokenize(d);
   const segs = [];
   let i = 0, cmd = null, x = 0, y = 0, sx = 0, sy = 0;
+  // Last control points, for the smooth S and T commands.
+  let lastC = null, lastQ = null;
+  const quad = (qx, qy, ex, ey) => {
+    segs.push({ t: 'C', p: [x + (2 / 3) * (qx - x), y + (2 / 3) * (qy - y), ex + (2 / 3) * (qx - ex), ey + (2 / 3) * (qy - ey), ex, ey] });
+    lastQ = [qx, qy]; x = ex; y = ey;
+  };
   while (i < t.length) {
     if (typeof t[i] === 'string') cmd = t[i++];
+    if (!cmd) throw new Error('Path data must start with a command');
     const up = cmd.toUpperCase(), rel = cmd !== up;
     const n = ARGS[up];
-    if (up === 'Z') { segs.push({ t: 'Z' }); x = sx; y = sy; continue; }
+    if (n === undefined) throw new Error('Unsupported path command ' + cmd);
+    if (up === 'Z') { segs.push({ t: 'Z' }); x = sx; y = sy; lastC = lastQ = null; continue; }
     const a = t.slice(i, i + n); i += n;
+    if (a.length < n || a.some((v) => typeof v !== 'number')) throw new Error(`Path command ${cmd} needs ${n} numbers`);
     const ox = rel ? x : 0, oy = rel ? y : 0;
+    const prevC = lastC, prevQ = lastQ;
+    lastC = lastQ = null;
     switch (up) {
+      case 'S': {
+        const [c1x, c1y] = prevC ? [2 * x - prevC[0], 2 * y - prevC[1]] : [x, y];
+        segs.push({ t: 'C', p: [c1x, c1y, a[0] + ox, a[1] + oy, a[2] + ox, a[3] + oy] });
+        lastC = [a[0] + ox, a[1] + oy]; x = a[2] + ox; y = a[3] + oy; break;
+      }
+      case 'Q': quad(a[0] + ox, a[1] + oy, a[2] + ox, a[3] + oy); break;
+      case 'T': {
+        const [qx, qy] = prevQ ? [2 * x - prevQ[0], 2 * y - prevQ[1]] : [x, y];
+        quad(qx, qy, a[0] + ox, a[1] + oy); break;
+      }
       case 'M': x = a[0] + ox; y = a[1] + oy; sx = x; sy = y; segs.push({ t: 'M', p: [x, y] }); cmd = rel ? 'l' : 'L'; break;
       case 'L': x = a[0] + ox; y = a[1] + oy; segs.push({ t: 'L', p: [x, y] }); break;
       case 'H': x = a[0] + (rel ? x : 0); segs.push({ t: 'L', p: [x, y] }); break;
       case 'V': y = a[0] + (rel ? y : 0); segs.push({ t: 'L', p: [x, y] }); break;
-      case 'C': segs.push({ t: 'C', p: [a[0] + ox, a[1] + oy, a[2] + ox, a[3] + oy, a[4] + ox, a[5] + oy] }); x = a[4] + ox; y = a[5] + oy; break;
+      case 'C': segs.push({ t: 'C', p: [a[0] + ox, a[1] + oy, a[2] + ox, a[3] + oy, a[4] + ox, a[5] + oy] }); lastC = [a[2] + ox, a[3] + oy]; x = a[4] + ox; y = a[5] + oy; break;
       case 'A': {
         const x2 = a[5] + ox, y2 = a[6] + oy;
         for (const c of arcToCubics(x, y, a[0], a[1], a[2], a[3], a[4], x2, y2)) segs.push({ t: 'C', p: c });

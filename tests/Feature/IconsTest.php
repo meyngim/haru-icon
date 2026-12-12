@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use App\Models\Icon;
+use Database\Seeders\IconSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Inertia\Testing\AssertableInertia as Assert;
 use Tests\TestCase;
@@ -75,5 +76,14 @@ class IconsTest extends TestCase
     public function test_unknown_icon_is_not_found(): void
     {
         $this->get('/icons/nope')->assertNotFound();
+    }
+
+    public function test_seeding_loads_the_data_and_drops_icons_that_left_it(): void
+    {
+        $this->seed(IconSeeder::class);
+
+        $this->assertDatabaseHas('icons', ['name' => 'bell']);
+        $this->assertDatabaseMissing('icons', ['name' => 'rocket']);
+        $this->assertSame(count(json_decode((string) file_get_contents(base_path('database/data/icons.json')), true)), Icon::count());
     }
 }

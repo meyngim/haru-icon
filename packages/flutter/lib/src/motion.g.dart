@@ -123,6 +123,17 @@ const Map<String, HaruiconAnimation> haruiconAnimations = {
       HaruiconFrame(1.0, r: 0.0),
     ],
   ),
+  'back': HaruiconAnimation(
+    target: 'body',
+    ms: 400,
+    ease: 'out',
+    loop: false,
+    frames: [
+      HaruiconFrame(0.0, tx: 0.0),
+      HaruiconFrame(0.4, tx: -2.0),
+      HaruiconFrame(1.0, tx: 0.0),
+    ],
+  ),
   'blink': HaruiconAnimation(
     target: 'body',
     ms: 240,

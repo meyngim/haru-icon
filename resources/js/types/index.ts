@@ -28,3 +28,27 @@ export const STATE_NOTES: Record<HaruiconState, string> = {
   success: 'Pops the dot, then settles',
   error: 'Shakes once',
 };
+
+export type ArtworkStatus = 'draft' | 'approved' | 'needs-work';
+
+/** One icon as /studio gets it: every status, with the artwork checker's results. d and dot are null when the file has an error. */
+export interface ArtworkIcon extends Omit<IconData, 'd' | 'dot' | 'loop' | 'origin'> {
+  loop?: string | null;
+  origin?: [number, number] | null;
+  d: string | null;
+  dot: [number, number] | null;
+  tags: string[];
+  status: ArtworkStatus;
+  note: string | null;
+  errors: string[];
+  warnings: string[];
+}
+
+export interface ArtworkStyle {
+  grid: number;
+  stroke: number;
+  dotRadius: number;
+  knockout: number;
+  accent: string;
+  live: { min: number; max: number };
+}

@@ -13,6 +13,8 @@ Right now the site is the core product: browse and preview every icon. There are
 | `GET /icons/{name}` | Detail: large preview, every state, colour/stroke/size, React / Flutter / SVG code, SVG and PNG download, related icons |
 | `GET /pricing` | Static plans page (no sign-up or payment behind it) |
 | `GET /up` | Health check |
+| `GET /studio` | Artwork review, **local only** (404 unless `APP_ENV=local`): every icon in any status, grid and keylines, sizes, states, checker notes, neighbours |
+| `POST /studio/{name}` | Saves a review (`status`: draft, approved, needs-work; optional `note`), rebuilds and reseeds. Local only |
 
 ## Shareable links
 
@@ -25,4 +27,4 @@ Colours are 6-digit hex without `#`. Values at their default are left out. On a 
 
 ## Data
 
-`php artisan db:seed --class=IconSeeder` reloads `database/data/icons.json` by name. The `users.plan`, `icons.is_early_access` and `icons.released_at` columns are still in the schema for the paid plan later, but nothing reads them now.
+`php artisan db:seed --class=IconSeeder` reloads `database/data/icons.json` by name and removes icons that are no longer in it. The `users.plan`, `icons.is_early_access` and `icons.released_at` columns are still in the schema for the paid plan later, but nothing reads them now.

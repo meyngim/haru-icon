@@ -16,6 +16,7 @@
     "pop":     { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"s": 1}], [0.35, {"s": 0.86}], [0.7, {"s": 1.06}], [1, {"s": 1}]] },
     "wobble":  { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"r": 0}], [0.25, {"r": -9}], [0.5, {"r": 7}], [0.75, {"r": -4}], [1, {"r": 0}]] },
     "tilt":    { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"r": 0}], [0.35, {"r": -10}], [1, {"r": 0}]] },
+    "back":    { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"tx": 0}], [0.4, {"tx": -2}], [1, {"tx": 0}]] },
     "blink":   { "target": "body", "ms": 240, "ease": "out", "frames": [[0, {"sy": 1}], [0.4, {"sy": 0.1}], [1, {"sy": 1}]] },
     "draw":    { "target": "path", "ms": 400, "ease": "out", "frames": [[0, {"dash": 1}], [1, {"dash": 0}]] },
     "shake":   { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"tx": 0}], [0.2, {"tx": -1.6}], [0.4, {"tx": 1.4}], [0.6, {"tx": -1}], [0.8, {"tx": 0.6}], [1, {"tx": 0}]] },

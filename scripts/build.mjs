@@ -6,7 +6,7 @@
 //   packages/flutter/lib/src/*.g.dart  icon paths and motion for Flutter
 //   svg/*.svg                          static SVG files
 //   database/data/icons.json           data the Laravel site seeds from
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { toSegments, pathLength } from './lib/path.mjs';
@@ -111,6 +111,9 @@ function staticSvg(i, accent = src.accent) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><mask id="${id}" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff"/><circle cx="${cx}" cy="${cy}" r="${src.knockout}" fill="#000"/></mask><path d="${i.d}" stroke="currentColor" stroke-width="${src.stroke}" stroke-linecap="round" stroke-linejoin="round" mask="url(#${id})"/><circle cx="${cx}" cy="${cy}" r="${src.dotRadius}" fill="${accent}"/></svg>\n`;
 }
 for (const i of icons) write(`svg/${i.name}.svg`, staticSvg(i));
+// Remove files for icons that are no longer in the set (renamed, or sent back for rework).
+const keep = new Set(icons.map((i) => `${i.name}.svg`));
+for (const f of readdirSync(join(root, 'svg'))) if (f.endsWith('.svg') && !keep.has(f)) rmSync(join(root, 'svg', f));
 
 // ---------- Flutter ----------
 const camel = (s) => { const p = pascal(s); return p[0].toLowerCase() + p.slice(1); };

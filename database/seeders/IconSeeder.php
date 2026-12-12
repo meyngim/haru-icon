@@ -11,7 +11,8 @@ class IconSeeder extends Seeder
     /**
      * Load the generated icon data into the icons table.
      *
-     * Existing rows are updated by name, so re-seeding is safe.
+     * Existing rows are updated by name, so re-seeding is safe. Rows for icons
+     * that are no longer in the data (renamed, or sent back for rework) are removed.
      */
     public function run(): void
     {
@@ -45,6 +46,8 @@ class IconSeeder extends Seeder
             ['name'],
             ['group', 'hint', 'gesture', 'loop', 'origin', 'd', 'dot', 'sort', 'updated_at'],
         );
+
+        Icon::query()->whereNotIn('name', array_column($rows, 'name'))->delete();
 
         $this->command?->info(count($rows).' icons seeded.');
     }

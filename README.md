@@ -38,20 +38,25 @@ If an `artisan` command fails with no message, your PHP may have `display_errors
 
 | Folder | What it is |
 |---|---|
-| icons/ | The source: icons.json (artwork) and motion.json (all motion). Edit these. |
-| scripts/build.mjs | `npm run icons:build` regenerates everything below from icons/. |
+| artwork/ | The drawings: one SVG per icon in artwork/outline, plus catalog.json (category, tags, gesture, review status) and STYLE.md (the rules). Edit these. |
+| icons/ | motion.json (all motion, edit it) and icons.json (approved icons, generated from artwork/). |
+| scripts/ | `npm run icons:build` runs artwork.mjs (checks the drawings, writes icons/icons.json) and build.mjs (regenerates everything below). |
 | packages/react | `@haruicon/react`: CSS-only motion, works in React Server Components. |
 | packages/flutter | `haruicon` Dart package, no dependencies. |
-| svg/ | 50 static SVG files. |
+| svg/ | Static SVG files of the approved icons. |
 | video/ | Renderer for MOV ProRes 4444, WebM with alpha, GIF and PNG frames. Clips are written to video/out, which is not in git. |
 | app/, resources/, routes/, database/ | The Laravel site. |
 
 ## Add or change an icon
 
-1. Edit `icons/icons.json` (path on the 24 grid, dot position, gesture).
-2. `npm run icons:build`
-3. `php artisan db:seed --class=IconSeeder`
-4. Videos: `cd video && npm install && node render.mjs --icons name`
+1. Draw it on the 24 grid and save it as `artwork/outline/<name>.svg`: strokes only, plus one `<circle id="dot" r="1.5">`. `artwork/STYLE.md` has the rules and a template; the file opens as-is in Figma or Illustrator.
+2. Add it to `artwork/catalog.json` with `"status": "draft"`, a category, tags, a hint and a gesture.
+3. `npm run icons:lint` checks every drawing against the style rules.
+4. `npm run icons:build`, then open [/studio](http://127.0.0.1:8000/studio) (only when `APP_ENV=local`). It shows the icon large on the grid with keylines, at 16 to 48px in light and dark, in all five states and next to its neighbours, with the checker's notes. **Approve** puts it on the site and in the packages; **Needs work** keeps it out, with your note.
+   Without the studio: `node scripts/artwork.mjs --set <name> --status approved`, then `node scripts/build.mjs` and `php artisan db:seed --class=IconSeeder`.
+5. Videos: `cd video && npm install && node render.mjs --icons name`
+
+Motion is in `icons/motion.json`; each icon picks a gesture from it.
 
 ## License
 

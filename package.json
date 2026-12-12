@@ -5,8 +5,9 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "icons:build": "node scripts/build.mjs",
-    "typecheck": "tsc --noEmit"
+    "icons:build": "node scripts/artwork.mjs && node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "icons:lint": "node scripts/artwork.mjs --check"
   },
   "dependencies": {
     "@inertiajs/react": "^3.11.0",

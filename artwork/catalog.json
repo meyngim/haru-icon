@@ -1,0 +1,1123 @@
+{
+ "$comment": "Icon metadata. The drawing for each name is artwork/outline/<name>.svg. status: draft (new, waiting for review), approved (ships), needs-work (sent back).",
+ "categories": [
+  "Feedback",
+  "Actions",
+  "Navigation",
+  "Media",
+  "Communication",
+  "Files and privacy",
+  "Everyday",
+  "Interface",
+  "Devices",
+  "Places"
+ ],
+ "icons": {
+  "check": {
+   "category": "Feedback",
+   "tags": [
+    "done",
+    "ok",
+    "tick",
+    "confirm"
+   ],
+   "hint": "idle, success",
+   "gesture": "draw",
+   "status": "approved"
+  },
+  "close": {
+   "category": "Feedback",
+   "tags": [
+    "x",
+    "cancel",
+    "dismiss",
+    "remove"
+   ],
+   "hint": "idle, dismissed",
+   "gesture": "pop",
+   "status": "approved"
+  },
+  "alert": {
+   "category": "Feedback",
+   "tags": [
+    "warning",
+    "caution",
+    "triangle"
+   ],
+   "hint": "idle, warning",
+   "gesture": "wobble",
+   "status": "approved"
+  },
+  "info": {
+   "category": "Feedback",
+   "tags": [
+    "about",
+    "details",
+    "information"
+   ],
+   "hint": "idle, highlighted",
+   "gesture": "rise",
+   "status": "approved"
+  },
+  "help": {
+   "category": "Feedback",
+   "tags": [
+    "question",
+    "support",
+    "faq"
+   ],
+   "hint": "idle, open",
+   "gesture": "swing",
+   "status": "approved"
+  },
+  "loader": {
+   "category": "Feedback",
+   "tags": [
+    "loading",
+    "spinner",
+    "progress",
+    "wait"
+   ],
+   "hint": "loading loop, done",
+   "gesture": "spin",
+   "loop": "spin",
+   "status": "approved"
+  },
+  "bell": {
+   "category": "Feedback",
+   "tags": [
+    "notification",
+    "alarm",
+    "ring"
+   ],
+   "hint": "idle, ringing, muted",
+   "gesture": "swing",
+   "status": "approved"
+  },
+  "heart": {
+   "category": "Feedback",
+   "tags": [
+    "like",
+    "love",
+    "favourite"
+   ],
+   "hint": "idle, liked",
+   "gesture": "beat",
+   "status": "approved"
+  },
+  "star": {
+   "category": "Feedback",
+   "tags": [
+    "favourite",
+    "rate",
+    "bookmark"
+   ],
+   "hint": "idle, starred",
+   "gesture": "pop",
+   "status": "approved"
+  },
+  "bookmark": {
+   "category": "Feedback",
+   "tags": [
+    "save",
+    "later",
+    "ribbon"
+   ],
+   "hint": "idle, saved",
+   "gesture": "drop",
+   "status": "approved"
+  },
+  "copy": {
+   "category": "Actions",
+   "tags": [
+    "duplicate",
+    "clipboard"
+   ],
+   "hint": "idle, copied",
+   "gesture": "pop",
+   "status": "approved"
+  },
+  "download": {
+   "category": "Actions",
+   "tags": [
+    "save",
+    "get",
+    "import"
+   ],
+   "hint": "idle, downloading, done",
+   "gesture": "drop",
+   "status": "approved"
+  },
+  "upload": {
+   "category": "Actions",
+   "tags": [
+    "send",
+    "export",
+    "share"
+   ],
+   "hint": "idle, uploading, done",
+   "gesture": "rise",
+   "status": "approved"
+  },
+  "share": {
+   "category": "Actions",
+   "tags": [
+    "network",
+    "connect",
+    "social"
+   ],
+   "hint": "idle, shared",
+   "gesture": "pop",
+   "status": "approved"
+  },
+  "send": {
+   "category": "Actions",
+   "tags": [
+    "paper plane",
+    "message",
+    "submit"
+   ],
+   "hint": "idle, sending, sent",
+   "gesture": "fly",
+   "status": "approved"
+  },
+  "trash": {
+   "category": "Actions",
+   "tags": [
+    "delete",
+    "remove",
+    "bin"
+   ],
+   "hint": "idle, deleting, deleted",
+   "gesture": "tilt",
+   "status": "approved"
+  },
+  "edit": {
+   "category": "Actions",
+   "tags": [
+    "pencil",
+    "write",
+    "change"
+   ],
+   "hint": "idle, editing, saved",
+   "gesture": "draw",
+   "status": "approved"
+  },
+  "refresh": {
+   "category": "Actions",
+   "tags": [
+    "reload",
+    "sync",
+    "retry"
+   ],
+   "hint": "idle, refreshing, done",
+   "gesture": "spin",
+   "loop": "spin",
+   "status": "approved"
+  },
+  "search": {
+   "category": "Actions",
+   "tags": [
+    "find",
+    "magnifier",
+    "lookup"
+   ],
+   "hint": "idle, searching, found",
+   "gesture": "swing",
+   "status": "approved"
+  },
+  "filter": {
+   "category": "Actions",
+   "tags": [
+    "funnel",
+    "sort",
+    "refine"
+   ],
+   "hint": "idle, filtered",
+   "gesture": "drop",
+   "status": "approved"
+  },
+  "plus": {
+   "category": "Actions",
+   "tags": [
+    "add",
+    "new",
+    "create"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "approved"
+  },
+  "save": {
+   "category": "Actions",
+   "tags": [
+    "disk",
+    "floppy",
+    "store"
+   ],
+   "hint": "idle, saving, saved",
+   "gesture": "drop",
+   "status": "approved"
+  },
+  "menu": {
+   "category": "Navigation",
+   "tags": [
+    "hamburger",
+    "navigation",
+    "lines"
+   ],
+   "hint": "closed, open",
+   "gesture": "nudge",
+   "status": "approved"
+  },
+  "arrow-right": {
+   "category": "Navigation",
+   "tags": [
+    "next",
+    "forward",
+    "go"
+   ],
+   "hint": "idle, hover cue",
+   "gesture": "nudge",
+   "status": "approved"
+  },
+  "chevron-down": {
+   "category": "Navigation",
+   "tags": [
+    "expand",
+    "dropdown",
+    "open"
+   ],
+   "hint": "closed, open",
+   "gesture": "drop",
+   "status": "approved"
+  },
+  "home": {
+   "category": "Navigation",
+   "tags": [
+    "house",
+    "start",
+    "main"
+   ],
+   "hint": "idle, current",
+   "gesture": "rise",
+   "status": "approved"
+  },
+  "settings": {
+   "category": "Navigation",
+   "tags": [
+    "gear",
+    "cog",
+    "preferences"
+   ],
+   "hint": "idle, open",
+   "gesture": "spin",
+   "loop": "spin",
+   "status": "approved"
+  },
+  "user": {
+   "category": "Navigation",
+   "tags": [
+    "person",
+    "account",
+    "profile"
+   ],
+   "hint": "idle, signed in",
+   "gesture": "rise",
+   "status": "approved"
+  },
+  "log-out": {
+   "category": "Navigation",
+   "tags": [
+    "sign out",
+    "exit",
+    "leave"
+   ],
+   "hint": "idle, leaving",
+   "gesture": "nudge",
+   "status": "approved"
+  },
+  "external-link": {
+   "category": "Navigation",
+   "tags": [
+    "open",
+    "new window",
+    "outbound"
+   ],
+   "hint": "idle, opening",
+   "gesture": "fly",
+   "status": "approved"
+  },
+  "play-pause": {
+   "category": "Media",
+   "tags": [
+    "play",
+    "start",
+    "media"
+   ],
+   "hint": "paused, playing",
+   "gesture": "pop",
+   "status": "approved"
+  },
+  "volume": {
+   "category": "Media",
+   "tags": [
+    "sound",
+    "audio",
+    "speaker"
+   ],
+   "hint": "on, muted",
+   "gesture": "beat",
+   "status": "approved"
+  },
+  "mic": {
+   "category": "Media",
+   "tags": [
+    "microphone",
+    "record",
+    "voice"
+   ],
+   "hint": "off, listening, recording",
+   "gesture": "beat",
+   "status": "approved"
+  },
+  "camera": {
+   "category": "Media",
+   "tags": [
+    "photo",
+    "picture",
+    "capture"
+   ],
+   "hint": "idle, capture",
+   "gesture": "pop",
+   "status": "approved"
+  },
+  "image": {
+   "category": "Media",
+   "tags": [
+    "photo",
+    "picture",
+    "gallery"
+   ],
+   "hint": "idle, loaded",
+   "gesture": "rise",
+   "status": "approved"
+  },
+  "video": {
+   "category": "Media",
+   "tags": [
+    "film",
+    "movie",
+    "record"
+   ],
+   "hint": "off, live",
+   "gesture": "pop",
+   "status": "approved"
+  },
+  "mail": {
+   "category": "Communication",
+   "tags": [
+    "email",
+    "envelope",
+    "inbox"
+   ],
+   "hint": "idle, new, sent",
+   "gesture": "drop",
+   "status": "approved"
+  },
+  "message": {
+   "category": "Communication",
+   "tags": [
+    "chat",
+    "comment",
+    "speech"
+   ],
+   "hint": "idle, new, typing",
+   "gesture": "pop",
+   "status": "approved"
+  },
+  "phone": {
+   "category": "Communication",
+   "tags": [
+    "call",
+    "telephone",
+    "contact"
+   ],
+   "hint": "idle, ringing, in call",
+   "gesture": "wobble",
+   "status": "approved"
+  },
+  "link": {
+   "category": "Communication",
+   "tags": [
+    "chain",
+    "url",
+    "hyperlink"
+   ],
+   "hint": "idle, linked",
+   "gesture": "tilt",
+   "status": "approved"
+  },
+  "at-sign": {
+   "category": "Communication",
+   "tags": [
+    "email",
+    "mention",
+    "address"
+   ],
+   "hint": "idle, mentioned",
+   "gesture": "spin",
+   "status": "approved"
+  },
+  "file": {
+   "category": "Files and privacy",
+   "tags": [
+    "document",
+    "page",
+    "paper"
+   ],
+   "hint": "idle, ready",
+   "gesture": "rise",
+   "status": "approved"
+  },
+  "folder": {
+   "category": "Files and privacy",
+   "tags": [
+    "directory",
+    "files",
+    "group"
+   ],
+   "hint": "closed, open",
+   "gesture": "tilt",
+   "status": "approved"
+  },
+  "cloud": {
+   "category": "Files and privacy",
+   "tags": [
+    "storage",
+    "sync",
+    "weather"
+   ],
+   "hint": "idle, syncing, synced",
+   "gesture": "rise",
+   "status": "approved"
+  },
+  "lock": {
+   "category": "Files and privacy",
+   "tags": [
+    "secure",
+    "private",
+    "password"
+   ],
+   "hint": "locked, unlocked",
+   "gesture": "wobble",
+   "status": "approved"
+  },
+  "eye": {
+   "category": "Files and privacy",
+   "tags": [
+    "view",
+    "show",
+    "visible"
+   ],
+   "hint": "visible, hidden",
+   "gesture": "blink",
+   "status": "approved"
+  },
+  "cart": {
+   "category": "Everyday",
+   "tags": [
+    "shop",
+    "basket",
+    "buy"
+   ],
+   "hint": "idle, added",
+   "gesture": "nudge",
+   "status": "approved"
+  },
+  "calendar": {
+   "category": "Everyday",
+   "tags": [
+    "date",
+    "schedule",
+    "event"
+   ],
+   "hint": "idle, due",
+   "gesture": "drop",
+   "status": "approved"
+  },
+  "clock": {
+   "category": "Everyday",
+   "tags": [
+    "time",
+    "history",
+    "hour"
+   ],
+   "hint": "idle, ticking, due",
+   "gesture": "spin",
+   "loop": "spin",
+   "status": "approved"
+  },
+  "card": {
+   "category": "Everyday",
+   "tags": [
+    "credit card",
+    "payment",
+    "wallet"
+   ],
+   "hint": "idle, paid",
+   "gesture": "nudge",
+   "status": "approved"
+  },
+  "arrow-left": {
+   "category": "Navigation",
+   "tags": [
+    "back",
+    "previous",
+    "left"
+   ],
+   "hint": "idle, pressed",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "arrow-up": {
+   "category": "Navigation",
+   "tags": [
+    "up",
+    "top",
+    "increase"
+   ],
+   "hint": "idle, pressed",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "arrow-down": {
+   "category": "Navigation",
+   "tags": [
+    "down",
+    "bottom",
+    "decrease"
+   ],
+   "hint": "idle, pressed",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "arrow-up-right": {
+   "category": "Navigation",
+   "tags": [
+    "diagonal",
+    "open",
+    "go"
+   ],
+   "hint": "idle, pressed",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "chevron-left": {
+   "category": "Navigation",
+   "tags": [
+    "back",
+    "previous",
+    "caret"
+   ],
+   "hint": "idle, pressed",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "chevron-right": {
+   "category": "Navigation",
+   "tags": [
+    "next",
+    "forward",
+    "caret"
+   ],
+   "hint": "idle, pressed",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "chevron-up": {
+   "category": "Navigation",
+   "tags": [
+    "collapse",
+    "up",
+    "caret"
+   ],
+   "hint": "idle, open",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "chevrons-up-down": {
+   "category": "Navigation",
+   "tags": [
+    "select",
+    "sort",
+    "expand"
+   ],
+   "hint": "idle, open",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "undo": {
+   "category": "Navigation",
+   "tags": [
+    "back",
+    "revert",
+    "history"
+   ],
+   "hint": "idle, pressed",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "redo": {
+   "category": "Navigation",
+   "tags": [
+    "forward",
+    "repeat",
+    "history"
+   ],
+   "hint": "idle, pressed",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "reply": {
+   "category": "Navigation",
+   "tags": [
+    "respond",
+    "answer",
+    "back"
+   ],
+   "hint": "idle, sent",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "maximize": {
+   "category": "Navigation",
+   "tags": [
+    "expand",
+    "fullscreen",
+    "enlarge"
+   ],
+   "hint": "idle, expanded",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "minimize": {
+   "category": "Navigation",
+   "tags": [
+    "collapse",
+    "exit fullscreen",
+    "shrink"
+   ],
+   "hint": "idle, collapsed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "move": {
+   "category": "Navigation",
+   "tags": [
+    "drag",
+    "pan",
+    "arrows"
+   ],
+   "hint": "idle, dragging",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "log-in": {
+   "category": "Navigation",
+   "tags": [
+    "sign in",
+    "enter",
+    "account"
+   ],
+   "hint": "idle, signing in",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "compass": {
+   "category": "Navigation",
+   "tags": [
+    "explore",
+    "direction",
+    "north"
+   ],
+   "hint": "idle, finding",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "minus": {
+   "category": "Interface",
+   "tags": [
+    "remove",
+    "subtract",
+    "less"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "checkbox": {
+   "category": "Interface",
+   "tags": [
+    "check",
+    "select",
+    "done"
+   ],
+   "hint": "unchecked, checked",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "radio": {
+   "category": "Interface",
+   "tags": [
+    "option",
+    "choice",
+    "select"
+   ],
+   "hint": "idle, selected",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "toggle": {
+   "category": "Interface",
+   "tags": [
+    "switch",
+    "on",
+    "off"
+   ],
+   "hint": "off, on",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "sliders": {
+   "category": "Interface",
+   "tags": [
+    "adjust",
+    "controls",
+    "settings"
+   ],
+   "hint": "idle, adjusting",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "more-horizontal": {
+   "category": "Interface",
+   "tags": [
+    "menu",
+    "options",
+    "ellipsis"
+   ],
+   "hint": "idle, open",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "more-vertical": {
+   "category": "Interface",
+   "tags": [
+    "menu",
+    "options",
+    "kebab"
+   ],
+   "hint": "idle, open",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "grid": {
+   "category": "Interface",
+   "tags": [
+    "layout",
+    "tiles",
+    "apps"
+   ],
+   "hint": "idle, selected",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "list": {
+   "category": "Interface",
+   "tags": [
+    "rows",
+    "items",
+    "bullets"
+   ],
+   "hint": "idle, selected",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "sidebar": {
+   "category": "Interface",
+   "tags": [
+    "panel",
+    "layout",
+    "drawer"
+   ],
+   "hint": "closed, open",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "zoom-in": {
+   "category": "Interface",
+   "tags": [
+    "magnify",
+    "enlarge",
+    "plus"
+   ],
+   "hint": "idle, zooming",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "zoom-out": {
+   "category": "Interface",
+   "tags": [
+    "magnify",
+    "shrink",
+    "minus"
+   ],
+   "hint": "idle, zooming",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "sort": {
+   "category": "Interface",
+   "tags": [
+    "order",
+    "arrange",
+    "arrows"
+   ],
+   "hint": "idle, sorted",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "eye-off": {
+   "category": "Interface",
+   "tags": [
+    "hide",
+    "hidden",
+    "invisible"
+   ],
+   "hint": "hidden, visible",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "bell-off": {
+   "category": "Interface",
+   "tags": [
+    "mute",
+    "silent",
+    "notifications off"
+   ],
+   "hint": "muted, ringing",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "sun": {
+   "category": "Interface",
+   "tags": [
+    "light",
+    "day",
+    "brightness"
+   ],
+   "hint": "idle, bright",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "moon": {
+   "category": "Interface",
+   "tags": [
+    "dark",
+    "night",
+    "sleep"
+   ],
+   "hint": "idle, dark",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "power": {
+   "category": "Interface",
+   "tags": [
+    "on",
+    "off",
+    "shutdown"
+   ],
+   "hint": "off, on",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "bolt": {
+   "category": "Interface",
+   "tags": [
+    "flash",
+    "energy",
+    "fast"
+   ],
+   "hint": "idle, charged",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "monitor": {
+   "category": "Devices",
+   "tags": [
+    "screen",
+    "desktop",
+    "display"
+   ],
+   "hint": "off, on",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "smartphone": {
+   "category": "Devices",
+   "tags": [
+    "phone",
+    "mobile",
+    "device"
+   ],
+   "hint": "idle, ringing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "laptop": {
+   "category": "Devices",
+   "tags": [
+    "computer",
+    "notebook",
+    "device"
+   ],
+   "hint": "off, on",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "printer": {
+   "category": "Devices",
+   "tags": [
+    "print",
+    "paper",
+    "document"
+   ],
+   "hint": "idle, printing",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "keyboard": {
+   "category": "Devices",
+   "tags": [
+    "type",
+    "keys",
+    "input"
+   ],
+   "hint": "idle, typing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "headphones": {
+   "category": "Devices",
+   "tags": [
+    "audio",
+    "music",
+    "listen"
+   ],
+   "hint": "idle, playing",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "wifi": {
+   "category": "Devices",
+   "tags": [
+    "wireless",
+    "network",
+    "signal"
+   ],
+   "hint": "off, connected",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "battery": {
+   "category": "Devices",
+   "tags": [
+    "power",
+    "charge",
+    "level"
+   ],
+   "hint": "low, charging, full",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "map-pin": {
+   "category": "Places",
+   "tags": [
+    "location",
+    "place",
+    "marker"
+   ],
+   "hint": "idle, located",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "globe": {
+   "category": "Places",
+   "tags": [
+    "world",
+    "language",
+    "web"
+   ],
+   "hint": "idle, loading",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "flag": {
+   "category": "Places",
+   "tags": [
+    "report",
+    "mark",
+    "goal"
+   ],
+   "hint": "idle, raised",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "tag": {
+   "category": "Places",
+   "tags": [
+    "label",
+    "price",
+    "category"
+   ],
+   "hint": "idle, tagged",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "gift": {
+   "category": "Places",
+   "tags": [
+    "present",
+    "reward",
+    "surprise"
+   ],
+   "hint": "idle, opened",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "key": {
+   "category": "Places",
+   "tags": [
+    "password",
+    "access",
+    "unlock"
+   ],
+   "hint": "idle, unlocking",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "shield": {
+   "category": "Places",
+   "tags": [
+    "security",
+    "protect",
+    "safe"
+   ],
+   "hint": "idle, secured",
+   "gesture": "pop",
+   "status": "draft"
+  }
+ }
+}

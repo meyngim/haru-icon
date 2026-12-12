@@ -2,7 +2,7 @@ export type HaruiconState = 'idle' | 'active' | 'loading' | 'success' | 'error';
 
 export type Gesture =
   | 'swing' | 'drop' | 'rise' | 'nudge' | 'fly' | 'spin'
-  | 'beat' | 'pop' | 'wobble' | 'tilt' | 'blink' | 'draw';
+  | 'beat' | 'pop' | 'wobble' | 'tilt' | 'blink' | 'draw' | 'back';
 
 export interface IconDef {
   readonly name: string;

@@ -199,7 +199,7 @@ abstract final class Haruicon {
   static final HaruiconData copy = HaruiconData(
     name: 'copy',
     gesture: 'pop',
-    dot: const Offset(20.0, 8.5),
+    dot: const Offset(20.0, 11.2),
     origin: const Offset(12.0, 12.0),
     loop: null,
     path: Path()
@@ -361,13 +361,14 @@ abstract final class Haruicon {
     loop: 'spin',
     path: Path()
       ..moveTo(19.5, 12.0)
-      ..cubicTo(19.498, 15.516, 17.054, 18.559, 13.621, 19.319)
-      ..cubicTo(10.188, 20.079, 6.688, 18.352, 5.202, 15.164)
-      ..cubicTo(3.717, 11.977, 4.645, 8.186, 7.434, 6.046)
-      ..cubicTo(10.224, 3.905, 14.126, 3.99, 16.82, 6.25)
-      ..moveTo(20.0, 3.0)
-      ..lineTo(20.0, 7.0)
-      ..lineTo(16.0, 7.0),
+      ..cubicTo(19.5, 16.142, 16.142, 19.5, 12.0, 19.5)
+      ..cubicTo(7.858, 19.5, 4.5, 16.142, 4.5, 12.0)
+      ..cubicTo(4.5, 7.858, 7.858, 4.5, 12.0, 4.5)
+      ..cubicTo(14.3, 4.5, 16.4, 5.6, 17.8, 7.2)
+      ..lineTo(19.5, 9.0)
+      ..moveTo(19.5, 4.0)
+      ..lineTo(19.5, 9.0)
+      ..lineTo(14.5, 9.0),
   );
 
   /// Actions: idle, searching, found. Gesture: swing.
@@ -399,7 +400,7 @@ abstract final class Haruicon {
       ..moveTo(4.0, 6.0)
       ..lineTo(20.0, 6.0)
       ..moveTo(7.0, 12.0)
-      ..lineTo(14.0, 12.0)
+      ..lineTo(13.5, 12.0)
       ..moveTo(10.0, 18.0)
       ..lineTo(14.0, 18.0),
   );
@@ -516,16 +517,15 @@ abstract final class Haruicon {
   static final HaruiconData settings = HaruiconData(
     name: 'settings',
     gesture: 'spin',
-    dot: const Offset(12.0, 3.1),
+    dot: const Offset(12.0, 2.6),
     origin: const Offset(12.0, 12.0),
     loop: 'spin',
     path: Path()
-      ..moveTo(12.0, 5.8)
-      ..cubicTo(14.215, 5.8, 16.262, 6.982, 17.369, 8.9)
-      ..cubicTo(18.477, 10.818, 18.477, 13.182, 17.369, 15.1)
-      ..cubicTo(16.262, 17.018, 14.215, 18.2, 12.0, 18.2)
-      ..cubicTo(8.576, 18.2, 5.8, 15.424, 5.8, 12.0)
-      ..cubicTo(5.8, 8.576, 8.576, 5.8, 12.0, 5.8)
+      ..moveTo(12.0, 6.5)
+      ..cubicTo(15.038, 6.5, 17.5, 8.962, 17.5, 12.0)
+      ..cubicTo(17.5, 15.038, 15.038, 17.5, 12.0, 17.5)
+      ..cubicTo(8.962, 17.5, 6.5, 15.038, 6.5, 12.0)
+      ..cubicTo(6.5, 8.962, 8.962, 6.5, 12.0, 6.5)
       ..close()
       ..moveTo(12.0, 9.5)
       ..cubicTo(13.381, 9.5, 14.5, 10.619, 14.5, 12.0)
@@ -533,19 +533,19 @@ abstract final class Haruicon {
       ..cubicTo(10.619, 14.5, 9.5, 13.381, 9.5, 12.0)
       ..cubicTo(9.5, 10.619, 10.619, 9.5, 12.0, 9.5)
       ..close()
-      ..moveTo(17.59, 6.41)
+      ..moveTo(17.66, 6.34)
       ..lineTo(18.79, 5.21)
-      ..moveTo(19.9, 12.0)
+      ..moveTo(20.0, 12.0)
       ..lineTo(21.6, 12.0)
-      ..moveTo(17.59, 17.59)
+      ..moveTo(17.66, 17.66)
       ..lineTo(18.79, 18.79)
-      ..moveTo(12.0, 19.9)
+      ..moveTo(12.0, 20.0)
       ..lineTo(12.0, 21.6)
-      ..moveTo(6.41, 17.59)
+      ..moveTo(6.34, 17.66)
       ..lineTo(5.21, 18.79)
-      ..moveTo(4.1, 12.0)
+      ..moveTo(4.0, 12.0)
       ..lineTo(2.4, 12.0)
-      ..moveTo(6.41, 6.41)
+      ..moveTo(6.34, 6.34)
       ..lineTo(5.21, 5.21),
   );
 
@@ -553,19 +553,19 @@ abstract final class Haruicon {
   static final HaruiconData user = HaruiconData(
     name: 'user',
     gesture: 'rise',
-    dot: const Offset(14.7, 5.3),
+    dot: const Offset(14.4, 5.2),
     origin: const Offset(12.0, 12.0),
     loop: null,
     path: Path()
       ..moveTo(12.0, 4.2)
-      ..cubicTo(14.099, 4.2, 15.8, 5.901, 15.8, 8.0)
-      ..cubicTo(15.8, 10.099, 14.099, 11.8, 12.0, 11.8)
-      ..cubicTo(9.901, 11.8, 8.2, 10.099, 8.2, 8.0)
-      ..cubicTo(8.2, 5.901, 9.901, 4.2, 12.0, 4.2)
+      ..cubicTo(13.878, 4.2, 15.4, 5.722, 15.4, 7.6)
+      ..cubicTo(15.4, 9.478, 13.878, 11.0, 12.0, 11.0)
+      ..cubicTo(10.122, 11.0, 8.6, 9.478, 8.6, 7.6)
+      ..cubicTo(8.6, 5.722, 10.122, 4.2, 12.0, 4.2)
       ..close()
-      ..moveTo(4.5, 20.5)
-      ..cubicTo(4.5, 16.358, 7.858, 13.0, 12.0, 13.0)
-      ..cubicTo(16.142, 13.0, 19.5, 16.358, 19.5, 20.5),
+      ..moveTo(5.0, 20.5)
+      ..cubicTo(5.0, 16.634, 8.134, 13.5, 12.0, 13.5)
+      ..cubicTo(15.866, 13.5, 19.0, 16.634, 19.0, 20.5),
   );
 
   /// Navigation: idle, leaving. Gesture: nudge.
@@ -678,7 +678,7 @@ abstract final class Haruicon {
   static final HaruiconData camera = HaruiconData(
     name: 'camera',
     gesture: 'pop',
-    dot: const Offset(18.0, 10.0),
+    dot: const Offset(18.0, 7.0),
     origin: const Offset(12.0, 12.0),
     loop: null,
     path: Path()
@@ -733,7 +733,7 @@ abstract final class Haruicon {
   static final HaruiconData video = HaruiconData(
     name: 'video',
     gesture: 'pop',
-    dot: const Offset(6.5, 9.5),
+    dot: const Offset(6.8, 9.8),
     origin: const Offset(12.0, 12.0),
     loop: null,
     path: Path()
@@ -771,9 +771,9 @@ abstract final class Haruicon {
       ..lineTo(3.0, 7.5)
       ..cubicTo(3.0, 6.395, 3.895, 5.5, 5.0, 5.5)
       ..close()
-      ..moveTo(3.5, 7.0)
-      ..lineTo(12.0, 13.0)
-      ..lineTo(20.5, 7.0),
+      ..moveTo(3.0, 8.2)
+      ..lineTo(12.0, 14.0)
+      ..lineTo(21.0, 8.2),
   );
 
   /// Communication: idle, new, typing. Gesture: pop.
@@ -873,7 +873,7 @@ abstract final class Haruicon {
   static final HaruiconData file = HaruiconData(
     name: 'file',
     gesture: 'rise',
-    dot: const Offset(16.25, 5.75),
+    dot: const Offset(18.5, 12.5),
     origin: const Offset(12.0, 12.0),
     loop: null,
     path: Path()
@@ -921,17 +921,17 @@ abstract final class Haruicon {
   static final HaruiconData cloud = HaruiconData(
     name: 'cloud',
     gesture: 'rise',
-    dot: const Offset(12.1, 5.2),
+    dot: const Offset(11.55, 5.44),
     origin: const Offset(12.0, 12.0),
     loop: null,
     path: Path()
-      ..moveTo(7.0, 18.5)
-      ..cubicTo(4.515, 18.61, 2.41, 16.685, 2.3, 14.2)
-      ..cubicTo(2.19, 11.715, 4.115, 9.61, 6.6, 9.5)
-      ..cubicTo(7.288, 7.183, 9.299, 5.505, 11.701, 5.243)
-      ..cubicTo(14.104, 4.981, 16.429, 6.186, 17.6, 8.3)
-      ..cubicTo(20.417, 8.328, 22.678, 10.633, 22.65, 13.45)
-      ..cubicTo(22.622, 16.267, 20.317, 18.528, 17.5, 18.5)
+      ..moveTo(6.62, 18.27)
+      ..cubicTo(4.23, 18.38, 2.2, 16.52, 2.09, 14.12)
+      ..cubicTo(1.98, 11.72, 3.84, 9.69, 6.24, 9.59)
+      ..cubicTo(6.9, 7.35, 8.84, 5.73, 11.16, 5.48)
+      ..cubicTo(13.48, 5.23, 15.72, 6.39, 16.85, 8.43)
+      ..cubicTo(19.57, 8.46, 21.75, 10.68, 21.73, 13.4)
+      ..cubicTo(21.7, 16.12, 19.48, 18.3, 16.76, 18.27)
       ..close(),
   );
 
@@ -1061,7 +1061,7 @@ abstract final class Haruicon {
   static final HaruiconData card = HaruiconData(
     name: 'card',
     gesture: 'nudge',
-    dot: const Offset(17.5, 15.0),
+    dot: const Offset(17.5, 14.6),
     origin: const Offset(12.0, 12.0),
     loop: null,
     path: Path()
