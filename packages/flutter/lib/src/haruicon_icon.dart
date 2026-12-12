@@ -4,6 +4,7 @@ import 'icon_data.dart';
 import 'motion.g.dart';
 import 'motion_types.dart';
 import 'painter.dart';
+import 'variant.dart';
 
 /// What a Haruicon icon shows right now.
 enum HaruiconState {
@@ -52,7 +53,8 @@ class HaruiconIcon extends StatefulWidget {
     this.accent = haruiconAccent,
     this.successColor,
     this.errorColor,
-    this.strokeWidth = haruiconStrokeWidth,
+    this.strokeWidth,
+    this.variant = HaruiconVariant.outline,
     this.trigger = HaruiconTrigger.hover,
     this.semanticLabel,
   });
@@ -78,8 +80,12 @@ class HaruiconIcon extends StatefulWidget {
   /// Dot colour in [HaruiconState.error]. Defaults to [accent].
   final Color? errorColor;
 
-  /// Line width on the 24 grid.
-  final double strokeWidth;
+  /// Line width on the 24 grid. Default 1.75, or 2.25 for bold.
+  final double? strokeWidth;
+
+  /// Style: outline (default), bold, filled, duotone or glass. Line icons
+  /// with no solid shape draw as lines in filled, duotone and glass.
+  final HaruiconVariant variant;
 
   /// What plays the gesture besides the active state.
   final HaruiconTrigger trigger;
@@ -291,7 +297,13 @@ class HaruiconIconState extends State<HaruiconIcon>
                 origin: icon.origin,
                 color: lineColor,
                 dotColor: dot,
-                strokeWidth: widget.strokeWidth,
+                strokeWidth:
+                    widget.strokeWidth ?? haruiconStrokeFor(widget.variant),
+                variant: widget.variant,
+                area: icon.area,
+                inner: icon.inner,
+                cross: icon.cross,
+                tint: HaruiconPainter.scaleAlpha(widget.accent, opacity),
                 body: _body.pose,
                 dotPose: staticLoading
                     ? const HaruiconPose(o: 0.55)

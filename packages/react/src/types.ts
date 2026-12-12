@@ -19,4 +19,17 @@ export interface IconDef {
   readonly origin?: readonly [number, number];
   /** Extra motion while loading. */
   readonly loop?: 'spin';
+  /** Solid region for the filled, duotone and glass styles. Absent for pure line icons. */
+  readonly area?: string;
+  /** Lines inside the area. The filled style cuts them out of the solid shape. */
+  readonly inner?: string;
+  /** Lines that cross the area's edge. The filled style draws them with a gap around them. */
+  readonly cross?: string;
 }
+
+/**
+ * How the icon is drawn. Every style keeps the signal dot and the motion.
+ * outline: lines. bold: heavier lines. filled: solid shapes with details cut out.
+ * duotone: lines over a soft tint. glass: lines over a translucent accent tint with a sheen.
+ */
+export type HaruiconVariant = 'outline' | 'bold' | 'filled' | 'duotone' | 'glass';

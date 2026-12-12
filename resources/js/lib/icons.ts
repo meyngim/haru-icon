@@ -1,4 +1,4 @@
-import { style, type Gesture, type HaruiconState, type IconDef } from '@haruicon/react';
+import { strokeFor, style, svgString, type Gesture, type HaruiconState, type HaruiconVariant, type IconDef } from '@haruicon/react';
 import type { IconData } from '@/types';
 
 export const ACCENT = style.accent;
@@ -11,6 +11,7 @@ export interface IconLook {
   accent: string;
   strokeWidth: number;
   size: number;
+  variant: HaruiconVariant;
 }
 
 /** BellIcon, ArrowRightIcon: the component name the package exports for an icon. */
@@ -34,6 +35,9 @@ export function toDef(icon: IconData): IconDef {
     dot: icon.dot,
     origin: icon.origin ?? undefined,
     loop: icon.loop === 'spin' ? 'spin' : undefined,
+    area: icon.area ?? undefined,
+    inner: icon.inner ?? undefined,
+    cross: icon.cross ?? undefined,
   };
 }
 
@@ -41,19 +45,18 @@ const num = (n: number) => String(+n.toFixed(3));
 
 /** A static SVG file, the same markup as the package's toSvg, with every look option. */
 export function svgFor(icon: IconData, look: Partial<IconLook> = {}): string {
-  const { color = null, accent = ACCENT, strokeWidth = STROKE, size = 24 } = look;
-  const [cx, cy] = icon.dot;
-  const id = `haru-k-${icon.name}`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none"><mask id="${id}" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff"/><circle cx="${cx}" cy="${cy}" r="${style.knockout}" fill="#000"/></mask><path d="${icon.d}" stroke="${color ?? 'currentColor'}" stroke-width="${num(strokeWidth)}" stroke-linecap="round" stroke-linejoin="round" mask="url(#${id})"/><circle cx="${cx}" cy="${cy}" r="${style.dotRadius}" fill="${accent}"/></svg>`;
+  const { color = null, accent = ACCENT, variant = 'outline', strokeWidth = strokeFor(variant), size = 24 } = look;
+  return svgString(toDef(icon), { variant, size, strokeWidth, accent, color: color ?? 'currentColor' });
 }
 
 /** The React snippet for an icon, with only the props that differ from the defaults. */
 export function reactSnippet(icon: IconData, state: HaruiconState, look: IconLook): string {
   const component = componentName(icon.name);
   const props: string[] = [];
+  if (look.variant !== 'outline') props.push(`variant="${look.variant}"`);
   if (state !== 'idle') props.push(`state="${state}"`);
   if (look.size !== 24) props.push(`size={${look.size}}`);
-  if (look.strokeWidth !== STROKE) props.push(`strokeWidth={${num(look.strokeWidth)}}`);
+  if (look.strokeWidth !== strokeFor(look.variant)) props.push(`strokeWidth={${num(look.strokeWidth)}}`);
   if (look.accent.toLowerCase() !== ACCENT) props.push(`accent="${look.accent}"`);
   if (look.color) props.push(`style={{ color: '${look.color}' }}`);
   return `import { ${component} } from '@haruicon/react';\n\n<${component}${props.length ? ` ${props.join(' ')}` : ''} />`;
@@ -64,9 +67,10 @@ const dartColor = (hex: string) => `Color(0xFF${hex.replace('#', '').toUpperCase
 /** The Flutter snippet for an icon. */
 export function flutterSnippet(icon: IconData, state: HaruiconState, look: IconLook): string {
   const args = [`Haruicon.${flutterName(icon.name)}`];
+  if (look.variant !== 'outline') args.push(`variant: HaruiconVariant.${look.variant}`);
   if (state !== 'idle') args.push(`state: HaruiconState.${state}`);
   if (look.size !== 24) args.push(`size: ${look.size}`);
-  if (look.strokeWidth !== STROKE) args.push(`strokeWidth: ${num(look.strokeWidth)}`);
+  if (look.strokeWidth !== strokeFor(look.variant)) args.push(`strokeWidth: ${num(look.strokeWidth)}`);
   if (look.accent.toLowerCase() !== ACCENT) args.push(`accent: ${dartColor(look.accent)}`);
   if (look.color) args.push(`color: ${dartColor(look.color)}`);
   const call = args.length > 2 ? `HaruiconIcon(\n  ${args.join(',\n  ')},\n)` : `HaruiconIcon(${args.join(', ')})`;

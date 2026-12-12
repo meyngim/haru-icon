@@ -47,12 +47,25 @@ If an `artisan` command fails with no message, your PHP may have `display_errors
 | video/ | Renderer for MOV ProRes 4444, WebM with alpha, GIF and PNG frames. Clips are written to video/out, which is not in git. |
 | app/, resources/, routes/, database/ | The Laravel site. |
 
+## Styles
+
+Every icon comes in five styles from one name: `outline` (default), `bold`, `filled`, `duotone` and `glass`.
+
+```tsx
+<BellIcon variant="duotone" />
+<Haruicon name="bell" variant="glass" accent="#4c8dff" />
+toSvg('bell', { variant: 'filled' })
+```
+
+Flutter: `HaruiconIcon(Haruicon.bell, variant: HaruiconVariant.filled)`. Static files are in `svg/` (outline) and `svg/<style>/`.
+
 ## Add or change an icon
 
 1. Draw it on the 24 grid and save it as `artwork/outline/<name>.svg`: strokes only, plus one `<circle id="dot" r="1.5">`. `artwork/STYLE.md` has the rules and a template; the file opens as-is in Figma or Illustrator.
+   If the outline is open (a bell, a pin, a user), add `<path id="area" d="…" fill="none" stroke="none"/>` with the closed shape to fill. The filled, duotone and glass styles use it; closed outlines need nothing extra.
 2. Add it to `artwork/catalog.json` with `"status": "draft"`, a category, tags, a hint and a gesture.
 3. `npm run icons:lint` checks every drawing against the style rules.
-4. `npm run icons:build`, then open [/studio](http://127.0.0.1:8000/studio) (only when `APP_ENV=local`). It shows the icon large on the grid with keylines, at 16 to 48px in light and dark, in all five states and next to its neighbours, with the checker's notes. **Approve** puts it on the site and in the packages; **Needs work** keeps it out, with your note.
+4. `npm run icons:build`, then open [/studio](http://127.0.0.1:8000/studio) (only when `APP_ENV=local`). It shows the icon large on the grid with keylines, at 16 to 48px in light and dark, in all five states and five styles (outline, bold, filled, duotone, glass), next to its neighbours, with the checker's notes. **Approve** puts it on the site and in the packages; **Needs work** keeps it out, with your note.
    Without the studio: `node scripts/artwork.mjs --set <name> --status approved`, then `node scripts/build.mjs` and `php artisan db:seed --class=IconSeeder`.
 5. Videos: `cd video && npm install && node render.mjs --icons name`
 

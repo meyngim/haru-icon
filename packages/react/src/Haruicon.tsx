@@ -1,6 +1,7 @@
 import * as React from 'react';
 import { icons, style, type IconName } from './icons';
-import type { IconDef, HaruiconState } from './types';
+import type { IconDef, HaruiconState, HaruiconVariant } from './types';
+import { iconNodes, strokeFor, svgString, type SvgNode } from './variants';
 
 export interface HaruiconOwnProps {
   /** What the icon shows right now. Changing it plays that state's motion once. */
@@ -15,22 +16,35 @@ export interface HaruiconOwnProps {
   trigger?: 'hover' | 'group' | 'none';
   /** Colour of the signal dot. Default is the CSS variable --haru-accent. */
   accent?: string;
-  /** Line width on the 24 grid. Default 1.75. */
+  /** Line width on the 24 grid. Default 1.75, or 2.25 for bold. */
   strokeWidth?: number;
+  /** Style: outline (default), bold, filled, duotone or glass. Line icons with no solid shape draw as outline in filled, duotone and glass. */
+  variant?: HaruiconVariant;
   /** Accessible name. Without it the icon is hidden from screen readers. */
   title?: string;
 }
 
 export type HaruiconProps = HaruiconOwnProps & Omit<React.SVGProps<SVGSVGElement>, keyof HaruiconOwnProps | 'ref' | 'children'>;
 
+const camel = (k: string) => (k === 'class' ? 'className' : k.startsWith('data-') ? k : k.replace(/-(\w)/g, (_m, c: string) => c.toUpperCase()));
+
+function toReact(n: SvgNode, key: number): React.ReactElement {
+  const props: Record<string, unknown> = { key };
+  for (const [k, v] of Object.entries(n.attrs)) {
+    if (v === undefined) continue;
+    // stop-color goes through CSS so that var(--haru-accent) works.
+    if (k === 'stop-color') props.style = { stopColor: v };
+    else props[camel(k)] = v;
+  }
+  return React.createElement(n.tag, props, ...(n.children ?? []).map(toReact));
+}
+
 /** Draws one icon. Pure markup plus haruicon.css, so it works in React Server Components. */
 export function renderHaruicon(def: IconDef, props: HaruiconProps, uid: string): React.ReactElement {
   const {
-    state = 'idle', size = 24, trigger = 'hover', accent, strokeWidth = style.stroke,
+    state = 'idle', size = 24, trigger = 'hover', accent, variant = 'outline', strokeWidth = strokeFor(variant),
     title, className, style: css, ...rest
   } = props;
-  const [cx, cy] = def.dot;
-  const maskId = `haru-k-${def.name}-${uid.replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const vars: Record<string, string> = {};
   if (def.origin) vars['--haru-o'] = `${def.origin[0]}px ${def.origin[1]}px`;
   if (accent) vars['--haru-accent'] = accent;
@@ -47,29 +61,14 @@ export function renderHaruicon(def: IconDef, props: HaruiconProps, uid: string):
       data-g={def.gesture}
       data-trigger={trigger}
       data-loop={def.loop}
+      data-variant={variant === 'outline' ? undefined : variant}
       role={title ? 'img' : undefined}
       aria-hidden={title ? undefined : true}
       style={{ ...vars, ...css } as React.CSSProperties}
       {...rest}
     >
       {title ? <title>{title}</title> : null}
-      <mask id={maskId} maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
-        <rect width="24" height="24" fill="#fff" />
-        <circle cx={cx} cy={cy} r={style.knockout} fill="#000" />
-      </mask>
-      <g className="haru-b">
-        <path
-          className="haru-p"
-          d={def.d}
-          pathLength={1}
-          stroke="currentColor"
-          strokeWidth={strokeWidth}
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          mask={`url(#${maskId})`}
-        />
-        <circle className="haru-d" cx={cx} cy={cy} r={style.dotRadius} />
-      </g>
+      {iconNodes(def, { variant, strokeWidth, uid: uid.replace(/[^a-zA-Z0-9_-]/g, '') }).map(toReact)}
     </svg>
   );
 }
@@ -98,14 +97,13 @@ export interface ToSvgOptions {
   strokeWidth?: number;
   /** Line colour. Default currentColor. */
   color?: string;
+  /** Style. Default outline. */
+  variant?: HaruiconVariant;
 }
 
 /** A static SVG string, for downloads, emails and design tools. */
 export function toSvg(name: IconName, opts: ToSvgOptions = {}): string {
   const def = icons[name];
   if (!def) throw new Error(`Haruicon: unknown icon "${name}"`);
-  const { size = 24, accent = style.accent, strokeWidth = style.stroke, color = 'currentColor' } = opts;
-  const [cx, cy] = def.dot;
-  const id = `haru-k-${def.name}`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none"><mask id="${id}" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff"/><circle cx="${cx}" cy="${cy}" r="${style.knockout}" fill="#000"/></mask><path d="${def.d}" stroke="${color}" stroke-width="${strokeWidth}" stroke-linecap="round" stroke-linejoin="round" mask="url(#${id})"/><circle cx="${cx}" cy="${cy}" r="${style.dotRadius}" fill="${accent}"/></svg>`;
+  return svgString(def, { ...opts, accent: opts.accent ?? style.accent });
 }

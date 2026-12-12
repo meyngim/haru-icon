@@ -3,6 +3,8 @@ import { Haruicon, type HaruiconState, type IconName } from '@haruicon/react';
 import { useEffect, useState, type CSSProperties } from 'react';
 import CodeBlock from '@/components/CodeBlock';
 import IconGlyph from '@/components/IconGlyph';
+import VariantSwitcher from '@/components/VariantSwitcher';
+import { readVariant, useVariant } from '@/lib/variant';
 import Layout from '@/components/Layout';
 import StateSwitcher from '@/components/StateSwitcher';
 import { STATE_NOTES, type IconData } from '@/types';
@@ -46,6 +48,9 @@ export default function Home({ icons }: Props) {
   const [state, setState] = useState<HaruiconState>('active');
   const [replay, setReplay] = useState(0);
   const [touring, setTouring] = useState(true);
+  const [initialVariant] = useState(() => readVariant(new URLSearchParams()));
+  // The home wall has no stroke control, so the stroke follows the style.
+  const [variant, setVariant] = useVariant(initialVariant, 0, () => {});
 
   // Walk through the states until someone picks one.
   useEffect(() => {
@@ -74,8 +79,8 @@ export default function Home({ icons }: Props) {
             Icons that show what&rsquo;s happening.
           </h1>
           <p className="mt-6 max-w-2xl text-lg text-zinc-600 dark:text-zinc-400">
-            {icons.length} icons that animate idle, active, loading, success and error, then settle. Ship them to React,
-            Next.js, Flutter and video.
+            {icons.length} icons that animate idle, active, loading, success and error, then settle. Five styles, from
+            outline to glass. Ship them to React, Next.js, Flutter and video.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/icons" className="btn-primary haru-group">
@@ -105,17 +110,20 @@ export default function Home({ icons }: Props) {
                 )}
               </p>
             </div>
-            <StateSwitcher value={state} onChange={pick} label="Demo state" />
+            <div className="flex flex-col gap-2 sm:items-end">
+              <StateSwitcher value={state} onChange={pick} label="Demo state" />
+              <VariantSwitcher value={variant} onChange={setVariant} />
+            </div>
           </div>
           <ul className="haru-wave mt-8 grid grid-cols-5 gap-x-2 gap-y-6 sm:grid-cols-8 lg:grid-cols-10">
             {icons.map((icon, i) => (
               <li key={icon.name} style={{ '--wave': `${(i % 10) * 35 + Math.floor(i / 10) * 35}ms` } as CSSProperties}>
                 <Link
-                  href={`/icons/${icon.name}`}
+                  href={`/icons/${icon.name}${variant === 'outline' ? '' : `?style=${variant}`}`}
                   className="flex flex-col items-center gap-2 rounded-lg py-2 text-zinc-800 hover:bg-zinc-50 dark:text-zinc-200 dark:hover:bg-zinc-800/60"
                   title={icon.name}
                 >
-                  <IconGlyph key={`${icon.name}-${replay}`} icon={icon} state={state} size={32} trigger="none" />
+                  <IconGlyph key={`${icon.name}-${replay}`} icon={icon} state={state} size={32} variant={variant} trigger="none" />
                   <span className="hidden w-full truncate px-1 text-center text-[11px] text-zinc-500 sm:block dark:text-zinc-400">{icon.name}</span>
                   <span className="sr-only sm:hidden">{icon.name}</span>
                 </Link>

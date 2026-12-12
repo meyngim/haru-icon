@@ -1,3 +1,6 @@
+import 'dart:typed_data';
+import 'dart:ui' as ui;
+
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:haruicon/haruicon.dart';
@@ -161,5 +164,82 @@ void main() {
         _host(HaruiconIcon(Haruicon.bell, semanticLabel: 'Notifications')));
     expect(find.bySemanticsLabel('Notifications'), findsOneWidget);
     handle.dispose();
+  });
+
+  group('styles', () {
+    // Paints an icon at 10 px per grid unit and returns its pixels.
+    Future<ByteData> paint(HaruiconData icon, HaruiconVariant v) async {
+      final ui.PictureRecorder recorder = ui.PictureRecorder();
+      HaruiconPainter(
+        path: icon.path,
+        dot: icon.dot,
+        origin: icon.origin,
+        color: const Color(0xFF000000),
+        dotColor: haruiconAccent,
+        strokeWidth: haruiconStrokeFor(v),
+        variant: v,
+        area: icon.area,
+        inner: icon.inner,
+        cross: icon.cross,
+      ).paint(Canvas(recorder), const Size(240, 240));
+      final ui.Image image = await recorder.endRecording().toImage(240, 240);
+      return (await image.toByteData(format: ui.ImageByteFormat.rawRgba))!;
+    }
+
+    int alpha(ByteData pixels, double x, double y) =>
+        pixels.getUint8((((y * 10).round() * 240) + (x * 10).round()) * 4 + 3);
+
+    testWidgets('filled, duotone and glass fill the solid shape',
+        (WidgetTester tester) async {
+      await tester.runAsync(() async {
+        // Inside the heart's left lobe, away from its outline.
+        const double x = 7.5, y = 9.5;
+        final HaruiconData heart = Haruicon.heart;
+        expect(heart.area, isNotNull);
+        expect(alpha(await paint(heart, HaruiconVariant.outline), x, y), 0);
+        expect(alpha(await paint(heart, HaruiconVariant.filled), x, y), 255);
+        final int duo = alpha(await paint(heart, HaruiconVariant.duotone), x, y);
+        expect(duo, inInclusiveRange(40, 70));
+        final int glass = alpha(await paint(heart, HaruiconVariant.glass), x, y);
+        expect(glass, inExclusiveRange(0, 255));
+      });
+    });
+
+    testWidgets('filled cuts the inner details out', (WidgetTester tester) async {
+      await tester.runAsync(() async {
+        // On the tick inside the check icon's circle.
+        final HaruiconData check = Haruicon.check;
+        expect(check.inner, isNotNull);
+        expect(alpha(await paint(check, HaruiconVariant.outline), 10.7, 15.2), 255);
+        expect(alpha(await paint(check, HaruiconVariant.filled), 10.7, 15.2), 0);
+        // Elsewhere inside the circle is solid.
+        expect(alpha(await paint(check, HaruiconVariant.filled), 12, 6.5), 255);
+      });
+    });
+
+    testWidgets('line icons draw as lines in every style',
+        (WidgetTester tester) async {
+      await tester.runAsync(() async {
+        final HaruiconData arrow = Haruicon.arrowRight;
+        expect(arrow.area, isNull);
+        final ByteData outline = await paint(arrow, HaruiconVariant.outline);
+        final ByteData filled = await paint(arrow, HaruiconVariant.filled);
+        expect(filled.buffer.asUint8List(), outline.buffer.asUint8List());
+      });
+    });
+
+    testWidgets('every icon renders in every style', (WidgetTester tester) async {
+      for (final HaruiconData icon in Haruicon.all.values) {
+        for (final HaruiconVariant v in HaruiconVariant.values) {
+          await tester.pumpWidget(_host(HaruiconIcon(
+            icon,
+            variant: v,
+            state: HaruiconState.success,
+          )));
+          await tester.pump(const Duration(milliseconds: 500));
+          expect(tester.takeException(), isNull, reason: '${icon.name} ${v.name}');
+        }
+      }
+    });
   });
 }

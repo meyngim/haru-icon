@@ -1,5 +1,5 @@
 import { Head, Link, router, usePage } from '@inertiajs/react';
-import { Haruicon, type HaruiconState } from '@haruicon/react';
+import { Haruicon, strokeFor, variants, type HaruiconState } from '@haruicon/react';
 import { useEffect, useState } from 'react';
 import CodeBlock from '@/components/CodeBlock';
 import CopyButton from '@/components/CopyButton';
@@ -7,9 +7,10 @@ import IconGlyph from '@/components/IconGlyph';
 import Layout from '@/components/Layout';
 import StateSwitcher from '@/components/StateSwitcher';
 import Tabs from '@/components/Tabs';
+import VariantSwitcher from '@/components/VariantSwitcher';
+import { VARIANT_LABEL, VARIANT_NOTE, readVariant, useVariant } from '@/lib/variant';
 import {
   ACCENT,
-  STROKE,
   componentName,
   downloadPng,
   downloadText,
@@ -49,21 +50,27 @@ export default function IconShow({ icon, prev, next, related }: Props) {
   const [replay, setReplay] = useState(0);
   const [accent, setAccent] = useState(readColor(initial, 'accent') ?? ACCENT);
   const [color, setColor] = useState<string | null>(readColor(initial, 'color'));
-  const [stroke, setStroke] = useState(readNumber(initial, 'stroke', STROKE, 1, 2.5));
+  const [initialVariant] = useState(() => readVariant(initial));
+  const [stroke, setStroke] = useState(readNumber(initial, 'stroke', strokeFor(initialVariant), 1, 2.5));
+  const [variant, setVariant] = useVariant(initialVariant, stroke, setStroke);
+  const defaultStroke = strokeFor(variant);
   const [size, setSize] = useState(() => {
     const s = readNumber(initial, 'size', SIZE, 16, 512);
     return SIZES.includes(s) ? s : SIZE;
   });
   const tick = useTicker(2600);
 
-  const look: IconLook = { accent, color, strokeWidth: stroke, size };
-  const lookQuery = buildQuery({ accent, color, stroke }, { accent: ACCENT, color: null, stroke: STROKE });
+  const look: IconLook = { accent, color, strokeWidth: stroke, size, variant };
+  const lookQuery = buildQuery({ style: variant, accent, color, stroke }, { style: 'outline', accent: ACCENT, color: null, stroke: defaultStroke });
   useSyncedUrl(
     `/icons/${icon.name}`,
-    buildQuery({ state, accent, color, stroke, size }, { state: 'active', accent: ACCENT, color: null, stroke: STROKE, size: SIZE }),
+    buildQuery(
+      { style: variant, state, accent, color, stroke, size },
+      { style: 'outline', state: 'active', accent: ACCENT, color: null, stroke: defaultStroke, size: SIZE },
+    ),
   );
 
-  const customised = accent.toLowerCase() !== ACCENT || color !== null || stroke !== STROKE || size !== SIZE;
+  const customised = accent.toLowerCase() !== ACCENT || color !== null || stroke !== defaultStroke || size !== SIZE;
 
   function play(nextState: HaruiconState = state) {
     setState(nextState);
@@ -73,7 +80,7 @@ export default function IconShow({ icon, prev, next, related }: Props) {
   function reset() {
     setAccent(ACCENT);
     setColor(null);
-    setStroke(STROKE);
+    setStroke(defaultStroke);
     setSize(SIZE);
   }
 
@@ -115,7 +122,7 @@ export default function IconShow({ icon, prev, next, related }: Props) {
               style={lineStyle}
               aria-label={`Replay ${state}`}
             >
-              <IconGlyph key={replay} icon={icon} state={state} size={160} strokeWidth={stroke} accent={accent} trigger="none" title={icon.name} />
+              <IconGlyph key={replay} icon={icon} state={state} size={160} strokeWidth={stroke} variant={variant} accent={accent} trigger="none" title={icon.name} />
               <span className="absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-full border border-zinc-200 bg-white/90 px-2.5 py-1 text-xs text-zinc-600 opacity-80 transition-opacity group-hover:opacity-100 dark:border-zinc-700 dark:bg-zinc-900/90 dark:text-zinc-300">
                 <Haruicon name="refresh" size={14} trigger="group" accent="currentColor" />
                 Replay
@@ -150,6 +157,14 @@ export default function IconShow({ icon, prev, next, related }: Props) {
 
             <fieldset className="card mt-6 p-4">
               <legend className="sr-only">Customise</legend>
+              <div className="mb-4 space-y-2 border-b border-zinc-200 pb-4 dark:border-zinc-800">
+                <span className="block text-sm font-medium">Style</span>
+                <VariantSwitcher value={variant} onChange={setVariant} accent={accent} />
+                <p className="text-xs text-zinc-500 dark:text-zinc-400">
+                  {VARIANT_NOTE[variant]}
+                  {variant !== 'outline' && variant !== 'bold' && !icon.area ? ' This is a line icon, so it draws as lines in this style.' : ''}
+                </p>
+              </div>
               <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
                 <div>
                   <label htmlFor="look-color" className="mb-1.5 block text-sm font-medium">
@@ -238,12 +253,38 @@ export default function IconShow({ icon, prev, next, related }: Props) {
                     state={s}
                     size={48}
                     strokeWidth={stroke}
+                    variant={variant}
                     accent={accent}
                     trigger="none"
                   />
                   <span>
                     <span className="block text-sm font-medium capitalize text-zinc-900 dark:text-zinc-100">{s}</span>
                     <span className="block text-xs text-zinc-500 dark:text-zinc-400">{STATE_NOTES[s]}</span>
+                  </span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="mt-14" aria-labelledby="styles-heading">
+          <h2 id="styles-heading" className="text-lg font-semibold">
+            Every style
+          </h2>
+          <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+            {variants.map((v) => (
+              <li key={v}>
+                <button
+                  type="button"
+                  onClick={() => setVariant(v)}
+                  aria-pressed={variant === v}
+                  className="card haru-group flex w-full flex-col items-center gap-3 p-5 text-center transition-colors hover:border-zinc-400 aria-pressed:border-zinc-900 dark:hover:border-zinc-600 dark:aria-pressed:border-zinc-100"
+                  style={lineStyle}
+                >
+                  <IconGlyph icon={icon} size={48} variant={v} accent={accent} trigger="group" />
+                  <span>
+                    <span className="block text-sm font-medium text-zinc-900 dark:text-zinc-100">{VARIANT_LABEL[v]}</span>
+                    <span className="block text-xs text-zinc-500 dark:text-zinc-400">{VARIANT_NOTE[v]}</span>
                   </span>
                 </button>
               </li>
@@ -264,7 +305,7 @@ export default function IconShow({ icon, prev, next, related }: Props) {
                     className="haru-group card flex aspect-square flex-col items-center justify-center gap-2 p-2 text-center transition-colors hover:border-zinc-400 dark:hover:border-zinc-600"
                     style={lineStyle}
                   >
-                    <IconGlyph icon={other} size={28} strokeWidth={stroke} accent={accent} trigger="group" />
+                    <IconGlyph icon={other} size={28} strokeWidth={stroke} variant={variant} accent={accent} trigger="group" />
                     <span className="w-full truncate text-[11px] text-zinc-600 dark:text-zinc-400">{other.name}</span>
                   </Link>
                 </li>
@@ -297,6 +338,7 @@ export default function IconShow({ icon, prev, next, related }: Props) {
 
 function Usage({ icon, state, look }: { icon: IconData; state: HaruiconState; look: IconLook }) {
   const svg = svgFor(icon, look);
+  const file = look.variant === 'outline' ? icon.name : `${icon.name}-${look.variant}`;
   const [saving, setSaving] = useState(false);
 
   async function png() {
@@ -304,7 +346,7 @@ function Usage({ icon, state, look }: { icon: IconData; state: HaruiconState; lo
     try {
       // PNGs need a real colour; text colour falls back to near-black.
       const scale = look.size <= 64 ? 4 : 1;
-      await downloadPng(`${icon.name}-${look.size * scale}.png`, svgFor(icon, { ...look, color: look.color ?? '#18181b', size: look.size * scale }), look.size * scale);
+      await downloadPng(`${file}-${look.size * scale}.png`, svgFor(icon, { ...look, color: look.color ?? '#18181b', size: look.size * scale }), look.size * scale);
     } finally {
       setSaving(false);
     }
@@ -349,7 +391,7 @@ function Usage({ icon, state, look }: { icon: IconData; state: HaruiconState; lo
               </pre>
               <div className="flex flex-wrap gap-2">
                 <CopyButton text={svg} label="Copy SVG" />
-                <button type="button" className="btn-secondary haru-group" onClick={() => downloadText(`${icon.name}.svg`, svg)}>
+                <button type="button" className="btn-secondary haru-group" onClick={() => downloadText(`${file}.svg`, svg)}>
                   <Haruicon name="download" size={16} trigger="group" />
                   Download .svg
                 </button>

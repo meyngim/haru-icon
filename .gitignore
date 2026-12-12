@@ -24,3 +24,8 @@ yarn-error.log
 *.tsbuildinfo
 /packages/react/dist
 /packages/react/node_modules
+/packages/flutter/.dart_tool
+/packages/flutter/build
+/packages/flutter/pubspec.lock
+/packages/flutter/example/.dart_tool
+/packages/flutter/example/pubspec.lock

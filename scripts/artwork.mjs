@@ -6,17 +6,19 @@
 //
 // Reads:
 //   artwork/catalog.json         name -> category, tags, hint, gesture, loop, status
-//   artwork/outline/<name>.svg   the drawing: strokes on a 24 grid plus <circle id="dot">
+//   artwork/outline/<name>.svg   the drawing: strokes on a 24 grid plus <circle id="dot">,
+//                                and optionally <path id="area"> (the solid region for filled styles)
 // Writes:
 //   icons/icons.json             approved icons only; scripts/build.mjs makes every output from it
 //   database/data/artwork.json   every icon with its status and check results, for /studio
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
+import { deriveStyles } from './lib/styles.mjs';
 import { basename, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { toSegments } from './lib/path.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const STYLE = { grid: 24, stroke: 1.75, dotRadius: 1.5, knockout: 2.9, accent: '#e4572e' };
+const STYLE = { grid: 24, stroke: 1.75, boldStroke: 2.25, dotRadius: 1.5, knockout: 2.9, accent: '#e4572e' };
 // Geometry (line centres) should sit in the live area; the stroke then ends 1.125px from the edge.
 const LIVE = { min: 2, max: 22 };
 const HARD = { min: 1, max: 23 };
@@ -86,6 +88,7 @@ export function readArtwork(svg) {
   if (top.viewBox && top.viewBox.trim().split(/[\s,]+/).map(Number).join(' ') !== '0 0 24 24') throw new Error(`viewBox must be 0 0 24 24, not ${top.viewBox}`);
   const body = svg.slice(open.index + open[0].length).replace(/<!--[\s\S]*?-->/g, '');
   const parts = [];
+  const areaParts = [];
   const notes = [];
   let dot = null;
   for (const m of body.matchAll(/<([a-zA-Z]+)\b([^>]*?)\/?>/g)) {
@@ -96,6 +99,11 @@ export function readArtwork(svg) {
     }
     const a = attrs(m[0]);
     if (a.transform) throw new Error(`<${el} transform> is not supported; apply the transform to the shape`);
+    if (a.id === 'area') {
+      // The solid region for the filled, duotone and glass styles. Not drawn in outline.
+      areaParts.push(shapeToD(el, a));
+      continue;
+    }
     if (el === 'circle' && a.id === 'dot') {
       dot = [r3(n(a.cx, 'cx', 'circle#dot')), r3(n(a.cy, 'cy', 'circle#dot'))];
       continue;
@@ -107,7 +115,7 @@ export function readArtwork(svg) {
   if (!parts.length) throw new Error('No shapes found');
   const origin = top['data-origin'] ? top['data-origin'].trim().split(/[\s,]+/).map(Number) : null;
   if (origin && (origin.length !== 2 || origin.some((v) => !Number.isFinite(v)))) throw new Error('data-origin must be two numbers, like "12 4"');
-  return { d: parts.join(' '), dot, origin, notes };
+  return { d: parts.join(' '), area: areaParts.length ? areaParts.join(' ') : null, dot, origin, notes };
 }
 
 // ---------- Checks ----------
@@ -246,6 +254,9 @@ function main() {
     if (i.art.origin) o.origin = i.art.origin;
     o.d = i.art.d;
     o.dot = i.art.dot;
+    // Filled, duotone and glass: the solid region, the details inside it, and lines that cross its edge.
+    const v = deriveStyles(i.art.d, i.art.area);
+    for (const k of ['area', 'inner', 'cross']) if (v[k]) o[k] = v[k];
     return o;
   };
   const write = (rel, text) => { const p = join(root, rel); mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, text); };

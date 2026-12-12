@@ -17,6 +17,10 @@ export interface IconData {
   origin: [number, number] | null;
   d: string;
   dot: [number, number];
+  /** Paths for the filled, duotone and glass styles. Null for pure line icons. */
+  area?: string | null;
+  inner?: string | null;
+  cross?: string | null;
 }
 
 export const STATES: readonly HaruiconState[] = ['idle', 'active', 'loading', 'success', 'error'];

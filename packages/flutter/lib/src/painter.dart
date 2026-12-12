@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/rendering.dart';
 
 import 'motion_types.dart';
+import 'variant.dart';
 
 /// Radius of the signal dot on the 24 grid.
 const double haruiconDotRadius = 1.5;
@@ -32,6 +33,11 @@ class HaruiconPainter extends CustomPainter {
     required this.color,
     required this.dotColor,
     this.strokeWidth = haruiconStrokeWidth,
+    this.variant = HaruiconVariant.outline,
+    this.area,
+    this.inner,
+    this.cross,
+    this.tint = haruiconAccent,
     this.body = HaruiconPose.rest,
     this.dotPose = HaruiconPose.rest,
     this.pathPose = HaruiconPose.rest,
@@ -54,6 +60,21 @@ class HaruiconPainter extends CustomPainter {
 
   /// Line width in grid units.
   final double strokeWidth;
+
+  /// Style: outline, bold, filled, duotone or glass.
+  final HaruiconVariant variant;
+
+  /// Solid region for filled, duotone and glass. Null for line icons.
+  final Path? area;
+
+  /// Lines the filled style cuts out of [area].
+  final Path? inner;
+
+  /// Lines the filled style draws with a gap where they cross [area].
+  final Path? cross;
+
+  /// Colour of the glass tint (the accent).
+  final Color tint;
 
   /// Transform of the line and the dot together, about [origin].
   final HaruiconPose body;
@@ -85,22 +106,57 @@ class HaruiconPainter extends CustomPainter {
     // Line layer, with a gap knocked out around the dot.
     final double visible = 1.0 - pathPose.dash.clamp(0.0, 1.0).toDouble();
     final double lineAlpha = body.o;
-    if (visible > 0.0 && lineAlpha > 0.0) {
+    final Path? solid = variant == HaruiconVariant.outline ||
+            variant == HaruiconVariant.bold
+        ? null
+        : area;
+    final bool filled = variant == HaruiconVariant.filled && solid != null;
+    if (lineAlpha > 0.0 && (visible > 0.0 || solid != null)) {
+      final Color ink = scaleAlpha(color, lineAlpha);
       final Paint line = Paint()
         ..isAntiAlias = true
         ..style = PaintingStyle.stroke
         ..strokeWidth = strokeWidth
         ..strokeCap = StrokeCap.round
         ..strokeJoin = StrokeJoin.round
-        ..color = scaleAlpha(color, lineAlpha);
+        ..color = ink;
       canvas.saveLayer(_layerBounds, Paint());
-      canvas.drawPath(visible >= 1.0 ? path : partialPath(path, visible), line);
-      canvas.drawCircle(
-        dot,
-        haruiconKnockoutRadius,
-        Paint()..blendMode = BlendMode.clear,
-      );
+      if (solid != null) {
+        _paintArea(canvas, solid, ink, lineAlpha);
+      }
+      if (visible > 0.0) {
+        canvas.drawPath(visible >= 1.0 ? path : partialPath(path, visible), line);
+      }
+      final Paint clear = Paint()
+        ..isAntiAlias = true
+        ..blendMode = BlendMode.clear;
+      canvas.drawCircle(dot, haruiconKnockoutRadius, clear);
+      if (filled) {
+        final Paint cut = Paint()
+          ..isAntiAlias = true
+          ..style = PaintingStyle.stroke
+          ..strokeCap = StrokeCap.round
+          ..strokeJoin = StrokeJoin.round
+          ..blendMode = BlendMode.clear;
+        if (inner != null) {
+          canvas.drawPath(inner!, cut..strokeWidth = strokeWidth);
+        }
+        if (cross != null) {
+          canvas.drawPath(
+            cross!,
+            cut..strokeWidth = strokeWidth + 2.0 * haruiconCrossGap,
+          );
+        }
+      }
       canvas.restore();
+
+      // Crossing lines go on top of the gap cut for them.
+      if (filled && cross != null && visible > 0.0) {
+        canvas.saveLayer(_layerBounds, Paint());
+        canvas.drawPath(cross!, line);
+        canvas.drawCircle(dot, haruiconKnockoutRadius, clear);
+        canvas.restore();
+      }
     }
 
     // Signal dot, scaled about its own centre.
@@ -126,6 +182,67 @@ class HaruiconPainter extends CustomPainter {
     canvas.restore();
   }
 
+  void _paintArea(Canvas canvas, Path solid, Color ink, double alpha) {
+    switch (variant) {
+      case HaruiconVariant.filled:
+        canvas.drawPath(
+          solid,
+          Paint()
+            ..isAntiAlias = true
+            ..style = PaintingStyle.fill
+            ..color = ink,
+        );
+        canvas.drawPath(
+          solid,
+          Paint()
+            ..isAntiAlias = true
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = strokeWidth
+            ..strokeJoin = StrokeJoin.round
+            ..color = ink,
+        );
+      case HaruiconVariant.duotone:
+        canvas.drawPath(
+          solid,
+          Paint()
+            ..isAntiAlias = true
+            ..color = scaleAlpha(ink, haruiconDuotoneOpacity),
+        );
+      case HaruiconVariant.glass:
+        final Rect box = solid.getBounds();
+        canvas.drawPath(
+          solid,
+          Paint()
+            ..isAntiAlias = true
+            ..shader = LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: <Color>[
+                scaleAlpha(tint, 0.5 * alpha),
+                scaleAlpha(tint, 0.1 * alpha),
+              ],
+            ).createShader(box),
+        );
+        canvas.drawPath(
+          solid,
+          Paint()
+            ..isAntiAlias = true
+            ..shader = LinearGradient(
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+              colors: <Color>[
+                scaleAlpha(const Color(0xFFFFFFFF), 0.55 * alpha),
+                const Color(0x00FFFFFF),
+              ],
+              stops: const <double>[0.0, 0.5],
+            ).createShader(box),
+        );
+      case HaruiconVariant.outline:
+      case HaruiconVariant.bold:
+        break;
+    }
+  }
+
   @override
   bool shouldRepaint(HaruiconPainter oldDelegate) {
     return oldDelegate.path != path ||
@@ -134,6 +251,11 @@ class HaruiconPainter extends CustomPainter {
         oldDelegate.color != color ||
         oldDelegate.dotColor != dotColor ||
         oldDelegate.strokeWidth != strokeWidth ||
+        oldDelegate.variant != variant ||
+        oldDelegate.area != area ||
+        oldDelegate.inner != inner ||
+        oldDelegate.cross != cross ||
+        oldDelegate.tint != tint ||
         oldDelegate.body != body ||
         oldDelegate.dotPose != dotPose ||
         oldDelegate.pathPose != pathPose;

@@ -30,11 +30,13 @@ HaruiconIcon(Haruicon.bell)                                  // hover or tap pla
 HaruiconIcon(Haruicon.send, state: HaruiconState.loading)    // pulses until the state changes
 HaruiconIcon(Haruicon.check, state: HaruiconState.success, successColor: Colors.green)
 HaruiconIcon(Haruicon.all['arrow-right']!, size: 32, color: Colors.white)
+HaruiconIcon(Haruicon.bell, variant: HaruiconVariant.duotone)
 ```
 
 Options: `size` (default `IconTheme` size, else 24), `color` (line, default
 `IconTheme` colour), `accent` (dot, default `#E4572E`), `successColor`,
-`errorColor`, `strokeWidth` (grid units, default 1.75), `trigger`
+`errorColor`, `variant` (`outline`, `bold`, `filled`, `duotone`, `glass`;
+default `outline`), `strokeWidth` (grid units, default 1.75, or 2.25 for bold), `trigger`
 (`HaruiconTrigger.hover` or `.none`), `semanticLabel`.
 
 To play the gesture from code:
@@ -59,6 +61,18 @@ Changing the state plays that state's motion from the start. Every one-shot
 motion ends exactly at the rest pose. With `trigger: HaruiconTrigger.hover`
 (the default), mouse enter and pointer down play the gesture in the idle and
 loading states.
+
+## Styles
+
+| Variant   | Look                                                        |
+| --------- | ----------------------------------------------------------- |
+| `outline` | 1.75 lines                                                  |
+| `bold`    | 2.25 lines, for small sizes and busy screens                |
+| `filled`  | Solid shape with the inner details cut out                  |
+| `duotone` | Lines over the shape in the line colour at 22%              |
+| `glass`   | Lines over a translucent `accent` tint with a light sheen   |
+
+Icons with no closed shape (arrows, menu) stay as lines in every style.
 
 ## Gestures
 

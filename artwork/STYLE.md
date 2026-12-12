@@ -41,6 +41,20 @@ Haruicon's signature. Every icon has one dot, `<circle id="dot" r="1.5">`, in th
 - Favour the top-right of the drawing, on a corner or an end point, unless the object has a natural spot (a map pin's centre, a slider knob, the base of a wifi signal).
 - Its cut-out should remove less than about 9px of line.
 
+## Styles
+
+Every icon is drawn once, as the outline. The other four styles are derived from it at build time, so one name works in every style:
+
+| Style | How it is drawn |
+| --- | --- |
+| `outline` | The drawing, 1.75 stroke. |
+| `bold` | The drawing, 2.25 stroke. |
+| `filled` | The closed outer shape filled; lines inside it are cut out of the fill, lines that cross its edge are cut with a gap and redrawn. |
+| `duotone` | The outline over the shape filled with the line colour at 22%. |
+| `glass` | The outline over an accent tint (50% to 10%) with a white sheen at the top. |
+
+The build finds the outer shape from the closed subpaths. When the outline is open (a bell's mouth, a pin's tip, a user's shoulders), draw the shape to fill as `<path id="area" d="…" fill="none" stroke="none"/>`. It is never stroked, so keep it on the outline's centre line. Icons with no closed shape at all (arrows, menu, loader) stay as lines in every style. Check the **Styles** row in /studio at 16 and 24px before approving: details inside a small shape should still read when cut out of the fill.
+
 ## Motion pivot
 
 Icons that swing, tilt or wobble rotate around `data-origin="x y"` on the `<svg>` (default 12 12). Put it where the object would hang or rest: the top of a bell, the hinge of a lid.

@@ -12,6 +12,9 @@ class HaruiconData {
     required this.origin,
     required this.path,
     this.loop,
+    this.area,
+    this.inner,
+    this.cross,
   });
 
   /// Icon name, for example `bell` or `arrow-right`.
@@ -32,6 +35,17 @@ class HaruiconData {
 
   /// The line, as one path of one or more contours.
   final Path path;
+
+  /// Solid region for the filled, duotone and glass styles. Null for line
+  /// icons, which draw as lines in every style.
+  final Path? area;
+
+  /// Lines inside [area]. The filled style cuts them out of the solid shape.
+  final Path? inner;
+
+  /// Lines that cross the edge of [area]. The filled style draws them with a
+  /// gap around them so they stay visible.
+  final Path? cross;
 
   @override
   String toString() => 'HaruiconData($name)';

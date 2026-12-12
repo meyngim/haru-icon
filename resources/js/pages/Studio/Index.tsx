@@ -1,9 +1,10 @@
 import { Head, router, usePage } from '@inertiajs/react';
-import type { HaruiconProps, HaruiconState } from '@haruicon/react';
+import { variants, type HaruiconProps, type HaruiconState } from '@haruicon/react';
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import IconGlyph from '@/components/IconGlyph';
 import Layout from '@/components/Layout';
 import { buildQuery, currentQuery, useSyncedUrl } from '@/lib/query';
+import { VARIANT_LABEL } from '@/lib/variant';
 import { STATES, type ArtworkIcon, type ArtworkStatus, type ArtworkStyle, type IconData, type SharedData } from '@/types';
 
 interface Props {
@@ -175,6 +176,28 @@ function Detail({ icon, style, neighbours, onPick }: { icon: ArtworkIcon; style:
                 </div>
               ))}
             </div>
+          </Section>
+
+          <Section title="Styles">
+            <div className="grid grid-cols-5 gap-2">
+              {variants.map((v) => (
+                <div key={v} className="overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-800">
+                  <div className="flex flex-col items-center gap-2 bg-white px-2 py-3 text-zinc-900">
+                    <Glyph icon={icon} size={48} variant={v} trigger="none" />
+                    <span className="flex items-end gap-2">
+                      <Glyph icon={icon} size={24} variant={v} trigger="none" />
+                      <Glyph icon={icon} size={16} variant={v} trigger="none" />
+                    </span>
+                  </div>
+                  <div className="flex items-end justify-center gap-2 bg-zinc-950 px-2 py-2 text-zinc-100">
+                    <Glyph icon={icon} size={24} variant={v} trigger="none" />
+                    <Glyph icon={icon} size={16} variant={v} trigger="none" />
+                  </div>
+                  <p className="py-1 text-center text-xs text-zinc-500">{VARIANT_LABEL[v]}</p>
+                </div>
+              ))}
+            </div>
+            {!icon.area && <p className="text-xs text-zinc-500">A line icon: filled, duotone and glass draw it as lines. Add a {'<path id="area">'} to give it a solid shape.</p>}
           </Section>
 
           <Section title="States" aside={<button type="button" className="link text-sm" onClick={() => setReplay((n) => n + 1)}>Replay</button>}>

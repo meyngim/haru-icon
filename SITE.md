@@ -20,10 +20,10 @@ Right now the site is the core product: browse and preview every icon. There are
 
 Browse and detail settings live in the query string, so a link opens the same view:
 
-- `/icons?q=bell&group=Feedback&state=loading&size=48&stroke=2&accent=4c8dff`
-- `/icons/bell?state=success&color=111111&accent=4c8dff&stroke=2.25&size=48`
+- `/icons?style=duotone&q=bell&group=Feedback&state=loading&size=48&stroke=2&accent=4c8dff`
+- `/icons/bell?style=glass&state=success&color=111111&accent=4c8dff&stroke=2.25&size=48`
 
-Colours are 6-digit hex without `#`. Values at their default are left out. On a detail page, the left and right arrow keys move to the neighbouring icons.
+Colours are 6-digit hex without `#`. Values at their default are left out. `style` is one of outline, bold, filled, duotone or glass; the last style picked is also remembered in the browser (localStorage `haruicon.style`) and carried on links between pages, and the copy-code snippets and downloads use it. On a detail page, the left and right arrow keys move to the neighbouring icons.
 
 ## Data
 

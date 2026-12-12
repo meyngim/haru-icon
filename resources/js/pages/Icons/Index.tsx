@@ -1,11 +1,13 @@
 import { Head, Link, usePage } from '@inertiajs/react';
-import { Haruicon, type HaruiconState } from '@haruicon/react';
+import { Haruicon, strokeFor, type HaruiconState } from '@haruicon/react';
 import { useDeferredValue, useMemo, useState } from 'react';
 import IconGlyph from '@/components/IconGlyph';
 import Layout from '@/components/Layout';
 import StateSwitcher from '@/components/StateSwitcher';
-import { ACCENT, STROKE } from '@/lib/icons';
+import VariantSwitcher from '@/components/VariantSwitcher';
+import { ACCENT } from '@/lib/icons';
 import { buildQuery, currentQuery, readColor, readNumber, readState, useSyncedUrl } from '@/lib/query';
+import { VARIANT_NOTE, readVariant, useVariant } from '@/lib/variant';
 import type { IconData } from '@/types';
 
 interface Props {
@@ -26,7 +28,10 @@ export default function IconsIndex({ icons }: Props) {
   const [state, setState] = useState<HaruiconState>(readState(initial));
   const [replay, setReplay] = useState(0);
   const [size, setSize] = useState(readNumber(initial, 'size', SIZE, 16, 64));
-  const [stroke, setStroke] = useState(readNumber(initial, 'stroke', STROKE, 1, 2.5));
+  const [initialVariant] = useState(() => readVariant(initial));
+  const [stroke, setStroke] = useState(readNumber(initial, 'stroke', strokeFor(initialVariant), 1, 2.5));
+  const [variant, setVariant] = useVariant(initialVariant, stroke, setStroke);
+  const defaultStroke = strokeFor(variant);
   const [accent, setAccent] = useState<string>(readColor(initial, 'accent') ?? ACCENT);
 
   const search = useDeferredValue(query.trim().toLowerCase());
@@ -45,13 +50,16 @@ export default function IconsIndex({ icons }: Props) {
     [icons, group, search],
   );
 
-  const look = buildQuery({ accent, stroke }, { accent: ACCENT, stroke: STROKE });
+  const look = buildQuery({ style: variant, accent, stroke }, { style: 'outline', accent: ACCENT, stroke: defaultStroke });
   useSyncedUrl(
     '/icons',
-    buildQuery({ q: query.trim(), group, state, size, stroke, accent }, { state: 'idle', size: SIZE, stroke: STROKE, accent: ACCENT }),
+    buildQuery(
+      { q: query.trim(), group, style: variant, state, size, stroke, accent },
+      { state: 'idle', style: 'outline', size: SIZE, stroke: defaultStroke, accent: ACCENT },
+    ),
   );
 
-  const customised = size !== SIZE || stroke !== STROKE || accent.toLowerCase() !== ACCENT;
+  const customised = size !== SIZE || stroke !== defaultStroke || accent.toLowerCase() !== ACCENT;
 
   function pickState(next: HaruiconState) {
     setState(next);
@@ -60,7 +68,7 @@ export default function IconsIndex({ icons }: Props) {
 
   function resetLook() {
     setSize(SIZE);
-    setStroke(STROKE);
+    setStroke(defaultStroke);
     setAccent(ACCENT);
   }
 
@@ -76,10 +84,15 @@ export default function IconsIndex({ icons }: Props) {
       <div className="container-page py-12">
         <h1 className="text-3xl font-semibold tracking-tight">Icons</h1>
         <p className="mt-2 text-zinc-600 dark:text-zinc-400">
-          {icons.length} animated icons. Hover or focus one to see it move, or pick a state for all of them.
+          {icons.length} animated icons in five styles. Hover or focus one to see it move, or pick a style and a state for all of them.
         </p>
 
         <div className="card mt-8 space-y-5 p-4 sm:p-5">
+          <div className="flex flex-col gap-2 border-b border-zinc-200 pb-4 sm:flex-row sm:items-center sm:gap-4 dark:border-zinc-800">
+            <span className="text-sm font-medium">Style</span>
+            <VariantSwitcher value={variant} onChange={setVariant} accent={accent} />
+            <span className="text-sm text-zinc-500 sm:ml-auto dark:text-zinc-400">{VARIANT_NOTE[variant]}</span>
+          </div>
           <div className="flex flex-col gap-4 lg:flex-row lg:items-end">
             <div className="flex-1">
               <label htmlFor="icon-search" className="mb-1.5 block text-sm font-medium">
@@ -194,7 +207,7 @@ export default function IconsIndex({ icons }: Props) {
                   className="haru-group card flex aspect-square flex-col items-center justify-center gap-3 p-3 text-center transition-colors hover:border-zinc-400 focus-visible:border-zinc-400 dark:hover:border-zinc-600"
                 >
                   <span className="flex flex-1 items-center justify-center">
-                    <IconGlyph key={replay} icon={icon} state={state} size={size} strokeWidth={stroke} trigger="group" accent={accent} />
+                    <IconGlyph key={replay} icon={icon} state={state} size={size} strokeWidth={stroke} variant={variant} trigger="group" accent={accent} />
                   </span>
                   <span className="w-full truncate text-xs text-zinc-600 dark:text-zinc-400">{icon.name}</span>
                 </Link>

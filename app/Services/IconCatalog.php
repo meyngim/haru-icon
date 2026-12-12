@@ -68,6 +68,9 @@ class IconCatalog
             'origin' => $icon->origin,
             'd' => $icon->d,
             'dot' => $icon->dot,
+            'area' => $icon->area,
+            'inner' => $icon->inner,
+            'cross' => $icon->cross,
         ];
     }
 
