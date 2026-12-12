@@ -9,7 +9,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@inertiajs/react": "^2.3.29",
+    "@inertiajs/react": "^3.11.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },

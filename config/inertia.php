@@ -11,20 +11,25 @@ return [
     ],
 
     /*
-    | Page components live in resources/js/pages (lower case), so the
-    | testing helpers are pointed there.
+    | Page components live in resources/js/pages (lower case). Inertia 3
+    | reads these paths for page checks; the testing helpers make sure every
+    | rendered page exists.
     */
-    'testing' => [
-        'ensure_pages_exist' => true,
-        'page_paths' => [
+    'pages' => [
+        'ensure_pages_exist' => false,
+        'paths' => [
             resource_path('js/pages'),
         ],
-        'page_extensions' => [
+        'extensions' => [
             'js',
             'jsx',
             'ts',
             'tsx',
         ],
+    ],
+
+    'testing' => [
+        'ensure_pages_exist' => true,
     ],
 
     'history' => [
