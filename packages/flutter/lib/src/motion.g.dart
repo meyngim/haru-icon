@@ -183,7 +183,7 @@ const Map<String, HaruiconAnimation> haruiconAnimations = {
   ),
   'dot-pulse': HaruiconAnimation(
     target: 'dot',
-    ms: 800,
+    ms: 900,
     ease: 'inout',
     loop: true,
     frames: [

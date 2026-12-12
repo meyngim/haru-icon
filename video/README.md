@@ -36,7 +36,7 @@ node render.mjs --color '#ffffff' --accent '#4c8dff' --bg transparent
 Output: `out/<format>/<icon>-<state>.<ext>`; a PNG sequence is a folder, `out/png/<icon>-<state>/0001.png`.
 
 Clips: 150 ms rest, the state's motion, 250 ms rest, so the first and last frames match. `loading` is a seamless loop with no rest
-(1600 ms; 1800 ms for spinning icons, where the dot pulse restarts at the loop point).
+(1800 ms: two dot pulses, and two turns for spinning icons).
 
 ## Which format
 

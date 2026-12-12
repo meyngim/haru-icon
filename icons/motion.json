@@ -21,7 +21,7 @@
     "shake":   { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"tx": 0}], [0.2, {"tx": -1.6}], [0.4, {"tx": 1.4}], [0.6, {"tx": -1}], [0.8, {"tx": 0.6}], [1, {"tx": 0}]] },
     "settle":  { "target": "body", "ms": 240, "ease": "out", "frames": [[0, {"s": 1}], [0.4, {"s": 1.05}], [1, {"s": 1}]] },
     "dot-pop": { "target": "dot",  "ms": 400, "ease": "out", "frames": [[0, {"s": 1}], [0.4, {"s": 1.6}], [0.7, {"s": 0.9}], [1, {"s": 1}]] },
-    "dot-pulse": { "target": "dot", "ms": 800, "ease": "inout", "loop": true, "frames": [[0, {"s": 1, "o": 1}], [0.5, {"s": 1.35, "o": 0.55}], [1, {"s": 1, "o": 1}]] },
+    "dot-pulse": { "target": "dot", "ms": 900, "ease": "inout", "loop": true, "frames": [[0, {"s": 1, "o": 1}], [0.5, {"s": 1.35, "o": 0.55}], [1, {"s": 1, "o": 1}]] },
     "spin-loop": { "target": "body", "ms": 900, "ease": "linear", "loop": true, "frames": [[0, {"r": 0}], [1, {"r": 360}]] },
     "fade":    { "target": "dot",  "ms": 120, "ease": "linear", "frames": [[0, {"o": 0.3}], [1, {"o": 1}]] }
   },
