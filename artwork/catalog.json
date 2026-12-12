@@ -11,7 +11,11 @@
   "Interface",
   "Devices",
   "Places",
-  "Weather"
+  "Weather",
+  "Development",
+  "Health",
+  "Nature",
+  "Data"
  ],
  "icons": {
   "check": {
@@ -1679,6 +1683,512 @@
    ],
    "hint": "idle, cutting",
    "gesture": "pop",
+   "status": "draft"
+  },
+  "code": {
+   "category": "Development",
+   "tags": [
+    "developer",
+    "html",
+    "embed"
+   ],
+   "hint": "idle, compiling",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "terminal": {
+   "category": "Development",
+   "tags": [
+    "console",
+    "command line",
+    "shell"
+   ],
+   "hint": "idle, running",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "git-branch": {
+   "category": "Development",
+   "tags": [
+    "branch",
+    "version",
+    "fork"
+   ],
+   "hint": "idle, merging",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "git-commit": {
+   "category": "Development",
+   "tags": [
+    "commit",
+    "version",
+    "history"
+   ],
+   "hint": "idle, saved",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "bug": {
+   "category": "Development",
+   "tags": [
+    "issue",
+    "error",
+    "debug"
+   ],
+   "hint": "idle, found",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "cpu": {
+   "category": "Development",
+   "tags": [
+    "chip",
+    "processor",
+    "hardware"
+   ],
+   "hint": "idle, busy",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "server": {
+   "category": "Development",
+   "tags": [
+    "hosting",
+    "backend",
+    "rack"
+   ],
+   "hint": "idle, online",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "hash": {
+   "category": "Development",
+   "tags": [
+    "hashtag",
+    "number",
+    "channel"
+   ],
+   "hint": "idle, tagged",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "braces": {
+   "category": "Development",
+   "tags": [
+    "code",
+    "json",
+    "object"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "package": {
+   "category": "Development",
+   "tags": [
+    "box",
+    "module",
+    "delivery"
+   ],
+   "hint": "idle, shipped",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "activity": {
+   "category": "Health",
+   "tags": [
+    "pulse",
+    "heartbeat",
+    "health"
+   ],
+   "hint": "idle, live",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "pill": {
+   "category": "Health",
+   "tags": [
+    "medicine",
+    "tablet",
+    "pharmacy"
+   ],
+   "hint": "idle, taken",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "first-aid": {
+   "category": "Health",
+   "tags": [
+    "medical",
+    "kit",
+    "emergency"
+   ],
+   "hint": "idle, ready",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "dumbbell": {
+   "category": "Health",
+   "tags": [
+    "fitness",
+    "gym",
+    "workout"
+   ],
+   "hint": "idle, lifting",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "leaf": {
+   "category": "Nature",
+   "tags": [
+    "eco",
+    "plant",
+    "green"
+   ],
+   "hint": "idle, growing",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "tree": {
+   "category": "Nature",
+   "tags": [
+    "pine",
+    "forest",
+    "park"
+   ],
+   "hint": "idle, swaying",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "sprout": {
+   "category": "Nature",
+   "tags": [
+    "plant",
+    "grow",
+    "seed"
+   ],
+   "hint": "idle, growing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "mountain": {
+   "category": "Nature",
+   "tags": [
+    "landscape",
+    "peak",
+    "outdoors"
+   ],
+   "hint": "idle, sunrise",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "flame": {
+   "category": "Nature",
+   "tags": [
+    "fire",
+    "hot",
+    "trending"
+   ],
+   "hint": "idle, burning",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "bar-chart": {
+   "category": "Data",
+   "tags": [
+    "stats",
+    "analytics",
+    "graph"
+   ],
+   "hint": "idle, growing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "line-chart": {
+   "category": "Data",
+   "tags": [
+    "stats",
+    "analytics",
+    "trend"
+   ],
+   "hint": "idle, updating",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "pie-chart": {
+   "category": "Data",
+   "tags": [
+    "share",
+    "analytics",
+    "report"
+   ],
+   "hint": "idle, updating",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "trending-up": {
+   "category": "Data",
+   "tags": [
+    "growth",
+    "increase",
+    "profit"
+   ],
+   "hint": "idle, rising",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "trending-down": {
+   "category": "Data",
+   "tags": [
+    "decline",
+    "decrease",
+    "loss"
+   ],
+   "hint": "idle, falling",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "percent": {
+   "category": "Data",
+   "tags": [
+    "discount",
+    "rate",
+    "ratio"
+   ],
+   "hint": "idle, applied",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "ticket": {
+   "category": "Everyday",
+   "tags": [
+    "event",
+    "pass",
+    "admission"
+   ],
+   "hint": "idle, used",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "glasses": {
+   "category": "Everyday",
+   "tags": [
+    "read",
+    "vision",
+    "optics"
+   ],
+   "hint": "idle, focused",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "shirt": {
+   "category": "Everyday",
+   "tags": [
+    "clothes",
+    "fashion",
+    "apparel"
+   ],
+   "hint": "idle, selected",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "cake": {
+   "category": "Everyday",
+   "tags": [
+    "birthday",
+    "party",
+    "celebrate"
+   ],
+   "hint": "idle, celebrating",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "award": {
+   "category": "Everyday",
+   "tags": [
+    "medal",
+    "badge",
+    "achievement"
+   ],
+   "hint": "idle, earned",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "rocket": {
+   "category": "Everyday",
+   "tags": [
+    "launch",
+    "start",
+    "fast"
+   ],
+   "hint": "idle, launching",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "smile": {
+   "category": "Communication",
+   "tags": [
+    "emoji",
+    "happy",
+    "feedback"
+   ],
+   "hint": "idle, happy",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "quote": {
+   "category": "Communication",
+   "tags": [
+    "quotation",
+    "testimonial",
+    "cite"
+   ],
+   "hint": "idle, quoted",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "align-left": {
+   "category": "Interface",
+   "tags": [
+    "text",
+    "paragraph",
+    "left"
+   ],
+   "hint": "idle, selected",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "italic": {
+   "category": "Interface",
+   "tags": [
+    "text",
+    "slanted",
+    "style"
+   ],
+   "hint": "idle, selected",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "underline": {
+   "category": "Interface",
+   "tags": [
+    "text",
+    "underscore",
+    "style"
+   ],
+   "hint": "idle, selected",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "sparkles": {
+   "category": "Interface",
+   "tags": [
+    "ai",
+    "magic",
+    "new"
+   ],
+   "hint": "idle, generating",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "magic-wand": {
+   "category": "Interface",
+   "tags": [
+    "magic",
+    "auto",
+    "enhance"
+   ],
+   "hint": "idle, working",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "rotate-cw": {
+   "category": "Navigation",
+   "tags": [
+    "rotate",
+    "clockwise",
+    "turn"
+   ],
+   "hint": "idle, rotating",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "rotate-ccw": {
+   "category": "Navigation",
+   "tags": [
+    "rotate",
+    "counterclockwise",
+    "turn"
+   ],
+   "hint": "idle, rotating",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "corner-down-right": {
+   "category": "Navigation",
+   "tags": [
+    "turn",
+    "forward",
+    "reply"
+   ],
+   "hint": "idle, pressed",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "tablet": {
+   "category": "Devices",
+   "tags": [
+    "ipad",
+    "device",
+    "screen"
+   ],
+   "hint": "off, on",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "watch": {
+   "category": "Devices",
+   "tags": [
+    "smartwatch",
+    "time",
+    "wearable"
+   ],
+   "hint": "idle, notified",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "mouse": {
+   "category": "Devices",
+   "tags": [
+    "click",
+    "pointer",
+    "computer"
+   ],
+   "hint": "idle, clicking",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "tv": {
+   "category": "Devices",
+   "tags": [
+    "television",
+    "screen",
+    "watch"
+   ],
+   "hint": "off, on",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "gamepad": {
+   "category": "Devices",
+   "tags": [
+    "game",
+    "controller",
+    "play"
+   ],
+   "hint": "idle, playing",
+   "gesture": "wobble",
    "status": "draft"
   }
  }
