@@ -1,0 +1,54 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\Icon;
+use Illuminate\Database\Seeder;
+use RuntimeException;
+
+class IconSeeder extends Seeder
+{
+    /**
+     * Load the generated icon data into the icons table.
+     *
+     * Existing rows are updated by name. Their early access flag and
+     * release date are left alone, so re-seeding never unlocks or locks
+     * an icon by accident. New rows start free.
+     */
+    public function run(): void
+    {
+        $path = base_path('database/data/icons.json');
+
+        if (! is_file($path)) {
+            throw new RuntimeException("Icon data not found at {$path}. Run `npm run icons:build` first.");
+        }
+
+        /** @var list<array<string, mixed>> $data */
+        $data = json_decode((string) file_get_contents($path), true, flags: JSON_THROW_ON_ERROR);
+
+        $now = now();
+
+        $rows = array_map(fn (array $icon, int $index) => [
+            'name' => $icon['name'],
+            'group' => $icon['group'],
+            'hint' => $icon['hint'],
+            'gesture' => $icon['gesture'],
+            'loop' => $icon['loop'] ?? null,
+            'origin' => isset($icon['origin']) ? json_encode($icon['origin']) : null,
+            'd' => $icon['d'],
+            'dot' => json_encode($icon['dot']),
+            'sort' => $icon['sort'] ?? $index,
+            'is_early_access' => false,
+            'created_at' => $now,
+            'updated_at' => $now,
+        ], $data, array_keys($data));
+
+        Icon::query()->upsert(
+            $rows,
+            ['name'],
+            ['group', 'hint', 'gesture', 'loop', 'origin', 'd', 'dot', 'sort', 'updated_at'],
+        );
+
+        $this->command?->info(count($rows).' icons seeded.');
+    }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "haruicon-video",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Renders Haruicon state clips to WebM, GIF, MOV (ProRes 4444) and PNG sequences.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

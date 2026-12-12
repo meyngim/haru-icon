@@ -1,0 +1,36 @@
+{
+  "$comment": "Single motion source. CSS, Flutter and video are all generated from this file. t is 0..1 of the duration. Keys: tx, ty (px on the 24 grid), r (deg), s (uniform scale), sx, sy, o (opacity), dash (0 = fully drawn, 1 = hidden). Easing applies to each segment between keyframes, like CSS.",
+  "easings": {
+    "out": [0.22, 1, 0.36, 1],
+    "inout": [0.45, 0, 0.55, 1],
+    "linear": [0, 0, 1, 1]
+  },
+  "animations": {
+    "swing":   { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"r": 0}], [0.2, {"r": 14}], [0.45, {"r": -9}], [0.7, {"r": 4}], [1, {"r": 0}]] },
+    "drop":    { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"ty": 0}], [0.4, {"ty": 2}], [1, {"ty": 0}]] },
+    "rise":    { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"ty": 0}], [0.4, {"ty": -2}], [1, {"ty": 0}]] },
+    "nudge":   { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"tx": 0}], [0.4, {"tx": 2}], [1, {"tx": 0}]] },
+    "fly":     { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"tx": 0, "ty": 0}], [0.4, {"tx": 1.8, "ty": -1.8}], [1, {"tx": 0, "ty": 0}]] },
+    "spin":    { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"r": 0}], [1, {"r": 360}]] },
+    "beat":    { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"s": 1}], [0.3, {"s": 1.14}], [0.6, {"s": 0.96}], [1, {"s": 1}]] },
+    "pop":     { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"s": 1}], [0.35, {"s": 0.86}], [0.7, {"s": 1.06}], [1, {"s": 1}]] },
+    "wobble":  { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"r": 0}], [0.25, {"r": -9}], [0.5, {"r": 7}], [0.75, {"r": -4}], [1, {"r": 0}]] },
+    "tilt":    { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"r": 0}], [0.35, {"r": -10}], [1, {"r": 0}]] },
+    "blink":   { "target": "body", "ms": 240, "ease": "out", "frames": [[0, {"sy": 1}], [0.4, {"sy": 0.1}], [1, {"sy": 1}]] },
+    "draw":    { "target": "path", "ms": 400, "ease": "out", "frames": [[0, {"dash": 1}], [1, {"dash": 0}]] },
+    "shake":   { "target": "body", "ms": 400, "ease": "out", "frames": [[0, {"tx": 0}], [0.2, {"tx": -1.6}], [0.4, {"tx": 1.4}], [0.6, {"tx": -1}], [0.8, {"tx": 0.6}], [1, {"tx": 0}]] },
+    "settle":  { "target": "body", "ms": 240, "ease": "out", "frames": [[0, {"s": 1}], [0.4, {"s": 1.05}], [1, {"s": 1}]] },
+    "dot-pop": { "target": "dot",  "ms": 400, "ease": "out", "frames": [[0, {"s": 1}], [0.4, {"s": 1.6}], [0.7, {"s": 0.9}], [1, {"s": 1}]] },
+    "dot-pulse": { "target": "dot", "ms": 800, "ease": "inout", "loop": true, "frames": [[0, {"s": 1, "o": 1}], [0.5, {"s": 1.35, "o": 0.55}], [1, {"s": 1, "o": 1}]] },
+    "spin-loop": { "target": "body", "ms": 900, "ease": "linear", "loop": true, "frames": [[0, {"r": 0}], [1, {"r": 360}]] },
+    "fade":    { "target": "dot",  "ms": 120, "ease": "linear", "frames": [[0, {"o": 0.3}], [1, {"o": 1}]] }
+  },
+  "states": {
+    "idle":    [],
+    "active":  ["$gesture"],
+    "loading": ["dot-pulse", "$loop"],
+    "success": ["dot-pop", "$success"],
+    "error":   ["shake"]
+  },
+  "$states_comment": "$gesture = the icon's own gesture. $loop = spin-loop when the icon has loop: spin. $success = draw for draw icons, settle for the rest. Hover, focus and tap play $gesture once. Reduced motion: only fade."
+}

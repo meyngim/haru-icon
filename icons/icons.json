@@ -1,0 +1,592 @@
+{
+ "$comment": "Haruicon source. Edit here, then run: node scripts/build.mjs",
+ "grid": 24,
+ "stroke": 1.75,
+ "dotRadius": 1.5,
+ "knockout": 2.9,
+ "accent": "#e4572e",
+ "icons": [
+  {
+   "name": "check",
+   "group": "Feedback",
+   "hint": "idle, success",
+   "gesture": "draw",
+   "d": "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18Z M7.8 12.3 L10.7 15.2 L16.3 9.3",
+   "dot": [
+    18.36,
+    5.64
+   ]
+  },
+  {
+   "name": "close",
+   "group": "Feedback",
+   "hint": "idle, dismissed",
+   "gesture": "pop",
+   "d": "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18Z M9 9 L15 15 M15 9 L9 15",
+   "dot": [
+    18.36,
+    5.64
+   ]
+  },
+  {
+   "name": "alert",
+   "group": "Feedback",
+   "hint": "idle, warning",
+   "gesture": "wobble",
+   "d": "M12 3.5 L21 19.5 H3 Z M12 9.5 V13.5 M12 16.6 V16.61",
+   "dot": [
+    14.97,
+    8.78
+   ]
+  },
+  {
+   "name": "info",
+   "group": "Feedback",
+   "hint": "idle, highlighted",
+   "gesture": "rise",
+   "d": "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18Z M12 11 V16.5 M12 7.6 V7.61",
+   "dot": [
+    18.36,
+    5.64
+   ]
+  },
+  {
+   "name": "help",
+   "group": "Feedback",
+   "hint": "idle, open",
+   "gesture": "swing",
+   "d": "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18Z M9.6 9.6 A2.4 2.4 0 1 1 13 11.8 C12.3 12.2 12 12.7 12 13.4 V14.2 M12 17 V17.01",
+   "dot": [
+    18.36,
+    5.64
+   ]
+  },
+  {
+   "name": "loader",
+   "group": "Feedback",
+   "hint": "loading loop, done",
+   "gesture": "spin",
+   "loop": "spin",
+   "d": "M12 3 A9 9 0 1 1 3 12",
+   "dot": [
+    5.64,
+    5.64
+   ]
+  },
+  {
+   "name": "bell",
+   "group": "Feedback",
+   "hint": "idle, ringing, muted",
+   "gesture": "swing",
+   "origin": [
+    12,
+    4
+   ],
+   "d": "M6 16.5 V11 A6 6 0 0 1 18 11 V16.5 M4.5 16.5 H19.5 M10 19.5 H14",
+   "dot": [
+    16.46,
+    6.99
+   ]
+  },
+  {
+   "name": "heart",
+   "group": "Feedback",
+   "hint": "idle, liked",
+   "gesture": "beat",
+   "d": "M12 19.5 C6 15.5 3 12.3 3 9 C3 6.4 5 4.5 7.4 4.5 C9.3 4.5 11 5.6 12 7.2 C13 5.6 14.7 4.5 16.6 4.5 C19 4.5 21 6.4 21 9 C21 12.3 18 15.5 12 19.5 Z",
+   "dot": [
+    19.7,
+    5.95
+   ]
+  },
+  {
+   "name": "star",
+   "group": "Feedback",
+   "hint": "idle, starred",
+   "gesture": "pop",
+   "d": "M12.00 3.00 L14.53 9.12 L21.13 9.63 L16.09 13.93 L17.64 20.37 L12.00 16.90 L6.36 20.37 L7.91 13.93 L2.87 9.63 L9.47 9.12 Z",
+   "dot": [
+    21.13,
+    9.63
+   ]
+  },
+  {
+   "name": "bookmark",
+   "group": "Feedback",
+   "hint": "idle, saved",
+   "gesture": "drop",
+   "d": "M6.5 3.5 H17.5 V20.5 L12 16.5 L6.5 20.5 Z",
+   "dot": [
+    17.5,
+    3.5
+   ]
+  },
+  {
+   "name": "copy",
+   "group": "Actions",
+   "hint": "idle, copied",
+   "gesture": "pop",
+   "d": "M10.5 8.5 H18 A2 2 0 0 1 20 10.5 V18 A2 2 0 0 1 18 20 H10.5 A2 2 0 0 1 8.5 18 V10.5 A2 2 0 0 1 10.5 8.5 Z M5.5 15.5 H5 A1.5 1.5 0 0 1 3.5 14 V5 A1.5 1.5 0 0 1 5 3.5 H14 A1.5 1.5 0 0 1 15.5 5 V5.5",
+   "dot": [
+    20,
+    8.5
+   ]
+  },
+  {
+   "name": "download",
+   "group": "Actions",
+   "hint": "idle, downloading, done",
+   "gesture": "drop",
+   "d": "M4 14.5 V18.5 A1.5 1.5 0 0 0 5.5 20 H18.5 A1.5 1.5 0 0 0 20 18.5 V14.5 M12 3.5 V14 M7.5 9.8 L12 14.3 L16.5 9.8",
+   "dot": [
+    20,
+    14.5
+   ]
+  },
+  {
+   "name": "upload",
+   "group": "Actions",
+   "hint": "idle, uploading, done",
+   "gesture": "rise",
+   "d": "M4 14.5 V18.5 A1.5 1.5 0 0 0 5.5 20 H18.5 A1.5 1.5 0 0 0 20 18.5 V14.5 M12 14.5 V4 M7.5 8.2 L12 3.7 L16.5 8.2",
+   "dot": [
+    20,
+    14.5
+   ]
+  },
+  {
+   "name": "share",
+   "group": "Actions",
+   "hint": "idle, shared",
+   "gesture": "pop",
+   "d": "M6 9.5 A2.5 2.5 0 1 1 6 14.5 A2.5 2.5 0 1 1 6 9.5 Z M17.5 16 A2.5 2.5 0 1 1 17.5 21 A2.5 2.5 0 1 1 17.5 16 Z M8.2 10.8 L17.5 5.5 M8.2 13.2 L15.3 17.2",
+   "dot": [
+    17.5,
+    5.5
+   ]
+  },
+  {
+   "name": "send",
+   "group": "Actions",
+   "hint": "idle, sending, sent",
+   "gesture": "fly",
+   "d": "M20.5 3.5 L3.5 10.5 L10.5 13.5 L13.5 20.5 Z M20.5 3.5 L10.5 13.5",
+   "dot": [
+    20.5,
+    3.5
+   ]
+  },
+  {
+   "name": "trash",
+   "group": "Actions",
+   "hint": "idle, deleting, deleted",
+   "gesture": "tilt",
+   "origin": [
+    12,
+    20.5
+   ],
+   "d": "M4 6.5 H20 M9.5 6.5 V4.5 H14.5 V6.5 M6 6.5 L7 19 A1.5 1.5 0 0 0 8.5 20.5 H15.5 A1.5 1.5 0 0 0 17 19 L18 6.5 M10.2 10.5 V16.5 M13.8 10.5 V16.5",
+   "dot": [
+    20,
+    6.5
+   ]
+  },
+  {
+   "name": "edit",
+   "group": "Actions",
+   "hint": "idle, editing, saved",
+   "gesture": "draw",
+   "d": "M15.5 4.5 L19.5 8.5 L8.5 19.5 H4.5 V15.5 Z M13 7 L17 11",
+   "dot": [
+    17.5,
+    6.5
+   ]
+  },
+  {
+   "name": "refresh",
+   "group": "Actions",
+   "hint": "idle, refreshing, done",
+   "gesture": "spin",
+   "loop": "spin",
+   "d": "M19.5 12 A7.5 7.5 0 1 1 16.82 6.25 M20 3 V7 H16",
+   "dot": [
+    6.7,
+    17.3
+   ]
+  },
+  {
+   "name": "search",
+   "group": "Actions",
+   "hint": "idle, searching, found",
+   "gesture": "swing",
+   "origin": [
+    10.5,
+    10.5
+   ],
+   "d": "M10.5 4 A6.5 6.5 0 1 1 10.5 17 A6.5 6.5 0 1 1 10.5 4 Z M15.3 15.3 L20.5 20.5",
+   "dot": [
+    15.1,
+    5.9
+   ]
+  },
+  {
+   "name": "filter",
+   "group": "Actions",
+   "hint": "idle, filtered",
+   "gesture": "drop",
+   "d": "M4 6 H20 M7 12 H14 M10 18 H14",
+   "dot": [
+    17.4,
+    12
+   ]
+  },
+  {
+   "name": "plus",
+   "group": "Actions",
+   "hint": "idle, added",
+   "gesture": "pop",
+   "d": "M12 5 V19 M5 12 H19",
+   "dot": [
+    17.6,
+    6.4
+   ]
+  },
+  {
+   "name": "save",
+   "group": "Actions",
+   "hint": "idle, saving, saved",
+   "gesture": "drop",
+   "d": "M5 3.5 H15.5 L20.5 8.5 V19 A1.5 1.5 0 0 1 19 20.5 H5 A1.5 1.5 0 0 1 3.5 19 V5 A1.5 1.5 0 0 1 5 3.5 Z M7.5 20.5 V14 H16.5 V20.5 M7.5 3.5 V7.5 H13",
+   "dot": [
+    18,
+    6
+   ]
+  },
+  {
+   "name": "menu",
+   "group": "Navigation",
+   "hint": "closed, open",
+   "gesture": "nudge",
+   "d": "M4 7 H20 M4 12 H20 M4 17 H14",
+   "dot": [
+    18,
+    17
+   ]
+  },
+  {
+   "name": "arrow-right",
+   "group": "Navigation",
+   "hint": "idle, hover cue",
+   "gesture": "nudge",
+   "d": "M4 12 H19.5 M13.5 6 L19.5 12 L13.5 18",
+   "dot": [
+    4,
+    12
+   ]
+  },
+  {
+   "name": "chevron-down",
+   "group": "Navigation",
+   "hint": "closed, open",
+   "gesture": "drop",
+   "d": "M6 9.5 L12 15.5 L18 9.5",
+   "dot": [
+    12,
+    20
+   ]
+  },
+  {
+   "name": "home",
+   "group": "Navigation",
+   "hint": "idle, current",
+   "gesture": "rise",
+   "d": "M3.5 11 L12 3.8 L20.5 11 M5.5 9.5 V19 A1.5 1.5 0 0 0 7 20.5 H17 A1.5 1.5 0 0 0 18.5 19 V9.5 M10 20.5 V15 H14 V20.5",
+   "dot": [
+    17.1,
+    8.12
+   ]
+  },
+  {
+   "name": "settings",
+   "group": "Navigation",
+   "hint": "idle, open",
+   "gesture": "spin",
+   "loop": "spin",
+   "d": "M12 5.8a6.2 6.2 0 1 1 0 12.4a6.2 6.2 0 1 1 0-12.4Z M12 9.5a2.5 2.5 0 1 1 0 5a2.5 2.5 0 1 1 0-5Z M17.59 6.41 L18.79 5.21 M19.90 12.00 L21.60 12.00 M17.59 17.59 L18.79 18.79 M12.00 19.90 L12.00 21.60 M6.41 17.59 L5.21 18.79 M4.10 12.00 L2.40 12.00 M6.41 6.41 L5.21 5.21",
+   "dot": [
+    12,
+    3.1
+   ]
+  },
+  {
+   "name": "user",
+   "group": "Navigation",
+   "hint": "idle, signed in",
+   "gesture": "rise",
+   "d": "M12 4.2 A3.8 3.8 0 1 1 12 11.8 A3.8 3.8 0 1 1 12 4.2 Z M4.5 20.5 A7.5 7.5 0 0 1 19.5 20.5",
+   "dot": [
+    14.7,
+    5.3
+   ]
+  },
+  {
+   "name": "log-out",
+   "group": "Navigation",
+   "hint": "idle, leaving",
+   "gesture": "nudge",
+   "d": "M10 3.5 H5.5 A1.5 1.5 0 0 0 4 5 V19 A1.5 1.5 0 0 0 5.5 20.5 H10 M9.5 12 H20 M16 8 L20 12 L16 16",
+   "dot": [
+    10,
+    3.5
+   ]
+  },
+  {
+   "name": "external-link",
+   "group": "Navigation",
+   "hint": "idle, opening",
+   "gesture": "fly",
+   "d": "M18 13.5 V18.5 A1.5 1.5 0 0 1 16.5 20 H5.5 A1.5 1.5 0 0 1 4 18.5 V7.5 A1.5 1.5 0 0 1 5.5 6 H10.5 M10 14 L20 4 M14.5 4 H20 V9.5",
+   "dot": [
+    20,
+    4
+   ]
+  },
+  {
+   "name": "play-pause",
+   "group": "Media",
+   "hint": "paused, playing",
+   "gesture": "pop",
+   "d": "M7 4.5 L19 12 L7 19.5 Z",
+   "dot": [
+    19,
+    12
+   ]
+  },
+  {
+   "name": "volume",
+   "group": "Media",
+   "hint": "on, muted",
+   "gesture": "beat",
+   "d": "M4 9.5 H7.5 L12 5.5 V18.5 L7.5 14.5 H4 Z M15.5 9 A4 4 0 0 1 15.5 15 M18 6.5 A7.5 7.5 0 0 1 18 17.5",
+   "dot": [
+    20.4,
+    12
+   ]
+  },
+  {
+   "name": "mic",
+   "group": "Media",
+   "hint": "off, listening, recording",
+   "gesture": "beat",
+   "d": "M12 3 A3 3 0 0 1 15 6 V11 A3 3 0 0 1 9 11 V6 A3 3 0 0 1 12 3 Z M5.5 11 A6.5 6.5 0 0 0 18.5 11 M12 17.5 V20.5 M9 20.5 H15",
+   "dot": [
+    15,
+    5
+   ]
+  },
+  {
+   "name": "camera",
+   "group": "Media",
+   "hint": "idle, capture",
+   "gesture": "pop",
+   "d": "M5 7 H19 A2 2 0 0 1 21 9 V17.5 A2 2 0 0 1 19 19.5 H5 A2 2 0 0 1 3 17.5 V9 A2 2 0 0 1 5 7 Z M8.5 7 L10 4.5 H14 L15.5 7 M12 9.6 A3.6 3.6 0 1 1 12 16.8 A3.6 3.6 0 1 1 12 9.6 Z",
+   "dot": [
+    18,
+    10
+   ]
+  },
+  {
+   "name": "image",
+   "group": "Media",
+   "hint": "idle, loaded",
+   "gesture": "rise",
+   "d": "M5.5 4.5 H18.5 A2 2 0 0 1 20.5 6.5 V17.5 A2 2 0 0 1 18.5 19.5 H5.5 A2 2 0 0 1 3.5 17.5 V6.5 A2 2 0 0 1 5.5 4.5 Z M3.5 17 L9 11.5 L14 16.5 L16.5 14 L20.5 18",
+   "dot": [
+    15.5,
+    9
+   ]
+  },
+  {
+   "name": "video",
+   "group": "Media",
+   "hint": "off, live",
+   "gesture": "pop",
+   "d": "M5 6 H14 A2 2 0 0 1 16 8 V16 A2 2 0 0 1 14 18 H5 A2 2 0 0 1 3 16 V8 A2 2 0 0 1 5 6 Z M16 10.5 L21 7.5 V16.5 L16 13.5",
+   "dot": [
+    6.5,
+    9.5
+   ]
+  },
+  {
+   "name": "mail",
+   "group": "Communication",
+   "hint": "idle, new, sent",
+   "gesture": "drop",
+   "d": "M5 5.5 H19 A2 2 0 0 1 21 7.5 V16.5 A2 2 0 0 1 19 18.5 H5 A2 2 0 0 1 3 16.5 V7.5 A2 2 0 0 1 5 5.5 Z M3.5 7 L12 13 L20.5 7",
+   "dot": [
+    20.6,
+    5.9
+   ]
+  },
+  {
+   "name": "message",
+   "group": "Communication",
+   "hint": "idle, new, typing",
+   "gesture": "pop",
+   "d": "M6 4 H18 A2 2 0 0 1 20 6 V14.5 A2 2 0 0 1 18 16.5 H10.5 L6 20 V16.5 A2 2 0 0 1 4 14.5 V6 A2 2 0 0 1 6 4 Z",
+   "dot": [
+    19.4,
+    4.6
+   ]
+  },
+  {
+   "name": "phone",
+   "group": "Communication",
+   "hint": "idle, ringing, in call",
+   "gesture": "wobble",
+   "origin": [
+    12,
+    12
+   ],
+   "d": "M5 4 H8.5 L10 8.5 L7.8 10 A11 11 0 0 0 14 16.2 L15.5 14 L20 15.5 V19 A1.5 1.5 0 0 1 18.5 20.5 A15.5 15.5 0 0 1 3.5 5.5 A1.5 1.5 0 0 1 5 4 Z",
+   "dot": [
+    17.5,
+    6.5
+   ]
+  },
+  {
+   "name": "link",
+   "group": "Communication",
+   "hint": "idle, linked",
+   "gesture": "tilt",
+   "origin": [
+    12,
+    12
+   ],
+   "d": "M9.5 7.5 L11.5 5.5 A3.9 3.9 0 0 1 17 5.5 L18.5 7 A3.9 3.9 0 0 1 18.5 12.5 L16.5 14.5 M14.5 16.5 L12.5 18.5 A3.9 3.9 0 0 1 7 18.5 L5.5 17 A3.9 3.9 0 0 1 5.5 11.5 L7.5 9.5 M9.5 14.5 L14.5 9.5",
+   "dot": [
+    19.7,
+    9.8
+   ]
+  },
+  {
+   "name": "at-sign",
+   "group": "Communication",
+   "hint": "idle, mentioned",
+   "gesture": "spin",
+   "d": "M12 8.5 A3.5 3.5 0 1 1 12 15.5 A3.5 3.5 0 1 1 12 8.5 Z M15.5 12 V13.5 A2.5 2.5 0 0 0 20.5 13.5 V12 A8.5 8.5 0 1 0 16.5 19.4",
+   "dot": [
+    16.5,
+    19.4
+   ]
+  },
+  {
+   "name": "file",
+   "group": "Files and privacy",
+   "hint": "idle, ready",
+   "gesture": "rise",
+   "d": "M14 3.5 H7 A1.5 1.5 0 0 0 5.5 5 V19 A1.5 1.5 0 0 0 7 20.5 H17 A1.5 1.5 0 0 0 18.5 19 V8 Z M14 3.5 V8 H18.5 M8.5 12.5 H15.5 M8.5 16 H13",
+   "dot": [
+    16.25,
+    5.75
+   ]
+  },
+  {
+   "name": "folder",
+   "group": "Files and privacy",
+   "hint": "closed, open",
+   "gesture": "tilt",
+   "origin": [
+    4,
+    19
+   ],
+   "d": "M5 5.5 H9.5 L11.5 7.5 H19 A1.5 1.5 0 0 1 20.5 9 V17.5 A1.5 1.5 0 0 1 19 19 H5 A1.5 1.5 0 0 1 3.5 17.5 V7 A1.5 1.5 0 0 1 5 5.5 Z",
+   "dot": [
+    20.5,
+    12
+   ]
+  },
+  {
+   "name": "cloud",
+   "group": "Files and privacy",
+   "hint": "idle, syncing, synced",
+   "gesture": "rise",
+   "d": "M7 18.5 A4.5 4.5 0 0 1 6.6 9.5 A6 6 0 0 1 17.6 8.3 A4.8 4.8 0 0 1 17.5 18.5 Z",
+   "dot": [
+    12.1,
+    5.2
+   ]
+  },
+  {
+   "name": "lock",
+   "group": "Files and privacy",
+   "hint": "locked, unlocked",
+   "gesture": "wobble",
+   "origin": [
+    12,
+    20.5
+   ],
+   "d": "M6.5 10.5 H17.5 A2 2 0 0 1 19.5 12.5 V18.5 A2 2 0 0 1 17.5 20.5 H6.5 A2 2 0 0 1 4.5 18.5 V12.5 A2 2 0 0 1 6.5 10.5 Z M8 10.5 V7.5 A4 4 0 0 1 16 7.5 V10.5 M12 14.5 V16.5",
+   "dot": [
+    14.83,
+    4.67
+   ]
+  },
+  {
+   "name": "eye",
+   "group": "Files and privacy",
+   "hint": "visible, hidden",
+   "gesture": "blink",
+   "d": "M2.5 12 C5 7 8.5 5 12 5 C15.5 5 19 7 21.5 12 C19 17 15.5 19 12 19 C8.5 19 5 17 2.5 12 Z M12 9 A3 3 0 1 1 12 15 A3 3 0 1 1 12 9 Z",
+   "dot": [
+    14.12,
+    9.88
+   ]
+  },
+  {
+   "name": "cart",
+   "group": "Everyday",
+   "hint": "idle, added",
+   "gesture": "nudge",
+   "d": "M3 4 H5.5 L8 15.5 H18 L20 7.5 H6.4 M9.2 17.9 A1.4 1.4 0 1 1 9.2 20.7 A1.4 1.4 0 1 1 9.2 17.9 Z M16.8 17.9 A1.4 1.4 0 1 1 16.8 20.7 A1.4 1.4 0 1 1 16.8 17.9 Z",
+   "dot": [
+    20,
+    7.5
+   ]
+  },
+  {
+   "name": "calendar",
+   "group": "Everyday",
+   "hint": "idle, due",
+   "gesture": "drop",
+   "d": "M5.5 5 H18.5 A2 2 0 0 1 20.5 7 V18.5 A2 2 0 0 1 18.5 20.5 H5.5 A2 2 0 0 1 3.5 18.5 V7 A2 2 0 0 1 5.5 5 Z M3.5 10 H20.5 M8 3 V7 M16 3 V7",
+   "dot": [
+    15.5,
+    15
+   ]
+  },
+  {
+   "name": "clock",
+   "group": "Everyday",
+   "hint": "idle, ticking, due",
+   "gesture": "spin",
+   "loop": "spin",
+   "d": "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18Z M12 7 V12 L15.5 14",
+   "dot": [
+    12,
+    3
+   ]
+  },
+  {
+   "name": "card",
+   "group": "Everyday",
+   "hint": "idle, paid",
+   "gesture": "nudge",
+   "d": "M4.5 5.5 H19.5 A2 2 0 0 1 21.5 7.5 V16.5 A2 2 0 0 1 19.5 18.5 H4.5 A2 2 0 0 1 2.5 16.5 V7.5 A2 2 0 0 1 4.5 5.5 Z M2.5 10 H21.5 M6 15 H10",
+   "dot": [
+    17.5,
+    15
+   ]
+  }
+ ]
+}
