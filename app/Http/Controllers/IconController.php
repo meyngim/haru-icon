@@ -9,9 +9,7 @@ use Inertia\Response;
 
 class IconController extends Controller
 {
-    public function __construct(private readonly IconCatalog $catalog)
-    {
-    }
+    public function __construct(private readonly IconCatalog $catalog) {}
 
     public function index(Request $request): Response
     {
