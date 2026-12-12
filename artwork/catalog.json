@@ -10,7 +10,8 @@
   "Everyday",
   "Interface",
   "Devices",
-  "Places"
+  "Places",
+  "Weather"
  ],
  "icons": {
   "check": {
@@ -1116,6 +1117,567 @@
     "safe"
    ],
    "hint": "idle, secured",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "pause": {
+   "category": "Media",
+   "tags": [
+    "hold",
+    "stop",
+    "media"
+   ],
+   "hint": "playing, paused",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "stop": {
+   "category": "Media",
+   "tags": [
+    "end",
+    "square",
+    "media"
+   ],
+   "hint": "idle, stopped",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "skip-forward": {
+   "category": "Media",
+   "tags": [
+    "next",
+    "track",
+    "media"
+   ],
+   "hint": "idle, skipping",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "skip-back": {
+   "category": "Media",
+   "tags": [
+    "previous",
+    "track",
+    "media"
+   ],
+   "hint": "idle, skipping",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "repeat": {
+   "category": "Media",
+   "tags": [
+    "loop",
+    "again",
+    "cycle"
+   ],
+   "hint": "off, on",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "shuffle": {
+   "category": "Media",
+   "tags": [
+    "random",
+    "mix",
+    "order"
+   ],
+   "hint": "off, on",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "music": {
+   "category": "Media",
+   "tags": [
+    "song",
+    "audio",
+    "note"
+   ],
+   "hint": "idle, playing",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "film": {
+   "category": "Media",
+   "tags": [
+    "movie",
+    "video",
+    "reel"
+   ],
+   "hint": "idle, playing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "volume-off": {
+   "category": "Media",
+   "tags": [
+    "mute",
+    "silent",
+    "sound off"
+   ],
+   "hint": "muted, sound",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "mic-off": {
+   "category": "Media",
+   "tags": [
+    "mute",
+    "microphone",
+    "silent"
+   ],
+   "hint": "muted, listening",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "inbox": {
+   "category": "Communication",
+   "tags": [
+    "mail",
+    "tray",
+    "received"
+   ],
+   "hint": "empty, new mail",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "comments": {
+   "category": "Communication",
+   "tags": [
+    "chat",
+    "conversation",
+    "replies"
+   ],
+   "hint": "idle, new message",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "megaphone": {
+   "category": "Communication",
+   "tags": [
+    "announce",
+    "broadcast",
+    "marketing"
+   ],
+   "hint": "idle, announcing",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "rss": {
+   "category": "Communication",
+   "tags": [
+    "feed",
+    "subscribe",
+    "news"
+   ],
+   "hint": "idle, updating",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "user-plus": {
+   "category": "Communication",
+   "tags": [
+    "add person",
+    "invite",
+    "new contact"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "users": {
+   "category": "Communication",
+   "tags": [
+    "people",
+    "team",
+    "group"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "folder-open": {
+   "category": "Files and privacy",
+   "tags": [
+    "open",
+    "browse",
+    "directory"
+   ],
+   "hint": "closed, open",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "file-plus": {
+   "category": "Files and privacy",
+   "tags": [
+    "new file",
+    "add",
+    "create"
+   ],
+   "hint": "idle, created",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "archive": {
+   "category": "Files and privacy",
+   "tags": [
+    "box",
+    "store",
+    "old"
+   ],
+   "hint": "idle, archived",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "clipboard": {
+   "category": "Files and privacy",
+   "tags": [
+    "tasks",
+    "paste",
+    "checklist"
+   ],
+   "hint": "idle, done",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "paperclip": {
+   "category": "Files and privacy",
+   "tags": [
+    "attach",
+    "attachment",
+    "file"
+   ],
+   "hint": "idle, attached",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "unlock": {
+   "category": "Files and privacy",
+   "tags": [
+    "open",
+    "unlocked",
+    "access"
+   ],
+   "hint": "unlocked, locked",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "database": {
+   "category": "Files and privacy",
+   "tags": [
+    "storage",
+    "data",
+    "server"
+   ],
+   "hint": "idle, syncing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "shopping-bag": {
+   "category": "Everyday",
+   "tags": [
+    "shop",
+    "buy",
+    "purchase"
+   ],
+   "hint": "idle, added",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "wallet": {
+   "category": "Everyday",
+   "tags": [
+    "money",
+    "pay",
+    "balance"
+   ],
+   "hint": "idle, paid",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "coffee": {
+   "category": "Everyday",
+   "tags": [
+    "cup",
+    "drink",
+    "break"
+   ],
+   "hint": "idle, hot",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "book": {
+   "category": "Everyday",
+   "tags": [
+    "read",
+    "docs",
+    "library"
+   ],
+   "hint": "closed, open",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "lightbulb": {
+   "category": "Everyday",
+   "tags": [
+    "idea",
+    "tip",
+    "light"
+   ],
+   "hint": "off, on",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "briefcase": {
+   "category": "Everyday",
+   "tags": [
+    "work",
+    "job",
+    "business"
+   ],
+   "hint": "idle, active",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "receipt": {
+   "category": "Everyday",
+   "tags": [
+    "bill",
+    "invoice",
+    "payment"
+   ],
+   "hint": "idle, paid",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "trophy": {
+   "category": "Everyday",
+   "tags": [
+    "win",
+    "award",
+    "prize"
+   ],
+   "hint": "idle, won",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "timer": {
+   "category": "Everyday",
+   "tags": [
+    "stopwatch",
+    "countdown",
+    "time"
+   ],
+   "hint": "idle, running",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "cloud-rain": {
+   "category": "Weather",
+   "tags": [
+    "rain",
+    "weather",
+    "storm"
+   ],
+   "hint": "idle, raining",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "sunset": {
+   "category": "Weather",
+   "tags": [
+    "evening",
+    "sun",
+    "horizon"
+   ],
+   "hint": "idle, setting",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "snowflake": {
+   "category": "Weather",
+   "tags": [
+    "snow",
+    "cold",
+    "winter"
+   ],
+   "hint": "idle, freezing",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "wind": {
+   "category": "Weather",
+   "tags": [
+    "air",
+    "breeze",
+    "weather"
+   ],
+   "hint": "idle, blowing",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "thermometer": {
+   "category": "Weather",
+   "tags": [
+    "temperature",
+    "heat",
+    "weather"
+   ],
+   "hint": "idle, rising",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "droplet": {
+   "category": "Weather",
+   "tags": [
+    "water",
+    "liquid",
+    "humidity"
+   ],
+   "hint": "idle, dripping",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "umbrella": {
+   "category": "Weather",
+   "tags": [
+    "rain",
+    "cover",
+    "protect"
+   ],
+   "hint": "closed, open",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "building": {
+   "category": "Places",
+   "tags": [
+    "office",
+    "company",
+    "city"
+   ],
+   "hint": "idle, open",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "store": {
+   "category": "Places",
+   "tags": [
+    "shop",
+    "market",
+    "business"
+   ],
+   "hint": "closed, open",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "map": {
+   "category": "Places",
+   "tags": [
+    "route",
+    "directions",
+    "travel"
+   ],
+   "hint": "idle, located",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "navigation": {
+   "category": "Places",
+   "tags": [
+    "direction",
+    "gps",
+    "location"
+   ],
+   "hint": "idle, navigating",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "car": {
+   "category": "Places",
+   "tags": [
+    "drive",
+    "vehicle",
+    "transport"
+   ],
+   "hint": "idle, driving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "plane": {
+   "category": "Places",
+   "tags": [
+    "flight",
+    "travel",
+    "airport"
+   ],
+   "hint": "idle, flying",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "anchor": {
+   "category": "Places",
+   "tags": [
+    "harbor",
+    "port",
+    "stay"
+   ],
+   "hint": "idle, anchored",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "layers": {
+   "category": "Interface",
+   "tags": [
+    "stack",
+    "levels",
+    "arrange"
+   ],
+   "hint": "idle, expanded",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "pin": {
+   "category": "Interface",
+   "tags": [
+    "pushpin",
+    "keep",
+    "fix"
+   ],
+   "hint": "idle, pinned",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "type": {
+   "category": "Interface",
+   "tags": [
+    "text",
+    "font",
+    "typography"
+   ],
+   "hint": "idle, editing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "crop": {
+   "category": "Interface",
+   "tags": [
+    "trim",
+    "cut",
+    "frame"
+   ],
+   "hint": "idle, cropping",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "scissors": {
+   "category": "Actions",
+   "tags": [
+    "cut",
+    "trim",
+    "clip"
+   ],
+   "hint": "idle, cutting",
    "gesture": "pop",
    "status": "draft"
   }
