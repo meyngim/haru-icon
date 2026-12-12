@@ -6,6 +6,7 @@ use Database\Factories\IconFactory;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Carbon;
 
 /**
  * @property int $id
@@ -19,7 +20,7 @@ use Illuminate\Database\Eloquent\Model;
  * @property array{0: float, 1: float} $dot
  * @property int $sort
  * @property bool $is_early_access
- * @property \Illuminate\Support\Carbon|null $released_at
+ * @property Carbon|null $released_at
  */
 class Icon extends Model
 {

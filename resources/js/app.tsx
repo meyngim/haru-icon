@@ -11,9 +11,9 @@ const appName = import.meta.env.VITE_APP_NAME || 'Haruicon';
 createInertiaApp({
   title: (title) => (title ? `${title} · ${appName}` : appName),
   resolve: (name) =>
-    resolvePageComponent<{ default: ComponentType }>(
+    resolvePageComponent<ComponentType>(
       `./pages/${name}.tsx`,
-      import.meta.glob<{ default: ComponentType }>('./pages/**/*.tsx'),
+      import.meta.glob<ComponentType>('./pages/**/*.tsx', { import: 'default' }),
     ),
   setup({ el, App, props }) {
     createRoot(el).render(<App {...props} />);

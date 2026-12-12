@@ -15,7 +15,7 @@ function NavLink({ href, children }: { href: string; children: ReactNode }) {
     <Link
       href={href}
       aria-current={current ? 'page' : undefined}
-      className="rounded-lg px-2.5 py-1.5 text-sm text-zinc-600 hover:text-zinc-900 aria-[current=page]:font-medium aria-[current=page]:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100 dark:aria-[current=page]:text-zinc-100"
+      className="rounded-lg px-1.5 py-1.5 text-sm whitespace-nowrap text-zinc-600 sm:px-2.5 hover:text-zinc-900 aria-[current=page]:font-medium aria-[current=page]:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100 dark:aria-[current=page]:text-zinc-100"
     >
       {children}
     </Link>
@@ -35,13 +35,13 @@ export default function Layout({ children }: { children: ReactNode }) {
       </a>
 
       <header className="border-b border-zinc-200 dark:border-zinc-800">
-        <div className="container-page flex h-16 items-center justify-between gap-4">
-          <Link href="/" className="haru-group flex items-center gap-2 rounded-lg font-semibold tracking-tight">
+        <div className="container-page flex h-16 items-center justify-between gap-2">
+          <Link href="/" className="haru-group flex items-center gap-1.5 rounded-lg font-semibold tracking-tight">
             <Haruicon name="star" size={22} trigger="group" />
             <span>Haruicon</span>
           </Link>
 
-          <nav aria-label="Main" className="flex items-center gap-1 sm:gap-2">
+          <nav aria-label="Main" className="flex items-center gap-0.5 sm:gap-2">
             {nav.map((item) => (
               <NavLink key={item.href} href={item.href}>
                 {item.label}
