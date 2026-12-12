@@ -6,6 +6,12 @@ use Symfony\Component\Console\Input\ArgvInput;
 
 define('LARAVEL_START', microtime(true));
 
+// Show errors that happen before Laravel's own handler starts (a missing or
+// broken vendor folder, a PHP version mismatch). Some PHP installs, such as
+// Herd Lite, ship with display_errors=Off, and those errors then exit with
+// no message at all. Laravel takes over error output once it has booted.
+ini_set('display_errors', 'stderr');
+
 // Register the Composer autoloader...
 require __DIR__.'/vendor/autoload.php';
 
