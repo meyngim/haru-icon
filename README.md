@@ -2,7 +2,7 @@
 
 Animated state icons. Each icon shows what is happening (idle, active, loading, success, error), plays once and settles. One source builds every output: React and Next.js, Flutter, static SVG and video.
 
-This folder is a Laravel 12 site (Inertia 2, React 19, TypeScript, Tailwind CSS 4, MySQL) with the icon library inside it.
+This folder is a Laravel 13 site (Inertia 3, React 19, TypeScript, Tailwind CSS 4, MySQL) with the icon library inside it. It needs PHP 8.3 or newer and Node 22.
 
 ## Run the site on a Mac
 
@@ -12,6 +12,8 @@ One-time setup with Homebrew:
 brew install php composer mysql node
 brew services start mysql
 ```
+
+Herd or Herd Lite also works for PHP and Composer. Check `php -v` shows 8.3 or newer.
 
 Then in this folder:
 
@@ -28,6 +30,8 @@ php artisan serve    # in a second terminal, then open http://127.0.0.1:8000
 
 Demo login: demo@example.com / password (early access plan). If your MySQL root user has a password, put it in DB_PASSWORD in `.env` first. More in SITE.md.
 
+If an `artisan` command fails with no message, your PHP may have `display_errors` off (Herd Lite ships that way). `artisan` now prints startup errors anyway; for any other PHP script, run it as `php -d display_errors=stderr ...` to see the error.
+
 ## Folders
 
 | Folder | What it is |
@@ -37,7 +41,7 @@ Demo login: demo@example.com / password (early access plan). If your MySQL root 
 | packages/react | `@haruicon/react`: CSS-only motion, works in React Server Components. |
 | packages/flutter | `haruicon` Dart package, no dependencies. |
 | svg/ | 50 static SVG files. |
-| video/ | Renderer for MOV ProRes 4444, WebM with alpha, GIF and PNG frames. video/out has 100 ready clips. |
+| video/ | Renderer for MOV ProRes 4444, WebM with alpha, GIF and PNG frames. Clips are written to video/out, which is not in git. |
 | app/, resources/, routes/, database/ | The Laravel site. |
 
 ## Add or change an icon

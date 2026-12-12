@@ -1,6 +1,6 @@
 # Haruicon site
 
-Laravel 12 + Inertia 2 + React 19 + Tailwind 4. Pages live in `resources/js/pages`. Icons render from the local package in `packages/react` (aliased as `@haruicon/react`), with path data from the `icons` table.
+Laravel 13 + Inertia 3 + React 19 + Tailwind 4. Pages live in `resources/js/pages`. Icons render from the local package in `packages/react` (aliased as `@haruicon/react`), with path data from the `icons` table.
 
 ## Routes
 
