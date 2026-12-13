@@ -67,6 +67,8 @@ Every icon is drawn once, as the outline with its signal dot. The six styles are
 
 The build finds the outer shape from the closed subpaths. When the outline is open (a bell's mouth, a pin's tip, a user's shoulders), draw the shape to fill as `<path id="area" d="…" fill="none" stroke="none"/>`. It is never stroked, so keep it on the outline's centre line. Icons with no closed shape at all (arrows, menu, loader) stay as lines in every style. Check the **Styles** row in /studio at 16 and 24px before approving: details inside a small shape should still read when cut out of the fill.
 
+A **track** is a faint guide behind the line, like the full circle under the loader's arc: `<circle id="track" …/>` or `<path id="track" d="…"/>`. Every style draws it in the line colour at 20% opacity; it never moves on its own (the draw gesture reveals only the line). Use it only where the gap in the drawing is the point, so the icon still reads when it is still.
+
 ## Motion pivot
 
 Icons that swing, tilt or wobble rotate around `data-origin="x y"` on the `<svg>` (default 12 12). Put it where the object would hang or rest: the top of a bell, the hinge of a lid.

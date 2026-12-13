@@ -37,6 +37,7 @@ class HaruiconPainter extends CustomPainter {
     this.area,
     this.inner,
     this.cross,
+    this.track,
     this.tint = haruiconAccent,
     this.body = HaruiconPose.rest,
     this.dotPose = HaruiconPose.rest,
@@ -73,6 +74,9 @@ class HaruiconPainter extends CustomPainter {
 
   /// Lines the filled style draws with a gap where they cross [area].
   final Path? cross;
+
+  /// Faint guide behind the line, in every style. Not revealed by [pathPose].
+  final Path? track;
 
   /// Colour of the glass tint (the accent).
   final Color tint;
@@ -115,7 +119,7 @@ class HaruiconPainter extends CustomPainter {
         ? area
         : null;
     final bool filled = variant == HaruiconVariant.filled && solid != null;
-    if (lineAlpha > 0.0 && (visible > 0.0 || solid != null)) {
+    if (lineAlpha > 0.0 && (visible > 0.0 || solid != null || track != null)) {
       final Color ink = scaleAlpha(color, lineAlpha);
       final Paint line = Paint()
         ..isAntiAlias = true
@@ -127,6 +131,18 @@ class HaruiconPainter extends CustomPainter {
       canvas.saveLayer(_layerBounds, Paint());
       if (solid != null) {
         _paintArea(canvas, solid, ink, lineAlpha);
+      }
+      if (track != null) {
+        canvas.drawPath(
+          track!,
+          Paint()
+            ..isAntiAlias = true
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = strokeWidth
+            ..strokeCap = StrokeCap.round
+            ..strokeJoin = StrokeJoin.round
+            ..color = scaleAlpha(ink, haruiconTrackOpacity),
+        );
       }
       if (visible > 0.0) {
         canvas.drawPath(
@@ -271,6 +287,7 @@ class HaruiconPainter extends CustomPainter {
         oldDelegate.area != area ||
         oldDelegate.inner != inner ||
         oldDelegate.cross != cross ||
+        oldDelegate.track != track ||
         oldDelegate.tint != tint ||
         oldDelegate.body != body ||
         oldDelegate.dotPose != dotPose ||

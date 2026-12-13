@@ -13,6 +13,7 @@ class HaruiconData {
     required this.path,
     this.loop,
     this.part,
+    this.track,
     this.area,
     this.inner,
     this.cross,
@@ -41,6 +42,10 @@ class HaruiconData {
   /// every style except dot, where the dot takes its place. Null when the
   /// drawing is whole without the dot.
   final Path? part;
+
+  /// A faint guide behind the line in every style, like a loader's full
+  /// circle. Null for most icons.
+  final Path? track;
 
   /// Solid region for the filled, duotone and glass styles. Null for line
   /// icons, which draw as lines in every style.

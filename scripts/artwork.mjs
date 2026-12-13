@@ -93,6 +93,7 @@ export function readArtwork(svg) {
   const parts = [];
   const areaParts = [];
   const partParts = [];
+  const trackParts = [];
   const notes = [];
   let dot = null;
   let badge = false;
@@ -114,6 +115,11 @@ export function readArtwork(svg) {
       partParts.push(shapeToD(el, a));
       continue;
     }
+    if (a.id === 'track') {
+      // A faint guide behind the line (a loader's full circle), drawn in every style.
+      trackParts.push(shapeToD(el, a));
+      continue;
+    }
     if (el === 'circle' && a.id === 'dot') {
       dot = [r3(n(a.cx, 'cx', 'circle#dot')), r3(n(a.cy, 'cy', 'circle#dot'))];
       badge = a['data-badge'] === 'true';
@@ -126,7 +132,7 @@ export function readArtwork(svg) {
   if (!parts.length) throw new Error('No shapes found');
   const origin = top['data-origin'] ? top['data-origin'].trim().split(/[\s,]+/).map(Number) : null;
   if (origin && (origin.length !== 2 || origin.some((v) => !Number.isFinite(v)))) throw new Error('data-origin must be two numbers, like "12 4"');
-  return { d: parts.join(' '), area: areaParts.length ? areaParts.join(' ') : null, part: partParts.length ? partParts.join(' ') : null, dot, badge, origin, notes };
+  return { d: parts.join(' '), area: areaParts.length ? areaParts.join(' ') : null, part: partParts.length ? partParts.join(' ') : null, track: trackParts.length ? trackParts.join(' ') : null, dot, badge, origin, notes };
 }
 
 // ---------- Checks ----------
@@ -215,6 +221,9 @@ export function checkIcon(name, meta, art, categories) {
     }
   }
   if (art.part && !art.dot) errors.push('id="part" needs a dot to stand in for it');
+  if (art.track) {
+    try { toSegments(art.track); } catch (e) { errors.push(`id="track": ${e.message}`); }
+  }
   if (art.part) {
     try { toSegments(art.part); } catch (e) { errors.push(`id="part": ${e.message}`); }
   }
@@ -289,6 +298,7 @@ function main() {
     o.d = i.art.d;
     o.dot = i.art.dot;
     if (i.art.part) o.part = i.art.part;
+    if (i.art.track) o.track = i.art.track;
     // Filled, duotone and glass: the solid region, the details inside it, and lines that cross its
     // edge, for the drawing as those styles show it (with the part the dot stood for).
     const v = deriveStyles(i.art.part ? `${i.art.d} ${i.art.part}` : i.art.d, i.art.area);

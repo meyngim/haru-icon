@@ -19,6 +19,7 @@ export interface IconData {
   dot: [number, number];
   /** Paths for the filled, duotone and glass styles. Null for pure line icons. */
   part?: string | null;
+  track?: string | null;
   area?: string | null;
   inner?: string | null;
   cross?: string | null;

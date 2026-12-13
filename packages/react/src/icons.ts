@@ -77,7 +77,8 @@ export const iconList = [
    5.64,
    5.64
   ],
-  "loop": "spin"
+  "loop": "spin",
+  "track": "M12 3 A9 9 0 1 1 12 21 A9 9 0 1 1 12 3 Z"
  },
  {
   "name": "bell",

@@ -181,6 +181,7 @@ void main() {
         area: icon.area,
         inner: icon.inner,
         cross: icon.cross,
+        track: icon.track,
       ).paint(Canvas(recorder), const Size(240, 240));
       final ui.Image image = await recorder.endRecording().toImage(240, 240);
       return (await image.toByteData(format: ui.ImageByteFormat.rawRgba))!;
@@ -272,6 +273,21 @@ void main() {
         expect(alpha(await draw(HaruiconVariant.outline), 12, 3.2), 255);
         expect(red(await draw(HaruiconVariant.outline)), 0);
         expect(red(await draw(HaruiconVariant.dot)), 0xE4);
+      });
+    });
+
+    testWidgets('the loader shows a faint track in every style',
+        (WidgetTester tester) async {
+      await tester.runAsync(() async {
+        // In the gap of the loader's arc: only the track is there.
+        final HaruiconData loader = Haruicon.loader;
+        expect(loader.track, isNotNull);
+        for (final HaruiconVariant v in HaruiconVariant.values) {
+          final ByteData p = await paint(loader, v);
+          expect(alpha(p, 3.5, 8.9), inInclusiveRange(30, 70), reason: v.name);
+          // The arc itself stays solid.
+          expect(alpha(p, 21, 12), 255, reason: v.name);
+        }
       });
     });
 

@@ -17,6 +17,8 @@ export const variantStyle = {
   knockout: 2.9,
   /** Opacity of the duotone tint. */
   duotone: 0.22,
+  /** Opacity of a track, the faint guide behind the line. */
+  track: 0.2,
   /** Clear space each side of a line that crosses a filled shape. */
   crossGap: 1.25,
 } as const;
@@ -116,6 +118,8 @@ export function iconNodes(def: IconDef, o: DrawOptions): SvgNode[] {
       attrs: { mask: masked ? `url(#${id('k')})` : undefined },
       children: [
         ...fill,
+        // A faint guide behind the line (a loader's full circle). It never animates on its own.
+        ...(def.track ? [{ tag: 'path', attrs: { d: def.track, stroke: color, 'stroke-opacity': variantStyle.track, 'stroke-width': sw, ...round } }] : []),
         // Without the dot, the drawing includes the part the dot stood for.
         { tag: 'path', attrs: { class: 'haru-p', d: !dot && def.part ? `${def.d} ${def.part}` : def.d, pathLength: 1, stroke: color, 'stroke-width': sw, ...round } },
       ],

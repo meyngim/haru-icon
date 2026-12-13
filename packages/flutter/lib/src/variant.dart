@@ -28,6 +28,9 @@ const double haruiconBoldStrokeWidth = 2.25;
 /// Opacity of the duotone tint.
 const double haruiconDuotoneOpacity = 0.22;
 
+/// Opacity of a track, the faint guide behind the line.
+const double haruiconTrackOpacity = 0.2;
+
 /// Clear space each side of a line that crosses a filled shape.
 const double haruiconCrossGap = 1.25;
 

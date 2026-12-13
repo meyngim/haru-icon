@@ -334,6 +334,7 @@ class HaruiconIconState extends State<HaruiconIcon>
                   area: icon.area,
                   inner: icon.inner,
                   cross: icon.cross,
+                  track: icon.track,
                   tint: HaruiconPainter.scaleAlpha(widget.accent, opacity),
                   body: staticLoading && !hasDot
                       ? const HaruiconPose(o: 0.55)

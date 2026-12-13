@@ -24,6 +24,8 @@ export interface IconDef {
    * where the dot takes its place. Absent when the drawing is whole without the dot.
    */
   readonly part?: string;
+  /** A faint guide behind the line in every style, like a loader's full circle. */
+  readonly track?: string;
   /** Solid region for the filled, duotone and glass styles. Absent for pure line icons. */
   readonly area?: string;
   /** Lines inside the area. The filled style cuts them out of the solid shape. */

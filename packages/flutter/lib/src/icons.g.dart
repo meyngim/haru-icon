@@ -175,6 +175,13 @@ abstract final class Haruicon {
     dot: const Offset(5.64, 5.64),
     origin: const Offset(12.0, 12.0),
     loop: 'spin',
+    track: Path()
+      ..moveTo(12.0, 3.0)
+      ..cubicTo(16.971, 3.0, 21.0, 7.029, 21.0, 12.0)
+      ..cubicTo(21.0, 16.971, 16.971, 21.0, 12.0, 21.0)
+      ..cubicTo(7.029, 21.0, 3.0, 16.971, 3.0, 12.0)
+      ..cubicTo(3.0, 7.029, 7.029, 3.0, 12.0, 3.0)
+      ..close(),
     path: Path()
       ..moveTo(12.0, 3.0)
       ..cubicTo(16.971, 3.0, 21.0, 7.029, 21.0, 12.0)
