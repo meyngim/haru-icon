@@ -54,7 +54,7 @@ class HaruiconIcon extends StatefulWidget {
     this.successColor,
     this.errorColor,
     this.strokeWidth,
-    this.variant = HaruiconVariant.outline,
+    this.variant = HaruiconVariant.dot,
     this.trigger = HaruiconTrigger.hover,
     this.semanticLabel,
   });
@@ -83,8 +83,10 @@ class HaruiconIcon extends StatefulWidget {
   /// Line width on the 24 grid. Default 1.75, or 2.25 for bold.
   final double? strokeWidth;
 
-  /// Style: outline (default), bold, filled, duotone or glass. Line icons
-  /// with no solid shape draw as lines in filled, duotone and glass.
+  /// Style: dot (default: the outline with the signal dot), outline, bold,
+  /// filled, duotone or glass. Only dot draws the dot; in the other styles
+  /// loading pulses the whole icon and success and error tint the line.
+  /// Line icons with no solid shape draw as lines in filled, duotone and glass.
   final HaruiconVariant variant;
 
   /// What plays the gesture besides the active state.
@@ -205,9 +207,14 @@ class HaruiconIconState extends State<HaruiconIcon>
       case HaruiconState.active:
         _run(widget.icon.gesture);
       case HaruiconState.loading:
-        _run('dot-pulse');
+        // Without the dot, the whole icon pulses (spinners spin instead).
+        if (haruiconHasDot(widget.variant)) {
+          _run('dot-pulse');
+        }
         if (widget.icon.loop == 'spin') {
           _run('spin-loop');
+        } else if (!haruiconHasDot(widget.variant)) {
+          _run('pulse');
         }
       case HaruiconState.success:
         _run('dot-pop');
@@ -241,6 +248,7 @@ class HaruiconIconState extends State<HaruiconIcon>
   void didUpdateWidget(HaruiconIcon oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (widget.state != oldWidget.state ||
+        widget.variant != oldWidget.variant ||
         (widget.icon != oldWidget.icon &&
             widget.state == HaruiconState.loading)) {
       _applyState();
@@ -268,52 +276,72 @@ class HaruiconIconState extends State<HaruiconIcon>
     final IconThemeData iconTheme = IconTheme.of(context);
     final double size = widget.size ?? iconTheme.size ?? 24.0;
     final double opacity = iconTheme.opacity ?? 1.0;
-    final Color lineColor = HaruiconPainter.scaleAlpha(
-      widget.color ?? iconTheme.color ?? const Color(0xFF000000),
-      opacity,
-    );
+    final Color baseLine =
+        widget.color ?? iconTheme.color ?? const Color(0xFF000000);
+    final bool hasDot = haruiconHasDot(widget.variant);
+    // Without the dot, success and error tint the line.
+    final Color lineTarget = hasDot
+        ? baseLine
+        : switch (widget.state) {
+            HaruiconState.success => widget.successColor ?? baseLine,
+            HaruiconState.error => widget.errorColor ?? baseLine,
+            _ => baseLine,
+          };
     final Color dotTarget = _dotTarget();
     final HaruiconData icon = widget.icon;
     final bool staticLoading =
         _reduced && widget.state == HaruiconState.loading;
 
+    final Duration fade =
+        _reduced ? Duration.zero : const Duration(milliseconds: 160);
     Widget result = TweenAnimationBuilder<Color?>(
-      tween: ColorTween(end: dotTarget),
-      duration: _reduced ? Duration.zero : const Duration(milliseconds: 160),
+      tween: ColorTween(end: lineTarget),
+      duration: fade,
       curve: Curves.ease,
-      builder: (BuildContext context, Color? dotColor, Widget? child) {
-        final Color dot = HaruiconPainter.scaleAlpha(
-          dotColor ?? dotTarget,
-          opacity,
-        );
-        return AnimatedBuilder(
-          animation: _ticks,
-          builder: (BuildContext context, Widget? child) {
-            return CustomPaint(
-              size: Size.square(size),
-              painter: HaruiconPainter(
-                path: icon.path,
-                dot: icon.dot,
-                origin: icon.origin,
-                color: lineColor,
-                dotColor: dot,
-                strokeWidth:
-                    widget.strokeWidth ?? haruiconStrokeFor(widget.variant),
-                variant: widget.variant,
-                area: icon.area,
-                inner: icon.inner,
-                cross: icon.cross,
-                tint: HaruiconPainter.scaleAlpha(widget.accent, opacity),
-                body: _body.pose,
-                dotPose: staticLoading
-                    ? const HaruiconPose(o: 0.55)
-                    : _dot.pose,
-                pathPose: _path.pose,
-              ),
-            );
-          },
-        );
-      },
+      builder: (BuildContext context, Color? lineTween, Widget? child) =>
+          TweenAnimationBuilder<Color?>(
+        tween: ColorTween(end: dotTarget),
+        duration: fade,
+        curve: Curves.ease,
+        builder: (BuildContext context, Color? dotColor, Widget? child) {
+          final Color lineColor = HaruiconPainter.scaleAlpha(
+            lineTween ?? lineTarget,
+            opacity,
+          );
+          final Color dot = HaruiconPainter.scaleAlpha(
+            dotColor ?? dotTarget,
+            opacity,
+          );
+          return AnimatedBuilder(
+            animation: _ticks,
+            builder: (BuildContext context, Widget? child) {
+              return CustomPaint(
+                size: Size.square(size),
+                painter: HaruiconPainter(
+                  path: icon.path,
+                  dot: icon.dot,
+                  origin: icon.origin,
+                  color: lineColor,
+                  dotColor: dot,
+                  strokeWidth:
+                      widget.strokeWidth ?? haruiconStrokeFor(widget.variant),
+                  variant: widget.variant,
+                  area: icon.area,
+                  inner: icon.inner,
+                  cross: icon.cross,
+                  tint: HaruiconPainter.scaleAlpha(widget.accent, opacity),
+                  body: staticLoading && !hasDot
+                      ? const HaruiconPose(o: 0.55)
+                      : _body.pose,
+                  dotPose:
+                      staticLoading ? const HaruiconPose(o: 0.55) : _dot.pose,
+                  pathPose: _path.pose,
+                ),
+              );
+            },
+          );
+        },
+      ),
     );
 
     result = RepaintBoundary(

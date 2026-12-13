@@ -4,6 +4,9 @@
 .haru-d{fill:var(--haru-accent,#e4572e);transform-box:fill-box;transform-origin:center;transition:fill .16s}
 .haru[data-state=success] .haru-d{fill:var(--haru-success,var(--haru-accent,#e4572e))}
 .haru[data-state=error] .haru-d{fill:var(--haru-error,var(--haru-accent,#e4572e))}
+.haru[data-variant]{transition:color .16s}
+.haru[data-variant][data-state=success]{color:var(--haru-success)}
+.haru[data-variant][data-state=error]{color:var(--haru-error)}
 @keyframes haru-swing{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}20%{transform:translate(0px,0px) rotate(14deg) scale(1,1)}45%{transform:translate(0px,0px) rotate(-9deg) scale(1,1)}70%{transform:translate(0px,0px) rotate(4deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
 @keyframes haru-drop{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}40%{transform:translate(0px,2px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
 @keyframes haru-rise{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}40%{transform:translate(0px,-2px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
@@ -21,6 +24,7 @@
 @keyframes haru-settle{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}40%{transform:translate(0px,0px) rotate(0deg) scale(1.05,1.05)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
 @keyframes haru-dot-pop{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}40%{transform:translate(0px,0px) rotate(0deg) scale(1.6,1.6)}70%{transform:translate(0px,0px) rotate(0deg) scale(0.9,0.9)}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}}
 @keyframes haru-dot-pulse{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1);opacity:1}50%{transform:translate(0px,0px) rotate(0deg) scale(1.35,1.35);opacity:0.55}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1);opacity:1}}
+@keyframes haru-pulse{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1);opacity:1}50%{transform:translate(0px,0px) rotate(0deg) scale(1,1);opacity:0.45}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1);opacity:1}}
 @keyframes haru-spin-loop{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1)}100%{transform:translate(0px,0px) rotate(360deg) scale(1,1)}}
 @keyframes haru-fade{0%{transform:translate(0px,0px) rotate(0deg) scale(1,1);opacity:0.3}100%{transform:translate(0px,0px) rotate(0deg) scale(1,1);opacity:1}}
 .haru[data-g=swing]{--haru-g:haru-swing 400ms cubic-bezier(0.22,1,0.36,1)}
@@ -37,14 +41,16 @@
 .haru[data-g=blink]{--haru-g:haru-blink 240ms cubic-bezier(0.22,1,0.36,1)}
 .haru[data-g=shake]{--haru-g:haru-shake 400ms cubic-bezier(0.22,1,0.36,1)}
 .haru[data-g=settle]{--haru-g:haru-settle 240ms cubic-bezier(0.22,1,0.36,1)}
+.haru[data-g=pulse]{--haru-g:haru-pulse 900ms cubic-bezier(0.45,0,0.55,1) infinite}
 .haru[data-g=spin-loop]{--haru-g:haru-spin-loop 900ms cubic-bezier(0,0,1,1) infinite}
 :where(.haru[data-trigger=hover]:hover,.haru-group:hover .haru[data-trigger=group],.haru-group:focus-visible .haru[data-trigger=group],.haru[data-state=active]) .haru-b{animation:var(--haru-g,none)}
 :where(.haru[data-trigger=hover]:hover,.haru-group:hover .haru[data-trigger=group],.haru-group:focus-visible .haru[data-trigger=group],.haru[data-state=active])[data-g=draw] .haru-p{animation:haru-draw 400ms cubic-bezier(0.22,1,0.36,1)}
 .haru[data-state=loading] .haru-d{animation:haru-dot-pulse 900ms cubic-bezier(0.45,0,0.55,1) infinite}
+.haru[data-variant][data-state=loading] .haru-b{animation:haru-pulse 900ms cubic-bezier(0.45,0,0.55,1) infinite}
 .haru[data-state=loading][data-loop=spin] .haru-b{animation:haru-spin-loop 900ms cubic-bezier(0,0,1,1) infinite}
 .haru[data-state=success] .haru-d{animation:haru-dot-pop 400ms cubic-bezier(0.22,1,0.36,1)}
 .haru[data-state=success] .haru-b{animation:haru-settle 240ms cubic-bezier(0.22,1,0.36,1)}
 .haru[data-state=success][data-g=draw] .haru-b{animation:none}
 .haru[data-state=success][data-g=draw] .haru-p{animation:haru-draw 400ms cubic-bezier(0.22,1,0.36,1)}
 .haru[data-state=error] .haru-b{animation:haru-shake 400ms cubic-bezier(0.22,1,0.36,1)}
-@media (prefers-reduced-motion:reduce){.haru .haru-b,.haru .haru-p,.haru .haru-d{animation:none!important}.haru[data-state=success] .haru-d,.haru[data-state=error] .haru-d,.haru[data-state=active] .haru-d{animation:haru-fade 120ms cubic-bezier(0,0,1,1)!important}.haru[data-state=loading] .haru-d{opacity:.55}}
+@media (prefers-reduced-motion:reduce){.haru .haru-b,.haru .haru-p,.haru .haru-d{animation:none!important}.haru[data-state=success] .haru-d,.haru[data-state=error] .haru-d,.haru[data-state=active] .haru-d{animation:haru-fade 120ms cubic-bezier(0,0,1,1)!important}.haru[data-state=loading] .haru-d,.haru[data-variant][data-state=loading] .haru-b{opacity:.55}}

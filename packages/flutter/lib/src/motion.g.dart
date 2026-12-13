@@ -203,6 +203,17 @@ const Map<String, HaruiconAnimation> haruiconAnimations = {
       HaruiconFrame(1.0, s: 1.0, o: 1.0),
     ],
   ),
+  'pulse': HaruiconAnimation(
+    target: 'body',
+    ms: 900,
+    ease: 'inout',
+    loop: true,
+    frames: [
+      HaruiconFrame(0.0, o: 1.0),
+      HaruiconFrame(0.5, o: 0.45),
+      HaruiconFrame(1.0, o: 1.0),
+    ],
+  ),
   'spin-loop': HaruiconAnimation(
     target: 'body',
     ms: 900,

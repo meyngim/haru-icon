@@ -35,7 +35,7 @@ Most icons span 16 to 20px in their longest direction.
 
 ## The signal dot
 
-Haruicon's signature. Every icon has one dot, `<circle id="dot" r="1.5">`, in the accent colour. It marks the part that changes with state: the light that turns on, the badge that appears, the point the motion comes from.
+Haruicon's signature, shown in the `dot` style. Every drawing has one dot, `<circle id="dot" r="1.5">`, in the accent colour. It marks the part that changes with state: the light that turns on, the badge that appears, the point the motion comes from.
 
 - It sits **on a line** (the line opens around it with a 2.9px cut-out) or **stands clear** of every line by at least 3.8px (the cut-out plus half the stroke). Never in between: the cut-out would nick the line on one side.
 - Favour the top-right of the drawing, on a corner or an end point, unless the object has a natural spot (a map pin's centre, a slider knob, the base of a wifi signal).
@@ -43,12 +43,13 @@ Haruicon's signature. Every icon has one dot, `<circle id="dot" r="1.5">`, in th
 
 ## Styles
 
-Every icon is drawn once, as the outline. The other four styles are derived from it at build time, so one name works in every style:
+Every icon is drawn once, as the outline with its signal dot. The six styles are derived from it at build time, so one name works in every style. Only `dot` shows the signal dot; the others leave it out and close the gap around it, so the whole drawing shows:
 
 | Style | How it is drawn |
 | --- | --- |
-| `outline` | The drawing, 1.75 stroke. |
-| `bold` | The drawing, 2.25 stroke. |
+| `dot` | The drawing, 1.75 stroke, with the signal dot. The default. |
+| `outline` | The drawing, 1.75 stroke, no dot. |
+| `bold` | The drawing, 2.25 stroke, no dot. |
 | `filled` | The closed outer shape filled; lines inside it are cut out of the fill, lines that cross its edge are cut with a gap and redrawn. |
 | `duotone` | The outline over the shape filled with the line colour at 22%. |
 | `glass` | The outline over an accent tint (50% to 10%) with a white sheen at the top. |

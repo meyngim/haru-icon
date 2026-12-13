@@ -32,4 +32,4 @@ export interface IconDef {
  * outline: lines. bold: heavier lines. filled: solid shapes with details cut out.
  * duotone: lines over a soft tint. glass: lines over a translucent accent tint with a sheen.
  */
-export type HaruiconVariant = 'outline' | 'bold' | 'filled' | 'duotone' | 'glass';
+export type HaruiconVariant = 'dot' | 'outline' | 'bold' | 'filled' | 'duotone' | 'glass';

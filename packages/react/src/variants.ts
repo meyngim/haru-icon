@@ -1,7 +1,13 @@
 import type { HaruiconVariant, IconDef } from './types';
 
 /** Every style, in the order a picker should show them. */
-export const variants: readonly HaruiconVariant[] = ['outline', 'bold', 'filled', 'duotone', 'glass'];
+export const variants: readonly HaruiconVariant[] = ['dot', 'outline', 'bold', 'filled', 'duotone', 'glass'];
+
+/** The style used when none is given: the outline with the signal dot. */
+export const defaultVariant: HaruiconVariant = 'dot';
+
+/** Only the dot style draws the signal dot; the others show the whole drawing. */
+export const hasDot = (variant: HaruiconVariant = defaultVariant): boolean => variant === 'dot';
 
 /** Measurements shared by every style, on the 24 grid. */
 export const variantStyle = {
@@ -40,36 +46,42 @@ export interface DrawOptions {
 const round = { 'stroke-linecap': 'round', 'stroke-linejoin': 'round' } as const;
 
 /** The default line width for a style. */
-export function strokeFor(variant: HaruiconVariant = 'outline'): number {
+export function strokeFor(variant: HaruiconVariant = defaultVariant): number {
   return variant === 'bold' ? variantStyle.boldStroke : variantStyle.stroke;
 }
 
 /**
  * The inside of one icon's <svg>, in the given style: masks and gradients, then the body
- * (.haru-b) holding the fill, the line (.haru-p) and the dot (.haru-d) that the motion CSS animates.
+ * (.haru-b) holding the fill, the line (.haru-p) and, in the dot style, the dot (.haru-d) that
+ * the motion CSS animates. The dot style opens the line around the dot; the other styles draw
+ * the whole line with no dot.
  */
 export function iconNodes(def: IconDef, o: DrawOptions): SvgNode[] {
-  const variant = o.variant ?? 'outline';
+  const variant = o.variant ?? defaultVariant;
+  const dot = hasDot(variant);
   const sw = o.strokeWidth ?? strokeFor(variant);
   const color = o.color ?? 'currentColor';
   const [cx, cy] = def.dot;
   const id = (k: string) => `haru-${k}-${def.name}-${o.uid}`;
-  const area = variant === 'outline' || variant === 'bold' ? undefined : def.area;
+  const area = variant === 'filled' || variant === 'duotone' || variant === 'glass' ? def.area : undefined;
   const solid = variant === 'filled' && !!area;
   const tint = o.accent ?? 'var(--haru-accent, #e4572e)';
 
-  const knock = (): SvgNode => ({ tag: 'circle', attrs: { cx, cy, r: variantStyle.knockout, fill: '#000' } });
+  const knock: SvgNode[] = dot ? [{ tag: 'circle', attrs: { cx, cy, r: variantStyle.knockout, fill: '#000' } }] : [];
   const maskOf = (key: string, cuts: SvgNode[]): SvgNode => ({
     tag: 'mask',
     attrs: { id: id(key), maskUnits: 'userSpaceOnUse', x: 0, y: 0, width: 24, height: 24 },
-    children: [{ tag: 'rect', attrs: { width: 24, height: 24, fill: '#fff' } }, knock(), ...cuts],
+    children: [{ tag: 'rect', attrs: { width: 24, height: 24, fill: '#fff' } }, ...knock, ...cuts],
   });
 
   const cuts: SvgNode[] = [];
   if (solid && def.inner) cuts.push({ tag: 'path', attrs: { d: def.inner, stroke: '#000', 'stroke-width': sw, ...round } });
   if (solid && def.cross) cuts.push({ tag: 'path', attrs: { d: def.cross, stroke: '#000', 'stroke-width': sw + 2 * variantStyle.crossGap, ...round } });
-  const defs: SvgNode[] = [maskOf('k', cuts)];
-  if (solid && def.cross) defs.push(maskOf('c', []));
+  // A mask only when something is cut: the dot's gap, or the details of a filled shape.
+  const masked = dot || cuts.length > 0;
+  const crossMasked = solid && !!def.cross && dot;
+  const defs: SvgNode[] = masked ? [maskOf('k', cuts)] : [];
+  if (crossMasked) defs.push(maskOf('c', []));
 
   const fill: SvgNode[] = [];
   if (area && variant === 'filled') {
@@ -101,7 +113,7 @@ export function iconNodes(def: IconDef, o: DrawOptions): SvgNode[] {
   const body: SvgNode[] = [
     {
       tag: 'g',
-      attrs: { mask: `url(#${id('k')})` },
+      attrs: { mask: masked ? `url(#${id('k')})` : undefined },
       children: [
         ...fill,
         { tag: 'path', attrs: { class: 'haru-p', d: def.d, pathLength: 1, stroke: color, 'stroke-width': sw, ...round } },
@@ -109,9 +121,9 @@ export function iconNodes(def: IconDef, o: DrawOptions): SvgNode[] {
     },
   ];
   if (solid && def.cross) {
-    body.push({ tag: 'path', attrs: { d: def.cross, stroke: color, 'stroke-width': sw, mask: `url(#${id('c')})`, ...round } });
+    body.push({ tag: 'path', attrs: { d: def.cross, stroke: color, 'stroke-width': sw, mask: crossMasked ? `url(#${id('c')})` : undefined, ...round } });
   }
-  body.push({ tag: 'circle', attrs: { class: 'haru-d', cx, cy, r: variantStyle.dotRadius, fill: o.accent } });
+  if (dot) body.push({ tag: 'circle', attrs: { class: 'haru-d', cx, cy, r: variantStyle.dotRadius, fill: o.accent } });
 
   return [...defs, { tag: 'g', attrs: { class: 'haru-b' }, children: body }];
 }
@@ -144,7 +156,7 @@ export interface SvgStringOptions {
 /** A standalone SVG file for any icon definition, in any style. */
 export function svgString(def: IconDef, opts: SvgStringOptions = {}): string {
   const { size = 24, accent = '#e4572e', ...rest } = opts;
-  const inner = nodesToString(iconNodes(def, { ...rest, accent, uid: rest.variant && rest.variant !== 'outline' ? rest.variant : 'svg' }).map((n) => stripClass(n)));
+  const inner = nodesToString(iconNodes(def, { ...rest, accent, uid: (rest.variant ?? defaultVariant) === defaultVariant ? 'svg' : rest.variant! }).map((n) => stripClass(n)));
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none">${inner}</svg>`;
 }
 

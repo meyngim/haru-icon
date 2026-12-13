@@ -12,11 +12,16 @@
 
 @layer base {
   html {
+    /* State colours for the icons: the dot in the dot style, the line in the others. */
+    --haru-success: #16a34a;
+    --haru-error: #dc2626;
     color-scheme: light;
     -webkit-text-size-adjust: 100%;
   }
 
   html.dark {
+    --haru-success: #4ade80;
+    --haru-error: #f87171;
     color-scheme: dark;
   }
 
@@ -70,6 +75,14 @@
 
 @utility link {
   @apply font-medium text-accent-ink underline-offset-4 hover:underline dark:text-accent-soft;
+}
+
+/* Rows of chips that scroll sideways on small screens. */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
 /* Home page icon wall: each icon starts its motion a little after the one before. */

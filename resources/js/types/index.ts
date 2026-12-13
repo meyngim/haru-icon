@@ -29,8 +29,8 @@ export const STATE_NOTES: Record<HaruiconState, string> = {
   idle: 'At rest',
   active: 'Plays its gesture once',
   loading: 'Loops until it changes',
-  success: 'Pops the dot, then settles',
-  error: 'Shakes once',
+  success: 'Turns green and settles',
+  error: 'Turns red and shakes once',
 };
 
 export type ArtworkStatus = 'draft' | 'approved' | 'needs-work';

@@ -228,6 +228,36 @@ void main() {
       });
     });
 
+    testWidgets('only the dot style draws the dot and its gap',
+        (WidgetTester tester) async {
+      await tester.runAsync(() async {
+        // The check icon's dot sits on its circle.
+        final HaruiconData check = Haruicon.check;
+        final double x = check.dot.dx, y = check.dot.dy;
+        int red(ByteData p) =>
+            p.getUint8((((y * 10).round() * 240) + (x * 10).round()) * 4);
+        final ByteData dot = await paint(check, HaruiconVariant.dot);
+        final ByteData outline = await paint(check, HaruiconVariant.outline);
+        expect(red(dot), 0xE4);
+        // Outline: the circle's line runs through, black and unbroken.
+        expect(alpha(outline, x, y), 255);
+        expect(red(outline), 0);
+      });
+    });
+
+    testWidgets('loading pulses the whole icon without the dot',
+        (WidgetTester tester) async {
+      await tester.pumpWidget(_host(HaruiconIcon(
+        Haruicon.bell,
+        variant: HaruiconVariant.outline,
+        state: HaruiconState.loading,
+      )));
+      for (int i = 0; i < 4; i++) {
+        await tester.pump(const Duration(milliseconds: 300));
+        expect(tester.hasRunningAnimations, isTrue);
+      }
+    });
+
     testWidgets('every icon renders in every style', (WidgetTester tester) async {
       for (final HaruiconData icon in Haruicon.all.values) {
         for (final HaruiconVariant v in HaruiconVariant.values) {

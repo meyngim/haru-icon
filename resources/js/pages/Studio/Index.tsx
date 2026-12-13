@@ -179,7 +179,7 @@ function Detail({ icon, style, neighbours, onPick }: { icon: ArtworkIcon; style:
           </Section>
 
           <Section title="Styles">
-            <div className="grid grid-cols-5 gap-2">
+            <div className="grid grid-cols-3 gap-2 sm:grid-cols-6">
               {variants.map((v) => (
                 <div key={v} className="overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-800">
                   <div className="flex flex-col items-center gap-2 bg-white px-2 py-3 text-zinc-900">

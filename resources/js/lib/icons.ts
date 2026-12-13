@@ -1,4 +1,4 @@
-import { strokeFor, style, svgString, type Gesture, type HaruiconState, type HaruiconVariant, type IconDef } from '@haruicon/react';
+import { defaultVariant, strokeFor, style, svgString, type Gesture, type HaruiconState, type HaruiconVariant, type IconDef } from '@haruicon/react';
 import type { IconData } from '@/types';
 
 export const ACCENT = style.accent;
@@ -45,7 +45,7 @@ const num = (n: number) => String(+n.toFixed(3));
 
 /** A static SVG file, the same markup as the package's toSvg, with every look option. */
 export function svgFor(icon: IconData, look: Partial<IconLook> = {}): string {
-  const { color = null, accent = ACCENT, variant = 'outline', strokeWidth = strokeFor(variant), size = 24 } = look;
+  const { color = null, accent = ACCENT, variant = defaultVariant, strokeWidth = strokeFor(variant), size = 24 } = look;
   return svgString(toDef(icon), { variant, size, strokeWidth, accent, color: color ?? 'currentColor' });
 }
 
@@ -53,7 +53,7 @@ export function svgFor(icon: IconData, look: Partial<IconLook> = {}): string {
 export function reactSnippet(icon: IconData, state: HaruiconState, look: IconLook): string {
   const component = componentName(icon.name);
   const props: string[] = [];
-  if (look.variant !== 'outline') props.push(`variant="${look.variant}"`);
+  if (look.variant !== defaultVariant) props.push(`variant="${look.variant}"`);
   if (state !== 'idle') props.push(`state="${state}"`);
   if (look.size !== 24) props.push(`size={${look.size}}`);
   if (look.strokeWidth !== strokeFor(look.variant)) props.push(`strokeWidth={${num(look.strokeWidth)}}`);
@@ -67,7 +67,7 @@ const dartColor = (hex: string) => `Color(0xFF${hex.replace('#', '').toUpperCase
 /** The Flutter snippet for an icon. */
 export function flutterSnippet(icon: IconData, state: HaruiconState, look: IconLook): string {
   const args = [`Haruicon.${flutterName(icon.name)}`];
-  if (look.variant !== 'outline') args.push(`variant: HaruiconVariant.${look.variant}`);
+  if (look.variant !== defaultVariant) args.push(`variant: HaruiconVariant.${look.variant}`);
   if (state !== 'idle') args.push(`state: HaruiconState.${state}`);
   if (look.size !== 24) args.push(`size: ${look.size}`);
   if (look.strokeWidth !== strokeFor(look.variant)) args.push(`strokeWidth: ${num(look.strokeWidth)}`);

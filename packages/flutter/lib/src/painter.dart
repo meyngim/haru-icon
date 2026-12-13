@@ -33,7 +33,7 @@ class HaruiconPainter extends CustomPainter {
     required this.color,
     required this.dotColor,
     this.strokeWidth = haruiconStrokeWidth,
-    this.variant = HaruiconVariant.outline,
+    this.variant = HaruiconVariant.dot,
     this.area,
     this.inner,
     this.cross,
@@ -61,7 +61,8 @@ class HaruiconPainter extends CustomPainter {
   /// Line width in grid units.
   final double strokeWidth;
 
-  /// Style: outline, bold, filled, duotone or glass.
+  /// Style: dot, outline, bold, filled, duotone or glass. Only dot draws the
+  /// signal dot and the gap around it.
   final HaruiconVariant variant;
 
   /// Solid region for filled, duotone and glass. Null for line icons.
@@ -92,7 +93,8 @@ class HaruiconPainter extends CustomPainter {
       return;
     }
     canvas.save();
-    canvas.translate((size.width - 24.0 * k) / 2.0, (size.height - 24.0 * k) / 2.0);
+    canvas.translate(
+        (size.width - 24.0 * k) / 2.0, (size.height - 24.0 * k) / 2.0);
     canvas.scale(k);
 
     // Body: translate, rotate, scale about the origin (CSS transform-origin).
@@ -103,13 +105,15 @@ class HaruiconPainter extends CustomPainter {
     canvas.scale(body.scaleX, body.scaleY);
     canvas.translate(-origin.dx, -origin.dy);
 
-    // Line layer, with a gap knocked out around the dot.
+    // Line layer, with a gap knocked out around the dot in the dot style.
     final double visible = 1.0 - pathPose.dash.clamp(0.0, 1.0).toDouble();
     final double lineAlpha = body.o;
-    final Path? solid = variant == HaruiconVariant.outline ||
-            variant == HaruiconVariant.bold
-        ? null
-        : area;
+    final bool hasDot = haruiconHasDot(variant);
+    final Path? solid = variant == HaruiconVariant.filled ||
+            variant == HaruiconVariant.duotone ||
+            variant == HaruiconVariant.glass
+        ? area
+        : null;
     final bool filled = variant == HaruiconVariant.filled && solid != null;
     if (lineAlpha > 0.0 && (visible > 0.0 || solid != null)) {
       final Color ink = scaleAlpha(color, lineAlpha);
@@ -125,12 +129,15 @@ class HaruiconPainter extends CustomPainter {
         _paintArea(canvas, solid, ink, lineAlpha);
       }
       if (visible > 0.0) {
-        canvas.drawPath(visible >= 1.0 ? path : partialPath(path, visible), line);
+        canvas.drawPath(
+            visible >= 1.0 ? path : partialPath(path, visible), line);
       }
       final Paint clear = Paint()
         ..isAntiAlias = true
         ..blendMode = BlendMode.clear;
-      canvas.drawCircle(dot, haruiconKnockoutRadius, clear);
+      if (hasDot) {
+        canvas.drawCircle(dot, haruiconKnockoutRadius, clear);
+      }
       if (filled) {
         final Paint cut = Paint()
           ..isAntiAlias = true
@@ -154,13 +161,21 @@ class HaruiconPainter extends CustomPainter {
       if (filled && cross != null && visible > 0.0) {
         canvas.saveLayer(_layerBounds, Paint());
         canvas.drawPath(cross!, line);
-        canvas.drawCircle(dot, haruiconKnockoutRadius, clear);
+        if (hasDot) {
+          canvas.drawCircle(
+            dot,
+            haruiconKnockoutRadius,
+            Paint()
+              ..isAntiAlias = true
+              ..blendMode = BlendMode.clear,
+          );
+        }
         canvas.restore();
       }
     }
 
     // Signal dot, scaled about its own centre.
-    final double dotAlpha = body.o * dotPose.o;
+    final double dotAlpha = hasDot ? body.o * dotPose.o : 0.0;
     if (dotAlpha > 0.0) {
       canvas.save();
       canvas.translate(dot.dx + dotPose.tx, dot.dy + dotPose.ty);
@@ -237,6 +252,7 @@ class HaruiconPainter extends CustomPainter {
               stops: const <double>[0.0, 0.5],
             ).createShader(box),
         );
+      case HaruiconVariant.dot:
       case HaruiconVariant.outline:
       case HaruiconVariant.bold:
         break;

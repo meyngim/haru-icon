@@ -1,9 +1,10 @@
-import { strokeFor, variants, type HaruiconVariant } from '@haruicon/react';
+import { defaultVariant, strokeFor, variants, type HaruiconVariant } from '@haruicon/react';
 import { useState } from 'react';
 
 const KEY = 'haruicon.style';
 
 export const VARIANT_LABEL: Record<HaruiconVariant, string> = {
+  dot: 'Dot',
   outline: 'Outline',
   bold: 'Bold',
   filled: 'Filled',
@@ -12,8 +13,9 @@ export const VARIANT_LABEL: Record<HaruiconVariant, string> = {
 };
 
 export const VARIANT_NOTE: Record<HaruiconVariant, string> = {
-  outline: 'Clean 1.75 lines. The default.',
-  bold: 'Heavier 2.25 lines for small sizes and busy screens.',
+  dot: 'Lines with the accent signal dot that shows the state. The default.',
+  outline: 'Clean 1.75 lines, the whole drawing, no dot.',
+  bold: 'Heavier 2.25 lines, no dot. For small sizes and busy screens.',
   filled: 'Solid shapes with the details cut out. Line icons stay as lines.',
   duotone: 'Lines over a soft tint of the line colour.',
   glass: 'Lines over a translucent accent tint with a light sheen.',
@@ -23,7 +25,7 @@ function isVariant(v: unknown): v is HaruiconVariant {
   return typeof v === 'string' && (variants as readonly string[]).includes(v);
 }
 
-/** The style in the link, else the one picked last time, else outline. */
+/** The style in the link, else the one picked last time, else dot. */
 export function readVariant(q: URLSearchParams): HaruiconVariant {
   const fromUrl = q.get('style');
   if (isVariant(fromUrl)) return fromUrl;
@@ -33,7 +35,7 @@ export function readVariant(q: URLSearchParams): HaruiconVariant {
   } catch {
     // Storage can be blocked; the default is fine.
   }
-  return 'outline';
+  return defaultVariant;
 }
 
 /**

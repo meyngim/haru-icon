@@ -1,5 +1,5 @@
 import { Head, Link, router, usePage } from '@inertiajs/react';
-import { Haruicon, strokeFor, variants, type HaruiconState } from '@haruicon/react';
+import { Haruicon, defaultVariant, strokeFor, variants, type HaruiconState } from '@haruicon/react';
 import { useEffect, useState } from 'react';
 import CodeBlock from '@/components/CodeBlock';
 import CopyButton from '@/components/CopyButton';
@@ -61,12 +61,12 @@ export default function IconShow({ icon, prev, next, related }: Props) {
   const tick = useTicker(2600);
 
   const look: IconLook = { accent, color, strokeWidth: stroke, size, variant };
-  const lookQuery = buildQuery({ style: variant, accent, color, stroke }, { style: 'outline', accent: ACCENT, color: null, stroke: defaultStroke });
+  const lookQuery = buildQuery({ style: variant, accent, color, stroke }, { style: defaultVariant, accent: ACCENT, color: null, stroke: defaultStroke });
   useSyncedUrl(
     `/icons/${icon.name}`,
     buildQuery(
       { style: variant, state, accent, color, stroke, size },
-      { style: 'outline', state: 'active', accent: ACCENT, color: null, stroke: defaultStroke, size: SIZE },
+      { style: defaultVariant, state: 'active', accent: ACCENT, color: null, stroke: defaultStroke, size: SIZE },
     ),
   );
 
@@ -162,7 +162,7 @@ export default function IconShow({ icon, prev, next, related }: Props) {
                 <VariantSwitcher value={variant} onChange={setVariant} accent={accent} />
                 <p className="text-xs text-zinc-500 dark:text-zinc-400">
                   {VARIANT_NOTE[variant]}
-                  {variant !== 'outline' && variant !== 'bold' && !icon.area ? ' This is a line icon, so it draws as lines in this style.' : ''}
+                  {(variant === 'filled' || variant === 'duotone' || variant === 'glass') && !icon.area ? ' This is a line icon, so it draws as lines in this style.' : ''}
                 </p>
               </div>
               <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
@@ -271,7 +271,7 @@ export default function IconShow({ icon, prev, next, related }: Props) {
           <h2 id="styles-heading" className="text-lg font-semibold">
             Every style
           </h2>
-          <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+          <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
             {variants.map((v) => (
               <li key={v}>
                 <button
@@ -338,7 +338,7 @@ export default function IconShow({ icon, prev, next, related }: Props) {
 
 function Usage({ icon, state, look }: { icon: IconData; state: HaruiconState; look: IconLook }) {
   const svg = svgFor(icon, look);
-  const file = look.variant === 'outline' ? icon.name : `${icon.name}-${look.variant}`;
+  const file = look.variant === defaultVariant ? icon.name : `${icon.name}-${look.variant}`;
   const [saving, setSaving] = useState(false);
 
   async function png() {

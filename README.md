@@ -49,7 +49,7 @@ If an `artisan` command fails with no message, your PHP may have `display_errors
 
 ## Styles
 
-Every icon comes in five styles from one name: `outline` (default), `bold`, `filled`, `duotone` and `glass`.
+Every icon comes in six styles from one name: `dot` (the default: lines with the accent signal dot), `outline`, `bold`, `filled`, `duotone` and `glass`. Only `dot` draws the dot; the other styles show the whole drawing, with loading as a pulse of the whole icon and success and error as the line colour (`--haru-success`, `--haru-error`).
 
 ```tsx
 <BellIcon variant="duotone" />
@@ -57,7 +57,7 @@ Every icon comes in five styles from one name: `outline` (default), `bold`, `fil
 toSvg('bell', { variant: 'filled' })
 ```
 
-Flutter: `HaruiconIcon(Haruicon.bell, variant: HaruiconVariant.filled)`. Static files are in `svg/` (outline) and `svg/<style>/`.
+Flutter: `HaruiconIcon(Haruicon.bell, variant: HaruiconVariant.filled)`. Static files are in `svg/` (dot) and `svg/<style>/`.
 
 ## Add or change an icon
 
@@ -65,7 +65,7 @@ Flutter: `HaruiconIcon(Haruicon.bell, variant: HaruiconVariant.filled)`. Static 
    If the outline is open (a bell, a pin, a user), add `<path id="area" d="…" fill="none" stroke="none"/>` with the closed shape to fill. The filled, duotone and glass styles use it; closed outlines need nothing extra.
 2. Add it to `artwork/catalog.json` with `"status": "draft"`, a category, tags, a hint and a gesture.
 3. `npm run icons:lint` checks every drawing against the style rules.
-4. `npm run icons:build`, then open [/studio](http://127.0.0.1:8000/studio) (only when `APP_ENV=local`). It shows the icon large on the grid with keylines, at 16 to 48px in light and dark, in all five states and five styles (outline, bold, filled, duotone, glass), next to its neighbours, with the checker's notes. **Approve** puts it on the site and in the packages; **Needs work** keeps it out, with your note.
+4. `npm run icons:build`, then open [/studio](http://127.0.0.1:8000/studio) (only when `APP_ENV=local`). It shows the icon large on the grid with keylines, at 16 to 48px in light and dark, in all five states and six styles, next to its neighbours, with the checker's notes. **Approve** puts it on the site and in the packages; **Needs work** keeps it out, with your note.
    Without the studio: `node scripts/artwork.mjs --set <name> --status approved`, then `node scripts/build.mjs` and `php artisan db:seed --class=IconSeeder`.
 5. Videos: `cd video && npm install && node render.mjs --icons name`
 

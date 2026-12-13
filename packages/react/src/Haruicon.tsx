@@ -1,7 +1,7 @@
 import * as React from 'react';
 import { icons, style, type IconName } from './icons';
 import type { IconDef, HaruiconState, HaruiconVariant } from './types';
-import { iconNodes, strokeFor, svgString, type SvgNode } from './variants';
+import { defaultVariant, iconNodes, strokeFor, svgString, type SvgNode } from './variants';
 
 export interface HaruiconOwnProps {
   /** What the icon shows right now. Changing it plays that state's motion once. */
@@ -14,11 +14,16 @@ export interface HaruiconOwnProps {
    * none: only the state prop.
    */
   trigger?: 'hover' | 'group' | 'none';
-  /** Colour of the signal dot. Default is the CSS variable --haru-accent. */
+  /** Colour of the signal dot and the glass tint. Default is the CSS variable --haru-accent. */
   accent?: string;
   /** Line width on the 24 grid. Default 1.75, or 2.25 for bold. */
   strokeWidth?: number;
-  /** Style: outline (default), bold, filled, duotone or glass. Line icons with no solid shape draw as outline in filled, duotone and glass. */
+  /**
+   * Style: dot (default: the outline with the signal dot), outline, bold, filled, duotone or glass.
+   * Only dot draws the dot; the others show the whole drawing, with loading as a pulse of the
+   * whole icon and success and error as the line colour (--haru-success, --haru-error).
+   * Line icons with no solid shape draw as lines in filled, duotone and glass.
+   */
   variant?: HaruiconVariant;
   /** Accessible name. Without it the icon is hidden from screen readers. */
   title?: string;
@@ -42,7 +47,7 @@ function toReact(n: SvgNode, key: number): React.ReactElement {
 /** Draws one icon. Pure markup plus haruicon.css, so it works in React Server Components. */
 export function renderHaruicon(def: IconDef, props: HaruiconProps, uid: string): React.ReactElement {
   const {
-    state = 'idle', size = 24, trigger = 'hover', accent, variant = 'outline', strokeWidth = strokeFor(variant),
+    state = 'idle', size = 24, trigger = 'hover', accent, variant = defaultVariant, strokeWidth = strokeFor(variant),
     title, className, style: css, ...rest
   } = props;
   const vars: Record<string, string> = {};
@@ -61,7 +66,7 @@ export function renderHaruicon(def: IconDef, props: HaruiconProps, uid: string):
       data-g={def.gesture}
       data-trigger={trigger}
       data-loop={def.loop}
-      data-variant={variant === 'outline' ? undefined : variant}
+      data-variant={variant === defaultVariant ? undefined : variant}
       role={title ? 'img' : undefined}
       aria-hidden={title ? undefined : true}
       style={{ ...vars, ...css } as React.CSSProperties}
@@ -97,7 +102,7 @@ export interface ToSvgOptions {
   strokeWidth?: number;
   /** Line colour. Default currentColor. */
   color?: string;
-  /** Style. Default outline. */
+  /** Style. Default dot. */
   variant?: HaruiconVariant;
 }
 
