@@ -22,11 +22,14 @@ function NavLink({ href, children }: { href: string; children: ReactNode }) {
   );
 }
 
-/** full: the header and footer span the whole window, for pages that use the full width. */
+/**
+ * full: an app-style page. The header spans the window, the page fills the screen height with no
+ * footer, and the page itself does not scroll: it gives its own areas their own scroll.
+ */
 export default function Layout({ children, full = false }: { children: ReactNode; full?: boolean }) {
   const frame = full ? 'w-full px-5 sm:px-6' : 'container-page';
   return (
-    <div className="flex min-h-screen flex-col">
+    <div className={full ? 'flex h-dvh flex-col overflow-hidden' : 'flex min-h-screen flex-col'}>
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus:text-sm focus:shadow dark:focus:bg-zinc-900"
@@ -34,7 +37,7 @@ export default function Layout({ children, full = false }: { children: ReactNode
         Skip to content
       </a>
 
-      <header className="border-b border-zinc-200 dark:border-zinc-800">
+      <header className="shrink-0">
         <div className={`${frame} flex h-16 items-center justify-between gap-2`}>
           <Link href="/" className="haru-group flex items-center gap-1.5 rounded-lg font-semibold tracking-tight">
             <Haruicon name="star" size={22} trigger="group" />
@@ -53,10 +56,11 @@ export default function Layout({ children, full = false }: { children: ReactNode
         </div>
       </header>
 
-      <main id="main" className="flex-1">
+      <main id="main" className={full ? 'min-h-0 flex-1' : 'flex-1'}>
         {children}
       </main>
 
+      {full ? null : (
       <footer className="border-t border-zinc-200 dark:border-zinc-800">
         <div className={`${frame} flex flex-col gap-2 py-8 text-sm text-zinc-500 sm:flex-row sm:items-center sm:justify-between dark:text-zinc-400`}>
           <p>Haruicon. MIT code, CC0 artwork.</p>
@@ -70,6 +74,7 @@ export default function Layout({ children, full = false }: { children: ReactNode
           </p>
         </div>
       </footer>
+      )}
     </div>
   );
 }

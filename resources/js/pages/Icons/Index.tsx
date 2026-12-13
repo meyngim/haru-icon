@@ -63,8 +63,10 @@ function Tip({ children }: { children: ReactNode }) {
   return (
     <span
       aria-hidden
-      className="pointer-events-none absolute top-1/2 left-full z-30 ml-2 -translate-y-1/2 rounded-md bg-zinc-900 px-2 py-1 text-xs font-medium whitespace-nowrap text-white opacity-0 shadow transition-opacity group-hover/tip:opacity-100 group-focus-visible/tip:opacity-100 dark:bg-zinc-100 dark:text-zinc-900"
+      className="pointer-events-none absolute top-1/2 left-full z-40 ml-3 -translate-x-1 -translate-y-1/2 rounded-lg border border-zinc-800 bg-zinc-900 px-2.5 py-1.5 text-xs leading-none font-medium whitespace-nowrap text-zinc-100 opacity-0 shadow-lg shadow-zinc-950/20 transition duration-150 group-hover/tip:translate-x-0 group-hover/tip:opacity-100 group-focus-visible/tip:translate-x-0 group-focus-visible/tip:opacity-100 dark:border-zinc-700 dark:bg-zinc-800"
     >
+      {/* A small pointer toward the button. */}
+      <span className="absolute top-1/2 -left-[5px] size-2 -translate-y-1/2 rotate-45 border-b border-l border-zinc-800 bg-zinc-900 dark:border-zinc-700 dark:bg-zinc-800" />
       {children}
     </span>
   );
@@ -276,12 +278,12 @@ export default function IconsIndex({ icons }: Props) {
     <Layout full>
       <Head title="Icons" />
 
-      <div className={`w-full ${current ? 'pb-40' : 'pb-16'} lg:flex`}>
+      <div className="h-full w-full lg:flex">
         {wide ? (
           <aside
             ref={sideRef}
             aria-label="Filters"
-            className={`sticky top-0 h-[calc(100vh-4rem)] shrink-0 self-start border-r border-zinc-200 dark:border-zinc-800 ${sideOpen ? 'w-64 overflow-y-auto' : 'w-14'}`}
+            className={`relative z-30 h-full shrink-0 border-r border-zinc-200 dark:border-zinc-800 ${sideOpen ? 'w-64 overflow-y-auto overscroll-contain' : 'w-14'}`}
           >
             <div className={`sticky top-0 z-10 flex bg-white py-3 dark:bg-zinc-950 ${sideOpen ? 'items-center justify-between px-5' : 'justify-center'}`}>
               {sideOpen ? <span className="text-sm font-semibold">Browse</span> : null}
@@ -330,7 +332,7 @@ export default function IconsIndex({ icons }: Props) {
           </aside>
         ) : null}
 
-        <div className="min-w-0 flex-1 px-5 sm:px-6">
+        <div className={`h-full min-w-0 flex-1 overflow-y-auto overscroll-contain px-5 sm:px-6 ${current ? 'pb-40' : 'pb-10'}`}>
           <div className="sticky top-0 z-20 -mx-5 flex items-center gap-2 bg-white/95 px-5 py-3 backdrop-blur sm:-mx-6 sm:px-6 dark:bg-zinc-950/95">
             {!wide ? (
               <button type="button" className="btn-secondary haru-group relative shrink-0 px-3" aria-expanded={menuOpen} aria-controls="filters-menu" onClick={() => setMenuOpen(true)}>
