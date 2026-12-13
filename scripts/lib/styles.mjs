@@ -87,7 +87,12 @@ export function deriveStyles(d, areaD = null) {
   if (areaD) {
     areaSubs = subpaths(areaD);
   } else {
-    const closed = subs.filter((s) => s.closed);
+    // A tiny closed shape is a dot, drawn as a line in every style, not a shape to fill.
+    const big = (s) => {
+      const xs = s.pts.map((p) => p[0]), ys = s.pts.map((p) => p[1]);
+      return Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)) > 2.5;
+    };
+    const closed = subs.filter((s) => s.closed && big(s));
     // Outer shapes: closed subpaths that are not inside another closed subpath.
     areaSubs = closed.filter((s) => !closed.some((o) => o !== s && containedIn(s.pts, o.pts) > 0.9));
   }

@@ -379,6 +379,13 @@ abstract final class Haruicon {
     dot: const Offset(17.5, 5.5),
     origin: const Offset(12.0, 12.0),
     loop: null,
+    part: Path()
+      ..moveTo(17.5, 3.0)
+      ..cubicTo(18.881, 3.0, 20.0, 4.119, 20.0, 5.5)
+      ..cubicTo(20.0, 6.881, 18.881, 8.0, 17.5, 8.0)
+      ..cubicTo(16.119, 8.0, 15.0, 6.881, 15.0, 5.5)
+      ..cubicTo(15.0, 4.119, 16.119, 3.0, 17.5, 3.0)
+      ..close(),
     area: Path()
       ..moveTo(6.0, 9.5)
       ..cubicTo(7.381, 9.5, 8.5, 10.619, 8.5, 12.0)
@@ -391,6 +398,12 @@ abstract final class Haruicon {
       ..cubicTo(20.0, 19.881, 18.881, 21.0, 17.5, 21.0)
       ..cubicTo(16.119, 21.0, 15.0, 19.881, 15.0, 18.5)
       ..cubicTo(15.0, 17.119, 16.119, 16.0, 17.5, 16.0)
+      ..close()
+      ..moveTo(17.5, 3.0)
+      ..cubicTo(18.881, 3.0, 20.0, 4.119, 20.0, 5.5)
+      ..cubicTo(20.0, 6.881, 18.881, 8.0, 17.5, 8.0)
+      ..cubicTo(16.119, 8.0, 15.0, 6.881, 15.0, 5.5)
+      ..cubicTo(15.0, 4.119, 16.119, 3.0, 17.5, 3.0)
       ..close(),
     path: Path()
       ..moveTo(6.0, 9.5)
@@ -406,7 +419,7 @@ abstract final class Haruicon {
       ..cubicTo(15.0, 17.119, 16.119, 16.0, 17.5, 16.0)
       ..close()
       ..moveTo(8.2, 10.8)
-      ..lineTo(17.5, 5.5)
+      ..lineTo(15.33, 6.74)
       ..moveTo(8.2, 13.2)
       ..lineTo(15.3, 17.2),
   );
@@ -712,6 +725,9 @@ abstract final class Haruicon {
     dot: const Offset(12.0, 2.6),
     origin: const Offset(12.0, 12.0),
     loop: 'spin',
+    part: Path()
+      ..moveTo(12.0, 4.0)
+      ..lineTo(12.0, 2.4),
     area: Path()
       ..moveTo(12.0, 6.5)
       ..cubicTo(15.038, 6.5, 17.5, 8.962, 17.5, 12.0)
@@ -976,6 +992,12 @@ abstract final class Haruicon {
     dot: const Offset(15.5, 9.0),
     origin: const Offset(12.0, 12.0),
     loop: null,
+    part: Path()
+      ..moveTo(14.0, 9.0)
+      ..cubicTo(14.0, 9.828, 14.672, 10.5, 15.5, 10.5)
+      ..cubicTo(16.328, 10.5, 17.0, 9.828, 17.0, 9.0)
+      ..cubicTo(17.0, 8.172, 16.328, 7.5, 15.5, 7.5)
+      ..cubicTo(14.672, 7.5, 14.0, 8.172, 14.0, 9.0),
     area: Path()
       ..moveTo(5.5, 4.5)
       ..lineTo(18.5, 4.5)
@@ -992,7 +1014,12 @@ abstract final class Haruicon {
       ..lineTo(9.0, 11.5)
       ..lineTo(14.0, 16.5)
       ..lineTo(16.5, 14.0)
-      ..lineTo(20.5, 18.0),
+      ..lineTo(20.5, 18.0)
+      ..moveTo(14.0, 9.0)
+      ..cubicTo(14.0, 9.828, 14.672, 10.5, 15.5, 10.5)
+      ..cubicTo(16.328, 10.5, 17.0, 9.828, 17.0, 9.0)
+      ..cubicTo(17.0, 8.172, 16.328, 7.5, 15.5, 7.5)
+      ..cubicTo(14.672, 7.5, 14.0, 8.172, 14.0, 9.0),
     path: Path()
       ..moveTo(5.5, 4.5)
       ..lineTo(18.5, 4.5)
@@ -1442,6 +1469,17 @@ abstract final class Haruicon {
     dot: const Offset(15.5, 15.0),
     origin: const Offset(12.0, 12.0),
     loop: null,
+    part: Path()
+      ..moveTo(15.5, 14.4)
+      ..cubicTo(15.714, 14.4, 15.912, 14.514, 16.02, 14.7)
+      ..cubicTo(16.127, 14.886, 16.127, 15.114, 16.02, 15.3)
+      ..cubicTo(15.912, 15.486, 15.714, 15.6, 15.5, 15.6)
+      ..cubicTo(15.286, 15.6, 15.088, 15.486, 14.98, 15.3)
+      ..cubicTo(14.873, 15.114, 14.873, 14.886, 14.98, 14.7)
+      ..cubicTo(15.088, 14.514, 15.286, 14.4, 15.5, 14.4)
+      ..close()
+      ..moveTo(15.5, 15.0)
+      ..lineTo(15.51, 15.0),
     area: Path()
       ..moveTo(5.5, 5.0)
       ..lineTo(18.5, 5.0)
@@ -1455,7 +1493,17 @@ abstract final class Haruicon {
       ..close(),
     inner: Path()
       ..moveTo(3.5, 10.0)
-      ..lineTo(20.5, 10.0),
+      ..lineTo(20.5, 10.0)
+      ..moveTo(15.5, 14.4)
+      ..cubicTo(15.714, 14.4, 15.912, 14.514, 16.02, 14.7)
+      ..cubicTo(16.127, 14.886, 16.127, 15.114, 16.02, 15.3)
+      ..cubicTo(15.912, 15.486, 15.714, 15.6, 15.5, 15.6)
+      ..cubicTo(15.286, 15.6, 15.088, 15.486, 14.98, 15.3)
+      ..cubicTo(14.873, 15.114, 14.873, 14.886, 14.98, 14.7)
+      ..cubicTo(15.088, 14.514, 15.286, 14.4, 15.5, 14.4)
+      ..close()
+      ..moveTo(15.5, 15.0)
+      ..lineTo(15.51, 15.0),
     cross: Path()
       ..moveTo(8.0, 3.0)
       ..lineTo(8.0, 7.0)

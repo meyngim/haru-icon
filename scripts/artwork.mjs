@@ -12,7 +12,7 @@
 //   icons/icons.json             approved icons only; scripts/build.mjs makes every output from it
 //   database/data/artwork.json   every icon with its status and check results, for /studio
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
-import { deriveStyles } from './lib/styles.mjs';
+import { deriveStyles, subpaths } from './lib/styles.mjs';
 import { basename, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { toSegments } from './lib/path.mjs';
@@ -61,7 +61,10 @@ function shapeToD(el, a) {
       const cx = n(a.cx ?? 0, 'cx', el), cy = n(a.cy ?? 0, 'cy', el);
       const rx = el === 'circle' ? n(a.r, 'r', el) : n(a.rx, 'rx', el);
       const ry = el === 'circle' ? rx : n(a.ry, 'ry', el);
-      return `M${fmt(cx, cy - ry)} A${fmt(rx, ry)} 0 1 1 ${fmt(cx, cy + ry)} A${fmt(rx, ry)} 0 1 1 ${fmt(cx, cy - ry)} Z`;
+      const ring = `M${fmt(cx, cy - ry)} A${fmt(rx, ry)} 0 1 1 ${fmt(cx, cy + ry)} A${fmt(rx, ry)} 0 1 1 ${fmt(cx, cy - ry)} Z`;
+      // A tiny circle is a dot. Thicker lines (bold) would leave a hole in its middle, so a
+      // zero-length stroke at the centre keeps it solid in every style.
+      return Math.max(rx, ry) < STYLE.boldStroke / 2 ? `${ring} M${fmt(cx, cy)} h0.01` : ring;
     }
     case 'rect': {
       const x = n(a.x ?? 0, 'x', el), y = n(a.y ?? 0, 'y', el), w = n(a.width, 'width', el), h = n(a.height, 'height', el);
@@ -89,8 +92,10 @@ export function readArtwork(svg) {
   const body = svg.slice(open.index + open[0].length).replace(/<!--[\s\S]*?-->/g, '');
   const parts = [];
   const areaParts = [];
+  const partParts = [];
   const notes = [];
   let dot = null;
+  let badge = false;
   for (const m of body.matchAll(/<([a-zA-Z]+)\b([^>]*?)\/?>/g)) {
     const el = m[1];
     if (['svg', 'g', 'title', 'desc', 'defs'].includes(el)) {
@@ -104,8 +109,14 @@ export function readArtwork(svg) {
       areaParts.push(shapeToD(el, a));
       continue;
     }
+    if (a.id === 'part') {
+      // What the dot stands for: drawn in every style except dot, where the dot takes its place.
+      partParts.push(shapeToD(el, a));
+      continue;
+    }
     if (el === 'circle' && a.id === 'dot') {
       dot = [r3(n(a.cx, 'cx', 'circle#dot')), r3(n(a.cy, 'cy', 'circle#dot'))];
+      badge = a['data-badge'] === 'true';
       continue;
     }
     if (a.fill && a.fill !== 'none') notes.push(`<${el}> has fill="${a.fill}"; outline artwork is strokes only, the fill is ignored`);
@@ -115,7 +126,7 @@ export function readArtwork(svg) {
   if (!parts.length) throw new Error('No shapes found');
   const origin = top['data-origin'] ? top['data-origin'].trim().split(/[\s,]+/).map(Number) : null;
   if (origin && (origin.length !== 2 || origin.some((v) => !Number.isFinite(v)))) throw new Error('data-origin must be two numbers, like "12 4"');
-  return { d: parts.join(' '), area: areaParts.length ? areaParts.join(' ') : null, dot, origin, notes };
+  return { d: parts.join(' '), area: areaParts.length ? areaParts.join(' ') : null, part: partParts.length ? partParts.join(' ') : null, dot, badge, origin, notes };
 }
 
 // ---------- Checks ----------
@@ -181,15 +192,38 @@ export function checkIcon(name, meta, art, categories) {
     // A dot sits on a line (its cut-out opens the line evenly) or stands clear of every line.
     // In between, the cut-out nicks the line on one side only.
     const clear = r3(STYLE.knockout + STYLE.stroke / 2);
-    if (near > 0.6 && near < clear) warnings.push(`The dot is ${r3(near)}px from a line: its cut-out nicks the line. Put it on the line or at least ${clear}px away`);
+    // A dot standing in for a part sits where the part was, so lines meet the part's edge: no nick to report.
+    if (near > 0.6 && near < clear && !art.part) warnings.push(`The dot is ${r3(near)}px from a line: its cut-out nicks the line. Put it on the line or at least ${clear}px away`);
     // How much line the knockout removes.
     const eaten = pts.filter(([px, py]) => Math.hypot(px - cx, py - cy) < STYLE.knockout).length * 0.25;
     if (eaten > 9) warnings.push(`The dot's cut-out removes about ${r3(eaten)}px of line; move it to a quieter spot`);
+
+    // Only the dot style draws the dot; the other styles show the drawing without it, so the
+    // drawing must be whole there. A dot clear of every line either stands for a part of the
+    // object (drawn as id="part" for those styles) or is only a badge (data-badge="true").
+    if (near >= clear && !art.part && !art.badge) {
+      errors.push('The dot stands clear of every line, so the styles without the dot leave it out. Draw what it stands for as <path id="part" d=".."/> (shown in every style but dot), or mark it <circle id="dot" data-badge="true"> if the drawing is whole without it');
+    }
+    if (art.part && art.badge) errors.push('The dot has both a part and data-badge; it is one or the other');
+    // A line that stops under the dot leaves a gap once the dot is gone: draw lines through it.
+    for (const sp of subpaths(art.d)) {
+      if (sp.closed) continue;
+      for (const [px, py] of [sp.pts[0], sp.pts[sp.pts.length - 1]]) {
+        const dd = Math.hypot(px - cx, py - cy);
+        if (dd > 0.3 && dd < STYLE.dotRadius) errors.push(`A line stops ${r3(dd)}px from the dot's centre, under the dot: run it through the dot or end it at the centre, so the styles without the dot have no gap`);
+      }
+    }
+  }
+  if (art.part && !art.dot) errors.push('id="part" needs a dot to stand in for it');
+  if (art.part) {
+    try { toSegments(art.part); } catch (e) { errors.push(`id="part": ${e.message}`); }
   }
 
   // Parts that nearly touch blur together at small sizes.
   for (let a = 0; a < subs.length; a++) {
     for (let b = a + 1; b < subs.length; b++) {
+      // A dot's centre stroke (a tiny circle drawn solid) is part of that dot.
+      if (subs[a].length < 3 || subs[b].length < 3) continue;
       let min = Infinity;
       for (const p of subs[a]) for (const q of subs[b]) min = Math.min(min, Math.hypot(p[0] - q[0], p[1] - q[1]));
       if (min > 0.35 && min < 2.5) warnings.push(`Two parts are ${r3(min)}px apart (centre to centre); under 2.5px they merge at 16px`);
@@ -254,8 +288,10 @@ function main() {
     if (i.art.origin) o.origin = i.art.origin;
     o.d = i.art.d;
     o.dot = i.art.dot;
-    // Filled, duotone and glass: the solid region, the details inside it, and lines that cross its edge.
-    const v = deriveStyles(i.art.d, i.art.area);
+    if (i.art.part) o.part = i.art.part;
+    // Filled, duotone and glass: the solid region, the details inside it, and lines that cross its
+    // edge, for the drawing as those styles show it (with the part the dot stood for).
+    const v = deriveStyles(i.art.part ? `${i.art.d} ${i.art.part}` : i.art.d, i.art.area);
     for (const k of ['area', 'inner', 'cross']) if (v[k]) o[k] = v[k];
     return o;
   };

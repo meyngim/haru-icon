@@ -35,6 +35,7 @@ export function toDef(icon: IconData): IconDef {
     dot: icon.dot,
     origin: icon.origin ?? undefined,
     loop: icon.loop === 'spin' ? 'spin' : undefined,
+    part: icon.part ?? undefined,
     area: icon.area ?? undefined,
     inner: icon.inner ?? undefined,
     cross: icon.cross ?? undefined,

@@ -97,7 +97,7 @@ const reactData = icons.map((i) => {
   const o = { name: i.name, group: i.group, hint: i.hint, gesture: i.gesture, d: i.d, dot: i.dot };
   if (i.origin) o.origin = i.origin;
   if (i.loop) o.loop = i.loop;
-  for (const k of ['area', 'inner', 'cross']) if (i[k]) o[k] = i[k];
+  for (const k of ['part', 'area', 'inner', 'cross']) if (i[k]) o[k] = i[k];
   return o;
 });
 write('packages/react/src/icons.ts', `${header}import type { IconDef } from './types';
@@ -151,7 +151,7 @@ for (const i of icons) {
     gesture: '${i.gesture}',
     dot: const Offset(${dartNum(i.dot[0])}, ${dartNum(i.dot[1])}),
     origin: const Offset(${dartNum((i.origin ?? [12, 12])[0])}, ${dartNum((i.origin ?? [12, 12])[1])}),
-    loop: ${i.loop ? `'${i.loop}'` : 'null'},${['area', 'inner', 'cross'].filter((k) => i[k]).map((k) => `\n    ${k}: Path()\n      ${dartPath(toSegments(i[k]))},`).join('')}
+    loop: ${i.loop ? `'${i.loop}'` : 'null'},${['part', 'area', 'inner', 'cross'].filter((k) => i[k]).map((k) => `\n    ${k}: Path()\n      ${dartPath(toSegments(i[k]))},`).join('')}
     path: Path()
       ${dartPath(i.segs)},
   );
@@ -192,7 +192,7 @@ write('packages/flutter/lib/src/motion.g.dart', dMotion);
 // ---------- Site data ----------
 write('database/data/icons.json', JSON.stringify(icons.map((i, n) => ({
   name: i.name, group: i.group, hint: i.hint, gesture: i.gesture, loop: i.loop ?? null,
-  origin: i.origin ?? null, d: i.d, dot: i.dot, area: i.area ?? null, inner: i.inner ?? null, cross: i.cross ?? null, sort: n,
+  origin: i.origin ?? null, d: i.d, dot: i.dot, part: i.part ?? null, area: i.area ?? null, inner: i.inner ?? null, cross: i.cross ?? null, sort: n,
 })), null, 1) + '\n');
 
 console.log(`Built ${icons.length} icons: React CSS + data, ${icons.length * variants.length} SVG files (${variants.join(', ')}), Flutter, site data.`);

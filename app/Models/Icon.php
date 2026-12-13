@@ -17,6 +17,7 @@ use Illuminate\Database\Eloquent\Model;
  * @property array{0: float, 1: float}|null $origin
  * @property string $d
  * @property array{0: float, 1: float} $dot
+ * @property string|null $part What the dot stands for, drawn in every style except dot
  * @property string|null $area Solid region for the filled, duotone and glass styles
  * @property string|null $inner Lines the filled style cuts out of the area
  * @property string|null $cross Lines the filled style draws with a gap where they cross the area
@@ -41,6 +42,7 @@ class Icon extends Model
         'origin',
         'd',
         'dot',
+        'part',
         'area',
         'inner',
         'cross',

@@ -62,6 +62,7 @@ Flutter: `HaruiconIcon(Haruicon.bell, variant: HaruiconVariant.filled)`. Static 
 ## Add or change an icon
 
 1. Draw it on the 24 grid and save it as `artwork/outline/<name>.svg`: strokes only, plus one `<circle id="dot" r="1.5">`. `artwork/STYLE.md` has the rules and a template; the file opens as-is in Figma or Illustrator.
+   If the dot stands for part of the object (a knob, a bullet, a node), also draw that part as `<path id="part" d="…"/>`: every style except `dot` shows it. If the dot is only a badge on a drawing that is whole without it, mark it `data-badge="true"`. The lint fails until one is there.
    If the outline is open (a bell, a pin, a user), add `<path id="area" d="…" fill="none" stroke="none"/>` with the closed shape to fill. The filled, duotone and glass styles use it; closed outlines need nothing extra.
 2. Add it to `artwork/catalog.json` with `"status": "draft"`, a category, tags, a hint and a gesture.
 3. `npm run icons:lint` checks every drawing against the style rules.

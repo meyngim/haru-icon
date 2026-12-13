@@ -19,6 +19,11 @@ export interface IconDef {
   readonly origin?: readonly [number, number];
   /** Extra motion while loading. */
   readonly loop?: 'spin';
+  /**
+   * What the signal dot stands for (a knob, a spoke, a bullet), drawn in every style except dot,
+   * where the dot takes its place. Absent when the drawing is whole without the dot.
+   */
+  readonly part?: string;
   /** Solid region for the filled, duotone and glass styles. Absent for pure line icons. */
   readonly area?: string;
   /** Lines inside the area. The filled style cuts them out of the solid shape. */

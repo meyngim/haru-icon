@@ -245,6 +245,45 @@ void main() {
       });
     });
 
+    testWidgets('without the dot, the part it stood for is drawn',
+        (WidgetTester tester) async {
+      await tester.runAsync(() async {
+        // Settings: the dot stands in for the top spoke.
+        final HaruiconData gear = Haruicon.settings;
+        expect(gear.part, isNotNull);
+        Future<ByteData> draw(HaruiconVariant v) async {
+          final ui.PictureRecorder recorder = ui.PictureRecorder();
+          HaruiconPainter(
+            path: Path.from(gear.path)
+              ..addPath(
+                  haruiconHasDot(v) ? Path() : gear.part!, Offset.zero),
+            dot: gear.dot,
+            origin: gear.origin,
+            color: const Color(0xFF000000),
+            dotColor: haruiconAccent,
+            variant: v,
+          ).paint(Canvas(recorder), const Size(240, 240));
+          final ui.Image image =
+              await recorder.endRecording().toImage(240, 240);
+          return (await image.toByteData(format: ui.ImageByteFormat.rawRgba))!;
+        }
+
+        int red(ByteData p) => p.getUint8(((32 * 240) + 120) * 4);
+        expect(alpha(await draw(HaruiconVariant.outline), 12, 3.2), 255);
+        expect(red(await draw(HaruiconVariant.outline)), 0);
+        expect(red(await draw(HaruiconVariant.dot)), 0xE4);
+      });
+    });
+
+    testWidgets('the widget draws the part in every style but dot',
+        (WidgetTester tester) async {
+      for (final HaruiconVariant v in HaruiconVariant.values) {
+        await tester.pumpWidget(
+            _host(HaruiconIcon(Haruicon.settings, variant: v)));
+        expect(tester.takeException(), isNull, reason: v.name);
+      }
+    });
+
     testWidgets('loading pulses the whole icon without the dot',
         (WidgetTester tester) async {
       await tester.pumpWidget(_host(HaruiconIcon(

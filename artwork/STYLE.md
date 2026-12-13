@@ -41,6 +41,17 @@ Haruicon's signature, shown in the `dot` style. Every drawing has one dot, `<cir
 - Favour the top-right of the drawing, on a corner or an end point, unless the object has a natural spot (a map pin's centre, a slider knob, the base of a wifi signal).
 - Its cut-out should remove less than about 9px of line.
 
+### When the dot is part of the object
+
+Only the `dot` style draws the dot, so every other style shows the drawing without it. A dot standing clear of every line must say what happens there, or `npm run icons:lint` fails:
+
+- **It stands for part of the object** (a knob, a bullet, a node, a flame, a light): draw that part as `<path id="part" d="…"/>` or `<circle id="part" …/>`. The `dot` style leaves it out (the dot takes its place); every other style draws it as part of the line, and filled, duotone and glass fill it. Lines that met the dot end at the part's edge.
+- **It is a badge on a whole drawing** (a notification, a status light): mark it `<circle id="dot" data-badge="true" …/>`. The other styles simply leave it off.
+
+A line that stops just short of the dot, hidden under it, is also an error: in the styles without the dot the line would end in mid-air.
+
+Small round parts (a bullet, a button) under 1.1px radius are drawn solid in every style, including bold.
+
 ## Styles
 
 Every icon is drawn once, as the outline with its signal dot. The six styles are derived from it at build time, so one name works in every style. Only `dot` shows the signal dot; the others leave it out and close the gap around it, so the whole drawing shows:

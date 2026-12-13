@@ -2,5 +2,5 @@
   <circle cx="6.5" cy="6.5" r="2.75"/>
   <circle cx="6.5" cy="17.5" r="2.75"/>
   <path d="M8.6 8.3 L20 18 M8.6 15.7 L20 6"/>
-  <circle id="dot" cx="20.5" cy="12" r="1.5" fill="#e4572e" stroke="none"/>
+  <circle id="dot" data-badge="true" cx="20.5" cy="12" r="1.5" fill="#e4572e" stroke="none"/>
 </svg>

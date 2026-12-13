@@ -288,6 +288,11 @@ class HaruiconIconState extends State<HaruiconIcon>
             _ => baseLine,
           };
     final Color dotTarget = _dotTarget();
+    // Without the dot, the drawing includes the part it stood for.
+    final Path linePath = hasDot || widget.icon.part == null
+        ? widget.icon.path
+        : (Path.from(widget.icon.path)
+          ..addPath(widget.icon.part!, Offset.zero));
     final HaruiconData icon = widget.icon;
     final bool staticLoading =
         _reduced && widget.state == HaruiconState.loading;
@@ -318,7 +323,7 @@ class HaruiconIconState extends State<HaruiconIcon>
               return CustomPaint(
                 size: Size.square(size),
                 painter: HaruiconPainter(
-                  path: icon.path,
+                  path: linePath,
                   dot: icon.dot,
                   origin: icon.origin,
                   color: lineColor,

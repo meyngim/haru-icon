@@ -12,6 +12,7 @@ class HaruiconData {
     required this.origin,
     required this.path,
     this.loop,
+    this.part,
     this.area,
     this.inner,
     this.cross,
@@ -35,6 +36,11 @@ class HaruiconData {
 
   /// The line, as one path of one or more contours.
   final Path path;
+
+  /// What the signal dot stands for (a knob, a spoke, a bullet), drawn in
+  /// every style except dot, where the dot takes its place. Null when the
+  /// drawing is whole without the dot.
+  final Path? part;
 
   /// Solid region for the filled, duotone and glass styles. Null for line
   /// icons, which draw as lines in every style.

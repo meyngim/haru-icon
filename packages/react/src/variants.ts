@@ -116,7 +116,8 @@ export function iconNodes(def: IconDef, o: DrawOptions): SvgNode[] {
       attrs: { mask: masked ? `url(#${id('k')})` : undefined },
       children: [
         ...fill,
-        { tag: 'path', attrs: { class: 'haru-p', d: def.d, pathLength: 1, stroke: color, 'stroke-width': sw, ...round } },
+        // Without the dot, the drawing includes the part the dot stood for.
+        { tag: 'path', attrs: { class: 'haru-p', d: !dot && def.part ? `${def.d} ${def.part}` : def.d, pathLength: 1, stroke: color, 'stroke-width': sw, ...round } },
       ],
     },
   ];

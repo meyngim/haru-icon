@@ -36,6 +36,7 @@ class IconSeeder extends Seeder
             'origin' => isset($icon['origin']) ? json_encode($icon['origin']) : null,
             'd' => $icon['d'],
             'dot' => json_encode($icon['dot']),
+            'part' => $icon['part'] ?? null,
             'area' => $icon['area'] ?? null,
             'inner' => $icon['inner'] ?? null,
             'cross' => $icon['cross'] ?? null,
@@ -47,7 +48,7 @@ class IconSeeder extends Seeder
         Icon::query()->upsert(
             $rows,
             ['name'],
-            ['group', 'hint', 'gesture', 'loop', 'origin', 'd', 'dot', 'area', 'inner', 'cross', 'sort', 'updated_at'],
+            ['group', 'hint', 'gesture', 'loop', 'origin', 'd', 'dot', 'part', 'area', 'inner', 'cross', 'sort', 'updated_at'],
         );
 
         Icon::query()->whereNotIn('name', array_column($rows, 'name'))->delete();
