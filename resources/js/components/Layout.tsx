@@ -22,7 +22,9 @@ function NavLink({ href, children }: { href: string; children: ReactNode }) {
   );
 }
 
-export default function Layout({ children }: { children: ReactNode }) {
+/** full: the header and footer span the whole window, for pages that use the full width. */
+export default function Layout({ children, full = false }: { children: ReactNode; full?: boolean }) {
+  const frame = full ? 'w-full px-5 sm:px-6' : 'container-page';
   return (
     <div className="flex min-h-screen flex-col">
       <a
@@ -33,7 +35,7 @@ export default function Layout({ children }: { children: ReactNode }) {
       </a>
 
       <header className="border-b border-zinc-200 dark:border-zinc-800">
-        <div className="container-page flex h-16 items-center justify-between gap-2">
+        <div className={`${frame} flex h-16 items-center justify-between gap-2`}>
           <Link href="/" className="haru-group flex items-center gap-1.5 rounded-lg font-semibold tracking-tight">
             <Haruicon name="star" size={22} trigger="group" />
             <span>Haruicon</span>
@@ -56,7 +58,7 @@ export default function Layout({ children }: { children: ReactNode }) {
       </main>
 
       <footer className="border-t border-zinc-200 dark:border-zinc-800">
-        <div className="container-page flex flex-col gap-2 py-8 text-sm text-zinc-500 sm:flex-row sm:items-center sm:justify-between dark:text-zinc-400">
+        <div className={`${frame} flex flex-col gap-2 py-8 text-sm text-zinc-500 sm:flex-row sm:items-center sm:justify-between dark:text-zinc-400`}>
           <p>Haruicon. MIT code, CC0 artwork.</p>
           <p className="flex gap-4">
             <Link href="/icons" className="hover:text-zinc-900 dark:hover:text-zinc-100">

@@ -17,6 +17,7 @@ interface Props {
 
 const SIZE = 32;
 const SIZES = [24, 32, 40, 48];
+const SIDEBAR_KEY = 'haruicon.sidebar';
 
 /** Whether the screen is wide enough for the sidebar. */
 function useWide(): boolean {
@@ -57,6 +58,18 @@ function ListButton({ pressed, onClick, children, count, disabled }: { pressed: 
   );
 }
 
+/** A label beside a rail button, shown on hover and keyboard focus. */
+function Tip({ children }: { children: ReactNode }) {
+  return (
+    <span
+      aria-hidden
+      className="pointer-events-none absolute top-1/2 left-full z-30 ml-2 -translate-y-1/2 rounded-md bg-zinc-900 px-2 py-1 text-xs font-medium whitespace-nowrap text-white opacity-0 shadow transition-opacity group-hover/tip:opacity-100 group-focus-visible/tip:opacity-100 dark:bg-zinc-100 dark:text-zinc-900"
+    >
+      {children}
+    </span>
+  );
+}
+
 function SideHeading({ children }: { children: ReactNode }) {
   return <h2 className="mb-1.5 px-2.5 text-xs font-semibold tracking-wide text-zinc-500 uppercase dark:text-zinc-400">{children}</h2>;
 }
@@ -86,8 +99,35 @@ export default function IconsIndex({ icons }: Props) {
   const [details, setDetails] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const wide = useWide();
+  // The desktop sidebar folds into a narrow rail; the choice is remembered between visits.
+  const [sideOpen, setSideOpenState] = useState(() => {
+    try {
+      return window.localStorage.getItem(SIDEBAR_KEY) !== 'closed';
+    } catch {
+      return true;
+    }
+  });
+  function setSideOpen(open: boolean) {
+    setSideOpenState(open);
+    try {
+      window.localStorage.setItem(SIDEBAR_KEY, open ? 'open' : 'closed');
+    } catch {
+      // Not remembered, still applied.
+    }
+  }
+  /** Open the sidebar at one of its sections. */
+  function openAt(id: string) {
+    setSideOpen(true);
+    window.requestAnimationFrame(() => {
+      const el = document.getElementById(id);
+      // Scroll the sidebar only, not the page.
+      if (el && sideRef.current) sideRef.current.scrollTop = el.offsetTop - 56;
+      el?.querySelector<HTMLElement>('button, input')?.focus({ preventScroll: true });
+    });
+  }
   const searchRef = useRef<HTMLInputElement>(null);
   const drawerRef = useRef<HTMLDivElement>(null);
+  const sideRef = useRef<HTMLElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
 
   // Move focus into a drawer when it opens, so keyboard users land in it.
@@ -163,7 +203,7 @@ export default function IconsIndex({ icons }: Props) {
 
   const filters = (
     <div className="space-y-6">
-      <section>
+      <section id="side-style" className="scroll-mt-16">
         <SideHeading>Style</SideHeading>
         <div role="group" aria-label="Style" className="space-y-0.5">
           {variants.map((v) => (
@@ -176,7 +216,7 @@ export default function IconsIndex({ icons }: Props) {
         <p className="mt-2 px-2.5 text-xs text-zinc-500 dark:text-zinc-400">{VARIANT_NOTE[variant]}</p>
       </section>
 
-      <section>
+      <section id="side-category" className="scroll-mt-16">
         <SideHeading>Category</SideHeading>
         <div role="group" aria-label="Category" className="space-y-0.5">
           <ListButton pressed={group === null} onClick={() => setGroup(null)} count={found.length}>
@@ -190,12 +230,12 @@ export default function IconsIndex({ icons }: Props) {
         </div>
       </section>
 
-      <section>
+      <section id="side-state" className="scroll-mt-16">
         <SideHeading>State</SideHeading>
         <StateSwitcher value={state} onChange={pickState} label="State for all icons" className="px-2.5" />
       </section>
 
-      <section className="space-y-3 px-2.5">
+      <section id="side-adjust" className="scroll-mt-16 space-y-3 px-2.5">
         <SideHeading>
           <span className="-ml-2.5">Adjust</span>
         </SideHeading>
@@ -233,18 +273,65 @@ export default function IconsIndex({ icons }: Props) {
   const importLine = current ? `import { ${componentName(current.name)} } from '@haruicon/react';` : '';
 
   return (
-    <Layout>
+    <Layout full>
       <Head title="Icons" />
 
-      <div className={`mx-auto w-full max-w-7xl px-5 pt-6 sm:px-8 ${current ? 'pb-40' : 'pb-16'} lg:grid lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-10`}>
+      <div className={`w-full ${current ? 'pb-40' : 'pb-16'} lg:flex`}>
         {wide ? (
-          <aside aria-label="Filters" className="sticky top-6 max-h-[calc(100vh-3rem)] self-start overflow-y-auto pb-6">
-            {filters}
+          <aside
+            ref={sideRef}
+            aria-label="Filters"
+            className={`sticky top-0 h-[calc(100vh-4rem)] shrink-0 self-start border-r border-zinc-200 dark:border-zinc-800 ${sideOpen ? 'w-64 overflow-y-auto' : 'w-14'}`}
+          >
+            <div className={`sticky top-0 z-10 flex bg-white py-3 dark:bg-zinc-950 ${sideOpen ? 'items-center justify-between px-5' : 'justify-center'}`}>
+              {sideOpen ? <span className="text-sm font-semibold">Browse</span> : null}
+              <button
+                type="button"
+                className="group/tip relative rounded-lg p-2 text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-100"
+                aria-expanded={sideOpen}
+                aria-controls="side-panel"
+                aria-label={sideOpen ? 'Close sidebar' : 'Open sidebar'}
+                title={sideOpen ? 'Close sidebar' : undefined}
+                onClick={() => setSideOpen(!sideOpen)}
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                  <rect x="3" y="4" width="18" height="16" rx="3" />
+                  <path d="M9.5 4v16" />
+                  {sideOpen ? <path d="M15.5 10l-2 2l2 2" /> : <path d="M13.5 10l2 2l-2 2" />}
+                </svg>
+                {sideOpen ? null : <Tip>Open sidebar</Tip>}
+              </button>
+            </div>
+            {sideOpen ? (
+              <div id="side-panel" className="px-2.5 pb-6">
+                {filters}
+              </div>
+            ) : (
+              <nav id="side-panel" aria-label="Sidebar sections" className="flex flex-col items-center gap-1 pt-1">
+                {[
+                  { id: 'side-style', label: `Style: ${VARIANT_LABEL[variant]}`, icon: <Haruicon name="heart" size={18} variant={variant} accent={accent} trigger="group" /> },
+                  { id: 'side-category', label: `Category: ${group ?? 'All icons'}`, icon: <Haruicon name="folder" size={18} variant="outline" trigger="group" /> },
+                  { id: 'side-state', label: `State: ${state[0].toUpperCase()}${state.slice(1)}`, icon: <Haruicon name="refresh" size={18} variant="outline" trigger="group" /> },
+                  { id: 'side-adjust', label: 'Adjust stroke and accent', icon: <Haruicon name="settings" size={18} variant="outline" trigger="group" /> },
+                ].map((item) => (
+                  <button
+                    key={item.id}
+                    type="button"
+                    onClick={() => openAt(item.id)}
+                    aria-label={item.label}
+                    className="haru-group group/tip relative grid size-10 place-items-center rounded-lg text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-100"
+                  >
+                    {item.icon}
+                    <Tip>{item.label}</Tip>
+                  </button>
+                ))}
+              </nav>
+            )}
           </aside>
         ) : null}
 
-        <div className="min-w-0">
-          <div className="sticky top-0 z-20 -mx-5 flex items-center gap-2 bg-white/95 px-5 py-3 backdrop-blur sm:-mx-8 sm:px-8 lg:mx-0 lg:px-0 dark:bg-zinc-950/95">
+        <div className="min-w-0 flex-1 px-5 sm:px-6">
+          <div className="sticky top-0 z-20 -mx-5 flex items-center gap-2 bg-white/95 px-5 py-3 backdrop-blur sm:-mx-6 sm:px-6 dark:bg-zinc-950/95">
             {!wide ? (
               <button type="button" className="btn-secondary haru-group relative shrink-0 px-3" aria-expanded={menuOpen} aria-controls="filters-menu" onClick={() => setMenuOpen(true)}>
                 <Haruicon name="menu" size={16} variant="outline" trigger="group" />
