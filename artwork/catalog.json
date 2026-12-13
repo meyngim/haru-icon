@@ -2190,6 +2190,438 @@
    "hint": "idle, playing",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "file-check": {
+   "category": "Files and privacy",
+   "tags": [
+    "document",
+    "done",
+    "approved",
+    "verified"
+   ],
+   "hint": "idle, checked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "folder-plus": {
+   "category": "Files and privacy",
+   "tags": [
+    "new folder",
+    "add",
+    "create",
+    "directory"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "shield-check": {
+   "category": "Files and privacy",
+   "tags": [
+    "secure",
+    "protected",
+    "verified",
+    "safe"
+   ],
+   "hint": "idle, protected",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "mail-open": {
+   "category": "Communication",
+   "tags": [
+    "read",
+    "envelope",
+    "opened",
+    "email"
+   ],
+   "hint": "idle, opened",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "message-plus": {
+   "category": "Communication",
+   "tags": [
+    "new message",
+    "chat",
+    "compose",
+    "add"
+   ],
+   "hint": "idle, new",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "contact": {
+   "category": "Communication",
+   "tags": [
+    "id card",
+    "profile",
+    "person",
+    "badge"
+   ],
+   "hint": "idle, active",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "plus-circle": {
+   "category": "Interface",
+   "tags": [
+    "add",
+    "new",
+    "create",
+    "more"
+   ],
+   "hint": "idle, added",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "minus-circle": {
+   "category": "Interface",
+   "tags": [
+    "remove",
+    "less",
+    "subtract",
+    "delete"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "x-circle": {
+   "category": "Interface",
+   "tags": [
+    "cancel",
+    "close",
+    "error",
+    "clear"
+   ],
+   "hint": "idle, cleared",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "hourglass": {
+   "category": "Everyday",
+   "tags": [
+    "time",
+    "wait",
+    "sand",
+    "timer"
+   ],
+   "hint": "idle, waiting",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "cloud-snow": {
+   "category": "Weather",
+   "tags": [
+    "snow",
+    "winter",
+    "cold",
+    "forecast"
+   ],
+   "hint": "idle, snowing",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "cloud-lightning": {
+   "category": "Weather",
+   "tags": [
+    "storm",
+    "thunder",
+    "lightning",
+    "forecast"
+   ],
+   "hint": "idle, storm",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "fog": {
+   "category": "Weather",
+   "tags": [
+    "mist",
+    "haze",
+    "cloudy",
+    "visibility"
+   ],
+   "hint": "idle, drifting",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "rainbow": {
+   "category": "Weather",
+   "tags": [
+    "arc",
+    "colour",
+    "after rain",
+    "spectrum"
+   ],
+   "hint": "idle, shining",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "heart-pulse": {
+   "category": "Health",
+   "tags": [
+    "heartbeat",
+    "health",
+    "cardio",
+    "vital"
+   ],
+   "hint": "idle, beating",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "bandage": {
+   "category": "Health",
+   "tags": [
+    "plaster",
+    "first aid",
+    "wound",
+    "heal"
+   ],
+   "hint": "idle, applied",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "apple": {
+   "category": "Health",
+   "tags": [
+    "fruit",
+    "food",
+    "nutrition",
+    "healthy"
+   ],
+   "hint": "idle, fresh",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "tulip": {
+   "category": "Nature",
+   "tags": [
+    "flower",
+    "bloom",
+    "spring",
+    "garden"
+   ],
+   "hint": "idle, blooming",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "waves": {
+   "category": "Nature",
+   "tags": [
+    "water",
+    "sea",
+    "ocean",
+    "flow"
+   ],
+   "hint": "idle, flowing",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "paw": {
+   "category": "Nature",
+   "tags": [
+    "pet",
+    "animal",
+    "dog",
+    "cat"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "table": {
+   "category": "Data",
+   "tags": [
+    "grid",
+    "spreadsheet",
+    "rows",
+    "columns"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "gauge": {
+   "category": "Data",
+   "tags": [
+    "speed",
+    "meter",
+    "dashboard",
+    "performance"
+   ],
+   "hint": "idle, rising",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "kanban": {
+   "category": "Data",
+   "tags": [
+    "board",
+    "tasks",
+    "columns",
+    "project"
+   ],
+   "hint": "idle, active",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "git-pull-request": {
+   "category": "Development",
+   "tags": [
+    "merge request",
+    "review",
+    "code",
+    "branch"
+   ],
+   "hint": "idle, opened",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "git-merge": {
+   "category": "Development",
+   "tags": [
+    "merge",
+    "branch",
+    "join",
+    "code"
+   ],
+   "hint": "idle, merged",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "plug": {
+   "category": "Development",
+   "tags": [
+    "power",
+    "connect",
+    "plugin",
+    "electric"
+   ],
+   "hint": "idle, connected",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "bot": {
+   "category": "Development",
+   "tags": [
+    "robot",
+    "ai",
+    "assistant",
+    "automation"
+   ],
+   "hint": "idle, thinking",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "bus": {
+   "category": "Places",
+   "tags": [
+    "transport",
+    "travel",
+    "transit",
+    "vehicle"
+   ],
+   "hint": "idle, moving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "bike": {
+   "category": "Places",
+   "tags": [
+    "bicycle",
+    "cycling",
+    "ride",
+    "transport"
+   ],
+   "hint": "idle, riding",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "tent": {
+   "category": "Places",
+   "tags": [
+    "camping",
+    "outdoor",
+    "travel",
+    "shelter"
+   ],
+   "hint": "idle, pitched",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "bed": {
+   "category": "Everyday",
+   "tags": [
+    "sleep",
+    "hotel",
+    "rest",
+    "bedroom"
+   ],
+   "hint": "idle, resting",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "utensils": {
+   "category": "Everyday",
+   "tags": [
+    "food",
+    "restaurant",
+    "eat",
+    "dining"
+   ],
+   "hint": "idle, active",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "calculator": {
+   "category": "Everyday",
+   "tags": [
+    "math",
+    "numbers",
+    "finance",
+    "calculate"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "dice": {
+   "category": "Everyday",
+   "tags": [
+    "game",
+    "random",
+    "chance",
+    "play"
+   ],
+   "hint": "idle, rolled",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "disc": {
+   "category": "Media",
+   "tags": [
+    "cd",
+    "album",
+    "record",
+    "music"
+   ],
+   "hint": "idle, playing",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "playlist": {
+   "category": "Media",
+   "tags": [
+    "queue",
+    "music",
+    "list",
+    "songs"
+   ],
+   "hint": "idle, playing",
+   "gesture": "beat",
+   "status": "draft"
   }
  }
 }

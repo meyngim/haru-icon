@@ -51,7 +51,8 @@ export default function IconShow({ icon, prev, next, related }: Props) {
   const [accent, setAccent] = useState(readColor(initial, 'accent') ?? ACCENT);
   const [color, setColor] = useState<string | null>(readColor(initial, 'color'));
   const [initialVariant] = useState(() => readVariant(initial));
-  const [stroke, setStroke] = useState(readNumber(initial, 'stroke', strokeFor(initialVariant), 1, 2.5));
+  // Not kept in the URL: a refresh starts again from the style's default stroke.
+  const [stroke, setStroke] = useState(() => strokeFor(initialVariant));
   const [variant, setVariant] = useVariant(initialVariant, stroke, setStroke);
   const defaultStroke = strokeFor(variant);
   const [size, setSize] = useState(() => {
@@ -61,12 +62,12 @@ export default function IconShow({ icon, prev, next, related }: Props) {
   const tick = useTicker(2600);
 
   const look: IconLook = { accent, color, strokeWidth: stroke, size, variant };
-  const lookQuery = buildQuery({ style: variant, accent, color, stroke }, { style: defaultVariant, accent: ACCENT, color: null, stroke: defaultStroke });
+  const lookQuery = buildQuery({ style: variant, accent, color }, { style: defaultVariant, accent: ACCENT, color: null });
   useSyncedUrl(
     `/icons/${icon.name}`,
     buildQuery(
-      { style: variant, state, accent, color, stroke, size },
-      { style: defaultVariant, state: 'active', accent: ACCENT, color: null, stroke: defaultStroke, size: SIZE },
+      { style: variant, state, accent, color, size },
+      { style: defaultVariant, state: 'active', accent: ACCENT, color: null, size: SIZE },
     ),
   );
 
