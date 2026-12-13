@@ -1,6 +1,6 @@
 import { Link, usePage } from '@inertiajs/react';
-import { Haruicon } from '@haruicon/react';
 import type { ReactNode } from 'react';
+import { Logo, LogoMark } from '@/components/Logo';
 import ThemeToggle from '@/components/ThemeToggle';
 
 const nav = [
@@ -39,9 +39,8 @@ export default function Layout({ children, full = false }: { children: ReactNode
 
       <header className="shrink-0">
         <div className={`${frame} flex h-16 items-center justify-between gap-2`}>
-          <Link href="/" className="haru-group flex items-center gap-1.5 rounded-lg font-semibold tracking-tight">
-            <Haruicon name="star" size={22} trigger="group" />
-            <span>Haruicon</span>
+          <Link href="/" aria-label="Haruicon home" className="flex items-center rounded-lg py-1 text-zinc-900 dark:text-zinc-100">
+            <Logo title="" aria-hidden className="h-6 w-auto sm:h-7" />
           </Link>
 
           <nav aria-label="Main" className="flex items-center gap-0.5 sm:gap-2">
@@ -63,7 +62,10 @@ export default function Layout({ children, full = false }: { children: ReactNode
       {full ? null : (
       <footer className="border-t border-zinc-200 dark:border-zinc-800">
         <div className={`${frame} flex flex-col gap-2 py-8 text-sm text-zinc-500 sm:flex-row sm:items-center sm:justify-between dark:text-zinc-400`}>
-          <p>Haruicon. MIT code, CC0 artwork.</p>
+          <p className="flex items-center gap-2">
+            <LogoMark title="" aria-hidden className="h-4 w-auto text-zinc-700 dark:text-zinc-300" />
+            Haruicon. MIT code, CC0 artwork.
+          </p>
           <p className="flex gap-4">
             <Link href="/icons" className="hover:text-zinc-900 dark:hover:text-zinc-100">
               Icons
