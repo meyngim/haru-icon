@@ -20034,6 +20034,163 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "message-circle-warning",
+   "group": "Communication",
+   "hint": "idle, warning",
+   "gesture": "wobble",
+   "d": "M20.5 12 A8.5 8.5 0 0 1 7.6 19.3 L3.5 20.5 L4.7 16.4 A8.5 8.5 0 1 1 20.5 12 Z M12 7.5 V12",
+   "dot": [
+    12,
+    15.05
+   ],
+   "part": "M12 15.05 V15.06",
+   "area": "M20.5 12 C20.51 15.073 18.861 17.912 16.186 19.425 C13.512 20.938 10.229 20.891 7.6 19.3 L3.5 20.5 L4.7 16.4 C2.865 13.323 3.156 9.426 5.428 6.656 C7.699 3.886 11.464 2.837 14.841 4.035 C18.217 5.232 20.481 8.418 20.5 12 Z",
+   "inner": "M12 7.5 L12 12 M12 15.05 L12 15.06",
+   "tags": [
+    "alert",
+    "report",
+    "chat",
+    "problem"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "message-circle-question",
+   "group": "Communication",
+   "hint": "idle, asking",
+   "gesture": "wobble",
+   "d": "M20.5 12 A8.5 8.5 0 0 1 7.6 19.3 L3.5 20.5 L4.7 16.4 A8.5 8.5 0 1 1 20.5 12 Z M9.75 9.75 A2.25 2.25 0 1 1 12 12 V13",
+   "dot": [
+    12,
+    16.05
+   ],
+   "part": "M12 16.05 V16.06",
+   "area": "M20.5 12 C20.51 15.073 18.861 17.912 16.186 19.425 C13.512 20.938 10.229 20.891 7.6 19.3 L3.5 20.5 L4.7 16.4 C2.865 13.323 3.156 9.426 5.428 6.656 C7.699 3.886 11.464 2.837 14.841 4.035 C18.217 5.232 20.481 8.418 20.5 12 Z",
+   "inner": "M9.75 9.75 C9.75 8.507 10.757 7.5 12 7.5 C13.243 7.5 14.25 8.507 14.25 9.75 C14.25 10.993 13.243 12 12 12 L12 13 M12 16.05 L12 16.06",
+   "tags": [
+    "help",
+    "faq",
+    "ask",
+    "support"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "clock-alert",
+   "group": "Interface",
+   "hint": "idle, overdue",
+   "gesture": "wobble",
+   "d": "M12.78 20.97 A9 9 0 1 1 20.97 12.78 M12 7 V12 H8.5 M19 15.5 V18",
+   "dot": [
+    19,
+    21.05
+   ],
+   "part": "M19 21.05 V21.06",
+   "tags": [
+    "late",
+    "overdue",
+    "deadline",
+    "warning"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "clock-x",
+   "group": "Interface",
+   "hint": "idle, expired",
+   "gesture": "tilt",
+   "d": "M12.78 20.97 A9 9 0 1 1 20.97 12.78 M12 7 V12 H8.5 M16.5 16.5 L21 21 M21 16.5 L16.5 21",
+   "dot": [
+    12,
+    3
+   ],
+   "tags": [
+    "cancelled",
+    "expired",
+    "missed",
+    "time"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "move-diagonal-2",
+   "group": "Interface",
+   "hint": "idle, moving",
+   "gesture": "nudge",
+   "d": "M11 5 L5 5 L5 11 M19 13 L19 19 L13 19 M5 5 L19 19",
+   "dot": [
+    5,
+    5
+   ],
+   "tags": [
+    "resize",
+    "diagonal",
+    "expand",
+    "scale"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "scan-eye",
+   "group": "Interface",
+   "hint": "idle, scanning",
+   "gesture": "blink",
+   "d": "M4 8.5 V6 A2 2 0 0 1 6 4 H8.5 M15.5 4 H18 A2 2 0 0 1 20 6 V8.5 M20 15.5 V18 A2 2 0 0 1 18 20 H15.5 M8.5 20 H6 A2 2 0 0 1 4 18 V15.5 M7 12 C8.5 9.5 10 8.5 12 8.5 C14 8.5 15.5 9.5 17 12 C15.5 14.5 14 15.5 12 15.5 C10 15.5 8.5 14.5 7 12 Z",
+   "dot": [
+    12,
+    12
+   ],
+   "part": "M12 12 V12.01",
+   "area": "M7 12 C8.5 9.5 10 8.5 12 8.5 C14 8.5 15.5 9.5 17 12 C15.5 14.5 14 15.5 12 15.5 C10 15.5 8.5 14.5 7 12 Z",
+   "inner": "M12 12 L12 12.01",
+   "tags": [
+    "view",
+    "preview",
+    "scan",
+    "look"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "butterfly",
+   "group": "Nature",
+   "hint": "idle, fluttering",
+   "gesture": "fly",
+   "d": "M12 10 C10.5 5.5 5 3.5 4 6.5 C3.2 9 6.5 11.5 12 12 M12 12 C7.5 12.5 5 15 6 17.5 C7 19.5 10.5 18 12 14.5 M12 10 C13.5 5.5 19 3.5 20 6.5 C20.8 9 17.5 11.5 12 12 M12 12 C16.5 12.5 19 15 18 17.5 C17 19.5 13.5 18 12 14.5 M12 10 V14.5",
+   "dot": [
+    7.81,
+    5.44
+   ],
+   "tags": [
+    "insect",
+    "spring",
+    "garden",
+    "wings"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }

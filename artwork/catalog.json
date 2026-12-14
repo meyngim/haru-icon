@@ -10530,6 +10530,90 @@
    "hint": "idle, loved",
    "gesture": "drop",
    "status": "draft"
+  },
+  "message-circle-warning": {
+   "category": "Communication",
+   "tags": [
+    "alert",
+    "report",
+    "chat",
+    "problem"
+   ],
+   "hint": "idle, warning",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "message-circle-question": {
+   "category": "Communication",
+   "tags": [
+    "help",
+    "faq",
+    "ask",
+    "support"
+   ],
+   "hint": "idle, asking",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "clock-alert": {
+   "category": "Interface",
+   "tags": [
+    "late",
+    "overdue",
+    "deadline",
+    "warning"
+   ],
+   "hint": "idle, overdue",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "clock-x": {
+   "category": "Interface",
+   "tags": [
+    "cancelled",
+    "expired",
+    "missed",
+    "time"
+   ],
+   "hint": "idle, expired",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "move-diagonal-2": {
+   "category": "Interface",
+   "tags": [
+    "resize",
+    "diagonal",
+    "expand",
+    "scale"
+   ],
+   "hint": "idle, moving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "scan-eye": {
+   "category": "Interface",
+   "tags": [
+    "view",
+    "preview",
+    "scan",
+    "look"
+   ],
+   "hint": "idle, scanning",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "butterfly": {
+   "category": "Nature",
+   "tags": [
+    "insect",
+    "spring",
+    "garden",
+    "wings"
+   ],
+   "hint": "idle, fluttering",
+   "gesture": "fly",
+   "status": "draft"
   }
  }
 }
