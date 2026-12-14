@@ -11826,6 +11826,18 @@
    "hint": "idle, awarded",
    "gesture": "pop",
    "status": "draft"
+  },
+  "wand-sparkles": {
+   "category": "Interface",
+   "tags": [
+    "magic",
+    "ai",
+    "enhance",
+    "auto"
+   ],
+   "hint": "idle, casting",
+   "gesture": "tilt",
+   "status": "draft"
   }
  }
 }
