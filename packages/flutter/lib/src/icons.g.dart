@@ -10,62 +10,27 @@ abstract final class Haruicon {
   static final HaruiconData check = HaruiconData(
     name: 'check',
     gesture: 'draw',
-    dot: const Offset(18.36, 5.64),
+    dot: const Offset(19.5, 6.5),
     origin: const Offset(12.0, 12.0),
     loop: null,
-    area: Path()
-      ..moveTo(12.0, 3.0)
-      ..cubicTo(16.971, 3.0, 21.0, 7.029, 21.0, 12.0)
-      ..cubicTo(21.0, 16.971, 16.971, 21.0, 12.0, 21.0)
-      ..cubicTo(7.029, 21.0, 3.0, 16.971, 3.0, 12.0)
-      ..cubicTo(3.0, 7.029, 7.029, 3.0, 12.0, 3.0)
-      ..close(),
-    inner: Path()
-      ..moveTo(7.8, 12.3)
-      ..lineTo(10.7, 15.2)
-      ..lineTo(16.3, 9.3),
     path: Path()
-      ..moveTo(12.0, 3.0)
-      ..cubicTo(16.971, 3.0, 21.0, 7.029, 21.0, 12.0)
-      ..cubicTo(21.0, 16.971, 16.971, 21.0, 12.0, 21.0)
-      ..cubicTo(7.029, 21.0, 3.0, 16.971, 3.0, 12.0)
-      ..cubicTo(3.0, 7.029, 7.029, 3.0, 12.0, 3.0)
-      ..close()
-      ..moveTo(7.8, 12.3)
-      ..lineTo(10.7, 15.2)
-      ..lineTo(16.3, 9.3),
+      ..moveTo(4.5, 12.5)
+      ..lineTo(9.5, 17.5)
+      ..lineTo(19.5, 6.5),
   );
 
   /// Feedback: idle, dismissed. Gesture: pop.
   static final HaruiconData close = HaruiconData(
     name: 'close',
     gesture: 'pop',
-    dot: const Offset(18.36, 5.64),
+    dot: const Offset(18.0, 6.0),
     origin: const Offset(12.0, 12.0),
     loop: null,
-    area: Path()
-      ..moveTo(12.0, 3.0)
-      ..cubicTo(16.971, 3.0, 21.0, 7.029, 21.0, 12.0)
-      ..cubicTo(21.0, 16.971, 16.971, 21.0, 12.0, 21.0)
-      ..cubicTo(7.029, 21.0, 3.0, 16.971, 3.0, 12.0)
-      ..cubicTo(3.0, 7.029, 7.029, 3.0, 12.0, 3.0)
-      ..close(),
-    inner: Path()
-      ..moveTo(9.0, 9.0)
-      ..lineTo(15.0, 15.0)
-      ..moveTo(15.0, 9.0)
-      ..lineTo(9.0, 15.0),
     path: Path()
-      ..moveTo(12.0, 3.0)
-      ..cubicTo(16.971, 3.0, 21.0, 7.029, 21.0, 12.0)
-      ..cubicTo(21.0, 16.971, 16.971, 21.0, 12.0, 21.0)
-      ..cubicTo(7.029, 21.0, 3.0, 16.971, 3.0, 12.0)
-      ..cubicTo(3.0, 7.029, 7.029, 3.0, 12.0, 3.0)
-      ..close()
-      ..moveTo(9.0, 9.0)
-      ..lineTo(15.0, 15.0)
-      ..moveTo(15.0, 9.0)
-      ..lineTo(9.0, 15.0),
+      ..moveTo(6.0, 6.0)
+      ..lineTo(18.0, 18.0)
+      ..moveTo(18.0, 6.0)
+      ..lineTo(6.0, 18.0),
   );
 
   /// Feedback: idle, warning. Gesture: wobble.
@@ -864,19 +829,23 @@ abstract final class Haruicon {
   static final HaruiconData playPause = HaruiconData(
     name: 'play-pause',
     gesture: 'pop',
-    dot: const Offset(19.0, 12.0),
+    dot: const Offset(12.0, 12.0),
     origin: const Offset(12.0, 12.0),
     loop: null,
     area: Path()
-      ..moveTo(7.0, 4.5)
-      ..lineTo(19.0, 12.0)
-      ..lineTo(7.0, 19.5)
+      ..moveTo(3.5, 5.5)
+      ..lineTo(12.0, 12.0)
+      ..lineTo(3.5, 18.5)
       ..close(),
     path: Path()
-      ..moveTo(7.0, 4.5)
-      ..lineTo(19.0, 12.0)
-      ..lineTo(7.0, 19.5)
-      ..close(),
+      ..moveTo(3.5, 5.5)
+      ..lineTo(12.0, 12.0)
+      ..lineTo(3.5, 18.5)
+      ..close()
+      ..moveTo(15.5, 5.5)
+      ..lineTo(15.5, 18.5)
+      ..moveTo(20.0, 5.5)
+      ..lineTo(20.0, 18.5),
   );
 
   /// Media: on, muted. Gesture: beat.
@@ -2274,40 +2243,44 @@ abstract final class Haruicon {
   static final HaruiconData hospital = HaruiconData(
     name: 'hospital',
     gesture: 'pop',
-    dot: const Offset(20.0, 12.0),
+    dot: const Offset(12.0, 10.5),
     origin: const Offset(12.0, 12.0),
     loop: null,
+    part: Path()
+      ..moveTo(12.0, 8.0)
+      ..lineTo(12.0, 13.0)
+      ..moveTo(9.5, 10.5)
+      ..lineTo(14.5, 10.5),
     area: Path()
-      ..moveTo(6.5, 4.0)
-      ..lineTo(17.5, 4.0)
-      ..cubicTo(18.881, 4.0, 20.0, 5.119, 20.0, 6.5)
-      ..lineTo(20.0, 17.5)
-      ..cubicTo(20.0, 18.881, 18.881, 20.0, 17.5, 20.0)
-      ..lineTo(6.5, 20.0)
-      ..cubicTo(5.119, 20.0, 4.0, 18.881, 4.0, 17.5)
-      ..lineTo(4.0, 6.5)
-      ..cubicTo(4.0, 5.119, 5.119, 4.0, 6.5, 4.0)
+      ..moveTo(5.0, 21.0)
+      ..lineTo(5.0, 7.0)
+      ..cubicTo(5.0, 5.895, 5.895, 5.0, 7.0, 5.0)
+      ..lineTo(17.0, 5.0)
+      ..cubicTo(18.105, 5.0, 19.0, 5.895, 19.0, 7.0)
+      ..lineTo(19.0, 21.0)
       ..close(),
     inner: Path()
+      ..moveTo(10.0, 21.0)
+      ..lineTo(10.0, 17.5)
+      ..lineTo(14.0, 17.5)
+      ..lineTo(14.0, 21.0)
       ..moveTo(12.0, 8.0)
-      ..lineTo(12.0, 16.0)
-      ..moveTo(8.0, 12.0)
-      ..lineTo(16.0, 12.0),
+      ..lineTo(12.0, 13.0)
+      ..moveTo(9.5, 10.5)
+      ..lineTo(14.5, 10.5),
     path: Path()
-      ..moveTo(6.5, 4.0)
-      ..lineTo(17.5, 4.0)
-      ..cubicTo(18.881, 4.0, 20.0, 5.119, 20.0, 6.5)
-      ..lineTo(20.0, 17.5)
-      ..cubicTo(20.0, 18.881, 18.881, 20.0, 17.5, 20.0)
-      ..lineTo(6.5, 20.0)
-      ..cubicTo(5.119, 20.0, 4.0, 18.881, 4.0, 17.5)
-      ..lineTo(4.0, 6.5)
-      ..cubicTo(4.0, 5.119, 5.119, 4.0, 6.5, 4.0)
-      ..close()
-      ..moveTo(12.0, 8.0)
-      ..lineTo(12.0, 16.0)
-      ..moveTo(8.0, 12.0)
-      ..lineTo(16.0, 12.0),
+      ..moveTo(5.0, 21.0)
+      ..lineTo(5.0, 7.0)
+      ..cubicTo(5.0, 5.895, 5.895, 5.0, 7.0, 5.0)
+      ..lineTo(17.0, 5.0)
+      ..cubicTo(18.105, 5.0, 19.0, 5.895, 19.0, 7.0)
+      ..lineTo(19.0, 21.0)
+      ..moveTo(3.0, 21.0)
+      ..lineTo(21.0, 21.0)
+      ..moveTo(10.0, 21.0)
+      ..lineTo(10.0, 17.5)
+      ..lineTo(14.0, 17.5)
+      ..lineTo(14.0, 21.0),
   );
 
   /// Places: idle, filling. Gesture: drop.

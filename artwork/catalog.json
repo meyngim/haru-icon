@@ -11707,18 +11707,6 @@
    "gesture": "wobble",
    "status": "draft"
   },
-  "square-parking": {
-   "category": "Places",
-   "tags": [
-    "parking",
-    "car park",
-    "p",
-    "vehicle"
-   ],
-   "hint": "idle, parked",
-   "gesture": "pop",
-   "status": "draft"
-  },
   "shield-star": {
    "category": "Files and privacy",
    "tags": [
