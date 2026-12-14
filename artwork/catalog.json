@@ -11418,6 +11418,90 @@
    "hint": "idle, searching",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "unfold-vertical": {
+   "category": "Interface",
+   "tags": [
+    "expand",
+    "unfold",
+    "spread",
+    "open"
+   ],
+   "hint": "idle, unfolding",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "unfold-horizontal": {
+   "category": "Interface",
+   "tags": [
+    "expand",
+    "unfold",
+    "spread",
+    "open"
+   ],
+   "hint": "idle, unfolding",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "face-mask": {
+   "category": "Health",
+   "tags": [
+    "mask",
+    "protection",
+    "flu",
+    "hygiene"
+   ],
+   "hint": "idle, protected",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "grill": {
+   "category": "Everyday",
+   "tags": [
+    "barbecue",
+    "bbq",
+    "cooking",
+    "outdoor"
+   ],
+   "hint": "idle, grilling",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "fries": {
+   "category": "Everyday",
+   "tags": [
+    "fast food",
+    "chips",
+    "snack",
+    "potato"
+   ],
+   "hint": "idle, served",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "angry": {
+   "category": "Feedback",
+   "tags": [
+    "mad",
+    "upset",
+    "emotion",
+    "face"
+   ],
+   "hint": "idle, fuming",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "surprised": {
+   "category": "Feedback",
+   "tags": [
+    "shocked",
+    "wow",
+    "emotion",
+    "face"
+   ],
+   "hint": "idle, amazed",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }
