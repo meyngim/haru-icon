@@ -12084,6 +12084,114 @@
    "hint": "idle, glazed",
    "gesture": "spin",
    "status": "draft"
+  },
+  "shuttlecock": {
+   "category": "Sports and games",
+   "tags": [
+    "badminton",
+    "racket",
+    "sport",
+    "birdie"
+   ],
+   "hint": "idle, in flight",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "boxing-glove": {
+   "category": "Sports and games",
+   "tags": [
+    "fight",
+    "sport",
+    "punch",
+    "gym"
+   ],
+   "hint": "idle, ready",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "bow-arrow": {
+   "category": "Sports and games",
+   "tags": [
+    "archery",
+    "target",
+    "sport",
+    "shoot"
+   ],
+   "hint": "idle, drawn",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "ice-skate": {
+   "category": "Sports and games",
+   "tags": [
+    "hockey",
+    "winter",
+    "sport",
+    "skating"
+   ],
+   "hint": "idle, gliding",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "playing-card": {
+   "category": "Sports and games",
+   "tags": [
+    "cards",
+    "poker",
+    "game",
+    "heart"
+   ],
+   "hint": "idle, dealt",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "bowling-pin": {
+   "category": "Sports and games",
+   "tags": [
+    "bowling",
+    "strike",
+    "sport",
+    "game"
+   ],
+   "hint": "idle, standing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "pliers": {
+   "category": "Tools and craft",
+   "tags": [
+    "tool",
+    "grip",
+    "diy",
+    "repair"
+   ],
+   "hint": "idle, gripping",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "wheelbarrow": {
+   "category": "Tools and craft",
+   "tags": [
+    "garden",
+    "cart",
+    "diy",
+    "dig"
+   ],
+   "hint": "idle, loaded",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "yarn": {
+   "category": "Tools and craft",
+   "tags": [
+    "knit",
+    "wool",
+    "craft",
+    "sewing"
+   ],
+   "hint": "idle, unravelling",
+   "gesture": "spin",
+   "status": "draft"
   }
  }
 }
