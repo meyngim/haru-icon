@@ -10038,6 +10038,174 @@
    "hint": "idle, lowered",
    "gesture": "drop",
    "status": "draft"
+  },
+  "panel-left-open": {
+   "category": "Interface",
+   "tags": [
+    "sidebar",
+    "expand",
+    "show",
+    "panel"
+   ],
+   "hint": "idle, opening",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "panel-left-close": {
+   "category": "Interface",
+   "tags": [
+    "sidebar",
+    "collapse",
+    "hide",
+    "panel"
+   ],
+   "hint": "idle, closing",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "panel-right-open": {
+   "category": "Interface",
+   "tags": [
+    "sidebar",
+    "expand",
+    "show",
+    "inspector"
+   ],
+   "hint": "idle, opening",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "panel-right-close": {
+   "category": "Interface",
+   "tags": [
+    "sidebar",
+    "collapse",
+    "hide",
+    "inspector"
+   ],
+   "hint": "idle, closing",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "layout-panel-left": {
+   "category": "Interface",
+   "tags": [
+    "layout",
+    "dashboard",
+    "sections",
+    "grid"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "layout-panel-top": {
+   "category": "Interface",
+   "tags": [
+    "layout",
+    "dashboard",
+    "sections",
+    "header"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "arrow-down-to-dot": {
+   "category": "Navigation",
+   "tags": [
+    "download",
+    "arrive",
+    "down",
+    "target"
+   ],
+   "hint": "idle, arriving",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "arrow-up-from-dot": {
+   "category": "Navigation",
+   "tags": [
+    "upload",
+    "depart",
+    "up",
+    "start"
+   ],
+   "hint": "idle, departing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "mail-x": {
+   "category": "Communication",
+   "tags": [
+    "delete mail",
+    "email",
+    "failed",
+    "remove"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "mail-minus": {
+   "category": "Communication",
+   "tags": [
+    "remove mail",
+    "email",
+    "unsubscribe",
+    "less"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "scan-heart": {
+   "category": "Health",
+   "tags": [
+    "health check",
+    "heart rate",
+    "scan",
+    "vitals"
+   ],
+   "hint": "idle, scanning",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "usb": {
+   "category": "Devices",
+   "tags": [
+    "port",
+    "connector",
+    "cable",
+    "data"
+   ],
+   "hint": "idle, connected",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "separator-horizontal": {
+   "category": "Interface",
+   "tags": [
+    "divider",
+    "split",
+    "spacing",
+    "separate"
+   ],
+   "hint": "idle, separating",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "separator-vertical": {
+   "category": "Interface",
+   "tags": [
+    "divider",
+    "split",
+    "columns",
+    "separate"
+   ],
+   "hint": "idle, separating",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
