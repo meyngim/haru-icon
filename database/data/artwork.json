@@ -20499,6 +20499,140 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "rectangle-ellipsis",
+   "group": "Interface",
+   "hint": "idle, typing",
+   "gesture": "pop",
+   "d": "M4.5 7 H19.5 A2 2 0 0 1 21.5 9 V15 A2 2 0 0 1 19.5 17 H4.5 A2 2 0 0 1 2.5 15 V9 A2 2 0 0 1 4.5 7 Z M8 12 V12.01 M16 12 V12.01",
+   "dot": [
+    12,
+    12
+   ],
+   "part": "M12 12 V12.01",
+   "area": "M4.5 7 L19.5 7 C20.605 7 21.5 7.895 21.5 9 L21.5 15 C21.5 16.105 20.605 17 19.5 17 L4.5 17 C3.395 17 2.5 16.105 2.5 15 L2.5 9 C2.5 7.895 3.395 7 4.5 7 Z",
+   "inner": "M8 12 L8 12.01 M16 12 L16 12.01 M12 12 L12 12.01",
+   "tags": [
+    "password",
+    "input",
+    "field",
+    "hidden"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "grip",
+   "group": "Interface",
+   "hint": "idle, dragging",
+   "gesture": "nudge",
+   "d": "M5.5 5.5 V5.51 M12 5.5 V5.51 M18.5 5.5 V5.51 M5.5 12 V12.01 M18.5 12 V12.01 M5.5 18.5 V18.51 M12 18.5 V18.51 M18.5 18.5 V18.51",
+   "dot": [
+    12,
+    12
+   ],
+   "part": "M12 12 V12.01",
+   "tags": [
+    "drag",
+    "handle",
+    "dots",
+    "move"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "baseline",
+   "group": "Development",
+   "hint": "idle, active",
+   "gesture": "pop",
+   "d": "M6 16 L12 4 L18 16 M8.5 11 H15.5 M4 20 H20",
+   "dot": [
+    12,
+    4
+   ],
+   "tags": [
+    "text",
+    "typography",
+    "font",
+    "underline"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "spell-check",
+   "group": "Development",
+   "hint": "idle, checked",
+   "gesture": "pop",
+   "d": "M4 14 L8 5 L12 14 M5.5 11 H10.5 M12 18 L15 21 L21 15",
+   "dot": [
+    8,
+    5
+   ],
+   "tags": [
+    "spelling",
+    "proofread",
+    "text",
+    "correct"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "copy-check",
+   "group": "Actions",
+   "hint": "idle, copied",
+   "gesture": "pop",
+   "d": "M10.5 8.5 H18 A2 2 0 0 1 20 10.5 V18 A2 2 0 0 1 18 20 H10.5 A2 2 0 0 1 8.5 18 V10.5 A2 2 0 0 1 10.5 8.5 Z M5.5 15.5 H5 A1.5 1.5 0 0 1 3.5 14 V5 A1.5 1.5 0 0 1 5 3.5 H14 A1.5 1.5 0 0 1 15.5 5 V5.5 M11.5 14.5 L13.5 16.5 L17 13",
+   "dot": [
+    20,
+    11.2
+   ],
+   "area": "M10.5 8.5 L18 8.5 C19.105 8.5 20 9.395 20 10.5 L20 18 C20 19.105 19.105 20 18 20 L10.5 20 C9.395 20 8.5 19.105 8.5 18 L8.5 10.5 C8.5 9.395 9.395 8.5 10.5 8.5 Z",
+   "inner": "M11.5 14.5 L13.5 16.5 L17 13",
+   "tags": [
+    "copied",
+    "duplicate",
+    "done",
+    "clipboard"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "copy-plus",
+   "group": "Actions",
+   "hint": "idle, copied",
+   "gesture": "pop",
+   "d": "M10.5 8.5 H18 A2 2 0 0 1 20 10.5 V18 A2 2 0 0 1 18 20 H10.5 A2 2 0 0 1 8.5 18 V10.5 A2 2 0 0 1 10.5 8.5 Z M5.5 15.5 H5 A1.5 1.5 0 0 1 3.5 14 V5 A1.5 1.5 0 0 1 5 3.5 H14 A1.5 1.5 0 0 1 15.5 5 V5.5 M14.25 11.5 V17 M11.5 14.25 H17",
+   "dot": [
+    20,
+    11.2
+   ],
+   "area": "M10.5 8.5 L18 8.5 C19.105 8.5 20 9.395 20 10.5 L20 18 C20 19.105 19.105 20 18 20 L10.5 20 C9.395 20 8.5 19.105 8.5 18 L8.5 10.5 C8.5 9.395 9.395 8.5 10.5 8.5 Z",
+   "inner": "M14.25 11.5 L14.25 17 M11.5 14.25 L17 14.25",
+   "tags": [
+    "duplicate",
+    "add copy",
+    "clone",
+    "new"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }

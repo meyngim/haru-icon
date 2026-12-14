@@ -10770,6 +10770,78 @@
    "hint": "idle, added",
    "gesture": "swing",
    "status": "draft"
+  },
+  "rectangle-ellipsis": {
+   "category": "Interface",
+   "tags": [
+    "password",
+    "input",
+    "field",
+    "hidden"
+   ],
+   "hint": "idle, typing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "grip": {
+   "category": "Interface",
+   "tags": [
+    "drag",
+    "handle",
+    "dots",
+    "move"
+   ],
+   "hint": "idle, dragging",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "baseline": {
+   "category": "Development",
+   "tags": [
+    "text",
+    "typography",
+    "font",
+    "underline"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "spell-check": {
+   "category": "Development",
+   "tags": [
+    "spelling",
+    "proofread",
+    "text",
+    "correct"
+   ],
+   "hint": "idle, checked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "copy-check": {
+   "category": "Actions",
+   "tags": [
+    "copied",
+    "duplicate",
+    "done",
+    "clipboard"
+   ],
+   "hint": "idle, copied",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "copy-plus": {
+   "category": "Actions",
+   "tags": [
+    "duplicate",
+    "add copy",
+    "clone",
+    "new"
+   ],
+   "hint": "idle, copied",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }
