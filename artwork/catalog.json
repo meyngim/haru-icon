@@ -7374,6 +7374,306 @@
    "hint": "idle, active",
    "gesture": "pop",
    "status": "draft"
+  },
+  "sun-dim": {
+   "category": "Weather",
+   "tags": [
+    "dim",
+    "brightness",
+    "low light",
+    "display"
+   ],
+   "hint": "idle, dimmed",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "ghost": {
+   "category": "Feedback",
+   "tags": [
+    "halloween",
+    "spooky",
+    "boo",
+    "hidden"
+   ],
+   "hint": "idle, floating",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "firework": {
+   "category": "Feedback",
+   "tags": [
+    "celebrate",
+    "new year",
+    "party",
+    "sparkle"
+   ],
+   "hint": "idle, bursting",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "list-filter": {
+   "category": "Interface",
+   "tags": [
+    "filter",
+    "sort",
+    "refine",
+    "narrow"
+   ],
+   "hint": "idle, filtered",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "text-quote": {
+   "category": "Interface",
+   "tags": [
+    "quote",
+    "blockquote",
+    "citation",
+    "text"
+   ],
+   "hint": "idle, quoted",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "subtitles": {
+   "category": "Media",
+   "tags": [
+    "captions",
+    "cc",
+    "video",
+    "transcript"
+   ],
+   "hint": "idle, shown",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "touchpad": {
+   "category": "Devices",
+   "tags": [
+    "trackpad",
+    "laptop",
+    "mouse",
+    "pointer"
+   ],
+   "hint": "idle, tapped",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "ethernet-port": {
+   "category": "Devices",
+   "tags": [
+    "lan",
+    "network",
+    "cable",
+    "port"
+   ],
+   "hint": "idle, connected",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "life-buoy": {
+   "category": "Health",
+   "tags": [
+    "help",
+    "support",
+    "rescue",
+    "safety"
+   ],
+   "hint": "idle, floating",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "pencil-line": {
+   "category": "Actions",
+   "tags": [
+    "edit",
+    "write",
+    "sign",
+    "draw"
+   ],
+   "hint": "idle, writing",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "blend": {
+   "category": "Interface",
+   "tags": [
+    "mix",
+    "overlap",
+    "combine",
+    "venn"
+   ],
+   "hint": "idle, blended",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "clapperboard": {
+   "category": "Media",
+   "tags": [
+    "film",
+    "movie",
+    "action",
+    "scene"
+   ],
+   "hint": "idle, clapped",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "audio-lines": {
+   "category": "Media",
+   "tags": [
+    "sound",
+    "waveform",
+    "voice",
+    "audio"
+   ],
+   "hint": "idle, playing",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "scooter": {
+   "category": "Places",
+   "tags": [
+    "kick scooter",
+    "ride",
+    "commute",
+    "mobility"
+   ],
+   "hint": "idle, riding",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "ship-wheel": {
+   "category": "Places",
+   "tags": [
+    "helm",
+    "sailing",
+    "navigate",
+    "boat"
+   ],
+   "hint": "idle, steering",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "blinds": {
+   "category": "Everyday",
+   "tags": [
+    "window",
+    "shade",
+    "privacy",
+    "home"
+   ],
+   "hint": "idle, closed",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "dna": {
+   "category": "Health",
+   "tags": [
+    "genetics",
+    "biology",
+    "helix",
+    "science"
+   ],
+   "hint": "idle, twisting",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "plus-minus": {
+   "category": "Data",
+   "tags": [
+    "tolerance",
+    "approx",
+    "maths",
+    "range"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "option": {
+   "category": "Development",
+   "tags": [
+    "alt",
+    "key",
+    "mac",
+    "modifier"
+   ],
+   "hint": "idle, pressed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "delete": {
+   "category": "Development",
+   "tags": [
+    "backspace",
+    "erase",
+    "key",
+    "remove"
+   ],
+   "hint": "idle, deleted",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "space": {
+   "category": "Development",
+   "tags": [
+    "spacebar",
+    "key",
+    "keyboard",
+    "gap"
+   ],
+   "hint": "idle, pressed",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "tab": {
+   "category": "Development",
+   "tags": [
+    "indent",
+    "key",
+    "keyboard",
+    "next"
+   ],
+   "hint": "idle, pressed",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "square-root": {
+   "category": "Data",
+   "tags": [
+    "radical",
+    "maths",
+    "root",
+    "formula"
+   ],
+   "hint": "idle, active",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "not-equal": {
+   "category": "Data",
+   "tags": [
+    "different",
+    "unequal",
+    "maths",
+    "compare"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "signature": {
+   "category": "Files and privacy",
+   "tags": [
+    "sign",
+    "autograph",
+    "contract",
+    "approve"
+   ],
+   "hint": "idle, signing",
+   "gesture": "draw",
+   "status": "draft"
   }
  }
 }
