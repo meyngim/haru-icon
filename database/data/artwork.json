@@ -15920,6 +15920,538 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "alert-square",
+   "group": "Feedback",
+   "hint": "idle, alerted",
+   "gesture": "wobble",
+   "d": "M6 3.5 H18 A2.5 2.5 0 0 1 20.5 6 V18 A2.5 2.5 0 0 1 18 20.5 H6 A2.5 2.5 0 0 1 3.5 18 V6 A2.5 2.5 0 0 1 6 3.5 Z M12 7.5 V12.6",
+   "dot": [
+    12,
+    16.3
+   ],
+   "part": "M12 16.3 V16.31",
+   "area": "M6 3.5 L18 3.5 C19.381 3.5 20.5 4.619 20.5 6 L20.5 18 C20.5 19.381 19.381 20.5 18 20.5 L6 20.5 C4.619 20.5 3.5 19.381 3.5 18 L3.5 6 C3.5 4.619 4.619 3.5 6 3.5 Z",
+   "inner": "M12 7.5 L12 12.6 M12 16.3 L12 16.31",
+   "tags": [
+    "warning",
+    "error",
+    "attention",
+    "notice"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "pause-square",
+   "group": "Media",
+   "hint": "idle, paused",
+   "gesture": "pop",
+   "d": "M6 3.5 H18 A2.5 2.5 0 0 1 20.5 6 V18 A2.5 2.5 0 0 1 18 20.5 H6 A2.5 2.5 0 0 1 3.5 18 V6 A2.5 2.5 0 0 1 6 3.5 Z M10 9 V15 M14 9 V15",
+   "dot": [
+    20.5,
+    12
+   ],
+   "area": "M6 3.5 L18 3.5 C19.381 3.5 20.5 4.619 20.5 6 L20.5 18 C20.5 19.381 19.381 20.5 18 20.5 L6 20.5 C4.619 20.5 3.5 19.381 3.5 18 L3.5 6 C3.5 4.619 4.619 3.5 6 3.5 Z",
+   "inner": "M10 9 L10 15 M14 9 L14 15",
+   "tags": [
+    "pause",
+    "hold",
+    "wait",
+    "player"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "stop-square",
+   "group": "Media",
+   "hint": "idle, stopped",
+   "gesture": "pop",
+   "d": "M6 3.5 H18 A2.5 2.5 0 0 1 20.5 6 V18 A2.5 2.5 0 0 1 18 20.5 H6 A2.5 2.5 0 0 1 3.5 18 V6 A2.5 2.5 0 0 1 6 3.5 Z M10 9 H14 A1 1 0 0 1 15 10 V14 A1 1 0 0 1 14 15 H10 A1 1 0 0 1 9 14 V10 A1 1 0 0 1 10 9 Z",
+   "dot": [
+    20.5,
+    12
+   ],
+   "area": "M6 3.5 L18 3.5 C19.381 3.5 20.5 4.619 20.5 6 L20.5 18 C20.5 19.381 19.381 20.5 18 20.5 L6 20.5 C4.619 20.5 3.5 19.381 3.5 18 L3.5 6 C3.5 4.619 4.619 3.5 6 3.5 Z",
+   "inner": "M10 9 L14 9 C14.552 9 15 9.448 15 10 L15 14 C15 14.552 14.552 15 14 15 L10 15 C9.448 15 9 14.552 9 14 L9 10 C9 9.448 9.448 9 10 9 Z",
+   "tags": [
+    "stop",
+    "end",
+    "halt",
+    "player"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "chevron-down-square",
+   "group": "Navigation",
+   "hint": "idle, opened",
+   "gesture": "drop",
+   "d": "M6 3.5 H18 A2.5 2.5 0 0 1 20.5 6 V18 A2.5 2.5 0 0 1 18 20.5 H6 A2.5 2.5 0 0 1 3.5 18 V6 A2.5 2.5 0 0 1 6 3.5 Z M8 10.5 L12 14.5 L16 10.5",
+   "dot": [
+    20.5,
+    12
+   ],
+   "area": "M6 3.5 L18 3.5 C19.381 3.5 20.5 4.619 20.5 6 L20.5 18 C20.5 19.381 19.381 20.5 18 20.5 L6 20.5 C4.619 20.5 3.5 19.381 3.5 18 L3.5 6 C3.5 4.619 4.619 3.5 6 3.5 Z",
+   "inner": "M8 10.5 L12 14.5 L16 10.5",
+   "tags": [
+    "expand",
+    "more",
+    "open",
+    "down"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "chevron-up-square",
+   "group": "Navigation",
+   "hint": "idle, closed",
+   "gesture": "rise",
+   "d": "M6 3.5 H18 A2.5 2.5 0 0 1 20.5 6 V18 A2.5 2.5 0 0 1 18 20.5 H6 A2.5 2.5 0 0 1 3.5 18 V6 A2.5 2.5 0 0 1 6 3.5 Z M16 13.5 L12 9.5 L8 13.5",
+   "dot": [
+    20.5,
+    12
+   ],
+   "area": "M6 3.5 L18 3.5 C19.381 3.5 20.5 4.619 20.5 6 L20.5 18 C20.5 19.381 19.381 20.5 18 20.5 L6 20.5 C4.619 20.5 3.5 19.381 3.5 18 L3.5 6 C3.5 4.619 4.619 3.5 6 3.5 Z",
+   "inner": "M16 13.5 L12 9.5 L8 13.5",
+   "tags": [
+    "collapse",
+    "less",
+    "close",
+    "up"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "chevron-left-square",
+   "group": "Navigation",
+   "hint": "idle, moved",
+   "gesture": "back",
+   "d": "M6 3.5 H18 A2.5 2.5 0 0 1 20.5 6 V18 A2.5 2.5 0 0 1 18 20.5 H6 A2.5 2.5 0 0 1 3.5 18 V6 A2.5 2.5 0 0 1 6 3.5 Z M13.5 8 L9.5 12 L13.5 16",
+   "dot": [
+    12,
+    3.5
+   ],
+   "area": "M6 3.5 L18 3.5 C19.381 3.5 20.5 4.619 20.5 6 L20.5 18 C20.5 19.381 19.381 20.5 18 20.5 L6 20.5 C4.619 20.5 3.5 19.381 3.5 18 L3.5 6 C3.5 4.619 4.619 3.5 6 3.5 Z",
+   "inner": "M13.5 8 L9.5 12 L13.5 16",
+   "tags": [
+    "back",
+    "previous",
+    "left",
+    "return"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "chevron-right-square",
+   "group": "Navigation",
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "d": "M6 3.5 H18 A2.5 2.5 0 0 1 20.5 6 V18 A2.5 2.5 0 0 1 18 20.5 H6 A2.5 2.5 0 0 1 3.5 18 V6 A2.5 2.5 0 0 1 6 3.5 Z M10.5 16 L14.5 12 L10.5 8",
+   "dot": [
+    12,
+    3.5
+   ],
+   "area": "M6 3.5 L18 3.5 C19.381 3.5 20.5 4.619 20.5 6 L20.5 18 C20.5 19.381 19.381 20.5 18 20.5 L6 20.5 C4.619 20.5 3.5 19.381 3.5 18 L3.5 6 C3.5 4.619 4.619 3.5 6 3.5 Z",
+   "inner": "M10.5 16 L14.5 12 L10.5 8",
+   "tags": [
+    "next",
+    "forward",
+    "right",
+    "go"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "more-square",
+   "group": "Interface",
+   "hint": "idle, opened",
+   "gesture": "pop",
+   "d": "M6 3.5 H18 A2.5 2.5 0 0 1 20.5 6 V18 A2.5 2.5 0 0 1 18 20.5 H6 A2.5 2.5 0 0 1 3.5 18 V6 A2.5 2.5 0 0 1 6 3.5 Z M8 12 V12.01 M12 12 V12.01",
+   "dot": [
+    16,
+    12
+   ],
+   "part": "M16 12 V12.01",
+   "area": "M6 3.5 L18 3.5 C19.381 3.5 20.5 4.619 20.5 6 L20.5 18 C20.5 19.381 19.381 20.5 18 20.5 L6 20.5 C4.619 20.5 3.5 19.381 3.5 18 L3.5 6 C3.5 4.619 4.619 3.5 6 3.5 Z",
+   "inner": "M8 12 L8 12.01 M12 12 L12 12.01 M16 12 L16 12.01",
+   "tags": [
+    "options",
+    "menu",
+    "more",
+    "ellipsis"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "divide-square",
+   "group": "Data",
+   "hint": "idle, active",
+   "gesture": "pop",
+   "d": "M6 3.5 H18 A2.5 2.5 0 0 1 20.5 6 V18 A2.5 2.5 0 0 1 18 20.5 H6 A2.5 2.5 0 0 1 3.5 18 V6 A2.5 2.5 0 0 1 6 3.5 Z M7.5 12 H16.5 M12 8.5 V8.51",
+   "dot": [
+    12,
+    15.5
+   ],
+   "part": "M12 15.5 V15.51",
+   "area": "M6 3.5 L18 3.5 C19.381 3.5 20.5 4.619 20.5 6 L20.5 18 C20.5 19.381 19.381 20.5 18 20.5 L6 20.5 C4.619 20.5 3.5 19.381 3.5 18 L3.5 6 C3.5 4.619 4.619 3.5 6 3.5 Z",
+   "inner": "M7.5 12 L16.5 12 M12 8.5 L12 8.51 M12 15.5 L12 15.51",
+   "tags": [
+    "division",
+    "split",
+    "maths",
+    "ratio"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "octagon-minus",
+   "group": "Feedback",
+   "hint": "idle, stopped",
+   "gesture": "pop",
+   "d": "M15.64 3.22 L20.78 8.36 L20.78 15.64 L15.64 20.78 L8.36 20.78 L3.22 15.64 L3.22 8.36 L8.36 3.22 Z M8 12 H16",
+   "dot": [
+    15.64,
+    3.22
+   ],
+   "area": "M15.64 3.22 L20.78 8.36 L20.78 15.64 L15.64 20.78 L8.36 20.78 L3.22 15.64 L3.22 8.36 L8.36 3.22 Z",
+   "inner": "M8 12 L16 12",
+   "tags": [
+    "stop",
+    "remove",
+    "block",
+    "no entry"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "file-output",
+   "group": "Files and privacy",
+   "hint": "idle, exported",
+   "gesture": "nudge",
+   "d": "M14 3.5 H7 A1.5 1.5 0 0 0 5.5 5 V19 A1.5 1.5 0 0 0 7 20.5 H17 A1.5 1.5 0 0 0 18.5 19 V8 Z M14 3.5 V8 H18.5 M9 14 H15 M12.5 11.5 L15 14 L12.5 16.5",
+   "dot": [
+    18.5,
+    12.5
+   ],
+   "area": "M14 3.5 L7 3.5 C6.172 3.5 5.5 4.172 5.5 5 L5.5 19 C5.5 19.828 6.172 20.5 7 20.5 L17 20.5 C17.828 20.5 18.5 19.828 18.5 19 L18.5 8 Z",
+   "inner": "M9 14 L15 14 M12.5 11.5 L15 14 L12.5 16.5",
+   "cross": "M14 3.5 L14 8 L18.5 8",
+   "tags": [
+    "export",
+    "send",
+    "share",
+    "document"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "file-input",
+   "group": "Files and privacy",
+   "hint": "idle, imported",
+   "gesture": "back",
+   "d": "M14 3.5 H7 A1.5 1.5 0 0 0 5.5 5 V19 A1.5 1.5 0 0 0 7 20.5 H17 A1.5 1.5 0 0 0 18.5 19 V8 Z M14 3.5 V8 H18.5 M15 14 H9 M11.5 11.5 L9 14 L11.5 16.5",
+   "dot": [
+    18.5,
+    12.5
+   ],
+   "area": "M14 3.5 L7 3.5 C6.172 3.5 5.5 4.172 5.5 5 L5.5 19 C5.5 19.828 6.172 20.5 7 20.5 L17 20.5 C17.828 20.5 18.5 19.828 18.5 19 L18.5 8 Z",
+   "inner": "M15 14 L9 14 M11.5 11.5 L9 14 L11.5 16.5",
+   "cross": "M14 3.5 L14 8 L18.5 8",
+   "tags": [
+    "import",
+    "receive",
+    "load",
+    "document"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "folder-input",
+   "group": "Files and privacy",
+   "hint": "idle, imported",
+   "gesture": "nudge",
+   "d": "M5 5.5 H9.5 L11.5 7.5 H19 A1.5 1.5 0 0 1 20.5 9 V17.5 A1.5 1.5 0 0 1 19 19 H5 A1.5 1.5 0 0 1 3.5 17.5 V7 A1.5 1.5 0 0 1 5 5.5 Z M8.5 13.25 H15 M12.5 10.75 L15 13.25 L12.5 15.75",
+   "dot": [
+    20.5,
+    12
+   ],
+   "area": "M5 5.5 L9.5 5.5 L11.5 7.5 L19 7.5 C19.828 7.5 20.5 8.172 20.5 9 L20.5 17.5 C20.5 18.328 19.828 19 19 19 L5 19 C4.172 19 3.5 18.328 3.5 17.5 L3.5 7 C3.5 6.172 4.172 5.5 5 5.5 Z",
+   "inner": "M8.5 13.25 L15 13.25 M12.5 10.75 L15 13.25 L12.5 15.75",
+   "tags": [
+    "import",
+    "move in",
+    "directory",
+    "add"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "folder-output",
+   "group": "Files and privacy",
+   "hint": "idle, exported",
+   "gesture": "back",
+   "d": "M5 5.5 H9.5 L11.5 7.5 H19 A1.5 1.5 0 0 1 20.5 9 V17.5 A1.5 1.5 0 0 1 19 19 H5 A1.5 1.5 0 0 1 3.5 17.5 V7 A1.5 1.5 0 0 1 5 5.5 Z M15.5 13.25 H9 M11.5 10.75 L9 13.25 L11.5 15.75",
+   "dot": [
+    20.5,
+    12
+   ],
+   "area": "M5 5.5 L9.5 5.5 L11.5 7.5 L19 7.5 C19.828 7.5 20.5 8.172 20.5 9 L20.5 17.5 C20.5 18.328 19.828 19 19 19 L5 19 C4.172 19 3.5 18.328 3.5 17.5 L3.5 7 C3.5 6.172 4.172 5.5 5 5.5 Z",
+   "inner": "M15.5 13.25 L9 13.25 M11.5 10.75 L9 13.25 L11.5 15.75",
+   "tags": [
+    "export",
+    "move out",
+    "directory",
+    "share"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "clipboard-minus",
+   "group": "Files and privacy",
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "d": "M9 4.5 H7 A2 2 0 0 0 5 6.5 V19 A2 2 0 0 0 7 21 H17 A2 2 0 0 0 19 19 V6.5 A2 2 0 0 0 17 4.5 H15 M9 13.5 H15 M10 3 H14 A1 1 0 0 1 15 4 V5 A1 1 0 0 1 14 6 H10 A1 1 0 0 1 9 5 V4 A1 1 0 0 1 10 3 Z",
+   "dot": [
+    19,
+    12
+   ],
+   "area": "M7 4.5 L17 4.5 C18.105 4.5 19 5.395 19 6.5 L19 19 C19 20.105 18.105 21 17 21 L7 21 C5.895 21 5 20.105 5 19 L5 6.5 C5 5.395 5.895 4.5 7 4.5 Z",
+   "inner": "M9 13.5 L15 13.5",
+   "cross": "M10 3 L14 3 C14.552 3 15 3.448 15 4 L15 5 C15 5.552 14.552 6 14 6 L10 6 C9.448 6 9 5.552 9 5 L9 4 C9 3.448 9.448 3 10 3 Z",
+   "tags": [
+    "remove",
+    "task",
+    "delete",
+    "list"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "message-minus",
+   "group": "Communication",
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "d": "M6 4 H18 A2 2 0 0 1 20 6 V14.5 A2 2 0 0 1 18 16.5 H10.5 L6 20 V16.5 A2 2 0 0 1 4 14.5 V6 A2 2 0 0 1 6 4 Z M8.5 10.25 H15.5",
+   "dot": [
+    20,
+    10
+   ],
+   "area": "M6 4 L18 4 C19.105 4 20 4.895 20 6 L20 14.5 C20 15.605 19.105 16.5 18 16.5 L10.5 16.5 L6 20 L6 16.5 C4.895 16.5 4 15.605 4 14.5 L4 6 C4 4.895 4.895 4 6 4 Z",
+   "inner": "M8.5 10.25 L15.5 10.25",
+   "tags": [
+    "remove",
+    "chat",
+    "delete",
+    "hide"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "message-circle-plus",
+   "group": "Communication",
+   "hint": "idle, added",
+   "gesture": "pop",
+   "d": "M20.5 12 A8.5 8.5 0 0 1 7.6 19.3 L3.5 20.5 L4.7 16.4 A8.5 8.5 0 1 1 20.5 12 Z M12 8.5 V15.5 M8.5 12 H15.5",
+   "dot": [
+    18.01,
+    5.99
+   ],
+   "area": "M20.5 12 C20.51 15.073 18.861 17.912 16.186 19.425 C13.512 20.938 10.229 20.891 7.6 19.3 L3.5 20.5 L4.7 16.4 C2.865 13.323 3.156 9.426 5.428 6.656 C7.699 3.886 11.464 2.837 14.841 4.035 C18.217 5.232 20.481 8.418 20.5 12 Z",
+   "inner": "M12 8.5 L12 15.5 M8.5 12 L15.5 12",
+   "tags": [
+    "new chat",
+    "add",
+    "comment",
+    "reply"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "message-circle-x",
+   "group": "Communication",
+   "hint": "idle, removed",
+   "gesture": "wobble",
+   "d": "M20.5 12 A8.5 8.5 0 0 1 7.6 19.3 L3.5 20.5 L4.7 16.4 A8.5 8.5 0 1 1 20.5 12 Z M9.5 9.5 L14.5 14.5 M14.5 9.5 L9.5 14.5",
+   "dot": [
+    18.01,
+    5.99
+   ],
+   "area": "M20.5 12 C20.51 15.073 18.861 17.912 16.186 19.425 C13.512 20.938 10.229 20.891 7.6 19.3 L3.5 20.5 L4.7 16.4 C2.865 13.323 3.156 9.426 5.428 6.656 C7.699 3.886 11.464 2.837 14.841 4.035 C18.217 5.232 20.481 8.418 20.5 12 Z",
+   "inner": "M9.5 9.5 L14.5 14.5 M14.5 9.5 L9.5 14.5",
+   "tags": [
+    "delete",
+    "remove",
+    "chat",
+    "close"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "message-circle-check",
+   "group": "Communication",
+   "hint": "idle, read",
+   "gesture": "pop",
+   "d": "M20.5 12 A8.5 8.5 0 0 1 7.6 19.3 L3.5 20.5 L4.7 16.4 A8.5 8.5 0 1 1 20.5 12 Z M8.5 12 L11 14.5 L15.5 10",
+   "dot": [
+    18.01,
+    5.99
+   ],
+   "area": "M20.5 12 C20.51 15.073 18.861 17.912 16.186 19.425 C13.512 20.938 10.229 20.891 7.6 19.3 L3.5 20.5 L4.7 16.4 C2.865 13.323 3.156 9.426 5.428 6.656 C7.699 3.886 11.464 2.837 14.841 4.035 C18.217 5.232 20.481 8.418 20.5 12 Z",
+   "inner": "M8.5 12 L11 14.5 L15.5 10",
+   "tags": [
+    "read",
+    "sent",
+    "chat",
+    "done"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "message-circle-dots",
+   "group": "Communication",
+   "hint": "idle, typing",
+   "gesture": "blink",
+   "d": "M20.5 12 A8.5 8.5 0 0 1 7.6 19.3 L3.5 20.5 L4.7 16.4 A8.5 8.5 0 1 1 20.5 12 Z M8 12 V12.01 M12 12 V12.01",
+   "dot": [
+    16,
+    12
+   ],
+   "part": "M16 12 V12.01",
+   "area": "M20.5 12 C20.51 15.073 18.861 17.912 16.186 19.425 C13.512 20.938 10.229 20.891 7.6 19.3 L3.5 20.5 L4.7 16.4 C2.865 13.323 3.156 9.426 5.428 6.656 C7.699 3.886 11.464 2.837 14.841 4.035 C18.217 5.232 20.481 8.418 20.5 12 Z",
+   "inner": "M8 12 L8 12.01 M12 12 L12 12.01 M16 12 L16 12.01",
+   "tags": [
+    "typing",
+    "chat",
+    "waiting",
+    "reply"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "cloud-minus",
+   "group": "Files and privacy",
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "d": "M6.62 18.27 C4.23 18.38 2.2 16.52 2.09 14.12 C1.98 11.72 3.84 9.69 6.24 9.59 C6.9 7.35 8.84 5.73 11.16 5.48 C13.48 5.23 15.72 6.39 16.85 8.43 C19.57 8.46 21.75 10.68 21.73 13.4 C21.7 16.12 19.48 18.3 16.76 18.27 Z M9.25 12.25 H14.75",
+   "dot": [
+    11.55,
+    5.44
+   ],
+   "area": "M6.62 18.27 C4.23 18.38 2.2 16.52 2.09 14.12 C1.98 11.72 3.84 9.69 6.24 9.59 C6.9 7.35 8.84 5.73 11.16 5.48 C13.48 5.23 15.72 6.39 16.85 8.43 C19.57 8.46 21.75 10.68 21.73 13.4 C21.7 16.12 19.48 18.3 16.76 18.27 Z",
+   "inner": "M9.25 12.25 L14.75 12.25",
+   "tags": [
+    "remove",
+    "delete",
+    "storage",
+    "sync"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "list-x",
+   "group": "Interface",
+   "hint": "idle, removed",
+   "gesture": "wobble",
+   "d": "M4 6.5 H16 M4 12 H16 M4 18 H11 M15 15.5 L20 20.5 M20 15.5 L15 20.5",
+   "dot": [
+    20,
+    15.5
+   ],
+   "tags": [
+    "remove item",
+    "clear",
+    "list",
+    "delete"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "list-check",
+   "group": "Interface",
+   "hint": "idle, checked",
+   "gesture": "pop",
+   "d": "M4 6.5 H16 M4 12 H16 M4 18 H11 M14.5 18 L16.5 20 L20.5 16",
+   "dot": [
+    20.5,
+    16
+   ],
+   "tags": [
+    "todo",
+    "done",
+    "list",
+    "task"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }

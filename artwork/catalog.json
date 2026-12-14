@@ -8322,6 +8322,282 @@
    "hint": "idle, developing",
    "gesture": "tilt",
    "status": "draft"
+  },
+  "alert-square": {
+   "category": "Feedback",
+   "tags": [
+    "warning",
+    "error",
+    "attention",
+    "notice"
+   ],
+   "hint": "idle, alerted",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "pause-square": {
+   "category": "Media",
+   "tags": [
+    "pause",
+    "hold",
+    "wait",
+    "player"
+   ],
+   "hint": "idle, paused",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "stop-square": {
+   "category": "Media",
+   "tags": [
+    "stop",
+    "end",
+    "halt",
+    "player"
+   ],
+   "hint": "idle, stopped",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "chevron-down-square": {
+   "category": "Navigation",
+   "tags": [
+    "expand",
+    "more",
+    "open",
+    "down"
+   ],
+   "hint": "idle, opened",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "chevron-up-square": {
+   "category": "Navigation",
+   "tags": [
+    "collapse",
+    "less",
+    "close",
+    "up"
+   ],
+   "hint": "idle, closed",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "chevron-left-square": {
+   "category": "Navigation",
+   "tags": [
+    "back",
+    "previous",
+    "left",
+    "return"
+   ],
+   "hint": "idle, moved",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "chevron-right-square": {
+   "category": "Navigation",
+   "tags": [
+    "next",
+    "forward",
+    "right",
+    "go"
+   ],
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "more-square": {
+   "category": "Interface",
+   "tags": [
+    "options",
+    "menu",
+    "more",
+    "ellipsis"
+   ],
+   "hint": "idle, opened",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "divide-square": {
+   "category": "Data",
+   "tags": [
+    "division",
+    "split",
+    "maths",
+    "ratio"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "octagon-minus": {
+   "category": "Feedback",
+   "tags": [
+    "stop",
+    "remove",
+    "block",
+    "no entry"
+   ],
+   "hint": "idle, stopped",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "file-output": {
+   "category": "Files and privacy",
+   "tags": [
+    "export",
+    "send",
+    "share",
+    "document"
+   ],
+   "hint": "idle, exported",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "file-input": {
+   "category": "Files and privacy",
+   "tags": [
+    "import",
+    "receive",
+    "load",
+    "document"
+   ],
+   "hint": "idle, imported",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "folder-input": {
+   "category": "Files and privacy",
+   "tags": [
+    "import",
+    "move in",
+    "directory",
+    "add"
+   ],
+   "hint": "idle, imported",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "folder-output": {
+   "category": "Files and privacy",
+   "tags": [
+    "export",
+    "move out",
+    "directory",
+    "share"
+   ],
+   "hint": "idle, exported",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "clipboard-minus": {
+   "category": "Files and privacy",
+   "tags": [
+    "remove",
+    "task",
+    "delete",
+    "list"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "message-minus": {
+   "category": "Communication",
+   "tags": [
+    "remove",
+    "chat",
+    "delete",
+    "hide"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "message-circle-plus": {
+   "category": "Communication",
+   "tags": [
+    "new chat",
+    "add",
+    "comment",
+    "reply"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "message-circle-x": {
+   "category": "Communication",
+   "tags": [
+    "delete",
+    "remove",
+    "chat",
+    "close"
+   ],
+   "hint": "idle, removed",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "message-circle-check": {
+   "category": "Communication",
+   "tags": [
+    "read",
+    "sent",
+    "chat",
+    "done"
+   ],
+   "hint": "idle, read",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "message-circle-dots": {
+   "category": "Communication",
+   "tags": [
+    "typing",
+    "chat",
+    "waiting",
+    "reply"
+   ],
+   "hint": "idle, typing",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "cloud-minus": {
+   "category": "Files and privacy",
+   "tags": [
+    "remove",
+    "delete",
+    "storage",
+    "sync"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "list-x": {
+   "category": "Interface",
+   "tags": [
+    "remove item",
+    "clear",
+    "list",
+    "delete"
+   ],
+   "hint": "idle, removed",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "list-check": {
+   "category": "Interface",
+   "tags": [
+    "todo",
+    "done",
+    "list",
+    "task"
+   ],
+   "hint": "idle, checked",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }
