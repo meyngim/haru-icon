@@ -9426,6 +9426,198 @@
    "hint": "idle, steering",
    "gesture": "spin",
    "status": "draft"
+  },
+  "windsock": {
+   "category": "Weather",
+   "tags": [
+    "wind",
+    "airport",
+    "direction",
+    "breeze"
+   ],
+   "hint": "idle, blowing",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "fire-extinguisher": {
+   "category": "Health",
+   "tags": [
+    "fire",
+    "safety",
+    "emergency",
+    "extinguish"
+   ],
+   "hint": "idle, ready",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "pickaxe": {
+   "category": "Everyday",
+   "tags": [
+    "mining",
+    "dig",
+    "tool",
+    "rock"
+   ],
+   "hint": "idle, digging",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "broom": {
+   "category": "Everyday",
+   "tags": [
+    "sweep",
+    "clean",
+    "chores",
+    "tidy"
+   ],
+   "hint": "idle, sweeping",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "palm-tree": {
+   "category": "Nature",
+   "tags": [
+    "beach",
+    "tropical",
+    "holiday",
+    "island"
+   ],
+   "hint": "idle, swaying",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "wood": {
+   "category": "Nature",
+   "tags": [
+    "log",
+    "timber",
+    "firewood",
+    "lumber"
+   ],
+   "hint": "idle, stacked",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "app-window": {
+   "category": "Interface",
+   "tags": [
+    "window",
+    "browser",
+    "app",
+    "program"
+   ],
+   "hint": "idle, opened",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "notification-square": {
+   "category": "Communication",
+   "tags": [
+    "badge",
+    "unread",
+    "alert",
+    "app"
+   ],
+   "hint": "idle, unread",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "file-heart": {
+   "category": "Files and privacy",
+   "tags": [
+    "favourite",
+    "file",
+    "saved",
+    "loved"
+   ],
+   "hint": "idle, loved",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "file-lock": {
+   "category": "Files and privacy",
+   "tags": [
+    "private",
+    "secure",
+    "locked",
+    "file"
+   ],
+   "hint": "idle, locked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "file-key": {
+   "category": "Files and privacy",
+   "tags": [
+    "secret",
+    "key",
+    "access",
+    "file"
+   ],
+   "hint": "idle, unlocked",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "git-compare": {
+   "category": "Development",
+   "tags": [
+    "diff",
+    "compare",
+    "git",
+    "changes"
+   ],
+   "hint": "idle, comparing",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "git-pull-request-closed": {
+   "category": "Development",
+   "tags": [
+    "closed",
+    "rejected",
+    "pull request",
+    "git"
+   ],
+   "hint": "idle, closed",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "git-branch-plus": {
+   "category": "Development",
+   "tags": [
+    "new branch",
+    "git",
+    "add",
+    "fork"
+   ],
+   "hint": "idle, created",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "calendar-search": {
+   "category": "Data",
+   "tags": [
+    "find date",
+    "schedule",
+    "lookup",
+    "calendar"
+   ],
+   "hint": "idle, searching",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "user-search": {
+   "category": "Interface",
+   "tags": [
+    "find people",
+    "lookup",
+    "member",
+    "search"
+   ],
+   "hint": "idle, searching",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
