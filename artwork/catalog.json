@@ -6414,6 +6414,258 @@
    "hint": "idle, removed",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "car-front": {
+   "category": "Places",
+   "tags": [
+    "car",
+    "vehicle",
+    "drive",
+    "auto"
+   ],
+   "hint": "idle, driving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "tram": {
+   "category": "Places",
+   "tags": [
+    "train",
+    "streetcar",
+    "transit",
+    "rail"
+   ],
+   "hint": "idle, moving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "parachute": {
+   "category": "Places",
+   "tags": [
+    "skydive",
+    "drop",
+    "delivery",
+    "air"
+   ],
+   "hint": "idle, floating",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "road": {
+   "category": "Places",
+   "tags": [
+    "street",
+    "route",
+    "highway",
+    "drive"
+   ],
+   "hint": "idle, driving",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "virus": {
+   "category": "Health",
+   "tags": [
+    "germ",
+    "bacteria",
+    "infection",
+    "covid"
+   ],
+   "hint": "idle, spreading",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "syringe": {
+   "category": "Health",
+   "tags": [
+    "vaccine",
+    "injection",
+    "needle",
+    "medicine"
+   ],
+   "hint": "idle, injecting",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "pill-bottle": {
+   "category": "Health",
+   "tags": [
+    "medicine",
+    "pharmacy",
+    "pills",
+    "prescription"
+   ],
+   "hint": "idle, opened",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "toy-brick": {
+   "category": "Everyday",
+   "tags": [
+    "lego",
+    "build",
+    "toy",
+    "block"
+   ],
+   "hint": "idle, stacked",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "shapes": {
+   "category": "Interface",
+   "tags": [
+    "design",
+    "geometry",
+    "objects",
+    "elements"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "window": {
+   "category": "Places",
+   "tags": [
+    "home",
+    "frame",
+    "glass",
+    "view"
+   ],
+   "hint": "idle, opened",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "fence": {
+   "category": "Places",
+   "tags": [
+    "garden",
+    "border",
+    "boundary",
+    "yard"
+   ],
+   "hint": "idle, built",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "castle": {
+   "category": "Places",
+   "tags": [
+    "fort",
+    "kingdom",
+    "palace",
+    "fantasy"
+   ],
+   "hint": "idle, active",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "ferris-wheel": {
+   "category": "Places",
+   "tags": [
+    "fair",
+    "carnival",
+    "ride",
+    "fun"
+   ],
+   "hint": "idle, turning",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "area-chart": {
+   "category": "Data",
+   "tags": [
+    "chart",
+    "trend",
+    "volume",
+    "analytics"
+   ],
+   "hint": "idle, rising",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "chart-spline": {
+   "category": "Data",
+   "tags": [
+    "curve",
+    "trend",
+    "smooth",
+    "graph"
+   ],
+   "hint": "idle, rising",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "vault": {
+   "category": "Everyday",
+   "tags": [
+    "safe",
+    "bank",
+    "secure",
+    "money"
+   ],
+   "hint": "idle, locked",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "scan-barcode": {
+   "category": "Everyday",
+   "tags": [
+    "scan",
+    "product",
+    "checkout",
+    "price"
+   ],
+   "hint": "idle, scanned",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "radio-tower": {
+   "category": "Devices",
+   "tags": [
+    "broadcast",
+    "signal",
+    "antenna",
+    "transmit"
+   ],
+   "hint": "idle, broadcasting",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "bucket": {
+   "category": "Everyday",
+   "tags": [
+    "pail",
+    "water",
+    "clean",
+    "garden"
+   ],
+   "hint": "idle, filled",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "potted-plant": {
+   "category": "Nature",
+   "tags": [
+    "plant",
+    "pot",
+    "home",
+    "grow"
+   ],
+   "hint": "idle, growing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "toolbox": {
+   "category": "Development",
+   "tags": [
+    "tools",
+    "repair",
+    "kit",
+    "fix"
+   ],
+   "hint": "idle, opened",
+   "gesture": "drop",
+   "status": "draft"
   }
  }
 }

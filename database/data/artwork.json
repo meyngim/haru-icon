@@ -12336,6 +12336,479 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "car-front",
+   "group": "Places",
+   "hint": "idle, driving",
+   "gesture": "nudge",
+   "d": "M4 18.05 V12 L6 7 A2 2 0 0 1 7.9 5.5 H16.1 A2 2 0 0 1 18 7 L20 12 V18.05 Z M4 12 H20 M6.5 18.05 V20.5 M17.5 18.05 V20.5 M16.5 15.02 V15.03",
+   "dot": [
+    7.5,
+    15.02
+   ],
+   "part": "M7.5 15.02 V15.03",
+   "area": "M4 18.05 L4 12 L6 7 C6.224 6.13 7.002 5.516 7.9 5.5 L16.1 5.5 C16.998 5.516 17.776 6.13 18 7 L20 12 L20 18.05 Z",
+   "inner": "M4 12 L20 12 M16.5 15.02 L16.5 15.03 M7.5 15.02 L7.5 15.03",
+   "tags": [
+    "car",
+    "vehicle",
+    "drive",
+    "auto"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "tram",
+   "group": "Places",
+   "hint": "idle, moving",
+   "gesture": "nudge",
+   "d": "M8 3.5 H16 A3 3 0 0 1 19 6.5 V14.5 A3 3 0 0 1 16 17.5 H8 A3 3 0 0 1 5 14.5 V6.5 A3 3 0 0 1 8 3.5 Z M5 11 H19 M8.5 21 L10 17.5 M15.5 21 L14 17.5 M15.5 14.25 V14.26",
+   "dot": [
+    8.5,
+    14.25
+   ],
+   "part": "M8.5 14.25 V14.26",
+   "area": "M8 3.5 L16 3.5 C17.657 3.5 19 4.843 19 6.5 L19 14.5 C19 16.157 17.657 17.5 16 17.5 L8 17.5 C6.343 17.5 5 16.157 5 14.5 L5 6.5 C5 4.843 6.343 3.5 8 3.5 Z",
+   "inner": "M5 11 L19 11 M15.5 14.25 L15.5 14.26 M8.5 14.25 L8.5 14.26",
+   "tags": [
+    "train",
+    "streetcar",
+    "transit",
+    "rail"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "parachute",
+   "group": "Places",
+   "hint": "idle, floating",
+   "gesture": "drop",
+   "d": "M3 11 A9 8 0 0 1 21 11 Z M3 11 L12 18 M21 11 L12 18 M12 11 V18 M11 18 H13 A1 1 0 0 1 14 19 V20.5 A1 1 0 0 1 13 21.5 H11 A1 1 0 0 1 10 20.5 V19 A1 1 0 0 1 11 18 Z",
+   "dot": [
+    12,
+    3
+   ],
+   "area": "M3 11 C3 6.582 7.029 3 12 3 C16.971 3 21 6.582 21 11 Z M11 18 L13 18 C13.552 18 14 18.448 14 19 L14 20.5 C14 21.052 13.552 21.5 13 21.5 L11 21.5 C10.448 21.5 10 21.052 10 20.5 L10 19 C10 18.448 10.448 18 11 18 Z",
+   "tags": [
+    "skydive",
+    "drop",
+    "delivery",
+    "air"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "road",
+   "group": "Places",
+   "hint": "idle, driving",
+   "gesture": "draw",
+   "d": "M7 3 L4 21 M17 3 L20 21 M12 4 V6.5 M12 10.5 V13.5 M12 17.5 V20.5",
+   "dot": [
+    12,
+    4
+   ],
+   "tags": [
+    "street",
+    "route",
+    "highway",
+    "drive"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "virus",
+   "group": "Health",
+   "hint": "idle, spreading",
+   "gesture": "spin",
+   "d": "M17 12 L20 12 M15.54 15.54 L17.66 17.66 M12 17 L12 20 M8.46 15.54 L6.34 17.66 M7 12 L4 12 M8.46 8.46 L6.34 6.34 M12 7 L12 4 M15.54 8.46 L17.66 6.34 M12 7 A5 5 0 1 1 12 17 A5 5 0 1 1 12 7 Z",
+   "dot": [
+    12,
+    12
+   ],
+   "part": "M12 12 V12.01",
+   "area": "M12 7 C14.761 7 17 9.239 17 12 C17 14.761 14.761 17 12 17 C9.239 17 7 14.761 7 12 C7 9.239 9.239 7 12 7 Z",
+   "inner": "M12 12 L12 12.01",
+   "tags": [
+    "germ",
+    "bacteria",
+    "infection",
+    "covid"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "syringe",
+   "group": "Health",
+   "hint": "idle, injecting",
+   "gesture": "tilt",
+   "d": "M4.93 14.83 L12.35 7.4 L16.6 11.65 L9.17 19.07 Z M14.47 9.53 L17.3 6.7 M15.54 4.93 L19.07 8.46 M7.05 16.95 L4.22 19.78 M7.05 12.71 L8.46 14.12 M9.53 10.23 L10.94 11.65",
+   "dot": [
+    15.54,
+    4.93
+   ],
+   "area": "M4.93 14.83 L12.35 7.4 L16.6 11.65 L9.17 19.07 Z",
+   "cross": "M7.05 12.71 L8.46 14.12 M9.53 10.23 L10.94 11.65",
+   "tags": [
+    "vaccine",
+    "injection",
+    "needle",
+    "medicine"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "pill-bottle",
+   "group": "Health",
+   "hint": "idle, opened",
+   "gesture": "wobble",
+   "d": "M6 3.5 H18 V7.5 H6 Z M7 7.5 V19 A2 2 0 0 0 9 21 H15 A2 2 0 0 0 17 19 V7.5 M7 12 H17 M7 16.5 H17",
+   "dot": [
+    18,
+    3.5
+   ],
+   "area": "M6 3.5 L18 3.5 L18 7.5 L6 7.5 Z",
+   "tags": [
+    "medicine",
+    "pharmacy",
+    "pills",
+    "prescription"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "toy-brick",
+   "group": "Everyday",
+   "hint": "idle, stacked",
+   "gesture": "drop",
+   "d": "M5 9 H19 A2 2 0 0 1 21 11 V18 A2 2 0 0 1 19 20 H5 A2 2 0 0 1 3 18 V11 A2 2 0 0 1 5 9 Z M6.5 9 V6.5 H10.5 V9 M13.5 9 V6.5 H17.5 V9",
+   "dot": [
+    21,
+    14.5
+   ],
+   "area": "M5 9 L19 9 C20.105 9 21 9.895 21 11 L21 18 C21 19.105 20.105 20 19 20 L5 20 C3.895 20 3 19.105 3 18 L3 11 C3 9.895 3.895 9 5 9 Z",
+   "tags": [
+    "lego",
+    "build",
+    "toy",
+    "block"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "shapes",
+   "group": "Interface",
+   "hint": "idle, active",
+   "gesture": "pop",
+   "d": "M7 3 L11 9.5 H3 Z M4.5 13.5 H9.5 A1 1 0 0 1 10.5 14.5 V19.5 A1 1 0 0 1 9.5 20.5 H4.5 A1 1 0 0 1 3.5 19.5 V14.5 A1 1 0 0 1 4.5 13.5 Z M17 13.5 L20.5 20.5 H13.5 Z M17 3 A3.5 3.5 0 1 1 17 10 A3.5 3.5 0 1 1 17 3 Z",
+   "dot": [
+    17,
+    3
+   ],
+   "area": "M7 3 L11 9.5 L3 9.5 Z M4.5 13.5 L9.5 13.5 C10.052 13.5 10.5 13.948 10.5 14.5 L10.5 19.5 C10.5 20.052 10.052 20.5 9.5 20.5 L4.5 20.5 C3.948 20.5 3.5 20.052 3.5 19.5 L3.5 14.5 C3.5 13.948 3.948 13.5 4.5 13.5 Z M17 13.5 L20.5 20.5 L13.5 20.5 Z M17 3 C18.933 3 20.5 4.567 20.5 6.5 C20.5 8.433 18.933 10 17 10 C15.067 10 13.5 8.433 13.5 6.5 C13.5 4.567 15.067 3 17 3 Z",
+   "tags": [
+    "design",
+    "geometry",
+    "objects",
+    "elements"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "window",
+   "group": "Places",
+   "hint": "idle, opened",
+   "gesture": "pop",
+   "d": "M5.5 4 H18.5 A1.5 1.5 0 0 1 20 5.5 V18.5 A1.5 1.5 0 0 1 18.5 20 H5.5 A1.5 1.5 0 0 1 4 18.5 V5.5 A1.5 1.5 0 0 1 5.5 4 Z M12 4 V20 M4 12 H20",
+   "dot": [
+    20,
+    8
+   ],
+   "area": "M5.5 4 L18.5 4 C19.328 4 20 4.672 20 5.5 L20 18.5 C20 19.328 19.328 20 18.5 20 L5.5 20 C4.672 20 4 19.328 4 18.5 L4 5.5 C4 4.672 4.672 4 5.5 4 Z",
+   "inner": "M12 4 L12 20 M4 12 L20 12",
+   "tags": [
+    "home",
+    "frame",
+    "glass",
+    "view"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "fence",
+   "group": "Places",
+   "hint": "idle, built",
+   "gesture": "rise",
+   "d": "M3 20.5 V7 L5 4.5 L7 7 V20.5 Z M10 20.5 V7 L12 4.5 L14 7 V20.5 Z M17 20.5 V7 L19 4.5 L21 7 V20.5 Z M7 11 H10 M14 11 H17 M7 16 H10 M14 16 H17",
+   "dot": [
+    12,
+    4.5
+   ],
+   "area": "M3 20.5 L3 7 L5 4.5 L7 7 L7 20.5 Z M10 20.5 L10 7 L12 4.5 L14 7 L14 20.5 Z M17 20.5 L17 7 L19 4.5 L21 7 L21 20.5 Z",
+   "tags": [
+    "garden",
+    "border",
+    "boundary",
+    "yard"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "castle",
+   "group": "Places",
+   "hint": "idle, active",
+   "gesture": "rise",
+   "d": "M4 21 V7 H7 V9.5 H10 V7 H14 V9.5 H17 V7 H20 V21 Z M10 21 V16.5 A2 2 0 0 1 14 16.5 V21",
+   "dot": [
+    20,
+    7
+   ],
+   "area": "M4 21 L4 7 L7 7 L7 9.5 L10 9.5 L10 7 L14 7 L14 9.5 L17 9.5 L17 7 L20 7 L20 21 Z",
+   "inner": "M10 21 L10 16.5 C10 15.395 10.895 14.5 12 14.5 C13.105 14.5 14 15.395 14 16.5 L14 21",
+   "tags": [
+    "fort",
+    "kingdom",
+    "palace",
+    "fantasy"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "ferris-wheel",
+   "group": "Places",
+   "hint": "idle, turning",
+   "gesture": "spin",
+   "d": "M12 3 V17 M5 10 H19 M12 10 L7.5 21 M12 10 L16.5 21 M5 21 H19 M12 3 A7 7 0 1 1 12 17 A7 7 0 1 1 12 3 Z",
+   "dot": [
+    16.95,
+    5.05
+   ],
+   "area": "M12 3 C15.866 3 19 6.134 19 10 C19 13.866 15.866 17 12 17 C8.134 17 5 13.866 5 10 C5 6.134 8.134 3 12 3 Z",
+   "inner": "M12 3 L12 17 M5 10 L19 10",
+   "cross": "M12 10 L7.5 21 M12 10 L16.5 21",
+   "tags": [
+    "fair",
+    "carnival",
+    "ride",
+    "fun"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "area-chart",
+   "group": "Data",
+   "hint": "idle, rising",
+   "gesture": "rise",
+   "d": "M4 4 V20 H20 M7.5 16.5 L11 12 L14 14 L19.5 8 V16.5 Z",
+   "dot": [
+    19.5,
+    8
+   ],
+   "area": "M7.5 16.5 L11 12 L14 14 L19.5 8 L19.5 16.5 Z",
+   "tags": [
+    "chart",
+    "trend",
+    "volume",
+    "analytics"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "chart-spline",
+   "group": "Data",
+   "hint": "idle, rising",
+   "gesture": "draw",
+   "d": "M4 4 V20 H20 M7.5 16 C10 8 13 16 19.5 7",
+   "dot": [
+    19.5,
+    7
+   ],
+   "tags": [
+    "curve",
+    "trend",
+    "smooth",
+    "graph"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "vault",
+   "group": "Everyday",
+   "hint": "idle, locked",
+   "gesture": "spin",
+   "d": "M5 3.5 H19 A2 2 0 0 1 21 5.5 V18.5 A2 2 0 0 1 19 20.5 H5 A2 2 0 0 1 3 18.5 V5.5 A2 2 0 0 1 5 3.5 Z M12 8 V16 M8 12 H16 M12 8 A4 4 0 1 1 12 16 A4 4 0 1 1 12 8 Z",
+   "dot": [
+    21,
+    12
+   ],
+   "area": "M5 3.5 L19 3.5 C20.105 3.5 21 4.395 21 5.5 L21 18.5 C21 19.605 20.105 20.5 19 20.5 L5 20.5 C3.895 20.5 3 19.605 3 18.5 L3 5.5 C3 4.395 3.895 3.5 5 3.5 Z",
+   "inner": "M12 8 L12 16 M8 12 L16 12 M12 8 C14.209 8 16 9.791 16 12 C16 14.209 14.209 16 12 16 C9.791 16 8 14.209 8 12 C8 9.791 9.791 8 12 8 Z",
+   "tags": [
+    "safe",
+    "bank",
+    "secure",
+    "money"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "scan-barcode",
+   "group": "Everyday",
+   "hint": "idle, scanned",
+   "gesture": "blink",
+   "d": "M4 8.5 V6 A2 2 0 0 1 6 4 H8.5 M15.5 4 H18 A2 2 0 0 1 20 6 V8.5 M20 15.5 V18 A2 2 0 0 1 18 20 H15.5 M8.5 20 H6 A2 2 0 0 1 4 18 V15.5 M7 8.5 V15.5 M10 8.5 V15.5 M13 8.5 V15.5 M16 8.5 V15.5",
+   "dot": [
+    16,
+    8.5
+   ],
+   "tags": [
+    "scan",
+    "product",
+    "checkout",
+    "price"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "radio-tower",
+   "group": "Devices",
+   "hint": "idle, broadcasting",
+   "gesture": "beat",
+   "d": "M8.5 21 L12 10.5 L15.5 21 M15.03 5.25 A3.5 3.5 0 0 1 15.03 8.75 M8.97 8.75 A3.5 3.5 0 0 1 8.97 5.25 M18.06 3.5 A7 7 0 0 1 18.06 10.5 M5.94 10.5 A7 7 0 0 1 5.94 3.5",
+   "dot": [
+    12,
+    7
+   ],
+   "part": "M12 7 V7.01",
+   "tags": [
+    "broadcast",
+    "signal",
+    "antenna",
+    "transmit"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "bucket",
+   "group": "Everyday",
+   "hint": "idle, filled",
+   "gesture": "swing",
+   "d": "M5 7 H19 L17 20.5 H7 Z M5 7 A10 10 0 0 1 19 7",
+   "dot": [
+    12,
+    4.14
+   ],
+   "area": "M5 7 L19 7 L17 20.5 L7 20.5 Z",
+   "tags": [
+    "pail",
+    "water",
+    "clean",
+    "garden"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "potted-plant",
+   "group": "Nature",
+   "hint": "idle, growing",
+   "gesture": "rise",
+   "d": "M6 12 H18 L16.5 21 H7.5 Z M12 12 V7 M12 8.5 C12 6 10 4 7 4 C7 6.5 9 8.5 12 8.5 M12 7 C12 4.5 14 3 17 3 C17 5.5 15 7 12 7",
+   "dot": [
+    17,
+    3
+   ],
+   "area": "M6 12 L18 12 L16.5 21 L7.5 21 Z M12 8.5 C12 6 10 4 7 4 C7 6.5 9 8.5 12 8.5 M12 7 C12 4.5 14 3 17 3 C17 5.5 15 7 12 7",
+   "tags": [
+    "plant",
+    "pot",
+    "home",
+    "grow"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "toolbox",
+   "group": "Development",
+   "hint": "idle, opened",
+   "gesture": "drop",
+   "d": "M5 9 H19 A2 2 0 0 1 21 11 V18 A2 2 0 0 1 19 20 H5 A2 2 0 0 1 3 18 V11 A2 2 0 0 1 5 9 Z M9 9 V6 H15 V9 M3 13.5 H21",
+   "dot": [
+    12,
+    16.5
+   ],
+   "part": "M12 16.5 V16.51",
+   "area": "M5 9 L19 9 C20.105 9 21 9.895 21 11 L21 18 C21 19.105 20.105 20 19 20 L5 20 C3.895 20 3 19.105 3 18 L3 11 C3 9.895 3.895 9 5 9 Z",
+   "inner": "M3 13.5 L21 13.5 M12 16.5 L12 16.51",
+   "tags": [
+    "tools",
+    "repair",
+    "kit",
+    "fix"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }
