@@ -42,22 +42,6 @@ function matches(icon: IconData, search: string): boolean {
   );
 }
 
-/** One row of a sidebar list: a pressed-state button with an optional icon and count. */
-function ListButton({ pressed, onClick, children, count, disabled }: { pressed: boolean; onClick: () => void; children: ReactNode; count?: number; disabled?: boolean }) {
-  return (
-    <button
-      type="button"
-      aria-pressed={pressed}
-      disabled={disabled}
-      onClick={onClick}
-      className="haru-group flex w-full items-center gap-2.5 rounded-lg px-2.5 py-1.5 text-left text-sm text-zinc-700 transition-colors hover:bg-zinc-100 disabled:opacity-40 aria-pressed:bg-zinc-900 aria-pressed:text-white dark:text-zinc-300 dark:hover:bg-zinc-800 dark:aria-pressed:bg-zinc-100 dark:aria-pressed:text-zinc-900"
-    >
-      {children}
-      {count !== undefined ? <span className="ml-auto text-xs tabular-nums opacity-60">{count}</span> : null}
-    </button>
-  );
-}
-
 /** A label beside a rail button, shown on hover and keyboard focus. */
 function Tip({ children }: { children: ReactNode }) {
   return (
@@ -72,8 +56,94 @@ function Tip({ children }: { children: ReactNode }) {
   );
 }
 
-function SideHeading({ children }: { children: ReactNode }) {
-  return <h2 className="mb-1.5 px-2.5 text-xs font-semibold tracking-wide text-zinc-500 uppercase dark:text-zinc-400">{children}</h2>;
+/** Quiet selected state for side panels: a raised surface, not a solid pill. */
+const PRESSED =
+  'aria-pressed:bg-white aria-pressed:font-medium aria-pressed:text-zinc-900 aria-pressed:shadow-sm aria-pressed:ring-1 aria-pressed:ring-zinc-200 dark:aria-pressed:bg-white/[0.07] dark:aria-pressed:text-white dark:aria-pressed:shadow-none dark:aria-pressed:ring-white/10';
+
+/** One row of a sidebar list: a pressed-state button with an optional count. */
+function ListButton({ pressed, onClick, children, count, disabled }: { pressed: boolean; onClick: () => void; children: ReactNode; count?: number; disabled?: boolean }) {
+  return (
+    <button
+      type="button"
+      aria-pressed={pressed}
+      disabled={disabled}
+      onClick={onClick}
+      className={`relative flex w-full items-center gap-2.5 rounded-lg px-3 py-1.5 text-left text-sm text-zinc-600 transition-colors hover:bg-zinc-200/50 hover:text-zinc-900 disabled:opacity-40 dark:text-zinc-400 dark:hover:bg-white/5 dark:hover:text-zinc-100 ${PRESSED}`}
+    >
+      {/* The picked row gets a small accent mark, like the logo's dot. */}
+      {pressed ? <span className="absolute top-1/2 left-1 h-3.5 w-[3px] -translate-y-1/2 rounded-full bg-accent" aria-hidden /> : null}
+      {children}
+      {count !== undefined ? <span className="ml-auto text-xs text-zinc-400 tabular-nums dark:text-zinc-500">{count}</span> : null}
+    </button>
+  );
+}
+
+/** A sidebar section whose heading folds it; folded, the heading shows the current value. */
+function Section({ id, title, summary, changed, open, onToggle, children }: { id: string; title: string; summary?: string; changed?: boolean; open: boolean; onToggle: () => void; children: ReactNode }) {
+  return (
+    <section id={id} className="scroll-mt-2">
+      <h2>
+        <button
+          type="button"
+          aria-expanded={open}
+          aria-controls={`${id}-body`}
+          onClick={onToggle}
+          className="flex w-full items-center gap-2 rounded-lg px-3 py-1.5 text-[11px] font-semibold tracking-wider text-zinc-500 uppercase hover:text-zinc-900 dark:text-zinc-500 dark:hover:text-zinc-200"
+        >
+          {title}
+          {changed ? <span className="size-1.5 rounded-full bg-accent" aria-label="changed" /> : null}
+          <span className="ml-auto flex min-w-0 items-center gap-1.5">
+            {!open && summary ? <span className="truncate text-xs font-normal tracking-normal normal-case text-zinc-400 dark:text-zinc-500">{summary}</span> : null}
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden className={`shrink-0 transition-transform ${open ? '' : '-rotate-90'}`}>
+              <path d="M6 9l6 6l6-6" />
+            </svg>
+          </span>
+        </button>
+      </h2>
+      {open ? (
+        <div id={`${id}-body`} className="mt-1">
+          {children}
+        </div>
+      ) : null}
+    </section>
+  );
+}
+
+const SECTIONS_KEY = 'haruicon.sections';
+
+/** Which sidebar sections are folded, remembered between visits. */
+function useFolded() {
+  const [folded, setFolded] = useState<string[]>(() => {
+    try {
+      const v = JSON.parse(window.localStorage.getItem(SECTIONS_KEY) ?? '[]');
+      return Array.isArray(v) ? v.filter((x) => typeof x === 'string') : [];
+    } catch {
+      return [];
+    }
+  });
+  function save(next: string[]) {
+    setFolded(next);
+    try {
+      window.localStorage.setItem(SECTIONS_KEY, JSON.stringify(next));
+    } catch {
+      // Not remembered, still applied.
+    }
+  }
+  const isOpen = (id: string) => !folded.includes(id);
+  const toggle = (id: string) => save(isOpen(id) ? [...folded, id] : folded.filter((x) => x !== id));
+  const open = (id: string) => {
+    if (!isOpen(id)) save(folded.filter((x) => x !== id));
+  };
+  return { isOpen, toggle, open };
+}
+
+/** A small reset arrow, drawn inline so it works whatever icons are approved. */
+function ResetGlyph() {
+  return (
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+      <path d="M4 12a8 8 0 1 0 2.6-5.9M4 4v4h4" />
+    </svg>
+  );
 }
 
 export default function IconsIndex({ icons }: Props) {
@@ -121,17 +191,19 @@ export default function IconsIndex({ icons }: Props) {
   /** Open the sidebar at one of its sections. */
   function openAt(id: string) {
     setSideOpen(true);
+    folds.open(id);
     window.requestAnimationFrame(() => {
       const el = document.getElementById(id);
       // Scroll the sidebar only, not the page.
-      if (el && sideRef.current) sideRef.current.scrollTop = el.offsetTop - 56;
+      if (el && sideRef.current) sideRef.current.scrollTop = el.offsetTop - sideRef.current.offsetTop - 4;
       el?.querySelector<HTMLElement>('button, input')?.focus({ preventScroll: true });
     });
   }
   const searchRef = useRef<HTMLInputElement>(null);
   const drawerRef = useRef<HTMLDivElement>(null);
-  const sideRef = useRef<HTMLElement>(null);
+  const sideRef = useRef<HTMLDivElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
+  const folds = useFolded();
 
   // Move focus into a drawer when it opens, so keyboard users land in it.
   useEffect(() => {
@@ -160,7 +232,6 @@ export default function IconsIndex({ icons }: Props) {
     ),
   );
 
-  const customised = stroke !== defaultStroke || accent.toLowerCase() !== ACCENT || state !== 'idle';
 
   // "/" jumps to the search box. Escape closes the menu, then the full panel, then the picked icon.
   useEffect(() => {
@@ -193,9 +264,16 @@ export default function IconsIndex({ icons }: Props) {
     setReplay((n) => n + 1);
   }
 
-  function resetLook() {
-    setStroke(defaultStroke);
+  // What differs from a fresh visit, for the Reset button and the rail's dots.
+  const styleChanged = variant !== defaultVariant;
+  const adjustChanged = stroke !== defaultStroke || accent.toLowerCase() !== ACCENT;
+  const anyChanged = styleChanged || group !== null || state !== 'idle' || adjustChanged;
+
+  function resetAll() {
+    setVariant(defaultVariant);
+    setStroke(strokeFor(defaultVariant));
     setAccent(ACCENT);
+    setGroup(null);
     pickState('idle');
   }
 
@@ -205,23 +283,29 @@ export default function IconsIndex({ icons }: Props) {
   }
 
   const filters = (
-    <div className="space-y-6">
-      <section id="side-style" className="scroll-mt-16">
-        <SideHeading>Style</SideHeading>
-        <div role="group" aria-label="Style" className="space-y-0.5">
+    <div className="space-y-3">
+      <Section id="side-style" title="Style" summary={VARIANT_LABEL[variant]} changed={styleChanged} open={folds.isOpen('side-style')} onToggle={() => folds.toggle('side-style')}>
+        <div role="group" aria-label="Style" className="grid grid-cols-3 gap-1">
           {variants.map((v) => (
-            <ListButton key={v} pressed={variant === v} onClick={() => setVariant(v)}>
-              <Haruicon name="heart" size={18} variant={v} trigger="group" accent={accent} />
+            <button
+              key={v}
+              type="button"
+              aria-pressed={variant === v}
+              onClick={() => setVariant(v)}
+              title={VARIANT_NOTE[v]}
+              className={`haru-group relative flex flex-col items-center gap-1 rounded-lg px-1 pt-2.5 pb-1.5 text-[11px] text-zinc-600 transition-colors hover:bg-zinc-200/50 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-white/5 dark:hover:text-zinc-100 ${PRESSED}`}
+            >
+              {variant === v ? <span className="absolute top-1.5 right-1.5 size-1.5 rounded-full bg-accent" aria-hidden /> : null}
+              <Haruicon name="heart" size={20} variant={v} trigger="group" accent={accent} />
               {VARIANT_LABEL[v]}
-            </ListButton>
+            </button>
           ))}
         </div>
-        <p className="mt-2 px-2.5 text-xs text-zinc-500 dark:text-zinc-400">{VARIANT_NOTE[variant]}</p>
-      </section>
+        <p className="mt-2 px-3 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">{VARIANT_NOTE[variant]}</p>
+      </Section>
 
-      <section id="side-category" className="scroll-mt-16">
-        <SideHeading>Category</SideHeading>
-        <div role="group" aria-label="Category" className="space-y-0.5">
+      <Section id="side-category" title="Category" summary={group ?? 'All icons'} changed={group !== null} open={folds.isOpen('side-category')} onToggle={() => folds.toggle('side-category')}>
+        <div role="group" aria-label="Category" className="space-y-px">
           <ListButton pressed={group === null} onClick={() => setGroup(null)} count={found.length}>
             All icons
           </ListButton>
@@ -231,43 +315,55 @@ export default function IconsIndex({ icons }: Props) {
             </ListButton>
           ))}
         </div>
-      </section>
+      </Section>
 
-      <section id="side-state" className="scroll-mt-16">
-        <SideHeading>State</SideHeading>
-        <StateSwitcher value={state} onChange={pickState} label="State for all icons" className="px-2.5" />
-      </section>
+      <Section id="side-state" title="State" summary={state[0].toUpperCase() + state.slice(1)} changed={state !== 'idle'} open={folds.isOpen('side-state')} onToggle={() => folds.toggle('side-state')}>
+        <StateSwitcher value={state} onChange={pickState} label="State for all icons" tone="soft" className="px-3" />
+      </Section>
 
-      <section id="side-adjust" className="scroll-mt-16 space-y-3 px-2.5">
-        <SideHeading>
-          <span className="-ml-2.5">Adjust</span>
-        </SideHeading>
-        <div>
-          <label htmlFor="icon-stroke" className="mb-1 flex justify-between text-xs text-zinc-600 dark:text-zinc-400">
-            Stroke <span className="tabular-nums">{stroke}</span>
-          </label>
-          <input id="icon-stroke" type="range" min={1} max={2.5} step={0.25} value={stroke} onChange={(e) => setStroke(Number(e.target.value))} className="h-6 w-full accent-[var(--color-accent)]" />
+      <Section id="side-adjust" title="Adjust" summary={`${stroke} · ${accent.toUpperCase()}`} changed={adjustChanged} open={folds.isOpen('side-adjust')} onToggle={() => folds.toggle('side-adjust')}>
+        <div className="space-y-3 px-3">
+          <div>
+            <label htmlFor="icon-stroke" className="mb-1 flex justify-between text-xs text-zinc-600 dark:text-zinc-400">
+              Stroke
+              <span className="tabular-nums">
+                {stroke}
+                {stroke === defaultStroke ? <span className="text-zinc-400 dark:text-zinc-500"> default</span> : null}
+              </span>
+            </label>
+            <input id="icon-stroke" type="range" min={1} max={2.5} step={0.25} value={stroke} onChange={(e) => setStroke(Number(e.target.value))} className="h-5 w-full accent-[var(--color-accent)]" />
+          </div>
+          <div className="flex items-center justify-between">
+            <label htmlFor="icon-accent" className="text-xs text-zinc-600 dark:text-zinc-400">
+              Accent
+            </label>
+            <span className="flex items-center gap-2">
+              <span className="font-mono text-xs text-zinc-500 uppercase dark:text-zinc-400">{accent}</span>
+              <input
+                id="icon-accent"
+                type="color"
+                value={accent}
+                onChange={(e) => setAccent(e.target.value)}
+                className="h-7 w-9 cursor-pointer rounded-md border border-zinc-300 bg-transparent p-0.5 dark:border-zinc-700"
+              />
+            </span>
+          </div>
         </div>
-        <div className="flex items-center justify-between">
-          <label htmlFor="icon-accent" className="text-xs text-zinc-600 dark:text-zinc-400">
-            Accent
-          </label>
-          <input
-            id="icon-accent"
-            type="color"
-            value={accent}
-            onChange={(e) => setAccent(e.target.value)}
-            className="h-8 w-12 cursor-pointer rounded-lg border border-zinc-300 bg-transparent p-1 dark:border-zinc-700"
-          />
-        </div>
-        {customised ? (
-          <button type="button" className="link text-sm" onClick={resetLook}>
-            Reset
-          </button>
-        ) : null}
-      </section>
+      </Section>
     </div>
   );
+
+  const resetButton = anyChanged ? (
+    <button
+      type="button"
+      onClick={resetAll}
+      className="flex items-center gap-1 rounded-md px-2 py-1 text-xs text-zinc-500 hover:bg-zinc-200/50 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-white/5 dark:hover:text-zinc-100"
+      title="Back to Dot style, all icons, idle, default stroke and accent"
+    >
+      <ResetGlyph />
+      Reset
+    </button>
+  ) : null;
 
   const tile = Math.max(wide ? 76 : 64, size + 36);
   const columns = { gridTemplateColumns: `repeat(auto-fill, minmax(${tile}px, 1fr))` } as CSSProperties;
@@ -282,15 +378,16 @@ export default function IconsIndex({ icons }: Props) {
       <div className="h-full w-full lg:flex">
         {wide ? (
           <aside
-            ref={sideRef}
             aria-label="Filters"
-            className={`relative z-30 h-full shrink-0 border-r border-zinc-200 dark:border-zinc-800 ${sideOpen ? 'w-64 overflow-y-auto overscroll-contain' : 'w-14'}`}
+            className={`relative z-30 flex h-full shrink-0 flex-col bg-zinc-50 transition-[width] duration-200 dark:bg-zinc-900/40 ${sideOpen ? 'w-64' : 'w-14'}`}
           >
-            <div className={`sticky top-0 z-10 flex bg-white py-3 dark:bg-zinc-950 ${sideOpen ? 'items-center justify-between px-5' : 'justify-center'}`}>
-              {sideOpen ? <span className="text-sm font-semibold">Browse</span> : null}
+            {/* The header stays put while the sections scroll. */}
+            <div className={`flex h-14 shrink-0 items-center ${sideOpen ? 'gap-1 pr-2 pl-5' : 'justify-center'}`}>
+              {sideOpen ? <span className="mr-auto text-sm font-semibold">Browse</span> : null}
+              {sideOpen ? resetButton : null}
               <button
                 type="button"
-                className="group/tip relative rounded-lg p-2 text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-100"
+                className="group/tip relative rounded-lg p-2 text-zinc-500 hover:bg-zinc-200/60 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-white/5 dark:hover:text-zinc-100"
                 aria-expanded={sideOpen}
                 aria-controls="side-panel"
                 aria-label={sideOpen ? 'Close sidebar' : 'Open sidebar'}
@@ -306,28 +403,45 @@ export default function IconsIndex({ icons }: Props) {
               </button>
             </div>
             {sideOpen ? (
-              <div id="side-panel" className="px-2.5 pb-6">
+              <div ref={sideRef} id="side-panel" className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-2 pb-6">
                 {filters}
               </div>
             ) : (
-              <nav id="side-panel" aria-label="Sidebar sections" className="flex flex-col items-center gap-1 pt-1">
+              <nav id="side-panel" aria-label="Sidebar sections" className="flex flex-col items-center gap-1">
+                <span className="mb-1 h-px w-6 bg-zinc-200 dark:bg-zinc-800" aria-hidden />
                 {[
-                  { id: 'side-style', label: `Style: ${VARIANT_LABEL[variant]}`, icon: <Haruicon name="heart" size={18} variant={variant} accent={accent} trigger="group" /> },
-                  { id: 'side-category', label: `Category: ${group ?? 'All icons'}`, icon: <Haruicon name="folder" size={18} variant="outline" trigger="group" /> },
-                  { id: 'side-state', label: `State: ${state[0].toUpperCase()}${state.slice(1)}`, icon: <Haruicon name="refresh" size={18} variant="outline" trigger="group" /> },
-                  { id: 'side-adjust', label: 'Adjust stroke and accent', icon: <Haruicon name="settings" size={18} variant="outline" trigger="group" /> },
+                  { id: 'side-style', label: `Style: ${VARIANT_LABEL[variant]}`, changed: styleChanged, icon: <Haruicon name="heart" size={18} variant={variant} accent={accent} trigger="group" /> },
+                  { id: 'side-category', label: `Category: ${group ?? 'All icons'}`, changed: group !== null, icon: <Haruicon name="folder" size={18} variant="outline" trigger="group" /> },
+                  { id: 'side-state', label: `State: ${state[0].toUpperCase()}${state.slice(1)}`, changed: state !== 'idle', icon: <Haruicon name="refresh" size={18} variant="outline" trigger="group" /> },
+                  { id: 'side-adjust', label: adjustChanged ? `Adjust: stroke ${stroke}, accent ${accent.toUpperCase()}` : 'Adjust stroke and accent', changed: adjustChanged, icon: <Haruicon name="settings" size={18} variant="outline" trigger="group" /> },
                 ].map((item) => (
                   <button
                     key={item.id}
                     type="button"
                     onClick={() => openAt(item.id)}
                     aria-label={item.label}
-                    className="haru-group group/tip relative grid size-10 place-items-center rounded-lg text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-100"
+                    className="haru-group group/tip relative grid size-10 place-items-center rounded-lg text-zinc-600 hover:bg-zinc-200/60 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-white/5 dark:hover:text-zinc-100"
                   >
                     {item.icon}
+                    {/* A dot marks a section that differs from the default. */}
+                    {item.changed ? <span className="absolute top-1.5 right-1.5 size-1.5 rounded-full bg-accent ring-2 ring-zinc-50 dark:ring-zinc-950" aria-hidden /> : null}
                     <Tip>{item.label}</Tip>
                   </button>
                 ))}
+                {anyChanged ? (
+                  <>
+                    <span className="my-1 h-px w-6 bg-zinc-200 dark:bg-zinc-800" aria-hidden />
+                    <button
+                      type="button"
+                      onClick={resetAll}
+                      aria-label="Reset filters"
+                      className="group/tip relative grid size-10 place-items-center rounded-lg text-zinc-500 hover:bg-zinc-200/60 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-white/5 dark:hover:text-zinc-100"
+                    >
+                      <ResetGlyph />
+                      <Tip>Reset filters</Tip>
+                    </button>
+                  </>
+                ) : null}
               </nav>
             )}
           </aside>
@@ -339,7 +453,7 @@ export default function IconsIndex({ icons }: Props) {
               <button type="button" className="btn-secondary haru-group relative shrink-0 px-3" aria-expanded={menuOpen} aria-controls="filters-menu" onClick={() => setMenuOpen(true)}>
                 <Haruicon name="menu" size={16} variant="outline" trigger="group" />
                 <span className="sr-only">Style and category</span>
-                {variant !== defaultVariant || group !== null || customised ? <span className="absolute -top-1 -right-1 size-2.5 rounded-full bg-accent" aria-hidden /> : null}
+                {anyChanged ? <span className="absolute -top-1 -right-1 size-2.5 rounded-full bg-accent" aria-hidden /> : null}
               </button>
             ) : null}
             <div className="relative flex-1">
@@ -363,14 +477,14 @@ export default function IconsIndex({ icons }: Props) {
                 /
               </kbd>
             </div>
-            <div role="group" aria-label="Icon size" className="hidden shrink-0 rounded-lg border border-zinc-300 p-0.5 sm:flex dark:border-zinc-700">
+            <div role="group" aria-label="Icon size" className="hidden shrink-0 gap-0.5 rounded-lg bg-zinc-100 p-0.5 sm:flex dark:bg-zinc-900">
               {SIZES.map((s) => (
                 <button
                   key={s}
                   type="button"
                   aria-pressed={size === s}
                   onClick={() => setSize(s)}
-                  className="rounded-md px-2.5 py-1 text-xs text-zinc-600 tabular-nums aria-pressed:bg-zinc-900 aria-pressed:text-white dark:text-zinc-400 dark:aria-pressed:bg-zinc-100 dark:aria-pressed:text-zinc-900"
+                  className={`rounded-md px-2.5 py-1 text-xs text-zinc-600 tabular-nums hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100 ${PRESSED}`}
                 >
                   {s}
                 </button>
@@ -471,19 +585,18 @@ export default function IconsIndex({ icons }: Props) {
         <div className="fixed inset-0 z-40" role="dialog" aria-modal="true" aria-label="Style and category">
           <button type="button" className="absolute inset-0 bg-zinc-950/30" aria-label="Close" tabIndex={-1} onClick={() => setMenuOpen(false)} />
           <div ref={menuRef} tabIndex={-1} id="filters-menu" className="outline-none absolute inset-y-0 left-0 w-[min(300px,85vw)] overflow-y-auto bg-white p-4 shadow-2xl dark:bg-zinc-900">
-            <div className="mb-4 flex items-center justify-between px-2.5">
-              <span className="font-semibold">Browse</span>
+            <div className="mb-4 flex items-center gap-1 px-2.5">
+              <span className="mr-auto font-semibold">Browse</span>
+              {resetButton}
               <button type="button" className="haru-group rounded-lg p-1.5 text-zinc-500 hover:bg-zinc-100 dark:hover:bg-zinc-800" aria-label="Close" onClick={() => setMenuOpen(false)}>
                 <Haruicon name="close" size={18} variant="outline" trigger="group" />
               </button>
             </div>
             <div className="mb-6 px-2.5">
-              <SideHeading>
-                <span className="-ml-2.5">Size</span>
-              </SideHeading>
-              <div role="group" aria-label="Icon size" className="flex gap-1.5">
+              <h2 className="mb-1.5 text-[11px] font-semibold tracking-wider text-zinc-500 uppercase">Size</h2>
+              <div role="group" aria-label="Icon size" className="flex gap-1">
                 {SIZES.map((s) => (
-                  <button key={s} type="button" className="chip tabular-nums" aria-pressed={size === s} onClick={() => setSize(s)}>
+                  <button key={s} type="button" className={`rounded-md px-2.5 py-1 text-xs tabular-nums text-zinc-600 ring-1 ring-zinc-200 dark:text-zinc-400 dark:ring-zinc-800 ${PRESSED}`} aria-pressed={size === s} onClick={() => setSize(s)}>
                     {s}
                   </button>
                 ))}
