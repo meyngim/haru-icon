@@ -4254,6 +4254,402 @@
    "hint": "idle, active",
    "gesture": "tilt",
    "status": "draft"
+  },
+  "barcode": {
+   "category": "Everyday",
+   "tags": [
+    "scan",
+    "product",
+    "price",
+    "retail"
+   ],
+   "hint": "idle, scanned",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "dollar-sign": {
+   "category": "Everyday",
+   "tags": [
+    "money",
+    "price",
+    "usd",
+    "cost"
+   ],
+   "hint": "idle, paid",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "euro": {
+   "category": "Everyday",
+   "tags": [
+    "money",
+    "price",
+    "eur",
+    "cost"
+   ],
+   "hint": "idle, paid",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "pound-sterling": {
+   "category": "Everyday",
+   "tags": [
+    "money",
+    "price",
+    "gbp",
+    "cost"
+   ],
+   "hint": "idle, paid",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "shopping-basket": {
+   "category": "Everyday",
+   "tags": [
+    "groceries",
+    "shop",
+    "buy",
+    "basket"
+   ],
+   "hint": "idle, added",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "message-circle": {
+   "category": "Communication",
+   "tags": [
+    "chat",
+    "comment",
+    "reply",
+    "talk"
+   ],
+   "hint": "idle, sent",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "phone-incoming": {
+   "category": "Communication",
+   "tags": [
+    "call",
+    "incoming",
+    "receive",
+    "ring"
+   ],
+   "hint": "idle, ringing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "phone-outgoing": {
+   "category": "Communication",
+   "tags": [
+    "call",
+    "outgoing",
+    "dial",
+    "ring"
+   ],
+   "hint": "idle, calling",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "play": {
+   "category": "Media",
+   "tags": [
+    "start",
+    "video",
+    "audio",
+    "resume"
+   ],
+   "hint": "idle, playing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "fast-forward": {
+   "category": "Media",
+   "tags": [
+    "skip",
+    "forward",
+    "speed",
+    "next"
+   ],
+   "hint": "idle, forwarding",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "rewind": {
+   "category": "Media",
+   "tags": [
+    "back",
+    "reverse",
+    "speed",
+    "previous"
+   ],
+   "hint": "idle, rewinding",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "play-circle": {
+   "category": "Media",
+   "tags": [
+    "start",
+    "video",
+    "watch",
+    "resume"
+   ],
+   "hint": "idle, playing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "pause-circle": {
+   "category": "Media",
+   "tags": [
+    "hold",
+    "video",
+    "wait",
+    "pause"
+   ],
+   "hint": "idle, paused",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "stop-circle": {
+   "category": "Media",
+   "tags": [
+    "end",
+    "record",
+    "halt",
+    "stop"
+   ],
+   "hint": "idle, stopped",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "focus": {
+   "category": "Media",
+   "tags": [
+    "camera",
+    "target",
+    "autofocus",
+    "frame"
+   ],
+   "hint": "idle, focused",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "airplay": {
+   "category": "Media",
+   "tags": [
+    "cast",
+    "stream",
+    "screen",
+    "mirror"
+   ],
+   "hint": "idle, streaming",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "cloud-hail": {
+   "category": "Weather",
+   "tags": [
+    "hail",
+    "storm",
+    "ice",
+    "weather"
+   ],
+   "hint": "idle, falling",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "cloud-drizzle": {
+   "category": "Weather",
+   "tags": [
+    "drizzle",
+    "light rain",
+    "shower",
+    "weather"
+   ],
+   "hint": "idle, falling",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "gantt-chart": {
+   "category": "Data",
+   "tags": [
+    "timeline",
+    "project",
+    "schedule",
+    "plan"
+   ],
+   "hint": "idle, planned",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "sigma": {
+   "category": "Data",
+   "tags": [
+    "sum",
+    "total",
+    "maths",
+    "formula"
+   ],
+   "hint": "idle, summed",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "workflow": {
+   "category": "Development",
+   "tags": [
+    "process",
+    "flow",
+    "automation",
+    "steps"
+   ],
+   "hint": "idle, running",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "git-fork": {
+   "category": "Development",
+   "tags": [
+    "fork",
+    "branch",
+    "copy",
+    "repository"
+   ],
+   "hint": "idle, forked",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "cloud-upload": {
+   "category": "Files and privacy",
+   "tags": [
+    "upload",
+    "backup",
+    "sync",
+    "save"
+   ],
+   "hint": "idle, uploading",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "cloud-download": {
+   "category": "Files and privacy",
+   "tags": [
+    "download",
+    "restore",
+    "sync",
+    "fetch"
+   ],
+   "hint": "idle, downloading",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "user-x": {
+   "category": "Communication",
+   "tags": [
+    "remove",
+    "block",
+    "member",
+    "person"
+   ],
+   "hint": "idle, removed",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "id-card": {
+   "category": "Files and privacy",
+   "tags": [
+    "identity",
+    "badge",
+    "licence",
+    "profile"
+   ],
+   "hint": "idle, verified",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "flashlight": {
+   "category": "Everyday",
+   "tags": [
+    "torch",
+    "light",
+    "beam",
+    "night"
+   ],
+   "hint": "idle, lit",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "refrigerator": {
+   "category": "Everyday",
+   "tags": [
+    "fridge",
+    "kitchen",
+    "cold",
+    "appliance"
+   ],
+   "hint": "idle, cooling",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "washing-machine": {
+   "category": "Everyday",
+   "tags": [
+    "laundry",
+    "washer",
+    "clothes",
+    "appliance"
+   ],
+   "hint": "idle, washing",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "microwave": {
+   "category": "Everyday",
+   "tags": [
+    "kitchen",
+    "heat",
+    "oven",
+    "appliance"
+   ],
+   "hint": "idle, heating",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "bath": {
+   "category": "Everyday",
+   "tags": [
+    "bathroom",
+    "bathtub",
+    "wash",
+    "hotel"
+   ],
+   "hint": "idle, filled",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "warehouse": {
+   "category": "Places",
+   "tags": [
+    "storage",
+    "depot",
+    "logistics",
+    "building"
+   ],
+   "hint": "idle, stocked",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "crosshair": {
+   "category": "Navigation",
+   "tags": [
+    "locate",
+    "aim",
+    "target",
+    "gps"
+   ],
+   "hint": "idle, locked",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }
