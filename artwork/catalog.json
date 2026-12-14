@@ -14905,18 +14905,6 @@
    "gesture": "pop",
    "status": "draft"
   },
-  "taxi": {
-   "category": "Navigation",
-   "tags": [
-    "cab",
-    "car",
-    "ride",
-    "city"
-   ],
-   "hint": "idle, waiting",
-   "gesture": "nudge",
-   "status": "draft"
-  },
   "ambulance": {
    "category": "Health",
    "tags": [
@@ -15382,18 +15370,6 @@
     "shell"
    ],
    "hint": "idle, rolling",
-   "gesture": "spin",
-   "status": "draft"
-  },
-  "cube": {
-   "category": "Science and school",
-   "tags": [
-    "3d",
-    "box",
-    "shape",
-    "geometry"
-   ],
-   "hint": "idle, turning",
    "gesture": "spin",
    "status": "draft"
   }
