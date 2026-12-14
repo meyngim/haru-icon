@@ -21309,6 +21309,166 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "sliders-vertical",
+   "group": "Interface",
+   "hint": "idle, adjusting",
+   "gesture": "rise",
+   "d": "M17.5 4 L17.5 12.5 M17.5 16.5 L17.5 20 M12 4 L12 6.5 M12 10.5 L12 20 M6.5 4 L6.5 13.5 M6.5 17.5 L6.5 20 M17.5 12.5 A2 2 0 1 1 17.5 16.5 A2 2 0 1 1 17.5 12.5 Z M6.5 13.5 A2 2 0 1 1 6.5 17.5 A2 2 0 1 1 6.5 13.5 Z",
+   "dot": [
+    12,
+    8.5
+   ],
+   "part": "M12 6.5 A2 2 0 1 1 12 10.5 A2 2 0 1 1 12 6.5 Z",
+   "area": "M17.5 12.5 C18.605 12.5 19.5 13.395 19.5 14.5 C19.5 15.605 18.605 16.5 17.5 16.5 C16.395 16.5 15.5 15.605 15.5 14.5 C15.5 13.395 16.395 12.5 17.5 12.5 Z M6.5 13.5 C7.605 13.5 8.5 14.395 8.5 15.5 C8.5 16.605 7.605 17.5 6.5 17.5 C5.395 17.5 4.5 16.605 4.5 15.5 C4.5 14.395 5.395 13.5 6.5 13.5 Z M12 6.5 C13.105 6.5 14 7.395 14 8.5 C14 9.605 13.105 10.5 12 10.5 C10.895 10.5 10 9.605 10 8.5 C10 7.395 10.895 6.5 12 6.5 Z",
+   "tags": [
+    "settings",
+    "controls",
+    "adjust",
+    "mixer"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "funnel",
+   "group": "Data",
+   "hint": "idle, filtering",
+   "gesture": "drop",
+   "d": "M3.5 4.5 H20.5 L14 12.5 V19 L10 21 V12.5 Z",
+   "dot": [
+    20.5,
+    4.5
+   ],
+   "area": "M3.5 4.5 L20.5 4.5 L14 12.5 L14 19 L10 21 L10 12.5 Z",
+   "tags": [
+    "filter",
+    "conversion",
+    "narrow",
+    "sales"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "calendar-heart",
+   "group": "Everyday",
+   "hint": "idle, loved",
+   "gesture": "beat",
+   "d": "M5.5 5 H18.5 A2 2 0 0 1 20.5 7 V18.5 A2 2 0 0 1 18.5 20.5 H5.5 A2 2 0 0 1 3.5 18.5 V7 A2 2 0 0 1 5.5 5 Z M3.5 10 H20.5 M8 3 V7 M16 3 V7 M12 17.5 C10.2 16.3 9.3 15.34 9.3 14.35 C9.3 13.57 9.9 13 10.62 13 C11.19 13 11.7 13.33 12 13.81 C12.3 13.33 12.81 13 13.38 13 C14.1 13 14.7 13.57 14.7 14.35 C14.7 15.34 13.8 16.3 12 17.5 Z",
+   "dot": [
+    16,
+    3
+   ],
+   "area": "M5.5 5 L18.5 5 C19.605 5 20.5 5.895 20.5 7 L20.5 18.5 C20.5 19.605 19.605 20.5 18.5 20.5 L5.5 20.5 C4.395 20.5 3.5 19.605 3.5 18.5 L3.5 7 C3.5 5.895 4.395 5 5.5 5 Z",
+   "inner": "M3.5 10 L20.5 10 M12 17.5 C10.2 16.3 9.3 15.34 9.3 14.35 C9.3 13.57 9.9 13 10.62 13 C11.19 13 11.7 13.33 12 13.81 C12.3 13.33 12.81 13 13.38 13 C14.1 13 14.7 13.57 14.7 14.35 C14.7 15.34 13.8 16.3 12 17.5 Z",
+   "cross": "M8 3 L8 7 M16 3 L16 7",
+   "tags": [
+    "date",
+    "anniversary",
+    "love",
+    "event"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "walkie-talkie",
+   "group": "Devices",
+   "hint": "idle, talking",
+   "gesture": "wobble",
+   "d": "M9 7 H15 A2 2 0 0 1 17 9 V19 A2 2 0 0 1 15 21 H9 A2 2 0 0 1 7 19 V9 A2 2 0 0 1 9 7 Z M9 7 V2.5 M10 11 H14 M10 14 H14",
+   "dot": [
+    9,
+    2.5
+   ],
+   "area": "M9 7 L15 7 C16.105 7 17 7.895 17 9 L17 19 C17 20.105 16.105 21 15 21 L9 21 C7.895 21 7 20.105 7 19 L7 9 C7 7.895 7.895 7 9 7 Z",
+   "inner": "M10 11 L14 11 M10 14 L14 14",
+   "tags": [
+    "radio",
+    "two-way",
+    "talk",
+    "handheld"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "cctv",
+   "group": "Devices",
+   "hint": "idle, watching",
+   "gesture": "swing",
+   "d": "M3 7.5 L16.5 4 L18 9.5 L4.5 13 Z M11 11.1 L12 16 H20 M20 13 V19",
+   "dot": [
+    3,
+    7.5
+   ],
+   "area": "M3 7.5 L16.5 4 L18 9.5 L4.5 13 Z",
+   "tags": [
+    "security camera",
+    "surveillance",
+    "monitor",
+    "watch"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "file-pen",
+   "group": "Files and privacy",
+   "hint": "idle, editing",
+   "gesture": "draw",
+   "d": "M14 3.5 H7 A1.5 1.5 0 0 0 5.5 5 V19 A1.5 1.5 0 0 0 7 20.5 H17 A1.5 1.5 0 0 0 18.5 19 V8 Z M14 3.5 V8 H18.5 M8.5 17.5 L9 15 L13 11 L15 13 L11 17 Z",
+   "dot": [
+    5.5,
+    12
+   ],
+   "area": "M14 3.5 L7 3.5 C6.172 3.5 5.5 4.172 5.5 5 L5.5 19 C5.5 19.828 6.172 20.5 7 20.5 L17 20.5 C17.828 20.5 18.5 19.828 18.5 19 L18.5 8 Z",
+   "inner": "M8.5 17.5 L9 15 L13 11 L15 13 L11 17 Z",
+   "cross": "M14 3.5 L14 8 L18.5 8",
+   "tags": [
+    "edit",
+    "document",
+    "write",
+    "sign"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "phone-plus",
+   "group": "Communication",
+   "hint": "idle, added",
+   "gesture": "pop",
+   "d": "M5 4 H8.5 L10 8.5 L7.8 10 A11 11 0 0 0 14 16.2 L15.5 14 L20 15.5 V19 A1.5 1.5 0 0 1 18.5 20.5 A15.5 15.5 0 0 1 3.5 5.5 A1.5 1.5 0 0 1 5 4 Z M18 3.5 V8.5 M15.5 6 H20.5",
+   "dot": [
+    18,
+    3.5
+   ],
+   "area": "M5 4 L8.5 4 L10 8.5 L7.8 10 C8.918 12.837 11.163 15.082 14 16.2 L15.5 14 L20 15.5 L20 19 C20 19.828 19.328 20.5 18.5 20.5 C10.326 20.24 3.76 13.674 3.5 5.5 C3.5 4.672 4.172 4 5 4 Z",
+   "tags": [
+    "add contact",
+    "call",
+    "new",
+    "phone"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }

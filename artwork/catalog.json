@@ -11202,6 +11202,90 @@
    "hint": "idle, calm",
    "gesture": "spin",
    "status": "draft"
+  },
+  "sliders-vertical": {
+   "category": "Interface",
+   "tags": [
+    "settings",
+    "controls",
+    "adjust",
+    "mixer"
+   ],
+   "hint": "idle, adjusting",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "funnel": {
+   "category": "Data",
+   "tags": [
+    "filter",
+    "conversion",
+    "narrow",
+    "sales"
+   ],
+   "hint": "idle, filtering",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "calendar-heart": {
+   "category": "Everyday",
+   "tags": [
+    "date",
+    "anniversary",
+    "love",
+    "event"
+   ],
+   "hint": "idle, loved",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "walkie-talkie": {
+   "category": "Devices",
+   "tags": [
+    "radio",
+    "two-way",
+    "talk",
+    "handheld"
+   ],
+   "hint": "idle, talking",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "cctv": {
+   "category": "Devices",
+   "tags": [
+    "security camera",
+    "surveillance",
+    "monitor",
+    "watch"
+   ],
+   "hint": "idle, watching",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "file-pen": {
+   "category": "Files and privacy",
+   "tags": [
+    "edit",
+    "document",
+    "write",
+    "sign"
+   ],
+   "hint": "idle, editing",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "phone-plus": {
+   "category": "Communication",
+   "tags": [
+    "add contact",
+    "call",
+    "new",
+    "phone"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }
