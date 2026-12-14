@@ -10614,6 +10614,162 @@
    "hint": "idle, fluttering",
    "gesture": "fly",
    "status": "draft"
+  },
+  "dice-1": {
+   "category": "Everyday",
+   "tags": [
+    "game",
+    "roll",
+    "one",
+    "random"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "dice-2": {
+   "category": "Everyday",
+   "tags": [
+    "game",
+    "roll",
+    "two",
+    "random"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "dice-4": {
+   "category": "Everyday",
+   "tags": [
+    "game",
+    "roll",
+    "four",
+    "random"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "dice-5": {
+   "category": "Everyday",
+   "tags": [
+    "game",
+    "roll",
+    "five",
+    "random"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "dice-6": {
+   "category": "Everyday",
+   "tags": [
+    "game",
+    "roll",
+    "six",
+    "random"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "badge-alert": {
+   "category": "Feedback",
+   "tags": [
+    "warning",
+    "attention",
+    "badge",
+    "issue"
+   ],
+   "hint": "idle, warning",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "badge-minus": {
+   "category": "Feedback",
+   "tags": [
+    "remove",
+    "badge",
+    "less",
+    "subtract"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "badge-help": {
+   "category": "Feedback",
+   "tags": [
+    "question",
+    "support",
+    "faq",
+    "badge"
+   ],
+   "hint": "idle, asking",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "memory-stick": {
+   "category": "Devices",
+   "tags": [
+    "ram",
+    "memory",
+    "hardware",
+    "chip"
+   ],
+   "hint": "idle, loading",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "oven": {
+   "category": "Everyday",
+   "tags": [
+    "cooking",
+    "kitchen",
+    "bake",
+    "stove"
+   ],
+   "hint": "idle, baking",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "toaster": {
+   "category": "Everyday",
+   "tags": [
+    "breakfast",
+    "kitchen",
+    "toast",
+    "bread"
+   ],
+   "hint": "idle, toasting",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "alarm-clock-check": {
+   "category": "Interface",
+   "tags": [
+    "alarm set",
+    "wake up",
+    "done",
+    "reminder"
+   ],
+   "hint": "idle, set",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "alarm-clock-plus": {
+   "category": "Interface",
+   "tags": [
+    "add alarm",
+    "wake up",
+    "new",
+    "reminder"
+   ],
+   "hint": "idle, added",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }
