@@ -20633,6 +20633,188 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "bow-tie",
+   "group": "Everyday",
+   "hint": "idle, dressed up",
+   "gesture": "wobble",
+   "d": "M3 7 L10 10.5 V13.5 L3 17 Z M21 7 L14 10.5 V13.5 L21 17 Z M10 10.5 H14 M10 13.5 H14",
+   "dot": [
+    21,
+    7
+   ],
+   "area": "M3 7 L10 10.5 L10 13.5 L3 17 Z M21 7 L14 10.5 L14 13.5 L21 17 Z",
+   "tags": [
+    "formal",
+    "tie",
+    "suit",
+    "party"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "boot",
+   "group": "Everyday",
+   "hint": "idle, walking",
+   "gesture": "nudge",
+   "d": "M7 3 H13 V12.5 L19 14.5 A2.5 2.5 0 0 1 21 17 V20 H7 Z M7 16.5 H21",
+   "dot": [
+    13,
+    3
+   ],
+   "area": "M7 3 L13 3 L13 12.5 L19 14.5 C20.183 14.741 21.024 15.793 21 17 L21 20 L7 20 Z",
+   "inner": "M7 16.5 L21 16.5",
+   "tags": [
+    "shoe",
+    "winter",
+    "hiking",
+    "footwear"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "sewing-button",
+   "group": "Everyday",
+   "hint": "idle, active",
+   "gesture": "spin",
+   "d": "M12 4 A8 8 0 1 1 12 20 A8 8 0 1 1 12 4 Z M10 10 V10.01 M10 14 V14.01 M14 14 V14.01",
+   "dot": [
+    14,
+    10
+   ],
+   "part": "M14 10 V10.01",
+   "area": "M12 4 C16.418 4 20 7.582 20 12 C20 16.418 16.418 20 12 20 C7.582 20 4 16.418 4 12 C4 7.582 7.582 4 12 4 Z",
+   "inner": "M10 10 L10 10.01 M10 14 L10 14.01 M14 14 L14 14.01 M14 10 L14 10.01",
+   "tags": [
+    "button",
+    "sewing",
+    "clothes",
+    "craft"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "tape",
+   "group": "Everyday",
+   "hint": "idle, unrolling",
+   "gesture": "spin",
+   "d": "M10 5 A7 7 0 1 1 10 19 A7 7 0 1 1 10 5 Z M10 9 A3 3 0 1 1 10 15 A3 3 0 1 1 10 9 Z M10 19 H21",
+   "dot": [
+    21,
+    19
+   ],
+   "area": "M10 5 C13.866 5 17 8.134 17 12 C17 15.866 13.866 19 10 19 C6.134 19 3 15.866 3 12 C3 8.134 6.134 5 10 5 Z",
+   "inner": "M10 9 C11.657 9 13 10.343 13 12 C13 13.657 11.657 15 10 15 C8.343 15 7 13.657 7 12 C7 10.343 8.343 9 10 9 Z",
+   "tags": [
+    "adhesive",
+    "sticky",
+    "roll",
+    "craft"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "keyhole",
+   "group": "Files and privacy",
+   "hint": "idle, locked",
+   "gesture": "pop",
+   "d": "M10.52 12.67 A3.5 3.5 0 1 1 13.48 12.67 L14.5 19 H9.5 Z",
+   "dot": [
+    12,
+    6
+   ],
+   "area": "M10.52 12.67 C9.033 11.976 8.228 10.342 8.583 8.74 C8.938 7.138 10.359 5.998 12 5.998 C13.641 5.998 15.062 7.138 15.417 8.74 C15.772 10.342 14.967 11.976 13.48 12.67 L14.5 19 L9.5 19 Z",
+   "tags": [
+    "lock",
+    "secure",
+    "private",
+    "key"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "spray-can",
+   "group": "Everyday",
+   "hint": "idle, spraying",
+   "gesture": "drop",
+   "d": "M9 8 H15 A2 2 0 0 1 17 10 V19 A2 2 0 0 1 15 21 H9 A2 2 0 0 1 7 19 V10 A2 2 0 0 1 9 8 Z M9 8 V5 H13 V8 M17 4 V4.01 M20 7.1 V7.11",
+   "dot": [
+    20,
+    4
+   ],
+   "part": "M20 4 V4.01",
+   "area": "M9 8 L15 8 C16.105 8 17 8.895 17 10 L17 19 C17 20.105 16.105 21 15 21 L9 21 C7.895 21 7 20.105 7 19 L7 10 C7 8.895 7.895 8 9 8 Z",
+   "tags": [
+    "paint",
+    "graffiti",
+    "aerosol",
+    "spray"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "postcard",
+   "group": "Communication",
+   "hint": "idle, sent",
+   "gesture": "fly",
+   "d": "M4.5 5 H19.5 A2 2 0 0 1 21.5 7 V17 A2 2 0 0 1 19.5 19 H4.5 A2 2 0 0 1 2.5 17 V7 A2 2 0 0 1 4.5 5 Z M12 8 V16 M15 8 H18.5 V11.5 H15 Z M5.5 10 H9 M5.5 13 H9",
+   "dot": [
+    18.5,
+    8
+   ],
+   "area": "M4.5 5 L19.5 5 C20.605 5 21.5 5.895 21.5 7 L21.5 17 C21.5 18.105 20.605 19 19.5 19 L4.5 19 C3.395 19 2.5 18.105 2.5 17 L2.5 7 C2.5 5.895 3.395 5 4.5 5 Z",
+   "inner": "M12 8 L12 16 M15 8 L18.5 8 L18.5 11.5 L15 11.5 Z M5.5 10 L9 10 M5.5 13 L9 13",
+   "tags": [
+    "mail",
+    "travel",
+    "card",
+    "greeting"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "comb",
+   "group": "Everyday",
+   "hint": "idle, combing",
+   "gesture": "nudge",
+   "d": "M3 9 H21 V12 H3 Z M5 12 V18 M8 12 V18 M11 12 V18 M14 12 V18 M17 12 V18 M20 12 V18",
+   "dot": [
+    21,
+    9
+   ],
+   "area": "M3 9 L21 9 L21 12 L3 12 Z",
+   "tags": [
+    "hair",
+    "grooming",
+    "style",
+    "brush"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }

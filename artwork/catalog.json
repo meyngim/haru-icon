@@ -10842,6 +10842,102 @@
    "hint": "idle, copied",
    "gesture": "pop",
    "status": "draft"
+  },
+  "bow-tie": {
+   "category": "Everyday",
+   "tags": [
+    "formal",
+    "tie",
+    "suit",
+    "party"
+   ],
+   "hint": "idle, dressed up",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "boot": {
+   "category": "Everyday",
+   "tags": [
+    "shoe",
+    "winter",
+    "hiking",
+    "footwear"
+   ],
+   "hint": "idle, walking",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "sewing-button": {
+   "category": "Everyday",
+   "tags": [
+    "button",
+    "sewing",
+    "clothes",
+    "craft"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "tape": {
+   "category": "Everyday",
+   "tags": [
+    "adhesive",
+    "sticky",
+    "roll",
+    "craft"
+   ],
+   "hint": "idle, unrolling",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "keyhole": {
+   "category": "Files and privacy",
+   "tags": [
+    "lock",
+    "secure",
+    "private",
+    "key"
+   ],
+   "hint": "idle, locked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "spray-can": {
+   "category": "Everyday",
+   "tags": [
+    "paint",
+    "graffiti",
+    "aerosol",
+    "spray"
+   ],
+   "hint": "idle, spraying",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "postcard": {
+   "category": "Communication",
+   "tags": [
+    "mail",
+    "travel",
+    "card",
+    "greeting"
+   ],
+   "hint": "idle, sent",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "comb": {
+   "category": "Everyday",
+   "tags": [
+    "hair",
+    "grooming",
+    "style",
+    "brush"
+   ],
+   "hint": "idle, combing",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
