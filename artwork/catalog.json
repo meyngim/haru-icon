@@ -9618,6 +9618,114 @@
    "hint": "idle, searching",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "battery-full": {
+   "category": "Devices",
+   "tags": [
+    "charged",
+    "power",
+    "full",
+    "energy"
+   ],
+   "hint": "idle, full",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "image-plus": {
+   "category": "Media",
+   "tags": [
+    "add photo",
+    "upload",
+    "new image",
+    "gallery"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "repeat-1": {
+   "category": "Media",
+   "tags": [
+    "repeat once",
+    "loop",
+    "track",
+    "again"
+   ],
+   "hint": "idle, repeating",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "podcast": {
+   "category": "Media",
+   "tags": [
+    "broadcast",
+    "audio",
+    "show",
+    "listen"
+   ],
+   "hint": "idle, live",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "satellite-dish": {
+   "category": "Communication",
+   "tags": [
+    "satellite",
+    "signal",
+    "broadcast",
+    "tv"
+   ],
+   "hint": "idle, receiving",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "radar": {
+   "category": "Navigation",
+   "tags": [
+    "scan",
+    "detect",
+    "sonar",
+    "sweep"
+   ],
+   "hint": "idle, scanning",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "popcorn": {
+   "category": "Everyday",
+   "tags": [
+    "cinema",
+    "snack",
+    "movie",
+    "film"
+   ],
+   "hint": "idle, popping",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "mails": {
+   "category": "Communication",
+   "tags": [
+    "emails",
+    "inbox",
+    "messages",
+    "bulk"
+   ],
+   "hint": "idle, received",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "ear": {
+   "category": "Health",
+   "tags": [
+    "hearing",
+    "listen",
+    "sound",
+    "audio"
+   ],
+   "hint": "idle, listening",
+   "gesture": "tilt",
+   "status": "draft"
   }
  }
 }
