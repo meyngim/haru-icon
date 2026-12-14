@@ -11058,6 +11058,90 @@
    "hint": "idle, departing",
    "gesture": "drop",
    "status": "draft"
+  },
+  "list-todo": {
+   "category": "Interface",
+   "tags": [
+    "tasks",
+    "checklist",
+    "todo",
+    "plan"
+   ],
+   "hint": "idle, checking",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "list-video": {
+   "category": "Media",
+   "tags": [
+    "playlist",
+    "videos",
+    "queue",
+    "watch"
+   ],
+   "hint": "idle, playing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "chart-column-increasing": {
+   "category": "Data",
+   "tags": [
+    "growth",
+    "increase",
+    "stats",
+    "rising"
+   ],
+   "hint": "idle, growing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "chart-column-decreasing": {
+   "category": "Data",
+   "tags": [
+    "decline",
+    "decrease",
+    "stats",
+    "falling"
+   ],
+   "hint": "idle, falling",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "search-code": {
+   "category": "Development",
+   "tags": [
+    "find code",
+    "lookup",
+    "source",
+    "search"
+   ],
+   "hint": "idle, searching",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "pear": {
+   "category": "Nature",
+   "tags": [
+    "fruit",
+    "food",
+    "healthy",
+    "produce"
+   ],
+   "hint": "idle, ripe",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "mail-unread": {
+   "category": "Communication",
+   "tags": [
+    "new mail",
+    "unread",
+    "email",
+    "notification"
+   ],
+   "hint": "idle, unread",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }

@@ -21039,6 +21039,160 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "list-todo",
+   "group": "Interface",
+   "hint": "idle, checking",
+   "gesture": "pop",
+   "d": "M4 5 H8 V9 H4 Z M11 7 H20 M4 15 H8 V19 H4 Z M11 17 H20",
+   "dot": [
+    20,
+    7
+   ],
+   "area": "M4 5 L8 5 L8 9 L4 9 Z M4 15 L8 15 L8 19 L4 19 Z",
+   "tags": [
+    "tasks",
+    "checklist",
+    "todo",
+    "plan"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "list-video",
+   "group": "Media",
+   "hint": "idle, playing",
+   "gesture": "pop",
+   "d": "M4 6.5 H16 M4 12 H11 M4 18 H11 M15 12 L20.5 15 L15 18 Z",
+   "dot": [
+    20.5,
+    15
+   ],
+   "area": "M15 12 L20.5 15 L15 18 Z",
+   "tags": [
+    "playlist",
+    "videos",
+    "queue",
+    "watch"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "chart-column-increasing",
+   "group": "Data",
+   "hint": "idle, growing",
+   "gesture": "rise",
+   "d": "M4 4 V20 H20 M8 16 V13 M12 16 V10 M16 16 V7",
+   "dot": [
+    16,
+    7
+   ],
+   "tags": [
+    "growth",
+    "increase",
+    "stats",
+    "rising"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "chart-column-decreasing",
+   "group": "Data",
+   "hint": "idle, falling",
+   "gesture": "drop",
+   "d": "M4 4 V20 H20 M8 16 V7 M12 16 V10 M16 16 V13",
+   "dot": [
+    16,
+    13
+   ],
+   "tags": [
+    "decline",
+    "decrease",
+    "stats",
+    "falling"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "search-code",
+   "group": "Development",
+   "hint": "idle, searching",
+   "gesture": "nudge",
+   "d": "M10.5 4 A6.5 6.5 0 1 1 10.5 17 A6.5 6.5 0 1 1 10.5 4 Z M15.3 15.3 L20.5 20.5 M9 8.5 L7 10.5 L9 12.5 M12 8.5 L14 10.5 L12 12.5",
+   "dot": [
+    20.5,
+    20.5
+   ],
+   "area": "M10.5 4 C14.09 4 17 6.91 17 10.5 C17 14.09 14.09 17 10.5 17 C6.91 17 4 14.09 4 10.5 C4 6.91 6.91 4 10.5 4 Z",
+   "inner": "M9 8.5 L7 10.5 L9 12.5 M12 8.5 L14 10.5 L12 12.5",
+   "tags": [
+    "find code",
+    "lookup",
+    "source",
+    "search"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "pear",
+   "group": "Nature",
+   "hint": "idle, ripe",
+   "gesture": "swing",
+   "d": "M12 6 C14 6 14.5 9 16 11 C18 13.5 18.5 16 17 18.5 C15.5 21 8.5 21 7 18.5 C5.5 16 6 13.5 8 11 C9.5 9 10 6 12 6 Z M12 6 V3",
+   "dot": [
+    12,
+    3
+   ],
+   "area": "M12 6 C14 6 14.5 9 16 11 C18 13.5 18.5 16 17 18.5 C15.5 21 8.5 21 7 18.5 C5.5 16 6 13.5 8 11 C9.5 9 10 6 12 6 Z",
+   "tags": [
+    "fruit",
+    "food",
+    "healthy",
+    "produce"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "mail-unread",
+   "group": "Communication",
+   "hint": "idle, unread",
+   "gesture": "pop",
+   "d": "M13 5.5 H5 A2 2 0 0 0 3 7.5 V16.5 A2 2 0 0 0 5 18.5 H19 A2 2 0 0 0 21 16.5 V11 M3 8.2 L12 14 L16.5 11.1",
+   "dot": [
+    19,
+    5.5
+   ],
+   "part": "M19 3 A2.5 2.5 0 1 1 19 8 A2.5 2.5 0 1 1 19 3 Z",
+   "area": "M19 3 C20.381 3 21.5 4.119 21.5 5.5 C21.5 6.881 20.381 8 19 8 C17.619 8 16.5 6.881 16.5 5.5 C16.5 4.119 17.619 3 19 3 Z",
+   "tags": [
+    "new mail",
+    "unread",
+    "email",
+    "notification"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }
