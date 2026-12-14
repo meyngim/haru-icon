@@ -11706,6 +11706,126 @@
    "hint": "idle, rolling",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "square-parking": {
+   "category": "Places",
+   "tags": [
+    "parking",
+    "car park",
+    "p",
+    "vehicle"
+   ],
+   "hint": "idle, parked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "shield-star": {
+   "category": "Files and privacy",
+   "tags": [
+    "premium",
+    "protected",
+    "badge",
+    "security"
+   ],
+   "hint": "idle, protected",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "message-circle-star": {
+   "category": "Communication",
+   "tags": [
+    "favourite",
+    "review",
+    "chat",
+    "highlight"
+   ],
+   "hint": "idle, starred",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "square-help": {
+   "category": "Feedback",
+   "tags": [
+    "question",
+    "faq",
+    "support",
+    "help"
+   ],
+   "hint": "idle, asking",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "square-info": {
+   "category": "Feedback",
+   "tags": [
+    "information",
+    "about",
+    "details",
+    "info"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "square-sigma": {
+   "category": "Data",
+   "tags": [
+    "sum",
+    "total",
+    "maths",
+    "formula"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "square-round-corner": {
+   "category": "Interface",
+   "tags": [
+    "corner radius",
+    "rounded",
+    "border",
+    "design"
+   ],
+   "hint": "idle, active",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "hockey-puck": {
+   "category": "Everyday",
+   "tags": [
+    "hockey",
+    "ice",
+    "sport",
+    "puck"
+   ],
+   "hint": "idle, sliding",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "surfboard": {
+   "category": "Everyday",
+   "tags": [
+    "surf",
+    "beach",
+    "wave",
+    "summer"
+   ],
+   "hint": "idle, surfing",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "badge-star": {
+   "category": "Feedback",
+   "tags": [
+    "featured",
+    "premium",
+    "award",
+    "top"
+   ],
+   "hint": "idle, awarded",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }
