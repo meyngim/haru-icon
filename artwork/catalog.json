@@ -7914,6 +7914,234 @@
    "hint": "idle, swinging",
    "gesture": "swing",
    "status": "draft"
+  },
+  "percent-circle": {
+   "category": "Data",
+   "tags": [
+    "discount",
+    "rate",
+    "sale",
+    "percentage"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "divide-circle": {
+   "category": "Data",
+   "tags": [
+    "division",
+    "split",
+    "maths",
+    "ratio"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "square-dot": {
+   "category": "Interface",
+   "tags": [
+    "point",
+    "selected",
+    "option",
+    "record"
+   ],
+   "hint": "idle, selected",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "square-asterisk": {
+   "category": "Interface",
+   "tags": [
+    "required",
+    "star",
+    "note",
+    "wildcard"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "square-slash": {
+   "category": "Interface",
+   "tags": [
+    "disabled",
+    "divide",
+    "slash",
+    "blocked"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "square-percent": {
+   "category": "Data",
+   "tags": [
+    "discount",
+    "rate",
+    "sale",
+    "percentage"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "square-menu": {
+   "category": "Interface",
+   "tags": [
+    "menu",
+    "list",
+    "options",
+    "navigation"
+   ],
+   "hint": "idle, opened",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "square-equal": {
+   "category": "Data",
+   "tags": [
+    "equals",
+    "same",
+    "maths",
+    "result"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "octagon-x": {
+   "category": "Feedback",
+   "tags": [
+    "stop",
+    "error",
+    "close",
+    "blocked"
+   ],
+   "hint": "idle, stopped",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "octagon-pause": {
+   "category": "Media",
+   "tags": [
+    "pause",
+    "stop",
+    "hold",
+    "wait"
+   ],
+   "hint": "idle, paused",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "file-terminal": {
+   "category": "Development",
+   "tags": [
+    "script",
+    "shell",
+    "console",
+    "document"
+   ],
+   "hint": "idle, running",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "folder-dot": {
+   "category": "Files and privacy",
+   "tags": [
+    "folder",
+    "status",
+    "directory",
+    "marked"
+   ],
+   "hint": "idle, marked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "monitor-pause": {
+   "category": "Devices",
+   "tags": [
+    "pause",
+    "screen",
+    "paused",
+    "display"
+   ],
+   "hint": "idle, paused",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "cloud-plus": {
+   "category": "Files and privacy",
+   "tags": [
+    "add",
+    "upload",
+    "new",
+    "storage"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "pyramid": {
+   "category": "Interface",
+   "tags": [
+    "3d",
+    "shape",
+    "egypt",
+    "geometry"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "domino": {
+   "category": "Everyday",
+   "tags": [
+    "game",
+    "tile",
+    "pips",
+    "play"
+   ],
+   "hint": "idle, toppled",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "golf": {
+   "category": "Everyday",
+   "tags": [
+    "flag",
+    "hole",
+    "sport",
+    "course"
+   ],
+   "hint": "idle, putting",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "bowling": {
+   "category": "Everyday",
+   "tags": [
+    "ball",
+    "sport",
+    "strike",
+    "game"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "tennis-ball": {
+   "category": "Everyday",
+   "tags": [
+    "ball",
+    "sport",
+    "tennis",
+    "game"
+   ],
+   "hint": "idle, bounced",
+   "gesture": "drop",
+   "status": "draft"
   }
  }
 }
