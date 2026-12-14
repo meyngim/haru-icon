@@ -12192,6 +12192,90 @@
    "hint": "idle, unravelling",
    "gesture": "spin",
    "status": "draft"
+  },
+  "microscope": {
+   "category": "Science and school",
+   "tags": [
+    "lab",
+    "science",
+    "biology",
+    "zoom"
+   ],
+   "hint": "idle, focusing",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "telescope": {
+   "category": "Science and school",
+   "tags": [
+    "stars",
+    "astronomy",
+    "space",
+    "look"
+   ],
+   "hint": "idle, scanning",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "chalkboard": {
+   "category": "Science and school",
+   "tags": [
+    "class",
+    "teacher",
+    "board",
+    "school"
+   ],
+   "hint": "idle, writing",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "molecule": {
+   "category": "Science and school",
+   "tags": [
+    "chemistry",
+    "atoms",
+    "science",
+    "bonds"
+   ],
+   "hint": "idle, bonding",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "bitcoin": {
+   "category": "Money",
+   "tags": [
+    "crypto",
+    "coin",
+    "btc",
+    "currency"
+   ],
+   "hint": "idle, mining",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "yen": {
+   "category": "Money",
+   "tags": [
+    "currency",
+    "japan",
+    "cash",
+    "coin"
+   ],
+   "hint": "idle, spinning",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "safe": {
+   "category": "Money",
+   "tags": [
+    "vault",
+    "security",
+    "savings",
+    "strongbox"
+   ],
+   "hint": "idle, locked",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }
