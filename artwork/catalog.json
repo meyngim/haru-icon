@@ -11574,6 +11574,138 @@
    "hint": "idle, removed",
    "gesture": "tilt",
    "status": "draft"
+  },
+  "refresh-ccw": {
+   "category": "Actions",
+   "tags": [
+    "reload",
+    "sync",
+    "update",
+    "again"
+   ],
+   "hint": "idle, refreshing",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "video-plus": {
+   "category": "Media",
+   "tags": [
+    "new video",
+    "record",
+    "add",
+    "camera"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "circle-pound-sterling": {
+   "category": "Data",
+   "tags": [
+    "money",
+    "pound",
+    "price",
+    "currency"
+   ],
+   "hint": "idle, paid",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "circle-star": {
+   "category": "Feedback",
+   "tags": [
+    "favourite",
+    "featured",
+    "rating",
+    "star"
+   ],
+   "hint": "idle, starred",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "circle-heart": {
+   "category": "Feedback",
+   "tags": [
+    "love",
+    "favourite",
+    "like",
+    "heart"
+   ],
+   "hint": "idle, loved",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "circle-power": {
+   "category": "Devices",
+   "tags": [
+    "power",
+    "on off",
+    "shutdown",
+    "button"
+   ],
+   "hint": "idle, on",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "circle-parking": {
+   "category": "Places",
+   "tags": [
+    "parking",
+    "car park",
+    "p",
+    "vehicle"
+   ],
+   "hint": "idle, parked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "square-heart": {
+   "category": "Feedback",
+   "tags": [
+    "love",
+    "favourite",
+    "like",
+    "heart"
+   ],
+   "hint": "idle, loved",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "square-star": {
+   "category": "Feedback",
+   "tags": [
+    "favourite",
+    "featured",
+    "rating",
+    "star"
+   ],
+   "hint": "idle, starred",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "message-circle-code": {
+   "category": "Development",
+   "tags": [
+    "code review",
+    "chat",
+    "snippet",
+    "developer"
+   ],
+   "hint": "idle, sharing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "barrel": {
+   "category": "Everyday",
+   "tags": [
+    "cask",
+    "wine",
+    "storage",
+    "keg"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }
