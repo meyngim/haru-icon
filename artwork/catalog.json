@@ -14964,6 +14964,222 @@
    "hint": "idle, open",
    "gesture": "pop",
    "status": "draft"
+  },
+  "frying-pan": {
+   "category": "Food and drink",
+   "tags": [
+    "skillet",
+    "pan",
+    "cook",
+    "kitchen"
+   ],
+   "hint": "idle, sizzling",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "teapot": {
+   "category": "Food and drink",
+   "tags": [
+    "tea",
+    "kettle",
+    "pour",
+    "brew"
+   ],
+   "hint": "idle, steaming",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "cutting-board": {
+   "category": "Food and drink",
+   "tags": [
+    "chop",
+    "board",
+    "kitchen",
+    "prep"
+   ],
+   "hint": "idle, chopping",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "fork": {
+   "category": "Food and drink",
+   "tags": [
+    "cutlery",
+    "eat",
+    "dining",
+    "utensil"
+   ],
+   "hint": "idle, ready",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "spoon": {
+   "category": "Food and drink",
+   "tags": [
+    "cutlery",
+    "eat",
+    "dining",
+    "utensil"
+   ],
+   "hint": "idle, ready",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "plate": {
+   "category": "Food and drink",
+   "tags": [
+    "dish",
+    "dinner",
+    "dining",
+    "serve"
+   ],
+   "hint": "idle, set",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "salt-shaker": {
+   "category": "Food and drink",
+   "tags": [
+    "salt",
+    "pepper",
+    "season",
+    "spice"
+   ],
+   "hint": "idle, shaking",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "lunchbox": {
+   "category": "Food and drink",
+   "tags": [
+    "lunch",
+    "school",
+    "meal",
+    "packed"
+   ],
+   "hint": "idle, packed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "pancakes": {
+   "category": "Food and drink",
+   "tags": [
+    "stack",
+    "breakfast",
+    "flapjack",
+    "syrup"
+   ],
+   "hint": "idle, stacked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "waffle": {
+   "category": "Food and drink",
+   "tags": [
+    "grid",
+    "breakfast",
+    "batter",
+    "syrup"
+   ],
+   "hint": "idle, warm",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "fried-egg": {
+   "category": "Food and drink",
+   "tags": [
+    "egg",
+    "breakfast",
+    "sunny",
+    "pan"
+   ],
+   "hint": "idle, sizzling",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "soda-can": {
+   "category": "Food and drink",
+   "tags": [
+    "drink",
+    "cola",
+    "can",
+    "fizz"
+   ],
+   "hint": "idle, fizzing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "takeout-box": {
+   "category": "Food and drink",
+   "tags": [
+    "takeaway",
+    "noodles",
+    "delivery",
+    "carton"
+   ],
+   "hint": "idle, ready",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "tomato": {
+   "category": "Food and drink",
+   "tags": [
+    "vegetable",
+    "fruit",
+    "salad",
+    "red"
+   ],
+   "hint": "idle, ripe",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "lemon": {
+   "category": "Food and drink",
+   "tags": [
+    "citrus",
+    "fruit",
+    "sour",
+    "juice"
+   ],
+   "hint": "idle, zesty",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "peach": {
+   "category": "Food and drink",
+   "tags": [
+    "fruit",
+    "soft",
+    "sweet",
+    "summer"
+   ],
+   "hint": "idle, ripe",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "pumpkin": {
+   "category": "Food and drink",
+   "tags": [
+    "halloween",
+    "autumn",
+    "vegetable",
+    "squash"
+   ],
+   "hint": "idle, glowing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "onion": {
+   "category": "Food and drink",
+   "tags": [
+    "vegetable",
+    "layers",
+    "cook",
+    "bulb"
+   ],
+   "hint": "idle, peeling",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }
