@@ -14698,6 +14698,446 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "arrow-down-right-circle",
+   "group": "Navigation",
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "d": "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18Z M9 9 L15 15 M15 10 V15 H10",
+   "dot": [
+    18.36,
+    5.64
+   ],
+   "area": "M12 3 C16.971 3 21 7.029 21 12 C21 16.971 16.971 21 12 21 C7.029 21 3 16.971 3 12 C3 7.029 7.029 3 12 3 Z",
+   "inner": "M9 9 L15 15 M15 10 L15 15 L10 15",
+   "tags": [
+    "diagonal",
+    "down",
+    "go",
+    "corner"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "arrow-up-left-circle",
+   "group": "Navigation",
+   "hint": "idle, moved",
+   "gesture": "back",
+   "d": "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18Z M15 15 L9 9 M9 14 V9 H14",
+   "dot": [
+    18.36,
+    5.64
+   ],
+   "area": "M12 3 C16.971 3 21 7.029 21 12 C21 16.971 16.971 21 12 21 C7.029 21 3 16.971 3 12 C3 7.029 7.029 3 12 3 Z",
+   "inner": "M15 15 L9 9 M9 14 L9 9 L14 9",
+   "tags": [
+    "diagonal",
+    "up",
+    "back",
+    "corner"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "arrow-right-to-line",
+   "group": "Navigation",
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "d": "M4 12 L15 12 M10 17 L15 12 L10 7 M20 19 L20 5",
+   "dot": [
+    4,
+    12
+   ],
+   "tags": [
+    "end",
+    "last",
+    "right",
+    "finish"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "arrow-left-to-line",
+   "group": "Navigation",
+   "hint": "idle, moved",
+   "gesture": "back",
+   "d": "M20 12 L9 12 M14 7 L9 12 L14 17 M4 5 L4 19",
+   "dot": [
+    20,
+    12
+   ],
+   "tags": [
+    "start",
+    "first",
+    "left",
+    "begin"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "chevron-first",
+   "group": "Navigation",
+   "hint": "idle, moved",
+   "gesture": "back",
+   "d": "M17 7 L12 12 L17 17 M8 6 V18",
+   "dot": [
+    8,
+    6
+   ],
+   "tags": [
+    "first",
+    "start",
+    "begin",
+    "skip"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "chevron-last",
+   "group": "Navigation",
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "d": "M7 7 L12 12 L7 17 M16 6 V18",
+   "dot": [
+    16,
+    6
+   ],
+   "tags": [
+    "last",
+    "end",
+    "finish",
+    "skip"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "chevrons-down-up",
+   "group": "Navigation",
+   "hint": "idle, folded",
+   "gesture": "pop",
+   "d": "M7 4 L12 9 L17 4 M7 20 L12 15 L17 20",
+   "dot": [
+    12,
+    9
+   ],
+   "tags": [
+    "collapse",
+    "fold",
+    "close",
+    "shrink"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "reply-all",
+   "group": "Communication",
+   "hint": "idle, replied",
+   "gesture": "back",
+   "d": "M11.5 6.5 L6.5 11.5 L11.5 16.5 M6.5 11.5 H14 A6.5 6.5 0 0 1 20.5 18 M7.25 6.5 L2.25 11.5 L7.25 16.5",
+   "dot": [
+    20.5,
+    18
+   ],
+   "tags": [
+    "reply",
+    "everyone",
+    "mail",
+    "respond"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "chart-bubble",
+   "group": "Data",
+   "hint": "idle, active",
+   "gesture": "pop",
+   "d": "M4 4 V20 H20 M9 12.75 A1.75 1.75 0 1 1 9 16.25 A1.75 1.75 0 1 1 9 12.75 Z M15.5 5.5 A3 3 0 1 1 15.5 11.5 A3 3 0 1 1 15.5 5.5 Z",
+   "dot": [
+    16,
+    16
+   ],
+   "part": "M16 16 V16.01",
+   "area": "M9 12.75 C9.966 12.75 10.75 13.534 10.75 14.5 C10.75 15.466 9.966 16.25 9 16.25 C8.034 16.25 7.25 15.466 7.25 14.5 C7.25 13.534 8.034 12.75 9 12.75 Z M15.5 5.5 C17.157 5.5 18.5 6.843 18.5 8.5 C18.5 10.157 17.157 11.5 15.5 11.5 C13.843 11.5 12.5 10.157 12.5 8.5 C12.5 6.843 13.843 5.5 15.5 5.5 Z",
+   "tags": [
+    "scatter",
+    "bubble",
+    "analytics",
+    "plot"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "chart-decreasing",
+   "group": "Data",
+   "hint": "idle, falling",
+   "gesture": "drop",
+   "d": "M4 4 V20 H20 M8 16.5 V7 M12 16.5 V10 M16 16.5 V13",
+   "dot": [
+    16,
+    13
+   ],
+   "tags": [
+    "decline",
+    "bars",
+    "drop",
+    "down"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "badge",
+   "group": "Feedback",
+   "hint": "idle, active",
+   "gesture": "spin",
+   "d": "M12 3 L14.91 4.98 L18.36 5.64 L19.02 9.09 L21 12 L19.02 14.91 L18.36 18.36 L14.91 19.02 L12 21 L9.09 19.02 L5.64 18.36 L4.98 14.91 L3 12 L4.98 9.09 L5.64 5.64 L9.09 4.98 Z",
+   "dot": [
+    12,
+    3
+   ],
+   "area": "M12 3 L14.91 4.98 L18.36 5.64 L19.02 9.09 L21 12 L19.02 14.91 L18.36 18.36 L14.91 19.02 L12 21 L9.09 19.02 L5.64 18.36 L4.98 14.91 L3 12 L4.98 9.09 L5.64 5.64 L9.09 4.98 Z",
+   "tags": [
+    "label",
+    "verified",
+    "status",
+    "seal"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "badge-check",
+   "group": "Feedback",
+   "hint": "idle, verified",
+   "gesture": "pop",
+   "d": "M12 3 L14.91 4.98 L18.36 5.64 L19.02 9.09 L21 12 L19.02 14.91 L18.36 18.36 L14.91 19.02 L12 21 L9.09 19.02 L5.64 18.36 L4.98 14.91 L3 12 L4.98 9.09 L5.64 5.64 L9.09 4.98 Z M8.5 12 L11 14.5 L15.5 10",
+   "dot": [
+    12,
+    3
+   ],
+   "area": "M12 3 L14.91 4.98 L18.36 5.64 L19.02 9.09 L21 12 L19.02 14.91 L18.36 18.36 L14.91 19.02 L12 21 L9.09 19.02 L5.64 18.36 L4.98 14.91 L3 12 L4.98 9.09 L5.64 5.64 L9.09 4.98 Z",
+   "inner": "M8.5 12 L11 14.5 L15.5 10",
+   "tags": [
+    "verified",
+    "approved",
+    "trusted",
+    "official"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "jar",
+   "group": "Everyday",
+   "hint": "idle, opened",
+   "gesture": "tilt",
+   "d": "M8.5 6.5 H15.5 A2.5 2.5 0 0 1 18 9 V18.5 A2.5 2.5 0 0 1 15.5 21 H8.5 A2.5 2.5 0 0 1 6 18.5 V9 A2.5 2.5 0 0 1 8.5 6.5 Z M8 2.5 H16 A1 1 0 0 1 17 3.5 V5.5 A1 1 0 0 1 16 6.5 H8 A1 1 0 0 1 7 5.5 V3.5 A1 1 0 0 1 8 2.5 Z M6 12 H18",
+   "dot": [
+    17,
+    2.5
+   ],
+   "area": "M8.5 6.5 L15.5 6.5 C16.881 6.5 18 7.619 18 9 L18 18.5 C18 19.881 16.881 21 15.5 21 L8.5 21 C7.119 21 6 19.881 6 18.5 L6 9 C6 7.619 7.119 6.5 8.5 6.5 Z M8 2.5 L16 2.5 C16.552 2.5 17 2.948 17 3.5 L17 5.5 C17 6.052 16.552 6.5 16 6.5 L8 6.5 C7.448 6.5 7 6.052 7 5.5 L7 3.5 C7 2.948 7.448 2.5 8 2.5 Z",
+   "inner": "M6 12 L18 12",
+   "tags": [
+    "jam",
+    "honey",
+    "container",
+    "pantry"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "champagne",
+   "group": "Everyday",
+   "hint": "idle, cheers",
+   "gesture": "tilt",
+   "d": "M9 3 H15 L14 11 A2 2 0 0 1 10 11 Z M12 13 V20.5 M9 20.5 H15",
+   "dot": [
+    15,
+    3
+   ],
+   "area": "M9 3 L15 3 L14 11 C14 12.105 13.105 13 12 13 C10.895 13 10 12.105 10 11 Z",
+   "tags": [
+    "celebrate",
+    "toast",
+    "drink",
+    "party"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "coffee-to-go",
+   "group": "Everyday",
+   "hint": "idle, sipping",
+   "gesture": "tilt",
+   "d": "M6.5 7 H17.5 L16 21 H8 Z M5.5 7 H18.5 V5 A1.5 1.5 0 0 0 17 3.5 H7 A1.5 1.5 0 0 0 5.5 5 Z M7.14 13 H16.86",
+   "dot": [
+    16.43,
+    17
+   ],
+   "area": "M6.5 7 L17.5 7 L16 21 L8 21 Z M5.5 7 L18.5 7 L18.5 5 C18.5 4.172 17.828 3.5 17 3.5 L7 3.5 C6.172 3.5 5.5 4.172 5.5 5 Z",
+   "inner": "M7.14 13 L16.86 13",
+   "tags": [
+    "takeaway",
+    "cup",
+    "coffee",
+    "cafe"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "bread",
+   "group": "Everyday",
+   "hint": "idle, toasted",
+   "gesture": "drop",
+   "d": "M6 21 V11.5 A4 4 0 0 1 8 4 H16 A4 4 0 0 1 18 11.5 V21 Z",
+   "dot": [
+    18,
+    16
+   ],
+   "area": "M6 21 L6 11.5 C4.393 10.611 3.597 8.743 4.071 6.969 C4.544 5.195 6.164 3.97 8 4 L16 4 C17.836 3.97 19.456 5.195 19.929 6.969 C20.403 8.743 19.607 10.611 18 11.5 L18 21 Z",
+   "tags": [
+    "toast",
+    "bakery",
+    "slice",
+    "breakfast"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "flower",
+   "group": "Nature",
+   "hint": "idle, blooming",
+   "gesture": "spin",
+   "d": "M12 3.5 A3.25 3.25 0 1 1 12 10 A3.25 3.25 0 1 1 12 3.5 Z M16.99 7.13 A3.25 3.25 0 1 1 16.99 13.63 A3.25 3.25 0 1 1 16.99 7.13 Z M15.09 13 A3.25 3.25 0 1 1 15.09 19.5 A3.25 3.25 0 1 1 15.09 13 Z M8.91 13 A3.25 3.25 0 1 1 8.91 19.5 A3.25 3.25 0 1 1 8.91 13 Z M7.01 7.13 A3.25 3.25 0 1 1 7.01 13.63 A3.25 3.25 0 1 1 7.01 7.13 Z M12 9.5 A2.5 2.5 0 1 1 12 14.5 A2.5 2.5 0 1 1 12 9.5 Z",
+   "dot": [
+    12,
+    3.5
+   ],
+   "area": "M12 3.5 C13.795 3.5 15.25 4.955 15.25 6.75 C15.25 8.545 13.795 10 12 10 C10.205 10 8.75 8.545 8.75 6.75 C8.75 4.955 10.205 3.5 12 3.5 Z M16.99 7.13 C18.151 7.13 19.224 7.749 19.805 8.755 C20.385 9.761 20.385 10.999 19.805 12.005 C19.224 13.011 18.151 13.63 16.99 13.63 C15.829 13.63 14.756 13.011 14.175 12.005 C13.595 10.999 13.595 9.761 14.175 8.755 C14.756 7.749 15.829 7.13 16.99 7.13 Z M15.09 13 C16.885 13 18.34 14.455 18.34 16.25 C18.34 18.045 16.885 19.5 15.09 19.5 C13.295 19.5 11.84 18.045 11.84 16.25 C11.84 14.455 13.295 13 15.09 13 Z M8.91 13 C10.705 13 12.16 14.455 12.16 16.25 C12.16 18.045 10.705 19.5 8.91 19.5 C7.115 19.5 5.66 18.045 5.66 16.25 C5.66 14.455 7.115 13 8.91 13 Z M7.01 7.13 C8.171 7.13 9.244 7.749 9.825 8.755 C10.405 9.761 10.405 10.999 9.825 12.005 C9.244 13.011 8.171 13.63 7.01 13.63 C5.849 13.63 4.776 13.011 4.195 12.005 C3.615 10.999 3.615 9.761 4.195 8.755 C4.776 7.749 5.849 7.13 7.01 7.13 Z M12 9.5 C13.381 9.5 14.5 10.619 14.5 12 C14.5 13.381 13.381 14.5 12 14.5 C10.619 14.5 9.5 13.381 9.5 12 C9.5 10.619 10.619 9.5 12 9.5 Z",
+   "tags": [
+    "blossom",
+    "garden",
+    "spring",
+    "bloom"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "bone",
+   "group": "Nature",
+   "hint": "idle, wagging",
+   "gesture": "wobble",
+   "d": "M6.7 14.47 L14.47 6.7 A2.25 2.25 0 1 1 17.3 6.7 A2.25 2.25 0 1 1 17.3 9.53 L9.53 17.3 A2.25 2.25 0 1 1 6.7 17.3 A2.25 2.25 0 1 1 6.7 14.47 Z",
+   "dot": [
+    17.3,
+    6.7
+   ],
+   "area": "M6.7 14.47 L14.47 6.7 C13.729 6.1 13.446 5.099 13.764 4.2 C14.082 3.301 14.932 2.701 15.885 2.701 C16.838 2.701 17.688 3.301 18.006 4.2 C18.324 5.099 18.041 6.1 17.3 6.7 C17.9 5.959 18.901 5.676 19.8 5.994 C20.699 6.312 21.299 7.162 21.299 8.115 C21.299 9.068 20.699 9.918 19.8 10.236 C18.901 10.554 17.9 10.271 17.3 9.53 L9.53 17.3 C10.271 17.9 10.554 18.901 10.236 19.8 C9.918 20.699 9.068 21.299 8.115 21.299 C7.162 21.299 6.312 20.699 5.994 19.8 C5.676 18.901 5.959 17.9 6.7 17.3 C6.1 18.041 5.099 18.324 4.2 18.006 C3.301 17.688 2.701 16.838 2.701 15.885 C2.701 14.932 3.301 14.082 4.2 13.764 C5.099 13.446 6.1 13.729 6.7 14.47 Z",
+   "tags": [
+    "dog",
+    "treat",
+    "pet",
+    "skeleton"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "bomb",
+   "group": "Feedback",
+   "hint": "idle, ticking",
+   "gesture": "beat",
+   "d": "M15.6 9.4 L17.5 7.5 M11 7.5 A6.5 6.5 0 1 1 11 20.5 A6.5 6.5 0 1 1 11 7.5 Z",
+   "dot": [
+    20,
+    5
+   ],
+   "part": "M20 5 V5.01",
+   "area": "M11 7.5 C14.59 7.5 17.5 10.41 17.5 14 C17.5 17.59 14.59 20.5 11 20.5 C7.41 20.5 4.5 17.59 4.5 14 C4.5 10.41 7.41 7.5 11 7.5 Z",
+   "tags": [
+    "explode",
+    "danger",
+    "boom",
+    "game"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "sword",
+   "group": "Everyday",
+   "hint": "idle, swinging",
+   "gesture": "swing",
+   "d": "M12 2.5 L14 5 V15 H10 V5 Z M7 15 H17 M12 15 V21",
+   "dot": [
+    12,
+    2.5
+   ],
+   "area": "M12 2.5 L14 5 L14 15 L10 15 L10 5 Z",
+   "tags": [
+    "game",
+    "battle",
+    "attack",
+    "fantasy"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }

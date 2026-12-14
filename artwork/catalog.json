@@ -7674,6 +7674,246 @@
    "hint": "idle, signing",
    "gesture": "draw",
    "status": "draft"
+  },
+  "arrow-down-right-circle": {
+   "category": "Navigation",
+   "tags": [
+    "diagonal",
+    "down",
+    "go",
+    "corner"
+   ],
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "arrow-up-left-circle": {
+   "category": "Navigation",
+   "tags": [
+    "diagonal",
+    "up",
+    "back",
+    "corner"
+   ],
+   "hint": "idle, moved",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "arrow-right-to-line": {
+   "category": "Navigation",
+   "tags": [
+    "end",
+    "last",
+    "right",
+    "finish"
+   ],
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "arrow-left-to-line": {
+   "category": "Navigation",
+   "tags": [
+    "start",
+    "first",
+    "left",
+    "begin"
+   ],
+   "hint": "idle, moved",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "chevron-first": {
+   "category": "Navigation",
+   "tags": [
+    "first",
+    "start",
+    "begin",
+    "skip"
+   ],
+   "hint": "idle, moved",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "chevron-last": {
+   "category": "Navigation",
+   "tags": [
+    "last",
+    "end",
+    "finish",
+    "skip"
+   ],
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "chevrons-down-up": {
+   "category": "Navigation",
+   "tags": [
+    "collapse",
+    "fold",
+    "close",
+    "shrink"
+   ],
+   "hint": "idle, folded",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "reply-all": {
+   "category": "Communication",
+   "tags": [
+    "reply",
+    "everyone",
+    "mail",
+    "respond"
+   ],
+   "hint": "idle, replied",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "chart-bubble": {
+   "category": "Data",
+   "tags": [
+    "scatter",
+    "bubble",
+    "analytics",
+    "plot"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "chart-decreasing": {
+   "category": "Data",
+   "tags": [
+    "decline",
+    "bars",
+    "drop",
+    "down"
+   ],
+   "hint": "idle, falling",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "badge": {
+   "category": "Feedback",
+   "tags": [
+    "label",
+    "verified",
+    "status",
+    "seal"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "badge-check": {
+   "category": "Feedback",
+   "tags": [
+    "verified",
+    "approved",
+    "trusted",
+    "official"
+   ],
+   "hint": "idle, verified",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "jar": {
+   "category": "Everyday",
+   "tags": [
+    "jam",
+    "honey",
+    "container",
+    "pantry"
+   ],
+   "hint": "idle, opened",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "champagne": {
+   "category": "Everyday",
+   "tags": [
+    "celebrate",
+    "toast",
+    "drink",
+    "party"
+   ],
+   "hint": "idle, cheers",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "coffee-to-go": {
+   "category": "Everyday",
+   "tags": [
+    "takeaway",
+    "cup",
+    "coffee",
+    "cafe"
+   ],
+   "hint": "idle, sipping",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "bread": {
+   "category": "Everyday",
+   "tags": [
+    "toast",
+    "bakery",
+    "slice",
+    "breakfast"
+   ],
+   "hint": "idle, toasted",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "flower": {
+   "category": "Nature",
+   "tags": [
+    "blossom",
+    "garden",
+    "spring",
+    "bloom"
+   ],
+   "hint": "idle, blooming",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "bone": {
+   "category": "Nature",
+   "tags": [
+    "dog",
+    "treat",
+    "pet",
+    "skeleton"
+   ],
+   "hint": "idle, wagging",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "bomb": {
+   "category": "Feedback",
+   "tags": [
+    "explode",
+    "danger",
+    "boom",
+    "game"
+   ],
+   "hint": "idle, ticking",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "sword": {
+   "category": "Everyday",
+   "tags": [
+    "game",
+    "battle",
+    "attack",
+    "fantasy"
+   ],
+   "hint": "idle, swinging",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }
