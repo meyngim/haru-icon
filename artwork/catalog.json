@@ -5046,6 +5046,354 @@
    "hint": "idle, moved",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "battery-medium": {
+   "category": "Devices",
+   "tags": [
+    "half",
+    "power",
+    "charge",
+    "energy"
+   ],
+   "hint": "idle, draining",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "battery-warning": {
+   "category": "Devices",
+   "tags": [
+    "low",
+    "power",
+    "alert",
+    "energy"
+   ],
+   "hint": "idle, warning",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "signal": {
+   "category": "Devices",
+   "tags": [
+    "reception",
+    "bars",
+    "network",
+    "mobile"
+   ],
+   "hint": "idle, connected",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "volume-x": {
+   "category": "Media",
+   "tags": [
+    "mute",
+    "silent",
+    "sound off",
+    "audio"
+   ],
+   "hint": "idle, muted",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "volume-1": {
+   "category": "Media",
+   "tags": [
+    "quiet",
+    "sound",
+    "low volume",
+    "audio"
+   ],
+   "hint": "idle, playing",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "vibrate": {
+   "category": "Devices",
+   "tags": [
+    "buzz",
+    "silent mode",
+    "phone",
+    "haptic"
+   ],
+   "hint": "idle, buzzing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "contactless": {
+   "category": "Everyday",
+   "tags": [
+    "tap",
+    "pay",
+    "nfc",
+    "wireless"
+   ],
+   "hint": "idle, paid",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "brackets": {
+   "category": "Development",
+   "tags": [
+    "array",
+    "code",
+    "list",
+    "square"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "code-xml": {
+   "category": "Development",
+   "tags": [
+    "html",
+    "markup",
+    "tag",
+    "code"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "test-tube": {
+   "category": "Development",
+   "tags": [
+    "lab",
+    "sample",
+    "science",
+    "test"
+   ],
+   "hint": "idle, bubbling",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "beaker": {
+   "category": "Development",
+   "tags": [
+    "lab",
+    "measure",
+    "science",
+    "chemistry"
+   ],
+   "hint": "idle, bubbling",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "scan-face": {
+   "category": "Files and privacy",
+   "tags": [
+    "face id",
+    "unlock",
+    "recognition",
+    "biometric"
+   ],
+   "hint": "idle, scanning",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "shield-x": {
+   "category": "Files and privacy",
+   "tags": [
+    "blocked",
+    "unsafe",
+    "security",
+    "denied"
+   ],
+   "hint": "idle, blocked",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "shield-plus": {
+   "category": "Files and privacy",
+   "tags": [
+    "protect",
+    "add",
+    "security",
+    "cover"
+   ],
+   "hint": "idle, protected",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "siren": {
+   "category": "Feedback",
+   "tags": [
+    "alarm",
+    "emergency",
+    "alert",
+    "police"
+   ],
+   "hint": "idle, flashing",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "cross": {
+   "category": "Health",
+   "tags": [
+    "medical",
+    "first aid",
+    "health",
+    "hospital"
+   ],
+   "hint": "idle, active",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "clipboard-plus": {
+   "category": "Files and privacy",
+   "tags": [
+    "add",
+    "new task",
+    "list",
+    "create"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "map-pin-check": {
+   "category": "Places",
+   "tags": [
+    "visited",
+    "location",
+    "done",
+    "checked in"
+   ],
+   "hint": "idle, checked in",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "monitor-check": {
+   "category": "Devices",
+   "tags": [
+    "screen",
+    "done",
+    "display",
+    "ready"
+   ],
+   "hint": "idle, ready",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "monitor-play": {
+   "category": "Devices",
+   "tags": [
+    "screen",
+    "video",
+    "watch",
+    "display"
+   ],
+   "hint": "idle, playing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "lamp-ceiling": {
+   "category": "Everyday",
+   "tags": [
+    "light",
+    "pendant",
+    "home",
+    "lamp"
+   ],
+   "hint": "idle, lit",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "candle": {
+   "category": "Everyday",
+   "tags": [
+    "light",
+    "flame",
+    "calm",
+    "birthday"
+   ],
+   "hint": "idle, flickering",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "lamp-floor": {
+   "category": "Everyday",
+   "tags": [
+    "light",
+    "home",
+    "lamp",
+    "room"
+   ],
+   "hint": "idle, lit",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "paint-roller": {
+   "category": "Development",
+   "tags": [
+    "paint",
+    "design",
+    "decorate",
+    "colour"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "stamp": {
+   "category": "Files and privacy",
+   "tags": [
+    "approve",
+    "seal",
+    "official",
+    "mark"
+   ],
+   "hint": "idle, stamped",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "scan-text": {
+   "category": "Files and privacy",
+   "tags": [
+    "ocr",
+    "read",
+    "document",
+    "recognise"
+   ],
+   "hint": "idle, scanning",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "calendar-days": {
+   "category": "Everyday",
+   "tags": [
+    "month",
+    "dates",
+    "schedule",
+    "planner"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "library": {
+   "category": "Files and privacy",
+   "tags": [
+    "books",
+    "shelf",
+    "reading",
+    "collection"
+   ],
+   "hint": "idle, active",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "presentation": {
+   "category": "Data",
+   "tags": [
+    "slides",
+    "meeting",
+    "board",
+    "pitch"
+   ],
+   "hint": "idle, presenting",
+   "gesture": "rise",
+   "status": "draft"
   }
  }
 }
