@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
   <path d="M3.5 21 H20.5 M5 21 V5 A2 2 0 0 1 7 3 H14 A2 2 0 0 1 16 5 V21 M16 10 H18.5 A2 2 0 0 1 20.5 12 V21"/>
-  <circle cx="8.5" cy="7" r="0.6"/>
-  <circle cx="12.5" cy="7" r="0.6"/>
-  <circle cx="8.5" cy="11" r="0.6"/>
-  <circle cx="12.5" cy="11" r="0.6"/>
-  <circle cx="8.5" cy="15" r="0.6"/>
-  <circle cx="12.5" cy="15" r="0.6"/>
+  <path d="M8.5 7 V7.01"/>
+  <path d="M12.5 7 V7.01"/>
+  <path d="M8.5 11 V11.01"/>
+  <path d="M12.5 11 V11.01"/>
+  <path d="M8.5 15 V15.01"/>
+  <path d="M12.5 15 V15.01"/>
   <path id="area" d="M5 21 V5 A2 2 0 0 1 7 3 H14 A2 2 0 0 1 16 5 V21 Z M16 10 H18.5 A2 2 0 0 1 20.5 12 V21 H16 Z" fill="none" stroke="none"/>
   <circle id="dot" cx="15.41" cy="3.59" r="1.5" fill="#e4572e" stroke="none"/>
 </svg>

@@ -8464,7 +8464,7 @@
     "document"
    ],
    "hint": "idle, imported",
-   "gesture": "back",
+   "gesture": "nudge",
    "status": "draft"
   },
   "folder-input": {
@@ -8488,7 +8488,7 @@
     "share"
    ],
    "hint": "idle, exported",
-   "gesture": "back",
+   "gesture": "nudge",
    "status": "draft"
   },
   "clipboard-minus": {

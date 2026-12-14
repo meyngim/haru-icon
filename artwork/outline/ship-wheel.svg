@@ -2,5 +2,6 @@
   <path d="M16 12 L21.5 12 M14.83 14.83 L18.72 18.72 M12 16 L12 21.5 M9.17 14.83 L5.28 18.72 M8 12 L2.5 12 M9.17 9.17 L5.28 5.28 M12 8 L12 2.5 M14.83 9.17 L18.72 5.28"/>
   <circle cx="12" cy="12" r="7"/>
   <circle cx="12" cy="12" r="4"/>
+  <path id="area" d="M12 8 A4 4 0 1 1 12 16 A4 4 0 1 1 12 8 Z" fill="none" stroke="none"/>
   <circle id="dot" cx="12" cy="2.5" r="1.5" fill="#e4572e" stroke="none"/>
 </svg>
