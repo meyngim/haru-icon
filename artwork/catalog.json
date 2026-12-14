@@ -15180,6 +15180,126 @@
    "hint": "idle, peeling",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "chair": {
+   "category": "Everyday",
+   "tags": [
+    "seat",
+    "furniture",
+    "sit",
+    "home"
+   ],
+   "hint": "idle, waiting",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "stool": {
+   "category": "Everyday",
+   "tags": [
+    "seat",
+    "furniture",
+    "bar",
+    "sit"
+   ],
+   "hint": "idle, waiting",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "dress": {
+   "category": "Everyday",
+   "tags": [
+    "clothes",
+    "fashion",
+    "gown",
+    "wear"
+   ],
+   "hint": "idle, swaying",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "pants": {
+   "category": "Everyday",
+   "tags": [
+    "trousers",
+    "jeans",
+    "clothes",
+    "wear"
+   ],
+   "hint": "idle, standing",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "jacket": {
+   "category": "Everyday",
+   "tags": [
+    "coat",
+    "clothes",
+    "outerwear",
+    "wear"
+   ],
+   "hint": "idle, zipped",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "drum": {
+   "category": "Media",
+   "tags": [
+    "music",
+    "percussion",
+    "beat",
+    "band"
+   ],
+   "hint": "idle, beating",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "pushpin": {
+   "category": "Everyday",
+   "tags": [
+    "pin",
+    "tack",
+    "note",
+    "board"
+   ],
+   "hint": "idle, pinned",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "volcano": {
+   "category": "Nature",
+   "tags": [
+    "eruption",
+    "lava",
+    "mountain",
+    "smoke"
+   ],
+   "hint": "idle, erupting",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "robot": {
+   "category": "Development",
+   "tags": [
+    "bot",
+    "ai",
+    "machine",
+    "android"
+   ],
+   "hint": "idle, blinking",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "cauldron": {
+   "category": "Everyday",
+   "tags": [
+    "witch",
+    "potion",
+    "brew",
+    "halloween"
+   ],
+   "hint": "idle, bubbling",
+   "gesture": "rise",
+   "status": "draft"
   }
  }
 }
