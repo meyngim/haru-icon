@@ -5394,6 +5394,366 @@
    "hint": "idle, presenting",
    "gesture": "rise",
    "status": "draft"
+  },
+  "arrow-big-up": {
+   "category": "Navigation",
+   "tags": [
+    "up",
+    "upload",
+    "raise",
+    "bold arrow"
+   ],
+   "hint": "idle, moved",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "arrow-big-right": {
+   "category": "Navigation",
+   "tags": [
+    "right",
+    "next",
+    "forward",
+    "bold arrow"
+   ],
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "arrow-big-down": {
+   "category": "Navigation",
+   "tags": [
+    "down",
+    "download",
+    "lower",
+    "bold arrow"
+   ],
+   "hint": "idle, moved",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "arrow-big-left": {
+   "category": "Navigation",
+   "tags": [
+    "left",
+    "back",
+    "previous",
+    "bold arrow"
+   ],
+   "hint": "idle, moved",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "sort-ascending": {
+   "category": "Data",
+   "tags": [
+    "sort",
+    "order",
+    "smallest first",
+    "arrange"
+   ],
+   "hint": "idle, sorted",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "sort-descending": {
+   "category": "Data",
+   "tags": [
+    "sort",
+    "order",
+    "largest first",
+    "arrange"
+   ],
+   "hint": "idle, sorted",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "arrow-left-circle": {
+   "category": "Navigation",
+   "tags": [
+    "back",
+    "previous",
+    "left",
+    "return"
+   ],
+   "hint": "idle, moved",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "arrow-right-circle": {
+   "category": "Navigation",
+   "tags": [
+    "next",
+    "forward",
+    "right",
+    "go"
+   ],
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "chevron-down-circle": {
+   "category": "Navigation",
+   "tags": [
+    "expand",
+    "more",
+    "open",
+    "down"
+   ],
+   "hint": "idle, opened",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "chevron-up-circle": {
+   "category": "Navigation",
+   "tags": [
+    "collapse",
+    "less",
+    "close",
+    "up"
+   ],
+   "hint": "idle, closed",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "chevron-left-circle": {
+   "category": "Navigation",
+   "tags": [
+    "back",
+    "previous",
+    "left",
+    "return"
+   ],
+   "hint": "idle, moved",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "chevron-right-circle": {
+   "category": "Navigation",
+   "tags": [
+    "next",
+    "forward",
+    "right",
+    "go"
+   ],
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "merge": {
+   "category": "Development",
+   "tags": [
+    "combine",
+    "join",
+    "converge",
+    "unite"
+   ],
+   "hint": "idle, merged",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "split": {
+   "category": "Development",
+   "tags": [
+    "divide",
+    "fork",
+    "diverge",
+    "branch"
+   ],
+   "hint": "idle, split",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "circle-dashed": {
+   "category": "Interface",
+   "tags": [
+    "draft",
+    "pending",
+    "outline",
+    "placeholder"
+   ],
+   "hint": "idle, spinning",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "grip-vertical": {
+   "category": "Interface",
+   "tags": [
+    "drag",
+    "handle",
+    "reorder",
+    "move"
+   ],
+   "hint": "idle, dragging",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "grip-horizontal": {
+   "category": "Interface",
+   "tags": [
+    "drag",
+    "handle",
+    "reorder",
+    "move"
+   ],
+   "hint": "idle, dragging",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "circle-dot": {
+   "category": "Interface",
+   "tags": [
+    "radio",
+    "selected",
+    "option",
+    "record"
+   ],
+   "hint": "idle, selected",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "toggle-left": {
+   "category": "Interface",
+   "tags": [
+    "off",
+    "switch",
+    "disabled",
+    "setting"
+   ],
+   "hint": "idle, switched",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "picture-in-picture": {
+   "category": "Media",
+   "tags": [
+    "pip",
+    "overlay",
+    "window",
+    "video"
+   ],
+   "hint": "idle, floating",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "layout-list": {
+   "category": "Interface",
+   "tags": [
+    "list",
+    "rows",
+    "items",
+    "view"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "align-justify": {
+   "category": "Interface",
+   "tags": [
+    "text",
+    "justify",
+    "paragraph",
+    "format"
+   ],
+   "hint": "idle, aligned",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "wrap-text": {
+   "category": "Interface",
+   "tags": [
+    "text",
+    "wrap",
+    "line break",
+    "format"
+   ],
+   "hint": "idle, wrapped",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "scan-search": {
+   "category": "Interface",
+   "tags": [
+    "find",
+    "lookup",
+    "scan",
+    "inspect"
+   ],
+   "hint": "idle, searching",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "bell-minus": {
+   "category": "Communication",
+   "tags": [
+    "unsubscribe",
+    "mute",
+    "notify",
+    "remove"
+   ],
+   "hint": "idle, removed",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "alert-circle": {
+   "category": "Feedback",
+   "tags": [
+    "warning",
+    "error",
+    "attention",
+    "notice"
+   ],
+   "hint": "idle, alerted",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "alert-octagon": {
+   "category": "Feedback",
+   "tags": [
+    "stop",
+    "error",
+    "danger",
+    "warning"
+   ],
+   "hint": "idle, alerted",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "octagon": {
+   "category": "Interface",
+   "tags": [
+    "shape",
+    "stop",
+    "sign",
+    "polygon"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "pentagon": {
+   "category": "Interface",
+   "tags": [
+    "shape",
+    "polygon",
+    "five",
+    "geometry"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "diamond": {
+   "category": "Interface",
+   "tags": [
+    "shape",
+    "rhombus",
+    "geometry",
+    "kite"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
   }
  }
 }
