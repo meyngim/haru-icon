@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 4.5 H7 A2 2 0 0 0 5 6.5 V19 A2 2 0 0 0 7 21 H17 A2 2 0 0 0 19 19 V6.5 A2 2 0 0 0 17 4.5 H15 M12 16.29 C10.17 15.07 9.25 14.09 9.25 13.08 C9.25 12.29 9.86 11.71 10.59 11.71 C11.18 11.71 11.69 12.04 12 12.53 C12.31 12.04 12.82 11.71 13.41 11.71 C14.14 11.71 14.75 12.29 14.75 13.08 C14.75 14.09 13.83 15.07 12 16.29 Z"/>
+  <rect x="9" y="3" width="6" height="3" rx="1"/>
+  <path id="area" d="M7 4.5 H17 A2 2 0 0 1 19 6.5 V19 A2 2 0 0 1 17 21 H7 A2 2 0 0 1 5 19 V6.5 A2 2 0 0 1 7 4.5 Z" fill="none" stroke="none"/>
+  <circle id="dot" cx="19" cy="12" r="1.5" fill="#e4572e" stroke="none"/>
+</svg>
