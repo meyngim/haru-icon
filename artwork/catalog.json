@@ -11142,6 +11142,66 @@
    "hint": "idle, unread",
    "gesture": "pop",
    "status": "draft"
+  },
+  "circle-equal": {
+   "category": "Data",
+   "tags": [
+    "equals",
+    "same",
+    "maths",
+    "result"
+   ],
+   "hint": "idle, equal",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "cabinet": {
+   "category": "Everyday",
+   "tags": [
+    "drawers",
+    "storage",
+    "furniture",
+    "dresser"
+   ],
+   "hint": "idle, opened",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "treasure-chest": {
+   "category": "Everyday",
+   "tags": [
+    "treasure",
+    "loot",
+    "reward",
+    "chest"
+   ],
+   "hint": "idle, opened",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "football": {
+   "category": "Everyday",
+   "tags": [
+    "american football",
+    "rugby",
+    "sport",
+    "ball"
+   ],
+   "hint": "idle, thrown",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "peace": {
+   "category": "Feedback",
+   "tags": [
+    "peace",
+    "calm",
+    "symbol",
+    "harmony"
+   ],
+   "hint": "idle, calm",
+   "gesture": "spin",
+   "status": "draft"
   }
  }
 }
