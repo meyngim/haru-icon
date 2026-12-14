@@ -8598,6 +8598,150 @@
    "hint": "idle, checked",
    "gesture": "pop",
    "status": "draft"
+  },
+  "laptop-code": {
+   "category": "Development",
+   "tags": [
+    "coding",
+    "developer",
+    "programming",
+    "computer"
+   ],
+   "hint": "idle, coding",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "laptop-check": {
+   "category": "Devices",
+   "tags": [
+    "ready",
+    "done",
+    "computer",
+    "approved"
+   ],
+   "hint": "idle, ready",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "notebook-text": {
+   "category": "Files and privacy",
+   "tags": [
+    "notes",
+    "journal",
+    "text",
+    "diary"
+   ],
+   "hint": "idle, writing",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "cone": {
+   "category": "Interface",
+   "tags": [
+    "3d",
+    "shape",
+    "geometry",
+    "solid"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "sphere": {
+   "category": "Interface",
+   "tags": [
+    "3d",
+    "ball",
+    "globe",
+    "geometry"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "igloo": {
+   "category": "Places",
+   "tags": [
+    "winter",
+    "snow",
+    "arctic",
+    "home"
+   ],
+   "hint": "idle, warm",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "skyscraper": {
+   "category": "Places",
+   "tags": [
+    "city",
+    "office",
+    "tower",
+    "building"
+   ],
+   "hint": "idle, active",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "lighthouse": {
+   "category": "Places",
+   "tags": [
+    "coast",
+    "beacon",
+    "sea",
+    "guide"
+   ],
+   "hint": "idle, shining",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "avocado": {
+   "category": "Everyday",
+   "tags": [
+    "fruit",
+    "healthy",
+    "guacamole",
+    "food"
+   ],
+   "hint": "idle, halved",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "lollipop": {
+   "category": "Everyday",
+   "tags": [
+    "candy",
+    "sweet",
+    "sugar",
+    "treat"
+   ],
+   "hint": "idle, swirling",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "cupcake": {
+   "category": "Everyday",
+   "tags": [
+    "muffin",
+    "dessert",
+    "sweet",
+    "bakery"
+   ],
+   "hint": "idle, baked",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "rake": {
+   "category": "Nature",
+   "tags": [
+    "garden",
+    "leaves",
+    "autumn",
+    "tool"
+   ],
+   "hint": "idle, raking",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }
