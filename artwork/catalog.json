@@ -7002,6 +7002,378 @@
    "hint": "idle, saving",
    "gesture": "pop",
    "status": "draft"
+  },
+  "message-code": {
+   "category": "Communication",
+   "tags": [
+    "snippet",
+    "chat",
+    "developer",
+    "code"
+   ],
+   "hint": "idle, sent",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "shield-half": {
+   "category": "Files and privacy",
+   "tags": [
+    "security",
+    "partial",
+    "protection",
+    "privacy"
+   ],
+   "hint": "idle, protected",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "map-pin-plus": {
+   "category": "Places",
+   "tags": [
+    "add place",
+    "location",
+    "new",
+    "pin"
+   ],
+   "hint": "idle, added",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "map-pin-minus": {
+   "category": "Places",
+   "tags": [
+    "remove place",
+    "location",
+    "delete",
+    "pin"
+   ],
+   "hint": "idle, removed",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "map-pin-x": {
+   "category": "Places",
+   "tags": [
+    "remove place",
+    "location",
+    "closed",
+    "pin"
+   ],
+   "hint": "idle, removed",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "monitor-x": {
+   "category": "Devices",
+   "tags": [
+    "offline",
+    "error",
+    "screen",
+    "display"
+   ],
+   "hint": "idle, offline",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "monitor-up": {
+   "category": "Devices",
+   "tags": [
+    "share screen",
+    "present",
+    "upload",
+    "display"
+   ],
+   "hint": "idle, sharing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "monitor-down": {
+   "category": "Devices",
+   "tags": [
+    "download",
+    "install",
+    "screen",
+    "display"
+   ],
+   "hint": "idle, downloading",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "folder-code": {
+   "category": "Development",
+   "tags": [
+    "project",
+    "repository",
+    "source",
+    "directory"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "file-chart": {
+   "category": "Files and privacy",
+   "tags": [
+    "report",
+    "analytics",
+    "document",
+    "stats"
+   ],
+   "hint": "idle, rising",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "file-type": {
+   "category": "Files and privacy",
+   "tags": [
+    "font",
+    "text",
+    "document",
+    "typeface"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "clipboard-x": {
+   "category": "Files and privacy",
+   "tags": [
+    "cancel",
+    "rejected",
+    "task",
+    "remove"
+   ],
+   "hint": "idle, rejected",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "search-check": {
+   "category": "Interface",
+   "tags": [
+    "found",
+    "verified",
+    "lookup",
+    "result"
+   ],
+   "hint": "idle, found",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "search-x": {
+   "category": "Interface",
+   "tags": [
+    "no results",
+    "clear search",
+    "lookup",
+    "missing"
+   ],
+   "hint": "idle, cleared",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "trash-x": {
+   "category": "Actions",
+   "tags": [
+    "delete",
+    "remove",
+    "discard",
+    "bin"
+   ],
+   "hint": "idle, deleted",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "concierge-bell": {
+   "category": "Places",
+   "tags": [
+    "hotel",
+    "service",
+    "reception",
+    "ring"
+   ],
+   "hint": "idle, ringing",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "air-vent": {
+   "category": "Everyday",
+   "tags": [
+    "air conditioning",
+    "cool",
+    "climate",
+    "ac"
+   ],
+   "hint": "idle, blowing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "light-switch": {
+   "category": "Everyday",
+   "tags": [
+    "switch",
+    "power",
+    "light",
+    "toggle"
+   ],
+   "hint": "idle, switched",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "puzzle": {
+   "category": "Everyday",
+   "tags": [
+    "plugin",
+    "extension",
+    "game",
+    "piece"
+   ],
+   "hint": "idle, fitted",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "kettlebell": {
+   "category": "Health",
+   "tags": [
+    "workout",
+    "gym",
+    "weights",
+    "fitness"
+   ],
+   "hint": "idle, lifting",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "construction": {
+   "category": "Places",
+   "tags": [
+    "roadworks",
+    "barrier",
+    "under construction",
+    "work"
+   ],
+   "hint": "idle, active",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "ladder": {
+   "category": "Development",
+   "tags": [
+    "climb",
+    "steps",
+    "progress",
+    "level"
+   ],
+   "hint": "idle, climbing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "tape-measure": {
+   "category": "Development",
+   "tags": [
+    "measure",
+    "length",
+    "size",
+    "tape"
+   ],
+   "hint": "idle, measuring",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "spirit-level": {
+   "category": "Development",
+   "tags": [
+    "level",
+    "align",
+    "flat",
+    "tool"
+   ],
+   "hint": "idle, levelling",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "bell-ring": {
+   "category": "Communication",
+   "tags": [
+    "ringing",
+    "alarm",
+    "notify",
+    "alert"
+   ],
+   "hint": "idle, ringing",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "flip-horizontal": {
+   "category": "Interface",
+   "tags": [
+    "mirror",
+    "flip",
+    "reflect",
+    "design"
+   ],
+   "hint": "idle, flipped",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "flip-vertical": {
+   "category": "Interface",
+   "tags": [
+    "mirror",
+    "flip",
+    "reflect",
+    "design"
+   ],
+   "hint": "idle, flipped",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "spline": {
+   "category": "Development",
+   "tags": [
+    "bezier",
+    "curve",
+    "path",
+    "vector"
+   ],
+   "hint": "idle, drawing",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "aspect-ratio": {
+   "category": "Interface",
+   "tags": [
+    "ratio",
+    "resize",
+    "crop",
+    "dimensions"
+   ],
+   "hint": "idle, resized",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "venus": {
+   "category": "Health",
+   "tags": [
+    "female",
+    "gender",
+    "woman",
+    "symbol"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "mars": {
+   "category": "Health",
+   "tags": [
+    "male",
+    "gender",
+    "man",
+    "symbol"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }
