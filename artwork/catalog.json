@@ -9198,6 +9198,234 @@
    "hint": "idle, pumping",
    "gesture": "drop",
    "status": "draft"
+  },
+  "garage": {
+   "category": "Places",
+   "tags": [
+    "car park",
+    "house",
+    "door",
+    "storage"
+   ],
+   "hint": "idle, opened",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "piggy-bank": {
+   "category": "Data",
+   "tags": [
+    "savings",
+    "money",
+    "bank",
+    "save"
+   ],
+   "hint": "idle, saving",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "droplets": {
+   "category": "Weather",
+   "tags": [
+    "water",
+    "rain",
+    "liquid",
+    "humidity"
+   ],
+   "hint": "idle, dripping",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "shell": {
+   "category": "Nature",
+   "tags": [
+    "seashell",
+    "beach",
+    "ocean",
+    "scallop"
+   ],
+   "hint": "idle, washed up",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "pen-tool": {
+   "category": "Development",
+   "tags": [
+    "vector",
+    "bezier",
+    "design",
+    "path"
+   ],
+   "hint": "idle, drawing",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "square-dashed": {
+   "category": "Interface",
+   "tags": [
+    "selection",
+    "marquee",
+    "select",
+    "area"
+   ],
+   "hint": "idle, selecting",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "heart-off": {
+   "category": "Health",
+   "tags": [
+    "unlike",
+    "unfavourite",
+    "remove",
+    "no love"
+   ],
+   "hint": "idle, removed",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "message-heart": {
+   "category": "Communication",
+   "tags": [
+    "love",
+    "reaction",
+    "chat",
+    "like"
+   ],
+   "hint": "idle, loved",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "folder-heart": {
+   "category": "Files and privacy",
+   "tags": [
+    "favourite",
+    "folder",
+    "saved",
+    "loved"
+   ],
+   "hint": "idle, loved",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "bookmark-heart": {
+   "category": "Interface",
+   "tags": [
+    "favourite",
+    "saved",
+    "loved",
+    "read later"
+   ],
+   "hint": "idle, loved",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "badge-percent": {
+   "category": "Data",
+   "tags": [
+    "discount",
+    "sale",
+    "offer",
+    "deal"
+   ],
+   "hint": "idle, on sale",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "badge-plus": {
+   "category": "Feedback",
+   "tags": [
+    "add",
+    "new",
+    "award",
+    "badge"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "badge-x": {
+   "category": "Feedback",
+   "tags": [
+    "invalid",
+    "revoked",
+    "unverified",
+    "remove"
+   ],
+   "hint": "idle, revoked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "badge-info": {
+   "category": "Feedback",
+   "tags": [
+    "information",
+    "about",
+    "help",
+    "note"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "mail-plus": {
+   "category": "Communication",
+   "tags": [
+    "compose",
+    "new mail",
+    "email",
+    "add"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "mail-check": {
+   "category": "Communication",
+   "tags": [
+    "sent",
+    "delivered",
+    "email",
+    "done"
+   ],
+   "hint": "idle, sent",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "home-heart": {
+   "category": "Places",
+   "tags": [
+    "family",
+    "home",
+    "love",
+    "household"
+   ],
+   "hint": "idle, loved",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "shield-heart": {
+   "category": "Health",
+   "tags": [
+    "care",
+    "insurance",
+    "protect",
+    "wellbeing"
+   ],
+   "hint": "idle, protected",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "steering-wheel": {
+   "category": "Everyday",
+   "tags": [
+    "car",
+    "drive",
+    "steer",
+    "vehicle"
+   ],
+   "hint": "idle, steering",
+   "gesture": "spin",
+   "status": "draft"
   }
  }
 }
