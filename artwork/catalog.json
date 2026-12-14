@@ -9018,6 +9018,186 @@
    "hint": "idle, resized",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "atom": {
+   "category": "Development",
+   "tags": [
+    "science",
+    "physics",
+    "react",
+    "nucleus"
+   ],
+   "hint": "idle, orbiting",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "flask-round": {
+   "category": "Development",
+   "tags": [
+    "lab",
+    "potion",
+    "science",
+    "chemistry"
+   ],
+   "hint": "idle, bubbling",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "navigation-2": {
+   "category": "Navigation",
+   "tags": [
+    "direction",
+    "gps",
+    "north",
+    "heading"
+   ],
+   "hint": "idle, heading",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "milestone": {
+   "category": "Places",
+   "tags": [
+    "sign",
+    "progress",
+    "goal",
+    "direction"
+   ],
+   "hint": "idle, reached",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "train-track": {
+   "category": "Places",
+   "tags": [
+    "rail",
+    "railway",
+    "tracks",
+    "line"
+   ],
+   "hint": "idle, active",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "car-battery": {
+   "category": "Devices",
+   "tags": [
+    "battery",
+    "vehicle",
+    "power",
+    "engine"
+   ],
+   "hint": "idle, charging",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "send-horizontal": {
+   "category": "Communication",
+   "tags": [
+    "send",
+    "submit",
+    "message",
+    "paper plane"
+   ],
+   "hint": "idle, sent",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "share-2": {
+   "category": "Actions",
+   "tags": [
+    "share",
+    "export",
+    "send",
+    "upload"
+   ],
+   "hint": "idle, shared",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "aperture": {
+   "category": "Media",
+   "tags": [
+    "camera",
+    "lens",
+    "shutter",
+    "photo"
+   ],
+   "hint": "idle, focusing",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "tv-retro": {
+   "category": "Media",
+   "tags": [
+    "television",
+    "vintage",
+    "broadcast",
+    "screen"
+   ],
+   "hint": "idle, playing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "music-note": {
+   "category": "Media",
+   "tags": [
+    "note",
+    "song",
+    "audio",
+    "tune"
+   ],
+   "hint": "idle, playing",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "wardrobe": {
+   "category": "Everyday",
+   "tags": [
+    "closet",
+    "clothes",
+    "furniture",
+    "bedroom"
+   ],
+   "hint": "idle, opened",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "mirror": {
+   "category": "Everyday",
+   "tags": [
+    "reflection",
+    "bathroom",
+    "vanity",
+    "look"
+   ],
+   "hint": "idle, reflecting",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "iron": {
+   "category": "Everyday",
+   "tags": [
+    "ironing",
+    "clothes",
+    "laundry",
+    "press"
+   ],
+   "hint": "idle, pressing",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "soap-dispenser": {
+   "category": "Everyday",
+   "tags": [
+    "soap",
+    "wash",
+    "hygiene",
+    "bathroom"
+   ],
+   "hint": "idle, pumping",
+   "gesture": "drop",
+   "status": "draft"
   }
  }
 }
