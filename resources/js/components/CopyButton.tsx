@@ -5,10 +5,12 @@ interface Props {
   text: string;
   label?: string;
   className?: string;
+  /** Show only the icon; the label is still read out. */
+  iconOnly?: boolean;
 }
 
 /** Copies text. The icon turns into a check that plays its success motion. */
-export default function CopyButton({ text, label = 'Copy', className = 'btn-secondary' }: Props) {
+export default function CopyButton({ text, label = 'Copy', className = 'btn-secondary', iconOnly = false }: Props) {
   const [copied, setCopied] = useState(false);
   const timer = useRef<number | undefined>(undefined);
 
@@ -34,13 +36,15 @@ export default function CopyButton({ text, label = 'Copy', className = 'btn-seco
   }
 
   return (
-    <button type="button" onClick={copy} className={`haru-group ${className}`}>
+    <button type="button" onClick={copy} className={`haru-group ${className}`} title={iconOnly ? label : undefined}>
       {copied ? (
         <Haruicon name="check" state="success" size={16} trigger="none" />
       ) : (
         <Haruicon name="copy" size={16} trigger="group" />
       )}
-      <span aria-live="polite">{copied ? 'Copied' : label}</span>
+      <span aria-live="polite" className={iconOnly ? 'sr-only' : undefined}>
+        {copied ? 'Copied' : label}
+      </span>
     </button>
   );
 }

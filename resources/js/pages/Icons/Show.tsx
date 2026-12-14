@@ -11,6 +11,9 @@ import VariantSwitcher from '@/components/VariantSwitcher';
 import { VARIANT_LABEL, VARIANT_NOTE, readVariant, useVariant } from '@/lib/variant';
 import {
   ACCENT,
+  INSTALL_FLUTTER,
+  INSTALL_REACT,
+  cliCommand,
   componentName,
   downloadPng,
   downloadText,
@@ -362,6 +365,7 @@ function Usage({ icon, state, look }: { icon: IconData; state: HaruiconState; lo
           label: 'React',
           content: (
             <div className="space-y-3">
+              <CodeBlock code={INSTALL_REACT} />
               <CodeBlock code={reactSnippet(icon, state, look)} />
               <p className="text-sm text-zinc-600 dark:text-zinc-400">
                 Next.js: works in Server Components. Import{' '}
@@ -375,9 +379,22 @@ function Usage({ icon, state, look }: { icon: IconData; state: HaruiconState; lo
           label: 'Flutter',
           content: (
             <div className="space-y-3">
+              <CodeBlock code={INSTALL_FLUTTER} />
               <CodeBlock code={flutterSnippet(icon, state, look)} />
               <p className="text-sm text-zinc-600 dark:text-zinc-400">
                 From the <code className="font-mono text-[13px]">haruicon</code> package.
+              </p>
+            </div>
+          ),
+        },
+        {
+          id: 'cli',
+          label: 'CLI',
+          content: (
+            <div className="space-y-3">
+              <CodeBlock code={cliCommand(icon.name)} />
+              <p className="text-sm text-zinc-600 dark:text-zinc-400">
+                Coming soon: the <code className="font-mono text-[13px]">haruicon</code> CLI will copy just this icon into your project, with no package to install.
               </p>
             </div>
           ),

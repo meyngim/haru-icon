@@ -6,7 +6,8 @@ import IconGlyph from '@/components/IconGlyph';
 import IconQuickView from '@/components/IconQuickView';
 import Layout from '@/components/Layout';
 import StateSwitcher from '@/components/StateSwitcher';
-import { ACCENT, componentName, downloadText, svgFor } from '@/lib/icons';
+import UseCommands from '@/components/UseCommands';
+import { ACCENT, downloadText, svgFor } from '@/lib/icons';
 import { buildQuery, currentQuery, readColor, readNumber, readState, useSyncedUrl } from '@/lib/query';
 import { VARIANT_LABEL, VARIANT_NOTE, readVariant, useVariant } from '@/lib/variant';
 import type { IconData } from '@/types';
@@ -407,7 +408,6 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
   const columns = { gridTemplateColumns: `repeat(auto-fill, minmax(${tile}px, 1fr))` } as CSSProperties;
   const file = current ? (variant === defaultVariant ? current.name : `${current.name}-${variant}`) : '';
   const svg = current ? svgFor(current, { variant, accent, strokeWidth: stroke }) : '';
-  const importLine = current ? `import { ${componentName(current.name)} } from '@haruicon/react';` : '';
 
   return (
     <Layout full>
@@ -580,16 +580,14 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
                 </span>
                 <div className="min-w-0 flex-1">
                   <p className="font-mono text-sm font-semibold">{current.name}</p>
-                  {/* The whole import line, never cut: it wraps on narrow bars. */}
-                  <code className="mt-1 block rounded-md bg-zinc-50 px-2 py-1 font-mono text-xs break-words text-zinc-600 select-all dark:bg-zinc-800/60 dark:text-zinc-300">
-                    {importLine}
-                  </code>
+                  <div className="mt-1.5">
+                    <UseCommands name={current.name} />
+                  </div>
                 </div>
               </div>
-              <div className="grid grid-cols-2 gap-2 @md:grid-cols-4 @3xl:flex @3xl:shrink-0">
-                <CopyButton text={importLine} label="Copy import" className="btn-secondary justify-center px-3 text-xs" />
-                <CopyButton text={svg} label="Copy SVG" className="btn-secondary justify-center px-3 text-xs" />
-                <button type="button" className="btn-secondary haru-group justify-center px-3 text-xs" onClick={() => downloadText(`${file}.svg`, svg)}>
+              <div className="grid grid-cols-3 gap-2 @3xl:flex @3xl:shrink-0">
+                <CopyButton text={svg} label="Copy SVG" className="btn-secondary justify-center px-3 text-xs whitespace-nowrap" />
+                <button type="button" className="btn-secondary haru-group justify-center px-3 text-xs whitespace-nowrap" onClick={() => downloadText(`${file}.svg`, svg)}>
                   <Haruicon name="download" size={16} variant="outline" trigger="group" />
                   Download
                 </button>

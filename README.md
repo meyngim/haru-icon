@@ -72,6 +72,10 @@ Flutter: `HaruiconIcon(Haruicon.bell, variant: HaruiconVariant.filled)`. Static 
 
 Motion is in `icons/motion.json`; each icon picks a gesture from it.
 
+## Planned: the haruicon CLI
+
+`npx haruicon add <name>` will copy one icon's component into a project, with no package to install. The site already shows the command, marked "Soon", next to the React install and import lines. It will be built once the library has enough icons, and it is not published yet.
+
 ## License
 
 Code: MIT. Artwork and exported files: CC0 1.0. The name and logo are not licensed.

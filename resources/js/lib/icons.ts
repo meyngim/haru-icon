@@ -115,3 +115,19 @@ export async function downloadPng(filename: string, svg: string, size: number): 
     URL.revokeObjectURL(url);
   }
 }
+
+/** One-time setup for the React package. */
+export const INSTALL_REACT = 'npm i @haruicon/react';
+
+/** One-time setup for the Flutter package. */
+export const INSTALL_FLUTTER = 'flutter pub add haruicon';
+
+/** The import for one icon's component. */
+export function importLine(name: string): string {
+  return `import { ${componentName(name)} } from '@haruicon/react';`;
+}
+
+/** The planned CLI: copies one icon into a project. Not released yet. */
+export function cliCommand(name: string): string {
+  return `npx haruicon add ${name}`;
+}

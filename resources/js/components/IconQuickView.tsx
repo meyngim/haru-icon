@@ -6,7 +6,7 @@ import CopyButton from '@/components/CopyButton';
 import IconGlyph from '@/components/IconGlyph';
 import StateSwitcher from '@/components/StateSwitcher';
 import Tabs from '@/components/Tabs';
-import { componentName, downloadText, flutterSnippet, reactSnippet, svgFor, type IconLook } from '@/lib/icons';
+import { INSTALL_FLUTTER, INSTALL_REACT, cliCommand, componentName, downloadText, flutterSnippet, reactSnippet, svgFor, type IconLook } from '@/lib/icons';
 import { VARIANT_LABEL } from '@/lib/variant';
 import type { IconData } from '@/types';
 
@@ -74,8 +74,36 @@ export default function IconQuickView({ icon, variant, accent, strokeWidth, stat
       <Tabs
         label="Code"
         tabs={[
-          { id: 'react', label: 'React', content: <CodeBlock code={reactSnippet(icon, state, look)} /> },
-          { id: 'flutter', label: 'Flutter', content: <CodeBlock code={flutterSnippet(icon, state, look)} /> },
+          {
+            id: 'react',
+            label: 'React',
+            content: (
+              <div className="space-y-2">
+                <CodeBlock code={INSTALL_REACT} />
+                <CodeBlock code={reactSnippet(icon, state, look)} />
+              </div>
+            ),
+          },
+          {
+            id: 'flutter',
+            label: 'Flutter',
+            content: (
+              <div className="space-y-2">
+                <CodeBlock code={INSTALL_FLUTTER} />
+                <CodeBlock code={flutterSnippet(icon, state, look)} />
+              </div>
+            ),
+          },
+          {
+            id: 'cli',
+            label: 'CLI',
+            content: (
+              <div className="space-y-2">
+                <CodeBlock code={cliCommand(icon.name)} />
+                <p className="text-xs text-zinc-500 dark:text-zinc-400">Coming soon: the <code className="font-mono">haruicon</code> CLI will copy just this icon into your project.</p>
+              </div>
+            ),
+          },
           {
             id: 'svg',
             label: 'SVG',
