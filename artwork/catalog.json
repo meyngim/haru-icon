@@ -10938,6 +10938,126 @@
    "hint": "idle, combing",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "arrow-up-right-square": {
+   "category": "Navigation",
+   "tags": [
+    "diagonal",
+    "external",
+    "open",
+    "square"
+   ],
+   "hint": "idle, moving",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "arrow-down-right-square": {
+   "category": "Navigation",
+   "tags": [
+    "diagonal",
+    "square",
+    "move",
+    "direction"
+   ],
+   "hint": "idle, moving",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "arrow-down-left-square": {
+   "category": "Navigation",
+   "tags": [
+    "diagonal",
+    "square",
+    "move",
+    "direction"
+   ],
+   "hint": "idle, moving",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "arrow-up-left-square": {
+   "category": "Navigation",
+   "tags": [
+    "diagonal",
+    "square",
+    "move",
+    "direction"
+   ],
+   "hint": "idle, moving",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "arrow-left-to-dot": {
+   "category": "Navigation",
+   "tags": [
+    "arrive",
+    "left",
+    "target",
+    "point"
+   ],
+   "hint": "idle, arriving",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "arrow-right-to-dot": {
+   "category": "Navigation",
+   "tags": [
+    "arrive",
+    "right",
+    "target",
+    "point"
+   ],
+   "hint": "idle, arriving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "arrow-up-to-dot": {
+   "category": "Navigation",
+   "tags": [
+    "arrive",
+    "up",
+    "target",
+    "point"
+   ],
+   "hint": "idle, arriving",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "arrow-right-from-dot": {
+   "category": "Navigation",
+   "tags": [
+    "depart",
+    "right",
+    "start",
+    "point"
+   ],
+   "hint": "idle, departing",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "arrow-left-from-dot": {
+   "category": "Navigation",
+   "tags": [
+    "depart",
+    "left",
+    "start",
+    "point"
+   ],
+   "hint": "idle, departing",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "arrow-down-from-dot": {
+   "category": "Navigation",
+   "tags": [
+    "depart",
+    "down",
+    "start",
+    "point"
+   ],
+   "hint": "idle, departing",
+   "gesture": "drop",
+   "status": "draft"
   }
  }
 }
