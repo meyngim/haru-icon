@@ -1140,7 +1140,7 @@
     "previous",
     "left"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1160,7 +1160,7 @@
     "top",
     "increase"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1180,7 +1180,7 @@
     "bottom",
     "decrease"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1200,7 +1200,7 @@
     "open",
     "go"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1220,7 +1220,7 @@
     "previous",
     "caret"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1240,7 +1240,7 @@
     "forward",
     "caret"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1260,7 +1260,7 @@
     "up",
     "caret"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1280,7 +1280,7 @@
     "sort",
     "expand"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1300,7 +1300,7 @@
     "revert",
     "history"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1320,7 +1320,7 @@
     "repeat",
     "history"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1340,7 +1340,7 @@
     "answer",
     "back"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1360,7 +1360,7 @@
     "fullscreen",
     "enlarge"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1380,7 +1380,7 @@
     "exit fullscreen",
     "shrink"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1400,7 +1400,7 @@
     "pan",
     "arrows"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1421,7 +1421,7 @@
     "enter",
     "account"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1447,7 +1447,7 @@
     "direction",
     "north"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1467,7 +1467,7 @@
     "subtract",
     "less"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1487,7 +1487,7 @@
     "select",
     "done"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1510,7 +1510,7 @@
     "choice",
     "select"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1533,7 +1533,7 @@
     "on",
     "off"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1555,7 +1555,7 @@
     "controls",
     "settings"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1576,7 +1576,7 @@
     "options",
     "ellipsis"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": [
@@ -1599,7 +1599,7 @@
     "options",
     "kebab"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": [
@@ -1623,7 +1623,7 @@
     "tiles",
     "apps"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1644,7 +1644,7 @@
     "items",
     "bullets"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1666,7 +1666,7 @@
     "layout",
     "drawer"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1692,7 +1692,7 @@
     "enlarge",
     "plus"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1718,7 +1718,7 @@
     "shrink",
     "minus"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1738,7 +1738,7 @@
     "arrange",
     "arrows"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1760,7 +1760,7 @@
     "hidden",
     "invisible"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1786,7 +1786,7 @@
     "silent",
     "notifications off"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1812,7 +1812,7 @@
     "day",
     "brightness"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1837,7 +1837,7 @@
     "night",
     "sleep"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1857,7 +1857,7 @@
     "off",
     "shutdown"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1878,7 +1878,7 @@
     "energy",
     "fast"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1899,7 +1899,7 @@
     "desktop",
     "display"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1926,7 +1926,7 @@
     "mobile",
     "device"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1947,7 +1947,7 @@
     "notebook",
     "device"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1968,7 +1968,7 @@
     "paper",
     "document"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -1991,7 +1991,7 @@
     "keys",
     "input"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2012,7 +2012,7 @@
     "music",
     "listen"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2033,7 +2033,7 @@
     "network",
     "signal"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2056,7 +2056,7 @@
     "charge",
     "level"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2083,7 +2083,7 @@
     "place",
     "marker"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2109,7 +2109,7 @@
     "language",
     "web"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2134,7 +2134,7 @@
     "mark",
     "goal"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2161,7 +2161,7 @@
     "price",
     "category"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2183,7 +2183,7 @@
     "reward",
     "surprise"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2208,7 +2208,7 @@
     "access",
     "unlock"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2229,7 +2229,7 @@
     "protect",
     "safe"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2250,7 +2250,7 @@
     "stop",
     "media"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2271,7 +2271,7 @@
     "square",
     "media"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2292,7 +2292,7 @@
     "track",
     "media"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2313,7 +2313,7 @@
     "track",
     "media"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2333,7 +2333,7 @@
     "again",
     "cycle"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2353,7 +2353,7 @@
     "mix",
     "order"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2374,7 +2374,7 @@
     "audio",
     "note"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2396,7 +2396,7 @@
     "video",
     "reel"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2418,7 +2418,7 @@
     "silent",
     "sound off"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2440,7 +2440,7 @@
     "microphone",
     "silent"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2462,7 +2462,7 @@
     "tray",
     "received"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2483,7 +2483,7 @@
     "conversation",
     "replies"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2504,7 +2504,7 @@
     "broadcast",
     "marketing"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2525,7 +2525,7 @@
     "subscribe",
     "news"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2546,7 +2546,7 @@
     "invite",
     "new contact"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2567,7 +2567,7 @@
     "team",
     "group"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2592,7 +2592,7 @@
     "browse",
     "directory"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2615,7 +2615,7 @@
     "add",
     "create"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2637,7 +2637,7 @@
     "store",
     "old"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2659,7 +2659,7 @@
     "paste",
     "checklist"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2683,7 +2683,7 @@
     "attachment",
     "file"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2709,7 +2709,7 @@
     "unlocked",
     "access"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2731,7 +2731,7 @@
     "data",
     "server"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2757,7 +2757,7 @@
     "buy",
     "purchase"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2779,7 +2779,7 @@
     "pay",
     "balance"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2801,7 +2801,7 @@
     "drink",
     "break"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2823,7 +2823,7 @@
     "docs",
     "library"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2844,7 +2844,7 @@
     "tip",
     "light"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2870,7 +2870,7 @@
     "job",
     "business"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2892,7 +2892,7 @@
     "invoice",
     "payment"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2913,7 +2913,7 @@
     "award",
     "prize"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2940,7 +2940,7 @@
     "countdown",
     "time"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2962,7 +2962,7 @@
     "weather",
     "storm"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -2983,7 +2983,7 @@
     "sun",
     "horizon"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3007,7 +3007,7 @@
     "cold",
     "winter"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3027,7 +3027,7 @@
     "breeze",
     "weather"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3048,7 +3048,7 @@
     "heat",
     "weather"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3069,7 +3069,7 @@
     "liquid",
     "humidity"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3094,7 +3094,7 @@
     "cover",
     "protect"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3116,7 +3116,7 @@
     "company",
     "city"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3137,7 +3137,7 @@
     "market",
     "business"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3159,7 +3159,7 @@
     "directions",
     "travel"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3180,7 +3180,7 @@
     "gps",
     "location"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3201,7 +3201,7 @@
     "vehicle",
     "transport"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3222,7 +3222,7 @@
     "travel",
     "airport"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3248,7 +3248,7 @@
     "port",
     "stay"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3269,7 +3269,7 @@
     "levels",
     "arrange"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3290,7 +3290,7 @@
     "keep",
     "fix"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3310,7 +3310,7 @@
     "font",
     "typography"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3330,7 +3330,7 @@
     "cut",
     "frame"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3351,7 +3351,7 @@
     "trim",
     "clip"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3371,7 +3371,7 @@
     "html",
     "embed"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3394,7 +3394,7 @@
     "command line",
     "shell"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3416,7 +3416,7 @@
     "version",
     "fork"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3437,7 +3437,7 @@
     "version",
     "history"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3459,7 +3459,7 @@
     "error",
     "debug"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3480,7 +3480,7 @@
     "processor",
     "hardware"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3502,7 +3502,7 @@
     "backend",
     "rack"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3522,7 +3522,7 @@
     "number",
     "channel"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3542,7 +3542,7 @@
     "json",
     "object"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3564,7 +3564,7 @@
     "module",
     "delivery"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3584,7 +3584,7 @@
     "heartbeat",
     "health"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3606,7 +3606,7 @@
     "tablet",
     "pharmacy"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3628,7 +3628,7 @@
     "kit",
     "emergency"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3649,7 +3649,7 @@
     "gym",
     "workout"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3675,7 +3675,7 @@
     "plant",
     "green"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3697,7 +3697,7 @@
     "forest",
     "park"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3722,7 +3722,7 @@
     "grow",
     "seed"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3743,7 +3743,7 @@
     "peak",
     "outdoors"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3765,7 +3765,7 @@
     "hot",
     "trending"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3785,7 +3785,7 @@
     "analytics",
     "graph"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3805,7 +3805,7 @@
     "analytics",
     "trend"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3826,7 +3826,7 @@
     "analytics",
     "report"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3846,7 +3846,7 @@
     "increase",
     "profit"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3866,7 +3866,7 @@
     "decrease",
     "loss"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3887,7 +3887,7 @@
     "rate",
     "ratio"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3910,7 +3910,7 @@
     "pass",
     "admission"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3931,7 +3931,7 @@
     "vision",
     "optics"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3956,7 +3956,7 @@
     "fashion",
     "apparel"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -3979,7 +3979,7 @@
     "party",
     "celebrate"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4000,7 +4000,7 @@
     "badge",
     "achievement"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4023,7 +4023,7 @@
     "start",
     "fast"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4046,7 +4046,7 @@
     "happy",
     "feedback"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4067,7 +4067,7 @@
     "testimonial",
     "cite"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4087,7 +4087,7 @@
     "paragraph",
     "left"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4107,7 +4107,7 @@
     "slanted",
     "style"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4127,7 +4127,7 @@
     "underscore",
     "style"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4148,7 +4148,7 @@
     "magic",
     "new"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4172,7 +4172,7 @@
     "auto",
     "enhance"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4196,7 +4196,7 @@
     "clockwise",
     "turn"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4220,7 +4220,7 @@
     "counterclockwise",
     "turn"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4240,7 +4240,7 @@
     "forward",
     "reply"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4263,7 +4263,7 @@
     "device",
     "screen"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4288,7 +4288,7 @@
     "time",
     "wearable"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4311,7 +4311,7 @@
     "pointer",
     "computer"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4336,7 +4336,7 @@
     "screen",
     "watch"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4359,7 +4359,7 @@
     "controller",
     "play"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4383,7 +4383,7 @@
     "approved",
     "verified"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4406,7 +4406,7 @@
     "create",
     "directory"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4429,7 +4429,7 @@
     "verified",
     "safe"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4452,7 +4452,7 @@
     "opened",
     "email"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4475,7 +4475,7 @@
     "compose",
     "add"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4498,7 +4498,7 @@
     "person",
     "badge"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4521,7 +4521,7 @@
     "create",
     "more"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4544,7 +4544,7 @@
     "subtract",
     "delete"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4567,7 +4567,7 @@
     "error",
     "clear"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4588,7 +4588,7 @@
     "sand",
     "timer"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4610,7 +4610,7 @@
     "cold",
     "forecast"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4632,7 +4632,7 @@
     "lightning",
     "forecast"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4653,7 +4653,7 @@
     "cloudy",
     "visibility"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4674,7 +4674,7 @@
     "after rain",
     "spectrum"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4697,7 +4697,7 @@
     "cardio",
     "vital"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4720,7 +4720,7 @@
     "wound",
     "heal"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4742,7 +4742,7 @@
     "nutrition",
     "healthy"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4764,7 +4764,7 @@
     "spring",
     "garden"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4785,7 +4785,7 @@
     "ocean",
     "flow"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4807,7 +4807,7 @@
     "dog",
     "cat"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4830,7 +4830,7 @@
     "rows",
     "columns"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4851,7 +4851,7 @@
     "dashboard",
     "performance"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4874,7 +4874,7 @@
     "columns",
     "project"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4897,7 +4897,7 @@
     "code",
     "branch"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4920,7 +4920,7 @@
     "join",
     "code"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4942,7 +4942,7 @@
     "plugin",
     "electric"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4965,7 +4965,7 @@
     "assistant",
     "automation"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -4988,7 +4988,7 @@
     "transit",
     "vehicle"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5011,7 +5011,7 @@
     "ride",
     "transport"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5032,7 +5032,7 @@
     "travel",
     "shelter"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5053,7 +5053,7 @@
     "rest",
     "bedroom"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5074,7 +5074,7 @@
     "eat",
     "dining"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5097,7 +5097,7 @@
     "finance",
     "calculate"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5120,7 +5120,7 @@
     "chance",
     "play"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5143,7 +5143,7 @@
     "record",
     "music"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5165,7 +5165,7 @@
     "list",
     "songs"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5832,7 +5832,7 @@
     "arrow",
     "southwest"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5853,7 +5853,7 @@
     "arrow",
     "northwest"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5874,7 +5874,7 @@
     "arrow",
     "southeast"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5895,7 +5895,7 @@
     "skip",
     "fast"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5916,7 +5916,7 @@
     "rewind",
     "fast"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5937,7 +5937,7 @@
     "both ways",
     "transfer"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5959,7 +5959,7 @@
     "click",
     "select"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5980,7 +5980,7 @@
     "capture",
     "frame"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6003,7 +6003,7 @@
     "dashboard",
     "sections"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6027,7 +6027,7 @@
     "focus",
     "bullseye"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6049,7 +6049,7 @@
     "endless",
     "unlimited"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6073,7 +6073,7 @@
     "booked",
     "date"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6095,7 +6095,7 @@
     "member",
     "person"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6117,7 +6117,7 @@
     "member",
     "person"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6138,7 +6138,7 @@
     "tv",
     "mirror"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6161,7 +6161,7 @@
     "press",
     "read"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6183,7 +6183,7 @@
     "government",
     "building"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6205,7 +6205,7 @@
     "manufacturing",
     "building"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6229,7 +6229,7 @@
     "stop",
     "go"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6250,7 +6250,7 @@
     "road",
     "sign"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6273,7 +6273,7 @@
     "directions",
     "trip"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6296,7 +6296,7 @@
     "food",
     "consent"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6319,7 +6319,7 @@
     "italian",
     "delivery"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6341,7 +6341,7 @@
     "summer",
     "sweet"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6364,7 +6364,7 @@
     "cup",
     "hydrate"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6386,7 +6386,7 @@
     "furniture",
     "relax"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6410,7 +6410,7 @@
     "developer",
     "document"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6433,7 +6433,7 @@
     "diary",
     "book"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6456,7 +6456,7 @@
     "reminder",
     "post-it"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6477,7 +6477,7 @@
     "pair",
     "signal"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6500,7 +6500,7 @@
     "backup",
     "drive"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6523,7 +6523,7 @@
     "meeting",
     "stream"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6546,7 +6546,7 @@
     "inclusive",
     "access"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6568,7 +6568,7 @@
     "christmas",
     "outdoor"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6591,7 +6591,7 @@
     "food",
     "toadstool"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6613,7 +6613,7 @@
     "finance",
     "market"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6634,7 +6634,7 @@
     "compare",
     "stats"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6655,7 +6655,7 @@
     "paragraph",
     "format"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6676,7 +6676,7 @@
     "paragraph",
     "format"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6697,7 +6697,7 @@
     "delete",
     "format"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6718,7 +6718,7 @@
     "done",
     "checklist"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6742,7 +6742,7 @@
     "document",
     "page"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6765,7 +6765,7 @@
     "directory",
     "approved"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6787,7 +6787,7 @@
     "incoming",
     "talk"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6809,7 +6809,7 @@
     "muted",
     "decline"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6831,7 +6831,7 @@
     "disconnected",
     "network"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6854,7 +6854,7 @@
     "plugged in",
     "energy"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6878,7 +6878,7 @@
     "warning",
     "energy"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6902,7 +6902,7 @@
     "risk",
     "threat"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6924,7 +6924,7 @@
     "notify",
     "add"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6948,7 +6948,7 @@
     "add",
     "date"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6971,7 +6971,7 @@
     "morning",
     "time"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -6994,7 +6994,7 @@
     "favourite",
     "later"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7016,7 +7016,7 @@
     "degree",
     "learn"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7039,7 +7039,7 @@
     "remove",
     "undo"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7061,7 +7061,7 @@
     "fix",
     "construct"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7083,7 +7083,7 @@
     "justice",
     "weigh"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7106,7 +7106,7 @@
     "magnetic",
     "stick"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7128,7 +7128,7 @@
     "experiment",
     "chemistry"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7151,7 +7151,7 @@
     "savings",
     "pay"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7175,7 +7175,7 @@
     "bill",
     "pay"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7197,7 +7197,7 @@
     "lorry",
     "transport"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7219,7 +7219,7 @@
     "healthy",
     "garden"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7241,7 +7241,7 @@
     "easter",
     "hatch"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7263,7 +7263,7 @@
     "sweet",
     "pair"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7286,7 +7286,7 @@
     "quill",
     "bird"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7308,7 +7308,7 @@
     "dark mode",
     "evening"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7329,7 +7329,7 @@
     "rise",
     "day"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7351,7 +7351,7 @@
     "sail",
     "holiday"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7372,7 +7372,7 @@
     "fashion",
     "hang"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7395,7 +7395,7 @@
     "play",
     "sky"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7416,7 +7416,7 @@
     "vertical",
     "reorder"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7437,7 +7437,7 @@
     "top",
     "raise"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7458,7 +7458,7 @@
     "bottom",
     "lower"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7479,7 +7479,7 @@
     "back",
     "turn"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7500,7 +7500,7 @@
     "turn",
     "share"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7521,7 +7521,7 @@
     "save",
     "end"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7542,7 +7542,7 @@
     "start",
     "publish"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7565,7 +7565,7 @@
     "raise",
     "top"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7588,7 +7588,7 @@
     "lower",
     "bottom"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7611,7 +7611,7 @@
     "complete",
     "approved"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7634,7 +7634,7 @@
     "checkbox",
     "complete"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7657,7 +7657,7 @@
     "create",
     "insert"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7680,7 +7680,7 @@
     "collapse",
     "delete"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7701,7 +7701,7 @@
     "delivered",
     "done"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7724,7 +7724,7 @@
     "stop",
     "prohibited"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7746,7 +7746,7 @@
     "mac",
     "key"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7769,7 +7769,7 @@
     "drawer",
     "panel"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7792,7 +7792,7 @@
     "drawer",
     "panel"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7815,7 +7815,7 @@
     "two columns",
     "grid"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7838,7 +7838,7 @@
     "two rows",
     "stack"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7859,7 +7859,7 @@
     "enlarge",
     "open"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7880,7 +7880,7 @@
     "minimise",
     "close"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7903,7 +7903,7 @@
     "network",
     "modem"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7926,7 +7926,7 @@
     "card",
     "camera"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7950,7 +7950,7 @@
     "controller",
     "play"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7971,7 +7971,7 @@
     "list",
     "new"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -7992,7 +7992,7 @@
     "list",
     "delete"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8013,7 +8013,7 @@
     "nest",
     "format"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8034,7 +8034,7 @@
     "unnest",
     "format"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8055,7 +8055,7 @@
     "h1",
     "format"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8076,7 +8076,7 @@
     "i-beam",
     "caret"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8100,7 +8100,7 @@
     "page",
     "article"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8124,7 +8124,7 @@
     "delete",
     "document"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8147,7 +8147,7 @@
     "delete",
     "collapse"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8171,7 +8171,7 @@
     "approved",
     "list"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8195,7 +8195,7 @@
     "checklist",
     "notes"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8216,7 +8216,7 @@
     "price",
     "retail"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8237,7 +8237,7 @@
     "usd",
     "cost"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8258,7 +8258,7 @@
     "eur",
     "cost"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8279,7 +8279,7 @@
     "gbp",
     "cost"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8300,7 +8300,7 @@
     "buy",
     "basket"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8322,7 +8322,7 @@
     "reply",
     "talk"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8344,7 +8344,7 @@
     "receive",
     "ring"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8366,7 +8366,7 @@
     "dial",
     "ring"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8388,7 +8388,7 @@
     "audio",
     "resume"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8410,7 +8410,7 @@
     "speed",
     "next"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8432,7 +8432,7 @@
     "speed",
     "previous"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8455,7 +8455,7 @@
     "watch",
     "resume"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8478,7 +8478,7 @@
     "wait",
     "pause"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8501,7 +8501,7 @@
     "halt",
     "stop"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8523,7 +8523,7 @@
     "autofocus",
     "frame"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8545,7 +8545,7 @@
     "screen",
     "mirror"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8568,7 +8568,7 @@
     "ice",
     "weather"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8591,7 +8591,7 @@
     "shower",
     "weather"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8612,7 +8612,7 @@
     "schedule",
     "plan"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8633,7 +8633,7 @@
     "maths",
     "formula"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8655,7 +8655,7 @@
     "automation",
     "steps"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8678,7 +8678,7 @@
     "copy",
     "repository"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8701,7 +8701,7 @@
     "sync",
     "save"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8724,7 +8724,7 @@
     "sync",
     "fetch"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8746,7 +8746,7 @@
     "member",
     "person"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8769,7 +8769,7 @@
     "licence",
     "profile"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8792,7 +8792,7 @@
     "beam",
     "night"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8815,7 +8815,7 @@
     "cold",
     "appliance"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8838,7 +8838,7 @@
     "clothes",
     "appliance"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8862,7 +8862,7 @@
     "oven",
     "appliance"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8884,7 +8884,7 @@
     "wash",
     "hotel"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8905,7 +8905,7 @@
     "logistics",
     "building"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8929,7 +8929,7 @@
     "target",
     "gps"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8950,7 +8950,7 @@
     "warning",
     "cone"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8973,7 +8973,7 @@
     "bag",
     "trip"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -8996,7 +8996,7 @@
     "border",
     "document"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9017,7 +9017,7 @@
     "building",
     "learn"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9039,7 +9039,7 @@
     "hot",
     "meal"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9062,7 +9062,7 @@
     "mug",
     "cheers"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9084,7 +9084,7 @@
     "straw",
     "takeaway"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9107,7 +9107,7 @@
     "drink",
     "grocery"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9128,7 +9128,7 @@
     "stew",
     "pan"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9151,7 +9151,7 @@
     "game",
     "hoop"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9175,7 +9175,7 @@
     "prize",
     "first"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9197,7 +9197,7 @@
     "pawn",
     "board"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9219,7 +9219,7 @@
     "outdoor",
     "warm"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9243,7 +9243,7 @@
     "delete",
     "date"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9267,7 +9267,7 @@
     "missed",
     "date"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9288,7 +9288,7 @@
     "log",
     "time"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9311,7 +9311,7 @@
     "text",
     "comment"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9335,7 +9335,7 @@
     "waiting",
     "reply"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9356,7 +9356,7 @@
     "mail",
     "pass"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9377,7 +9377,7 @@
     "connect",
     "hyperlink"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9399,7 +9399,7 @@
     "good",
     "yes"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9421,7 +9421,7 @@
     "bad",
     "no"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9445,7 +9445,7 @@
     "upset",
     "emotion"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9469,7 +9469,7 @@
     "unsure",
     "emotion"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9492,7 +9492,7 @@
     "hiking",
     "travel"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9515,7 +9515,7 @@
     "owner",
     "licence"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9536,7 +9536,7 @@
     "note",
     "footnote"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9557,7 +9557,7 @@
     "maths",
     "result"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9579,7 +9579,7 @@
     "maths",
     "ratio"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9602,7 +9602,7 @@
     "design",
     "canvas"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9623,7 +9623,7 @@
     "stretch",
     "drag"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9644,7 +9644,7 @@
     "drag",
     "reorder"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9665,7 +9665,7 @@
     "drag",
     "swipe"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9689,7 +9689,7 @@
     "charge",
     "energy"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9713,7 +9713,7 @@
     "alert",
     "energy"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9734,7 +9734,7 @@
     "network",
     "mobile"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9756,7 +9756,7 @@
     "sound off",
     "audio"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9778,7 +9778,7 @@
     "low volume",
     "audio"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9800,7 +9800,7 @@
     "phone",
     "haptic"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9821,7 +9821,7 @@
     "nfc",
     "wireless"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9842,7 +9842,7 @@
     "list",
     "square"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9863,7 +9863,7 @@
     "tag",
     "code"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9884,7 +9884,7 @@
     "science",
     "test"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9905,7 +9905,7 @@
     "science",
     "chemistry"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9927,7 +9927,7 @@
     "recognition",
     "biometric"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9950,7 +9950,7 @@
     "security",
     "denied"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9973,7 +9973,7 @@
     "security",
     "cover"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -9994,7 +9994,7 @@
     "alert",
     "police"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10016,7 +10016,7 @@
     "health",
     "hospital"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10040,7 +10040,7 @@
     "list",
     "create"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10063,7 +10063,7 @@
     "done",
     "checked in"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10086,7 +10086,7 @@
     "display",
     "ready"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10109,7 +10109,7 @@
     "watch",
     "display"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10131,7 +10131,7 @@
     "home",
     "lamp"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10154,7 +10154,7 @@
     "calm",
     "birthday"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10176,7 +10176,7 @@
     "lamp",
     "room"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10198,7 +10198,7 @@
     "decorate",
     "colour"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10220,7 +10220,7 @@
     "official",
     "mark"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10241,7 +10241,7 @@
     "document",
     "recognise"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10265,7 +10265,7 @@
     "schedule",
     "planner"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10286,7 +10286,7 @@
     "reading",
     "collection"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10307,7 +10307,7 @@
     "board",
     "pitch"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10329,7 +10329,7 @@
     "raise",
     "bold arrow"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10351,7 +10351,7 @@
     "forward",
     "bold arrow"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10373,7 +10373,7 @@
     "lower",
     "bold arrow"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10395,7 +10395,7 @@
     "previous",
     "bold arrow"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10416,7 +10416,7 @@
     "smallest first",
     "arrange"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10437,7 +10437,7 @@
     "largest first",
     "arrange"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10460,7 +10460,7 @@
     "left",
     "return"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10483,7 +10483,7 @@
     "right",
     "go"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10506,7 +10506,7 @@
     "open",
     "down"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10529,7 +10529,7 @@
     "close",
     "up"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10552,7 +10552,7 @@
     "left",
     "return"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10575,7 +10575,7 @@
     "right",
     "go"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10596,7 +10596,7 @@
     "converge",
     "unite"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10617,7 +10617,7 @@
     "diverge",
     "branch"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10638,7 +10638,7 @@
     "outline",
     "placeholder"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10660,7 +10660,7 @@
     "reorder",
     "move"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10682,7 +10682,7 @@
     "reorder",
     "move"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10706,7 +10706,7 @@
     "option",
     "record"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10730,7 +10730,7 @@
     "disabled",
     "setting"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10753,7 +10753,7 @@
     "window",
     "video"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10775,7 +10775,7 @@
     "items",
     "view"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10796,7 +10796,7 @@
     "paragraph",
     "format"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10817,7 +10817,7 @@
     "line break",
     "format"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10839,7 +10839,7 @@
     "scan",
     "inspect"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10861,7 +10861,7 @@
     "notify",
     "remove"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10885,7 +10885,7 @@
     "attention",
     "notice"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10909,7 +10909,7 @@
     "danger",
     "warning"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10931,7 +10931,7 @@
     "sign",
     "polygon"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10953,7 +10953,7 @@
     "five",
     "geometry"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10975,7 +10975,7 @@
     "geometry",
     "kite"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -10997,7 +10997,7 @@
     "engagement",
     "diamond"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11019,7 +11019,7 @@
     "celebrate",
     "float"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11041,7 +11041,7 @@
     "delivery",
     "inbox"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11063,7 +11063,7 @@
     "hot",
     "break"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11085,7 +11085,7 @@
     "bar",
     "party"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11106,7 +11106,7 @@
     "glass",
     "container"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11130,7 +11130,7 @@
     "sweet",
     "party"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11152,7 +11152,7 @@
     "dessert",
     "cold"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11176,7 +11176,7 @@
     "slice",
     "food"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11198,7 +11198,7 @@
     "meal",
     "takeaway"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11220,7 +11220,7 @@
     "asian",
     "meal"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11242,7 +11242,7 @@
     "ride",
     "street"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11265,7 +11265,7 @@
     "instrument",
     "keyboard"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11288,7 +11288,7 @@
     "music",
     "beat"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11310,7 +11310,7 @@
     "songs",
     "music"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11334,7 +11334,7 @@
     "satellite",
     "galaxy"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11357,7 +11357,7 @@
     "phone",
     "chip"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11381,7 +11381,7 @@
     "plug",
     "electric"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11404,7 +11404,7 @@
     "renewable",
     "power"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11425,7 +11425,7 @@
     "floor",
     "climb"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11448,7 +11448,7 @@
     "up",
     "down"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11471,7 +11471,7 @@
     "build",
     "bricks"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11492,7 +11492,7 @@
     "helmet",
     "work"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11514,7 +11514,7 @@
     "spade",
     "tool"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11537,7 +11537,7 @@
     "fix",
     "build"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11560,7 +11560,7 @@
     "snow",
     "hiking"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11585,7 +11585,7 @@
     "document",
     "jpg"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11609,7 +11609,7 @@
     "mp3",
     "document"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11633,7 +11633,7 @@
     "mp4",
     "document"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11657,7 +11657,7 @@
     "document",
     "search"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11681,7 +11681,7 @@
     "excel",
     "csv"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11705,7 +11705,7 @@
     "document",
     "export"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11729,7 +11729,7 @@
     "document",
     "import"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11754,7 +11754,7 @@
     "document",
     "problem"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11777,7 +11777,7 @@
     "directory",
     "missing"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11800,7 +11800,7 @@
     "directory",
     "lookup"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11823,7 +11823,7 @@
     "directory",
     "import"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11846,7 +11846,7 @@
     "directory",
     "export"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11869,7 +11869,7 @@
     "chat",
     "close"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11892,7 +11892,7 @@
     "sent",
     "done"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11916,7 +11916,7 @@
     "alert",
     "flag"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11938,7 +11938,7 @@
     "notify",
     "done"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11961,7 +11961,7 @@
     "unprotect",
     "cover"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -11984,7 +11984,7 @@
     "backup",
     "done"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12007,7 +12007,7 @@
     "failed",
     "backup"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12030,7 +12030,7 @@
     "remove",
     "delete"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12053,7 +12053,7 @@
     "watch",
     "player"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12076,7 +12076,7 @@
     "command",
     "cli"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12100,7 +12100,7 @@
     "more",
     "ellipsis"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12123,7 +12123,7 @@
     "avatar",
     "person"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12145,7 +12145,7 @@
     "unanswered",
     "ring"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12167,7 +12167,7 @@
     "divert",
     "transfer"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12190,7 +12190,7 @@
     "favourite",
     "read"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12213,7 +12213,7 @@
     "favourite",
     "delete"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12236,7 +12236,7 @@
     "favourite",
     "delete"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12260,7 +12260,7 @@
     "drive",
     "auto"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12283,7 +12283,7 @@
     "transit",
     "rail"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12305,7 +12305,7 @@
     "delivery",
     "air"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12326,7 +12326,7 @@
     "highway",
     "drive"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12350,7 +12350,7 @@
     "infection",
     "covid"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12373,7 +12373,7 @@
     "needle",
     "medicine"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12396,7 +12396,7 @@
     "pills",
     "prescription"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12418,7 +12418,7 @@
     "toy",
     "block"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12440,7 +12440,7 @@
     "objects",
     "elements"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12463,7 +12463,7 @@
     "glass",
     "view"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12485,7 +12485,7 @@
     "boundary",
     "yard"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12508,7 +12508,7 @@
     "palace",
     "fantasy"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12531,7 +12531,7 @@
     "ride",
     "fun"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12553,7 +12553,7 @@
     "volume",
     "analytics"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12574,7 +12574,7 @@
     "smooth",
     "graph"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12597,7 +12597,7 @@
     "secure",
     "money"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12618,7 +12618,7 @@
     "checkout",
     "price"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12640,7 +12640,7 @@
     "antenna",
     "transmit"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12662,7 +12662,7 @@
     "clean",
     "garden"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12684,7 +12684,7 @@
     "home",
     "grow"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12708,7 +12708,7 @@
     "kit",
     "fix"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12731,7 +12731,7 @@
     "raise",
     "top"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12754,7 +12754,7 @@
     "right",
     "go"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12777,7 +12777,7 @@
     "lower",
     "bottom"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12800,7 +12800,7 @@
     "left",
     "return"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12823,7 +12823,7 @@
     "html",
     "snippet"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12846,7 +12846,7 @@
     "avatar",
     "person"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12869,7 +12869,7 @@
     "diagonal",
     "go"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12892,7 +12892,7 @@
     "back",
     "in"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12915,7 +12915,7 @@
     "grid",
     "split"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12938,7 +12938,7 @@
     "stack",
     "split"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12961,7 +12961,7 @@
     "toolbar",
     "panel"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -12983,7 +12983,7 @@
     "overview",
     "panels"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13006,7 +13006,7 @@
     "breakup",
     "broken"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13028,7 +13028,7 @@
     "shine",
     "ai"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13052,7 +13052,7 @@
     "lol",
     "emotion"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13076,7 +13076,7 @@
     "flirt",
     "emotion"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13097,7 +13097,7 @@
     "group",
     "function"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13119,7 +13119,7 @@
     "seed",
     "nut"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13142,7 +13142,7 @@
     "fruit",
     "slice"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13164,7 +13164,7 @@
     "halloween",
     "sugar"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13186,7 +13186,7 @@
     "fashion",
     "shop"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13207,7 +13207,7 @@
     "fashion",
     "gentleman"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13230,7 +13230,7 @@
     "suit",
     "office"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13251,7 +13251,7 @@
     "craft",
     "yarn"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13275,7 +13275,7 @@
     "write",
     "pad"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13298,7 +13298,7 @@
     "design",
     "draft"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13322,7 +13322,7 @@
     "remote control",
     "channel"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13344,7 +13344,7 @@
     "storage",
     "usb"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13367,7 +13367,7 @@
     "developer",
     "code"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13390,7 +13390,7 @@
     "protection",
     "privacy"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13413,7 +13413,7 @@
     "new",
     "pin"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13436,7 +13436,7 @@
     "delete",
     "pin"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13459,7 +13459,7 @@
     "closed",
     "pin"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13482,7 +13482,7 @@
     "screen",
     "display"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13505,7 +13505,7 @@
     "upload",
     "display"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13528,7 +13528,7 @@
     "screen",
     "display"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13551,7 +13551,7 @@
     "source",
     "directory"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13575,7 +13575,7 @@
     "document",
     "stats"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13599,7 +13599,7 @@
     "document",
     "typeface"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13623,7 +13623,7 @@
     "task",
     "remove"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13646,7 +13646,7 @@
     "lookup",
     "result"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13669,7 +13669,7 @@
     "lookup",
     "missing"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13692,7 +13692,7 @@
     "discard",
     "bin"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13713,7 +13713,7 @@
     "reception",
     "ring"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13736,7 +13736,7 @@
     "climate",
     "ac"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13760,7 +13760,7 @@
     "light",
     "toggle"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13782,7 +13782,7 @@
     "game",
     "piece"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13804,7 +13804,7 @@
     "weights",
     "fitness"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13827,7 +13827,7 @@
     "under construction",
     "work"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13848,7 +13848,7 @@
     "progress",
     "level"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13871,7 +13871,7 @@
     "size",
     "tape"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13894,7 +13894,7 @@
     "flat",
     "tool"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13916,7 +13916,7 @@
     "notify",
     "alert"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13938,7 +13938,7 @@
     "reflect",
     "design"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13960,7 +13960,7 @@
     "reflect",
     "design"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -13982,7 +13982,7 @@
     "path",
     "vector"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14005,7 +14005,7 @@
     "crop",
     "dimensions"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14027,7 +14027,7 @@
     "woman",
     "symbol"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14049,7 +14049,7 @@
     "man",
     "symbol"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14072,7 +14072,7 @@
     "low light",
     "display"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14096,7 +14096,7 @@
     "boo",
     "hidden"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14118,7 +14118,7 @@
     "party",
     "sparkle"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14139,7 +14139,7 @@
     "refine",
     "narrow"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14160,7 +14160,7 @@
     "citation",
     "text"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14183,7 +14183,7 @@
     "video",
     "transcript"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14206,7 +14206,7 @@
     "mouse",
     "pointer"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14229,7 +14229,7 @@
     "cable",
     "port"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14252,7 +14252,7 @@
     "rescue",
     "safety"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14275,7 +14275,7 @@
     "sign",
     "draw"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14297,7 +14297,7 @@
     "combine",
     "venn"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14319,7 +14319,7 @@
     "action",
     "scene"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14340,7 +14340,7 @@
     "voice",
     "audio"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14362,7 +14362,7 @@
     "commute",
     "mobility"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14384,7 +14384,7 @@
     "navigate",
     "boat"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14405,7 +14405,7 @@
     "privacy",
     "home"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14426,7 +14426,7 @@
     "helix",
     "science"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14447,7 +14447,7 @@
     "maths",
     "range"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14468,7 +14468,7 @@
     "mac",
     "modifier"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14491,7 +14491,7 @@
     "key",
     "remove"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14512,7 +14512,7 @@
     "keyboard",
     "gap"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14533,7 +14533,7 @@
     "keyboard",
     "next"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14554,7 +14554,7 @@
     "root",
     "formula"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14575,7 +14575,7 @@
     "maths",
     "compare"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14596,7 +14596,7 @@
     "contract",
     "approve"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14619,7 +14619,7 @@
     "go",
     "corner"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14642,7 +14642,7 @@
     "back",
     "corner"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14663,7 +14663,7 @@
     "right",
     "finish"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14684,7 +14684,7 @@
     "left",
     "begin"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14705,7 +14705,7 @@
     "begin",
     "skip"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14726,7 +14726,7 @@
     "finish",
     "skip"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14747,7 +14747,7 @@
     "close",
     "shrink"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14768,7 +14768,7 @@
     "mail",
     "respond"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14791,7 +14791,7 @@
     "analytics",
     "plot"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14812,7 +14812,7 @@
     "drop",
     "down"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14834,7 +14834,7 @@
     "status",
     "seal"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14857,7 +14857,7 @@
     "trusted",
     "official"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14880,7 +14880,7 @@
     "container",
     "pantry"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14902,7 +14902,7 @@
     "drink",
     "party"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14925,7 +14925,7 @@
     "coffee",
     "cafe"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14947,7 +14947,7 @@
     "slice",
     "breakfast"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14969,7 +14969,7 @@
     "spring",
     "bloom"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -14991,7 +14991,7 @@
     "pet",
     "skeleton"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15014,7 +15014,7 @@
     "boom",
     "game"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15036,7 +15036,7 @@
     "attack",
     "fantasy"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15060,7 +15060,7 @@
     "sale",
     "percentage"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15084,7 +15084,7 @@
     "maths",
     "ratio"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15108,7 +15108,7 @@
     "option",
     "record"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15131,7 +15131,7 @@
     "note",
     "wildcard"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15154,7 +15154,7 @@
     "slash",
     "blocked"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15178,7 +15178,7 @@
     "sale",
     "percentage"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15201,7 +15201,7 @@
     "options",
     "navigation"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15224,7 +15224,7 @@
     "maths",
     "result"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15247,7 +15247,7 @@
     "close",
     "blocked"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15270,7 +15270,7 @@
     "hold",
     "wait"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15294,7 +15294,7 @@
     "console",
     "document"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15318,7 +15318,7 @@
     "directory",
     "marked"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15341,7 +15341,7 @@
     "paused",
     "display"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15364,7 +15364,7 @@
     "new",
     "storage"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15387,7 +15387,7 @@
     "egypt",
     "geometry"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15411,7 +15411,7 @@
     "pips",
     "play"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15432,7 +15432,7 @@
     "sport",
     "course"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15456,7 +15456,7 @@
     "strike",
     "game"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15479,7 +15479,7 @@
     "tennis",
     "game"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15502,7 +15502,7 @@
     "ballpoint",
     "edit"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15525,7 +15525,7 @@
     "pass",
     "identity"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15547,7 +15547,7 @@
     "privacy",
     "paper"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15568,7 +15568,7 @@
     "pottery",
     "home"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15591,7 +15591,7 @@
     "winter",
     "gift"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15614,7 +15614,7 @@
     "fashion",
     "run"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15636,7 +15636,7 @@
     "gift",
     "fashion"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15658,7 +15658,7 @@
     "vr",
     "metaverse"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15680,7 +15680,7 @@
     "fitness",
     "time"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15704,7 +15704,7 @@
     "animal",
     "meow"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15726,7 +15726,7 @@
     "shell",
     "reptile"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15749,7 +15749,7 @@
     "qualified",
     "document"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15771,7 +15771,7 @@
     "marketing",
     "display"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15795,7 +15795,7 @@
     "leaderboard",
     "first place"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15818,7 +15818,7 @@
     "snapshot",
     "memory"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15842,7 +15842,7 @@
     "attention",
     "notice"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15865,7 +15865,7 @@
     "wait",
     "player"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15888,7 +15888,7 @@
     "halt",
     "player"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15911,7 +15911,7 @@
     "open",
     "down"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15934,7 +15934,7 @@
     "close",
     "up"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15957,7 +15957,7 @@
     "left",
     "return"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -15980,7 +15980,7 @@
     "right",
     "go"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16004,7 +16004,7 @@
     "more",
     "ellipsis"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16028,7 +16028,7 @@
     "maths",
     "ratio"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16051,7 +16051,7 @@
     "block",
     "no entry"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16074,7 +16074,7 @@
     "share",
     "document"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16098,7 +16098,7 @@
     "load",
     "document"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16122,7 +16122,7 @@
     "directory",
     "add"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16145,7 +16145,7 @@
     "directory",
     "share"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16169,7 +16169,7 @@
     "delete",
     "list"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16192,7 +16192,7 @@
     "delete",
     "hide"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16215,7 +16215,7 @@
     "comment",
     "reply"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16238,7 +16238,7 @@
     "chat",
     "close"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16261,7 +16261,7 @@
     "chat",
     "done"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16285,7 +16285,7 @@
     "waiting",
     "reply"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16308,7 +16308,7 @@
     "storage",
     "sync"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16329,7 +16329,7 @@
     "list",
     "delete"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16350,7 +16350,7 @@
     "list",
     "task"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16373,7 +16373,7 @@
     "programming",
     "computer"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16396,7 +16396,7 @@
     "computer",
     "approved"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16419,7 +16419,7 @@
     "text",
     "diary"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16440,7 +16440,7 @@
     "geometry",
     "solid"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16463,7 +16463,7 @@
     "globe",
     "geometry"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16486,7 +16486,7 @@
     "arctic",
     "home"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16507,7 +16507,7 @@
     "tower",
     "building"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16529,7 +16529,7 @@
     "sea",
     "guide"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16552,7 +16552,7 @@
     "guacamole",
     "food"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16575,7 +16575,7 @@
     "sugar",
     "treat"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16598,7 +16598,7 @@
     "sweet",
     "bakery"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16619,7 +16619,7 @@
     "autumn",
     "tool"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16640,7 +16640,7 @@
     "route",
     "direction"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16661,7 +16661,7 @@
     "route",
     "direction"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16682,7 +16682,7 @@
     "route",
     "direction"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16703,7 +16703,7 @@
     "route",
     "direction"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16724,7 +16724,7 @@
     "away",
     "drop"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16745,7 +16745,7 @@
     "away",
     "lift"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16766,7 +16766,7 @@
     "away",
     "exit"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16787,7 +16787,7 @@
     "away",
     "exit"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16808,7 +16808,7 @@
     "close",
     "narrow"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16830,7 +16830,7 @@
     "geometry",
     "corner"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16852,7 +16852,7 @@
     "rounded",
     "geometry"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16874,7 +16874,7 @@
     "box",
     "geometry"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16896,7 +16896,7 @@
     "box",
     "geometry"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16918,7 +16918,7 @@
     "geometry",
     "skew"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16940,7 +16940,7 @@
     "trapezium",
     "base"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16962,7 +16962,7 @@
     "geometry",
     "round"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -16983,7 +16983,7 @@
     "loop",
     "shape"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17005,7 +17005,7 @@
     "control",
     "adjust"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17028,7 +17028,7 @@
     "status",
     "percent"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17050,7 +17050,7 @@
     "photos",
     "swipe"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17073,7 +17073,7 @@
     "type",
     "input"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17096,7 +17096,7 @@
     "steps",
     "roadmap"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17117,7 +17117,7 @@
     "drag",
     "grip"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17141,7 +17141,7 @@
     "react",
     "nucleus"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17162,7 +17162,7 @@
     "science",
     "chemistry"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17184,7 +17184,7 @@
     "north",
     "heading"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17206,7 +17206,7 @@
     "goal",
     "direction"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17227,7 +17227,7 @@
     "tracks",
     "line"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17250,7 +17250,7 @@
     "power",
     "engine"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17273,7 +17273,7 @@
     "message",
     "paper plane"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17294,7 +17294,7 @@
     "send",
     "upload"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17317,7 +17317,7 @@
     "shutter",
     "photo"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17339,7 +17339,7 @@
     "broadcast",
     "screen"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17361,7 +17361,7 @@
     "audio",
     "tune"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17385,7 +17385,7 @@
     "furniture",
     "bedroom"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17407,7 +17407,7 @@
     "vanity",
     "look"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17429,7 +17429,7 @@
     "laundry",
     "press"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17452,7 +17452,7 @@
     "hygiene",
     "bathroom"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17473,7 +17473,7 @@
     "door",
     "storage"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17496,7 +17496,7 @@
     "bank",
     "save"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17518,7 +17518,7 @@
     "liquid",
     "humidity"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17541,7 +17541,7 @@
     "ocean",
     "scallop"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17564,7 +17564,7 @@
     "design",
     "path"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17585,7 +17585,7 @@
     "select",
     "area"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17608,7 +17608,7 @@
     "remove",
     "no love"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17631,7 +17631,7 @@
     "chat",
     "like"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17654,7 +17654,7 @@
     "saved",
     "loved"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17677,7 +17677,7 @@
     "loved",
     "read later"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17700,7 +17700,7 @@
     "offer",
     "deal"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17723,7 +17723,7 @@
     "award",
     "badge"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17746,7 +17746,7 @@
     "unverified",
     "remove"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17769,7 +17769,7 @@
     "help",
     "note"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17790,7 +17790,7 @@
     "email",
     "add"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17811,7 +17811,7 @@
     "email",
     "done"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17833,7 +17833,7 @@
     "love",
     "household"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17856,7 +17856,7 @@
     "protect",
     "wellbeing"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17879,7 +17879,7 @@
     "steer",
     "vehicle"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17900,7 +17900,7 @@
     "direction",
     "breeze"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17922,7 +17922,7 @@
     "emergency",
     "extinguish"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17943,7 +17943,7 @@
     "tool",
     "rock"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17966,7 +17966,7 @@
     "chores",
     "tidy"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -17987,7 +17987,7 @@
     "holiday",
     "island"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18011,7 +18011,7 @@
     "firewood",
     "lumber"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18035,7 +18035,7 @@
     "app",
     "program"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18058,7 +18058,7 @@
     "alert",
     "app"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18082,7 +18082,7 @@
     "saved",
     "loved"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18106,7 +18106,7 @@
     "locked",
     "file"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18130,7 +18130,7 @@
     "access",
     "file"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18153,7 +18153,7 @@
     "git",
     "changes"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18176,7 +18176,7 @@
     "pull request",
     "git"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18198,7 +18198,7 @@
     "add",
     "fork"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18220,7 +18220,7 @@
     "lookup",
     "calendar"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18242,7 +18242,7 @@
     "member",
     "search"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18266,7 +18266,7 @@
     "full",
     "energy"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18287,7 +18287,7 @@
     "new image",
     "gallery"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18308,7 +18308,7 @@
     "track",
     "again"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18331,7 +18331,7 @@
     "show",
     "listen"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18353,7 +18353,7 @@
     "broadcast",
     "tv"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18376,7 +18376,7 @@
     "sonar",
     "sweep"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18399,7 +18399,7 @@
     "movie",
     "film"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18422,7 +18422,7 @@
     "messages",
     "bulk"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18443,7 +18443,7 @@
     "sound",
     "audio"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18466,7 +18466,7 @@
     "compare",
     "divide"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18489,7 +18489,7 @@
     "stack",
     "divide"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18511,7 +18511,7 @@
     "compose",
     "note"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18534,7 +18534,7 @@
     "switch",
     "button"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18557,7 +18557,7 @@
     "vitals",
     "heartbeat"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18580,7 +18580,7 @@
     "report",
     "metrics"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18603,7 +18603,7 @@
     "payment",
     "cost"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18624,7 +18624,7 @@
     "reminder",
     "new"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18645,7 +18645,7 @@
     "scheduled",
     "confirmed"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18667,7 +18667,7 @@
     "locked",
     "secure"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18688,7 +18688,7 @@
     "goal",
     "flag"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18709,7 +18709,7 @@
     "back",
     "flag"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18730,7 +18730,7 @@
     "money",
     "chf"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18751,7 +18751,7 @@
     "money",
     "rub"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18774,7 +18774,7 @@
     "ropeway",
     "lift"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18796,7 +18796,7 @@
     "3d",
     "can"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18818,7 +18818,7 @@
     "dome",
     "arc"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18839,7 +18839,7 @@
     "alert",
     "blow"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18862,7 +18862,7 @@
     "kitchen",
     "recipe"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18886,7 +18886,7 @@
     "wedge",
     "snack"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18907,7 +18907,7 @@
     "harvest",
     "bread"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18929,7 +18929,7 @@
     "fix",
     "repair"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18950,7 +18950,7 @@
     "format",
     "typography"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18972,7 +18972,7 @@
     "strong",
     "typography"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -18994,7 +18994,7 @@
     "text",
     "format"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19016,7 +19016,7 @@
     "text",
     "format"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19039,7 +19039,7 @@
     "show",
     "panel"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19062,7 +19062,7 @@
     "hide",
     "panel"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19085,7 +19085,7 @@
     "show",
     "inspector"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19108,7 +19108,7 @@
     "hide",
     "inspector"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19131,7 +19131,7 @@
     "sections",
     "grid"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19154,7 +19154,7 @@
     "sections",
     "header"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19176,7 +19176,7 @@
     "down",
     "target"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19198,7 +19198,7 @@
     "up",
     "start"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19219,7 +19219,7 @@
     "failed",
     "remove"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19240,7 +19240,7 @@
     "unsubscribe",
     "less"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19262,7 +19262,7 @@
     "scan",
     "vitals"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19285,7 +19285,7 @@
     "cable",
     "data"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19306,7 +19306,7 @@
     "spacing",
     "separate"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19327,7 +19327,7 @@
     "columns",
     "separate"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19350,7 +19350,7 @@
     "alert",
     "new"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19373,7 +19373,7 @@
     "confetti",
     "congrats"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19397,7 +19397,7 @@
     "holiday",
     "christmas"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19420,7 +19420,7 @@
     "design",
     "measure"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19442,7 +19442,7 @@
     "recover",
     "box"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19464,7 +19464,7 @@
     "box",
     "remove"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19485,7 +19485,7 @@
     "f of x",
     "code"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19506,7 +19506,7 @@
     "circle",
     "number"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19527,7 +19527,7 @@
     "maths",
     "greek"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19549,7 +19549,7 @@
     "layout",
     "design"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19571,7 +19571,7 @@
     "layout",
     "design"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19593,7 +19593,7 @@
     "layout",
     "design"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19615,7 +19615,7 @@
     "layout",
     "design"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19637,7 +19637,7 @@
     "middle",
     "layout"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19659,7 +19659,7 @@
     "middle",
     "layout"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19681,7 +19681,7 @@
     "layout",
     "even"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19703,7 +19703,7 @@
     "layout",
     "even"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19725,7 +19725,7 @@
     "block",
     "part"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19747,7 +19747,7 @@
     "select",
     "tap"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19768,7 +19768,7 @@
     "private",
     "closed"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19791,7 +19791,7 @@
     "battery",
     "power"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19815,7 +19815,7 @@
     "outage",
     "cloud"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19839,7 +19839,7 @@
     "code",
     "braces"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19862,7 +19862,7 @@
     "stack",
     "pages"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19885,7 +19885,7 @@
     "locked",
     "folder"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19908,7 +19908,7 @@
     "chat",
     "like"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19931,7 +19931,7 @@
     "loved",
     "saved"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19955,7 +19955,7 @@
     "chat",
     "problem"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -19979,7 +19979,7 @@
     "ask",
     "support"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20001,7 +20001,7 @@
     "deadline",
     "warning"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20022,7 +20022,7 @@
     "missed",
     "time"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20043,7 +20043,7 @@
     "expand",
     "scale"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20067,7 +20067,7 @@
     "scan",
     "look"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20088,7 +20088,7 @@
     "garden",
     "wings"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20112,7 +20112,7 @@
     "one",
     "random"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20136,7 +20136,7 @@
     "two",
     "random"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20160,7 +20160,7 @@
     "four",
     "random"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20184,7 +20184,7 @@
     "five",
     "random"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20208,7 +20208,7 @@
     "six",
     "random"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20232,7 +20232,7 @@
     "badge",
     "issue"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20255,7 +20255,7 @@
     "less",
     "subtract"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20279,7 +20279,7 @@
     "faq",
     "badge"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20302,7 +20302,7 @@
     "hardware",
     "chip"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20326,7 +20326,7 @@
     "bake",
     "stove"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20350,7 +20350,7 @@
     "toast",
     "bread"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20373,7 +20373,7 @@
     "done",
     "reminder"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20396,7 +20396,7 @@
     "new",
     "reminder"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20420,7 +20420,7 @@
     "field",
     "hidden"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20442,7 +20442,7 @@
     "dots",
     "move"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20463,7 +20463,7 @@
     "font",
     "underline"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20484,7 +20484,7 @@
     "text",
     "correct"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20507,7 +20507,7 @@
     "done",
     "clipboard"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20530,7 +20530,7 @@
     "clone",
     "new"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20552,7 +20552,7 @@
     "suit",
     "party"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20575,7 +20575,7 @@
     "hiking",
     "footwear"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20599,7 +20599,7 @@
     "clothes",
     "craft"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20622,7 +20622,7 @@
     "roll",
     "craft"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20644,7 +20644,7 @@
     "private",
     "key"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20667,7 +20667,7 @@
     "aerosol",
     "spray"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20690,7 +20690,7 @@
     "card",
     "greeting"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20712,7 +20712,7 @@
     "style",
     "brush"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20735,7 +20735,7 @@
     "open",
     "square"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20758,7 +20758,7 @@
     "move",
     "direction"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20781,7 +20781,7 @@
     "move",
     "direction"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20804,7 +20804,7 @@
     "move",
     "direction"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20826,7 +20826,7 @@
     "target",
     "point"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20848,7 +20848,7 @@
     "target",
     "point"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20870,7 +20870,7 @@
     "target",
     "point"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20892,7 +20892,7 @@
     "start",
     "point"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20914,7 +20914,7 @@
     "start",
     "point"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20936,7 +20936,7 @@
     "start",
     "point"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20958,7 +20958,7 @@
     "todo",
     "plan"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -20980,7 +20980,7 @@
     "queue",
     "watch"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21001,7 +21001,7 @@
     "stats",
     "rising"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21023,7 +21023,7 @@
     "stats",
     "falling"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21046,7 +21046,7 @@
     "source",
     "search"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21068,7 +21068,7 @@
     "healthy",
     "produce"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21091,7 +21091,7 @@
     "email",
     "notification"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21114,7 +21114,7 @@
     "maths",
     "result"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21138,7 +21138,7 @@
     "furniture",
     "dresser"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21161,7 +21161,7 @@
     "reward",
     "chest"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21184,7 +21184,7 @@
     "sport",
     "ball"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21207,7 +21207,7 @@
     "symbol",
     "harmony"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21230,7 +21230,7 @@
     "adjust",
     "mixer"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21252,7 +21252,7 @@
     "narrow",
     "sales"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21276,7 +21276,7 @@
     "love",
     "event"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21299,7 +21299,7 @@
     "talk",
     "handheld"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21321,7 +21321,7 @@
     "monitor",
     "watch"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21345,7 +21345,7 @@
     "write",
     "sign"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21367,7 +21367,7 @@
     "new",
     "phone"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21390,7 +21390,7 @@
     "show",
     "panel"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21413,7 +21413,7 @@
     "hide",
     "panel"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21436,7 +21436,7 @@
     "show",
     "panel"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21459,7 +21459,7 @@
     "hide",
     "panel"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21481,7 +21481,7 @@
     "increase",
     "top"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21503,7 +21503,7 @@
     "right",
     "skip"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21525,7 +21525,7 @@
     "decrease",
     "bottom"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21547,7 +21547,7 @@
     "left",
     "return"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21568,7 +21568,7 @@
     "compress",
     "merge"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21589,7 +21589,7 @@
     "compress",
     "merge"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21611,7 +21611,7 @@
     "email",
     "lookup"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21632,7 +21632,7 @@
     "spread",
     "open"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21653,7 +21653,7 @@
     "spread",
     "open"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21676,7 +21676,7 @@
     "flu",
     "hygiene"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21699,7 +21699,7 @@
     "cooking",
     "outdoor"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21721,7 +21721,7 @@
     "snack",
     "potato"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21744,7 +21744,7 @@
     "emotion",
     "face"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21768,7 +21768,7 @@
     "emotion",
     "face"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21791,7 +21791,7 @@
     "emotion",
     "face"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21814,7 +21814,7 @@
     "subtitles",
     "accessibility"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21837,7 +21837,7 @@
     "danger",
     "atomic"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21858,7 +21858,7 @@
     "image",
     "less"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21879,7 +21879,7 @@
     "image",
     "done"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21900,7 +21900,7 @@
     "image",
     "delete"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21921,7 +21921,7 @@
     "update",
     "again"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21944,7 +21944,7 @@
     "add",
     "camera"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21967,7 +21967,7 @@
     "price",
     "currency"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -21990,7 +21990,7 @@
     "rating",
     "star"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22013,7 +22013,7 @@
     "like",
     "heart"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22036,7 +22036,7 @@
     "shutdown",
     "button"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22059,7 +22059,7 @@
     "p",
     "vehicle"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22082,7 +22082,7 @@
     "like",
     "heart"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22105,7 +22105,7 @@
     "rating",
     "star"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22128,7 +22128,7 @@
     "snippet",
     "developer"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22151,7 +22151,7 @@
     "storage",
     "keg"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22174,7 +22174,7 @@
     "badge",
     "security"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22197,7 +22197,7 @@
     "chat",
     "highlight"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22221,7 +22221,7 @@
     "support",
     "help"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22245,7 +22245,7 @@
     "details",
     "info"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22268,7 +22268,7 @@
     "maths",
     "formula"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22289,7 +22289,7 @@
     "border",
     "design"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22311,7 +22311,7 @@
     "sport",
     "puck"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22334,7 +22334,7 @@
     "wave",
     "summer"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22357,7 +22357,7 @@
     "award",
     "top"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -22379,7 +22379,7 @@
     "enhance",
     "auto"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []

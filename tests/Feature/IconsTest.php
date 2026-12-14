@@ -83,7 +83,7 @@ class IconsTest extends TestCase
         $this->seed(IconSeeder::class);
 
         $this->assertDatabaseHas('icons', ['name' => 'bell']);
-        $this->assertDatabaseMissing('icons', ['name' => 'rocket']);
+        $this->assertDatabaseMissing('icons', ['name' => 'not-an-icon']);
         $this->assertSame(count(json_decode((string) file_get_contents(base_path('database/data/icons.json')), true)), Icon::count());
     }
 
@@ -91,9 +91,13 @@ class IconsTest extends TestCase
     {
         $this->get('/icons')->assertInertia(fn (Assert $page) => $page->where('drafts', null));
 
+        $drafts = collect(json_decode((string) file_get_contents(base_path('database/data/artwork.json')), true)['icons'])
+            ->where('status', 'draft')->count();
+
         $this->app['env'] = 'local';
-        $this->get('/icons')->assertInertia(fn (Assert $page) => $page
-            ->has('drafts.0', fn (Assert $icon) => $icon->where('status', 'draft')->etc())
+        $this->get('/icons')->assertInertia(fn (Assert $page) => $drafts > 0
+            ? $page->has('drafts.0', fn (Assert $icon) => $icon->where('status', 'draft')->etc())
+            : $page->where('drafts', [])
         );
     }
 }

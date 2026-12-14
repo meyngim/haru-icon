@@ -583,7 +583,7 @@
    ],
    "hint": "idle, pressed",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-up": {
    "category": "Navigation",
@@ -594,7 +594,7 @@
    ],
    "hint": "idle, pressed",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-down": {
    "category": "Navigation",
@@ -605,7 +605,7 @@
    ],
    "hint": "idle, pressed",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-up-right": {
    "category": "Navigation",
@@ -616,7 +616,7 @@
    ],
    "hint": "idle, pressed",
    "gesture": "fly",
-   "status": "draft"
+   "status": "approved"
   },
   "chevron-left": {
    "category": "Navigation",
@@ -627,7 +627,7 @@
    ],
    "hint": "idle, pressed",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "chevron-right": {
    "category": "Navigation",
@@ -638,7 +638,7 @@
    ],
    "hint": "idle, pressed",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "chevron-up": {
    "category": "Navigation",
@@ -649,7 +649,7 @@
    ],
    "hint": "idle, open",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "chevrons-up-down": {
    "category": "Navigation",
@@ -660,7 +660,7 @@
    ],
    "hint": "idle, open",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "undo": {
    "category": "Navigation",
@@ -671,7 +671,7 @@
    ],
    "hint": "idle, pressed",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "redo": {
    "category": "Navigation",
@@ -682,7 +682,7 @@
    ],
    "hint": "idle, pressed",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "reply": {
    "category": "Navigation",
@@ -693,7 +693,7 @@
    ],
    "hint": "idle, sent",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "maximize": {
    "category": "Navigation",
@@ -704,7 +704,7 @@
    ],
    "hint": "idle, expanded",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "minimize": {
    "category": "Navigation",
@@ -715,7 +715,7 @@
    ],
    "hint": "idle, collapsed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "move": {
    "category": "Navigation",
@@ -726,7 +726,7 @@
    ],
    "hint": "idle, dragging",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "log-in": {
    "category": "Navigation",
@@ -737,7 +737,7 @@
    ],
    "hint": "idle, signing in",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "compass": {
    "category": "Navigation",
@@ -748,7 +748,7 @@
    ],
    "hint": "idle, finding",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "minus": {
    "category": "Interface",
@@ -759,7 +759,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "checkbox": {
    "category": "Interface",
@@ -770,7 +770,7 @@
    ],
    "hint": "unchecked, checked",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "radio": {
    "category": "Interface",
@@ -781,7 +781,7 @@
    ],
    "hint": "idle, selected",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "toggle": {
    "category": "Interface",
@@ -792,7 +792,7 @@
    ],
    "hint": "off, on",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "sliders": {
    "category": "Interface",
@@ -803,7 +803,7 @@
    ],
    "hint": "idle, adjusting",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "more-horizontal": {
    "category": "Interface",
@@ -814,7 +814,7 @@
    ],
    "hint": "idle, open",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "more-vertical": {
    "category": "Interface",
@@ -825,7 +825,7 @@
    ],
    "hint": "idle, open",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "grid": {
    "category": "Interface",
@@ -836,7 +836,7 @@
    ],
    "hint": "idle, selected",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "list": {
    "category": "Interface",
@@ -847,7 +847,7 @@
    ],
    "hint": "idle, selected",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "sidebar": {
    "category": "Interface",
@@ -858,7 +858,7 @@
    ],
    "hint": "closed, open",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "zoom-in": {
    "category": "Interface",
@@ -869,7 +869,7 @@
    ],
    "hint": "idle, zooming",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "zoom-out": {
    "category": "Interface",
@@ -880,7 +880,7 @@
    ],
    "hint": "idle, zooming",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "sort": {
    "category": "Interface",
@@ -891,7 +891,7 @@
    ],
    "hint": "idle, sorted",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "eye-off": {
    "category": "Interface",
@@ -902,7 +902,7 @@
    ],
    "hint": "hidden, visible",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "bell-off": {
    "category": "Interface",
@@ -913,7 +913,7 @@
    ],
    "hint": "muted, ringing",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "sun": {
    "category": "Interface",
@@ -924,7 +924,7 @@
    ],
    "hint": "idle, bright",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "moon": {
    "category": "Interface",
@@ -935,7 +935,7 @@
    ],
    "hint": "idle, dark",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "power": {
    "category": "Interface",
@@ -946,7 +946,7 @@
    ],
    "hint": "off, on",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "bolt": {
    "category": "Interface",
@@ -957,7 +957,7 @@
    ],
    "hint": "idle, charged",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "monitor": {
    "category": "Devices",
@@ -968,7 +968,7 @@
    ],
    "hint": "off, on",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "smartphone": {
    "category": "Devices",
@@ -979,7 +979,7 @@
    ],
    "hint": "idle, ringing",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "laptop": {
    "category": "Devices",
@@ -990,7 +990,7 @@
    ],
    "hint": "off, on",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "printer": {
    "category": "Devices",
@@ -1001,7 +1001,7 @@
    ],
    "hint": "idle, printing",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "keyboard": {
    "category": "Devices",
@@ -1012,7 +1012,7 @@
    ],
    "hint": "idle, typing",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "headphones": {
    "category": "Devices",
@@ -1023,7 +1023,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "wifi": {
    "category": "Devices",
@@ -1034,7 +1034,7 @@
    ],
    "hint": "off, connected",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "battery": {
    "category": "Devices",
@@ -1045,7 +1045,7 @@
    ],
    "hint": "low, charging, full",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "map-pin": {
    "category": "Places",
@@ -1056,7 +1056,7 @@
    ],
    "hint": "idle, located",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "globe": {
    "category": "Places",
@@ -1067,7 +1067,7 @@
    ],
    "hint": "idle, loading",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "flag": {
    "category": "Places",
@@ -1078,7 +1078,7 @@
    ],
    "hint": "idle, raised",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "tag": {
    "category": "Places",
@@ -1089,7 +1089,7 @@
    ],
    "hint": "idle, tagged",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "gift": {
    "category": "Places",
@@ -1100,7 +1100,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "key": {
    "category": "Places",
@@ -1111,7 +1111,7 @@
    ],
    "hint": "idle, unlocking",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "shield": {
    "category": "Places",
@@ -1122,7 +1122,7 @@
    ],
    "hint": "idle, secured",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "pause": {
    "category": "Media",
@@ -1133,7 +1133,7 @@
    ],
    "hint": "playing, paused",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "stop": {
    "category": "Media",
@@ -1144,7 +1144,7 @@
    ],
    "hint": "idle, stopped",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "skip-forward": {
    "category": "Media",
@@ -1155,7 +1155,7 @@
    ],
    "hint": "idle, skipping",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "skip-back": {
    "category": "Media",
@@ -1166,7 +1166,7 @@
    ],
    "hint": "idle, skipping",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "repeat": {
    "category": "Media",
@@ -1177,7 +1177,7 @@
    ],
    "hint": "off, on",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "shuffle": {
    "category": "Media",
@@ -1188,7 +1188,7 @@
    ],
    "hint": "off, on",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "music": {
    "category": "Media",
@@ -1199,7 +1199,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "film": {
    "category": "Media",
@@ -1210,7 +1210,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "volume-off": {
    "category": "Media",
@@ -1221,7 +1221,7 @@
    ],
    "hint": "muted, sound",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "mic-off": {
    "category": "Media",
@@ -1232,7 +1232,7 @@
    ],
    "hint": "muted, listening",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "inbox": {
    "category": "Communication",
@@ -1243,7 +1243,7 @@
    ],
    "hint": "empty, new mail",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "comments": {
    "category": "Communication",
@@ -1254,7 +1254,7 @@
    ],
    "hint": "idle, new message",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "megaphone": {
    "category": "Communication",
@@ -1265,7 +1265,7 @@
    ],
    "hint": "idle, announcing",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "rss": {
    "category": "Communication",
@@ -1276,7 +1276,7 @@
    ],
    "hint": "idle, updating",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "user-plus": {
    "category": "Communication",
@@ -1287,7 +1287,7 @@
    ],
    "hint": "idle, added",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "users": {
    "category": "Communication",
@@ -1298,7 +1298,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "folder-open": {
    "category": "Files and privacy",
@@ -1309,7 +1309,7 @@
    ],
    "hint": "closed, open",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "file-plus": {
    "category": "Files and privacy",
@@ -1320,7 +1320,7 @@
    ],
    "hint": "idle, created",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "archive": {
    "category": "Files and privacy",
@@ -1331,7 +1331,7 @@
    ],
    "hint": "idle, archived",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "clipboard": {
    "category": "Files and privacy",
@@ -1342,7 +1342,7 @@
    ],
    "hint": "idle, done",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "paperclip": {
    "category": "Files and privacy",
@@ -1353,7 +1353,7 @@
    ],
    "hint": "idle, attached",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "unlock": {
    "category": "Files and privacy",
@@ -1364,7 +1364,7 @@
    ],
    "hint": "unlocked, locked",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "database": {
    "category": "Files and privacy",
@@ -1375,7 +1375,7 @@
    ],
    "hint": "idle, syncing",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "shopping-bag": {
    "category": "Everyday",
@@ -1386,7 +1386,7 @@
    ],
    "hint": "idle, added",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "wallet": {
    "category": "Everyday",
@@ -1397,7 +1397,7 @@
    ],
    "hint": "idle, paid",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "coffee": {
    "category": "Everyday",
@@ -1408,7 +1408,7 @@
    ],
    "hint": "idle, hot",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "book": {
    "category": "Everyday",
@@ -1419,7 +1419,7 @@
    ],
    "hint": "closed, open",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "lightbulb": {
    "category": "Everyday",
@@ -1430,7 +1430,7 @@
    ],
    "hint": "off, on",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "briefcase": {
    "category": "Everyday",
@@ -1441,7 +1441,7 @@
    ],
    "hint": "idle, active",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "receipt": {
    "category": "Everyday",
@@ -1452,7 +1452,7 @@
    ],
    "hint": "idle, paid",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "trophy": {
    "category": "Everyday",
@@ -1463,7 +1463,7 @@
    ],
    "hint": "idle, won",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "timer": {
    "category": "Everyday",
@@ -1474,7 +1474,7 @@
    ],
    "hint": "idle, running",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "cloud-rain": {
    "category": "Weather",
@@ -1485,7 +1485,7 @@
    ],
    "hint": "idle, raining",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "sunset": {
    "category": "Weather",
@@ -1496,7 +1496,7 @@
    ],
    "hint": "idle, setting",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "snowflake": {
    "category": "Weather",
@@ -1507,7 +1507,7 @@
    ],
    "hint": "idle, freezing",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "wind": {
    "category": "Weather",
@@ -1518,7 +1518,7 @@
    ],
    "hint": "idle, blowing",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "thermometer": {
    "category": "Weather",
@@ -1529,7 +1529,7 @@
    ],
    "hint": "idle, rising",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "droplet": {
    "category": "Weather",
@@ -1540,7 +1540,7 @@
    ],
    "hint": "idle, dripping",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "umbrella": {
    "category": "Weather",
@@ -1551,7 +1551,7 @@
    ],
    "hint": "closed, open",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "building": {
    "category": "Places",
@@ -1562,7 +1562,7 @@
    ],
    "hint": "idle, open",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "store": {
    "category": "Places",
@@ -1573,7 +1573,7 @@
    ],
    "hint": "closed, open",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "map": {
    "category": "Places",
@@ -1584,7 +1584,7 @@
    ],
    "hint": "idle, located",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "navigation": {
    "category": "Places",
@@ -1595,7 +1595,7 @@
    ],
    "hint": "idle, navigating",
    "gesture": "fly",
-   "status": "draft"
+   "status": "approved"
   },
   "car": {
    "category": "Places",
@@ -1606,7 +1606,7 @@
    ],
    "hint": "idle, driving",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "plane": {
    "category": "Places",
@@ -1617,7 +1617,7 @@
    ],
    "hint": "idle, flying",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "anchor": {
    "category": "Places",
@@ -1628,7 +1628,7 @@
    ],
    "hint": "idle, anchored",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "layers": {
    "category": "Interface",
@@ -1639,7 +1639,7 @@
    ],
    "hint": "idle, expanded",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "pin": {
    "category": "Interface",
@@ -1650,7 +1650,7 @@
    ],
    "hint": "idle, pinned",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "type": {
    "category": "Interface",
@@ -1661,7 +1661,7 @@
    ],
    "hint": "idle, editing",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "crop": {
    "category": "Interface",
@@ -1672,7 +1672,7 @@
    ],
    "hint": "idle, cropping",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "scissors": {
    "category": "Actions",
@@ -1683,7 +1683,7 @@
    ],
    "hint": "idle, cutting",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "code": {
    "category": "Development",
@@ -1694,7 +1694,7 @@
    ],
    "hint": "idle, compiling",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "terminal": {
    "category": "Development",
@@ -1705,7 +1705,7 @@
    ],
    "hint": "idle, running",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "git-branch": {
    "category": "Development",
@@ -1716,7 +1716,7 @@
    ],
    "hint": "idle, merging",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "git-commit": {
    "category": "Development",
@@ -1727,7 +1727,7 @@
    ],
    "hint": "idle, saved",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "bug": {
    "category": "Development",
@@ -1738,7 +1738,7 @@
    ],
    "hint": "idle, found",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "cpu": {
    "category": "Development",
@@ -1749,7 +1749,7 @@
    ],
    "hint": "idle, busy",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "server": {
    "category": "Development",
@@ -1760,7 +1760,7 @@
    ],
    "hint": "idle, online",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "hash": {
    "category": "Development",
@@ -1771,7 +1771,7 @@
    ],
    "hint": "idle, tagged",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "braces": {
    "category": "Development",
@@ -1782,7 +1782,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "package": {
    "category": "Development",
@@ -1793,7 +1793,7 @@
    ],
    "hint": "idle, shipped",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "activity": {
    "category": "Health",
@@ -1804,7 +1804,7 @@
    ],
    "hint": "idle, live",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "pill": {
    "category": "Health",
@@ -1815,7 +1815,7 @@
    ],
    "hint": "idle, taken",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "first-aid": {
    "category": "Health",
@@ -1826,7 +1826,7 @@
    ],
    "hint": "idle, ready",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "dumbbell": {
    "category": "Health",
@@ -1837,7 +1837,7 @@
    ],
    "hint": "idle, lifting",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "leaf": {
    "category": "Nature",
@@ -1848,7 +1848,7 @@
    ],
    "hint": "idle, growing",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "tree": {
    "category": "Nature",
@@ -1859,7 +1859,7 @@
    ],
    "hint": "idle, swaying",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "sprout": {
    "category": "Nature",
@@ -1870,7 +1870,7 @@
    ],
    "hint": "idle, growing",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "mountain": {
    "category": "Nature",
@@ -1881,7 +1881,7 @@
    ],
    "hint": "idle, sunrise",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "flame": {
    "category": "Nature",
@@ -1892,7 +1892,7 @@
    ],
    "hint": "idle, burning",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "bar-chart": {
    "category": "Data",
@@ -1903,7 +1903,7 @@
    ],
    "hint": "idle, growing",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "line-chart": {
    "category": "Data",
@@ -1914,7 +1914,7 @@
    ],
    "hint": "idle, updating",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "pie-chart": {
    "category": "Data",
@@ -1925,7 +1925,7 @@
    ],
    "hint": "idle, updating",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "trending-up": {
    "category": "Data",
@@ -1936,7 +1936,7 @@
    ],
    "hint": "idle, rising",
    "gesture": "fly",
-   "status": "draft"
+   "status": "approved"
   },
   "trending-down": {
    "category": "Data",
@@ -1947,7 +1947,7 @@
    ],
    "hint": "idle, falling",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "percent": {
    "category": "Data",
@@ -1958,7 +1958,7 @@
    ],
    "hint": "idle, applied",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "ticket": {
    "category": "Everyday",
@@ -1969,7 +1969,7 @@
    ],
    "hint": "idle, used",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "glasses": {
    "category": "Everyday",
@@ -1980,7 +1980,7 @@
    ],
    "hint": "idle, focused",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "shirt": {
    "category": "Everyday",
@@ -1991,7 +1991,7 @@
    ],
    "hint": "idle, selected",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "cake": {
    "category": "Everyday",
@@ -2002,7 +2002,7 @@
    ],
    "hint": "idle, celebrating",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "award": {
    "category": "Everyday",
@@ -2013,7 +2013,7 @@
    ],
    "hint": "idle, earned",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "rocket": {
    "category": "Everyday",
@@ -2024,7 +2024,7 @@
    ],
    "hint": "idle, launching",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "smile": {
    "category": "Communication",
@@ -2035,7 +2035,7 @@
    ],
    "hint": "idle, happy",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "quote": {
    "category": "Communication",
@@ -2046,7 +2046,7 @@
    ],
    "hint": "idle, quoted",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "align-left": {
    "category": "Interface",
@@ -2057,7 +2057,7 @@
    ],
    "hint": "idle, selected",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "italic": {
    "category": "Interface",
@@ -2068,7 +2068,7 @@
    ],
    "hint": "idle, selected",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "underline": {
    "category": "Interface",
@@ -2079,7 +2079,7 @@
    ],
    "hint": "idle, selected",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "sparkles": {
    "category": "Interface",
@@ -2090,7 +2090,7 @@
    ],
    "hint": "idle, generating",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "magic-wand": {
    "category": "Interface",
@@ -2101,7 +2101,7 @@
    ],
    "hint": "idle, working",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "rotate-cw": {
    "category": "Navigation",
@@ -2112,7 +2112,7 @@
    ],
    "hint": "idle, rotating",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "rotate-ccw": {
    "category": "Navigation",
@@ -2123,7 +2123,7 @@
    ],
    "hint": "idle, rotating",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "corner-down-right": {
    "category": "Navigation",
@@ -2134,7 +2134,7 @@
    ],
    "hint": "idle, pressed",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "tablet": {
    "category": "Devices",
@@ -2145,7 +2145,7 @@
    ],
    "hint": "off, on",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "watch": {
    "category": "Devices",
@@ -2156,7 +2156,7 @@
    ],
    "hint": "idle, notified",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "mouse": {
    "category": "Devices",
@@ -2167,7 +2167,7 @@
    ],
    "hint": "idle, clicking",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "tv": {
    "category": "Devices",
@@ -2178,7 +2178,7 @@
    ],
    "hint": "off, on",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "gamepad": {
    "category": "Devices",
@@ -2189,7 +2189,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "file-check": {
    "category": "Files and privacy",
@@ -2201,7 +2201,7 @@
    ],
    "hint": "idle, checked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "folder-plus": {
    "category": "Files and privacy",
@@ -2213,7 +2213,7 @@
    ],
    "hint": "idle, added",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "shield-check": {
    "category": "Files and privacy",
@@ -2225,7 +2225,7 @@
    ],
    "hint": "idle, protected",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "mail-open": {
    "category": "Communication",
@@ -2237,7 +2237,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "message-plus": {
    "category": "Communication",
@@ -2249,7 +2249,7 @@
    ],
    "hint": "idle, new",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "contact": {
    "category": "Communication",
@@ -2261,7 +2261,7 @@
    ],
    "hint": "idle, active",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "plus-circle": {
    "category": "Interface",
@@ -2273,7 +2273,7 @@
    ],
    "hint": "idle, added",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "minus-circle": {
    "category": "Interface",
@@ -2285,7 +2285,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "x-circle": {
    "category": "Interface",
@@ -2297,7 +2297,7 @@
    ],
    "hint": "idle, cleared",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "hourglass": {
    "category": "Everyday",
@@ -2309,7 +2309,7 @@
    ],
    "hint": "idle, waiting",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "cloud-snow": {
    "category": "Weather",
@@ -2321,7 +2321,7 @@
    ],
    "hint": "idle, snowing",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "cloud-lightning": {
    "category": "Weather",
@@ -2333,7 +2333,7 @@
    ],
    "hint": "idle, storm",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "fog": {
    "category": "Weather",
@@ -2345,7 +2345,7 @@
    ],
    "hint": "idle, drifting",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "rainbow": {
    "category": "Weather",
@@ -2357,7 +2357,7 @@
    ],
    "hint": "idle, shining",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "heart-pulse": {
    "category": "Health",
@@ -2369,7 +2369,7 @@
    ],
    "hint": "idle, beating",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "bandage": {
    "category": "Health",
@@ -2381,7 +2381,7 @@
    ],
    "hint": "idle, applied",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "apple": {
    "category": "Health",
@@ -2393,7 +2393,7 @@
    ],
    "hint": "idle, fresh",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "tulip": {
    "category": "Nature",
@@ -2405,7 +2405,7 @@
    ],
    "hint": "idle, blooming",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "waves": {
    "category": "Nature",
@@ -2417,7 +2417,7 @@
    ],
    "hint": "idle, flowing",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "paw": {
    "category": "Nature",
@@ -2429,7 +2429,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "table": {
    "category": "Data",
@@ -2441,7 +2441,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "gauge": {
    "category": "Data",
@@ -2453,7 +2453,7 @@
    ],
    "hint": "idle, rising",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "kanban": {
    "category": "Data",
@@ -2465,7 +2465,7 @@
    ],
    "hint": "idle, active",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "git-pull-request": {
    "category": "Development",
@@ -2477,7 +2477,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "git-merge": {
    "category": "Development",
@@ -2489,7 +2489,7 @@
    ],
    "hint": "idle, merged",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "plug": {
    "category": "Development",
@@ -2501,7 +2501,7 @@
    ],
    "hint": "idle, connected",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "bot": {
    "category": "Development",
@@ -2513,7 +2513,7 @@
    ],
    "hint": "idle, thinking",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "bus": {
    "category": "Places",
@@ -2525,7 +2525,7 @@
    ],
    "hint": "idle, moving",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "bike": {
    "category": "Places",
@@ -2537,7 +2537,7 @@
    ],
    "hint": "idle, riding",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "tent": {
    "category": "Places",
@@ -2549,7 +2549,7 @@
    ],
    "hint": "idle, pitched",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "bed": {
    "category": "Everyday",
@@ -2561,7 +2561,7 @@
    ],
    "hint": "idle, resting",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "utensils": {
    "category": "Everyday",
@@ -2573,7 +2573,7 @@
    ],
    "hint": "idle, active",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "calculator": {
    "category": "Everyday",
@@ -2585,7 +2585,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "dice": {
    "category": "Everyday",
@@ -2597,7 +2597,7 @@
    ],
    "hint": "idle, rolled",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "disc": {
    "category": "Media",
@@ -2609,7 +2609,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "playlist": {
    "category": "Media",
@@ -2621,7 +2621,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "circle": {
    "category": "Interface",
@@ -2981,7 +2981,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-up-left": {
    "category": "Navigation",
@@ -2993,7 +2993,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-down-right": {
    "category": "Navigation",
@@ -3005,7 +3005,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "chevrons-right": {
    "category": "Navigation",
@@ -3017,7 +3017,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "chevrons-left": {
    "category": "Navigation",
@@ -3029,7 +3029,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-left-right": {
    "category": "Navigation",
@@ -3041,7 +3041,7 @@
    ],
    "hint": "idle, swapped",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "cursor": {
    "category": "Interface",
@@ -3053,7 +3053,7 @@
    ],
    "hint": "idle, clicked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "scan": {
    "category": "Interface",
@@ -3065,7 +3065,7 @@
    ],
    "hint": "idle, scanning",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "layout": {
    "category": "Interface",
@@ -3077,7 +3077,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "target": {
    "category": "Interface",
@@ -3089,7 +3089,7 @@
    ],
    "hint": "idle, hit",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "infinity": {
    "category": "Interface",
@@ -3101,7 +3101,7 @@
    ],
    "hint": "idle, looping",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "calendar-check": {
    "category": "Everyday",
@@ -3113,7 +3113,7 @@
    ],
    "hint": "idle, booked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "user-check": {
    "category": "Communication",
@@ -3125,7 +3125,7 @@
    ],
    "hint": "idle, verified",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "user-minus": {
    "category": "Communication",
@@ -3137,7 +3137,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "cast": {
    "category": "Media",
@@ -3149,7 +3149,7 @@
    ],
    "hint": "idle, casting",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "newspaper": {
    "category": "Communication",
@@ -3161,7 +3161,7 @@
    ],
    "hint": "idle, active",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "landmark": {
    "category": "Places",
@@ -3173,7 +3173,7 @@
    ],
    "hint": "idle, active",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "factory": {
    "category": "Places",
@@ -3185,7 +3185,7 @@
    ],
    "hint": "idle, working",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "traffic-light": {
    "category": "Places",
@@ -3197,7 +3197,7 @@
    ],
    "hint": "idle, changing",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "signpost": {
    "category": "Places",
@@ -3209,7 +3209,7 @@
    ],
    "hint": "idle, pointing",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "route": {
    "category": "Places",
@@ -3221,7 +3221,7 @@
    ],
    "hint": "idle, travelling",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "cookie": {
    "category": "Everyday",
@@ -3233,7 +3233,7 @@
    ],
    "hint": "idle, active",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "pizza": {
    "category": "Everyday",
@@ -3245,7 +3245,7 @@
    ],
    "hint": "idle, active",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "ice-cream": {
    "category": "Everyday",
@@ -3257,7 +3257,7 @@
    ],
    "hint": "idle, active",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "glass-water": {
    "category": "Everyday",
@@ -3269,7 +3269,7 @@
    ],
    "hint": "idle, filled",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "sofa": {
    "category": "Everyday",
@@ -3281,7 +3281,7 @@
    ],
    "hint": "idle, active",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "file-code": {
    "category": "Files and privacy",
@@ -3293,7 +3293,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "notebook": {
    "category": "Files and privacy",
@@ -3305,7 +3305,7 @@
    ],
    "hint": "idle, active",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "sticky-note": {
    "category": "Files and privacy",
@@ -3317,7 +3317,7 @@
    ],
    "hint": "idle, active",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "bluetooth": {
    "category": "Devices",
@@ -3329,7 +3329,7 @@
    ],
    "hint": "idle, paired",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "hard-drive": {
    "category": "Devices",
@@ -3341,7 +3341,7 @@
    ],
    "hint": "idle, saving",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "webcam": {
    "category": "Devices",
@@ -3353,7 +3353,7 @@
    ],
    "hint": "idle, live",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "accessibility": {
    "category": "Health",
@@ -3365,7 +3365,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "tree-pine": {
    "category": "Nature",
@@ -3377,7 +3377,7 @@
    ],
    "hint": "idle, swaying",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "mushroom": {
    "category": "Nature",
@@ -3389,7 +3389,7 @@
    ],
    "hint": "idle, growing",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "candlestick-chart": {
    "category": "Data",
@@ -3401,7 +3401,7 @@
    ],
    "hint": "idle, rising",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "bar-chart-horizontal": {
    "category": "Data",
@@ -3413,7 +3413,7 @@
    ],
    "hint": "idle, growing",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "align-center": {
    "category": "Interface",
@@ -3425,7 +3425,7 @@
    ],
    "hint": "idle, aligned",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "align-right": {
    "category": "Interface",
@@ -3437,7 +3437,7 @@
    ],
    "hint": "idle, aligned",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "strikethrough": {
    "category": "Interface",
@@ -3449,7 +3449,7 @@
    ],
    "hint": "idle, struck",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "list-checks": {
    "category": "Interface",
@@ -3461,7 +3461,7 @@
    ],
    "hint": "idle, checked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "file-minus": {
    "category": "Files and privacy",
@@ -3473,7 +3473,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "folder-check": {
    "category": "Files and privacy",
@@ -3485,7 +3485,7 @@
    ],
    "hint": "idle, checked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "phone-call": {
    "category": "Communication",
@@ -3497,7 +3497,7 @@
    ],
    "hint": "idle, ringing",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "phone-off": {
    "category": "Communication",
@@ -3509,7 +3509,7 @@
    ],
    "hint": "idle, ended",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "wifi-off": {
    "category": "Devices",
@@ -3521,7 +3521,7 @@
    ],
    "hint": "idle, offline",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "battery-charging": {
    "category": "Devices",
@@ -3533,7 +3533,7 @@
    ],
    "hint": "idle, charging",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "battery-low": {
    "category": "Devices",
@@ -3545,7 +3545,7 @@
    ],
    "hint": "idle, low",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "shield-alert": {
    "category": "Files and privacy",
@@ -3557,7 +3557,7 @@
    ],
    "hint": "idle, alerted",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "bell-plus": {
    "category": "Communication",
@@ -3569,7 +3569,7 @@
    ],
    "hint": "idle, added",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "calendar-plus": {
    "category": "Everyday",
@@ -3581,7 +3581,7 @@
    ],
    "hint": "idle, added",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "alarm-clock": {
    "category": "Everyday",
@@ -3593,7 +3593,7 @@
    ],
    "hint": "idle, ringing",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "bookmark-plus": {
    "category": "Interface",
@@ -3605,7 +3605,7 @@
    ],
    "hint": "idle, saved",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "graduation-cap": {
    "category": "Everyday",
@@ -3617,7 +3617,7 @@
    ],
    "hint": "idle, graduated",
    "gesture": "fly",
-   "status": "draft"
+   "status": "approved"
   },
   "eraser": {
    "category": "Interface",
@@ -3629,7 +3629,7 @@
    ],
    "hint": "idle, erasing",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "hammer": {
    "category": "Development",
@@ -3641,7 +3641,7 @@
    ],
    "hint": "idle, hammering",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "scale": {
    "category": "Everyday",
@@ -3653,7 +3653,7 @@
    ],
    "hint": "idle, balanced",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "magnet": {
    "category": "Development",
@@ -3665,7 +3665,7 @@
    ],
    "hint": "idle, attracting",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "flask": {
    "category": "Development",
@@ -3677,7 +3677,7 @@
    ],
    "hint": "idle, bubbling",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "coins": {
    "category": "Everyday",
@@ -3689,7 +3689,7 @@
    ],
    "hint": "idle, paid",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "banknote": {
    "category": "Everyday",
@@ -3701,7 +3701,7 @@
    ],
    "hint": "idle, paid",
    "gesture": "fly",
-   "status": "draft"
+   "status": "approved"
   },
   "truck": {
    "category": "Places",
@@ -3713,7 +3713,7 @@
    ],
    "hint": "idle, driving",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "carrot": {
    "category": "Everyday",
@@ -3725,7 +3725,7 @@
    ],
    "hint": "idle, growing",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "egg": {
    "category": "Everyday",
@@ -3737,7 +3737,7 @@
    ],
    "hint": "idle, hatching",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "cherry": {
    "category": "Everyday",
@@ -3749,7 +3749,7 @@
    ],
    "hint": "idle, swinging",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "feather": {
    "category": "Nature",
@@ -3761,7 +3761,7 @@
    ],
    "hint": "idle, floating",
    "gesture": "fly",
-   "status": "draft"
+   "status": "approved"
   },
   "moon-star": {
    "category": "Weather",
@@ -3773,7 +3773,7 @@
    ],
    "hint": "idle, twinkling",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "sunrise": {
    "category": "Weather",
@@ -3785,7 +3785,7 @@
    ],
    "hint": "idle, rising",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "sailboat": {
    "category": "Places",
@@ -3797,7 +3797,7 @@
    ],
    "hint": "idle, sailing",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "hanger": {
    "category": "Everyday",
@@ -3809,7 +3809,7 @@
    ],
    "hint": "idle, swinging",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "kite": {
    "category": "Nature",
@@ -3821,7 +3821,7 @@
    ],
    "hint": "idle, flying",
    "gesture": "fly",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-up-down": {
    "category": "Navigation",
@@ -3833,7 +3833,7 @@
    ],
    "hint": "idle, swapped",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "chevrons-up": {
    "category": "Navigation",
@@ -3845,7 +3845,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "chevrons-down": {
    "category": "Navigation",
@@ -3857,7 +3857,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "corner-down-left": {
    "category": "Navigation",
@@ -3869,7 +3869,7 @@
    ],
    "hint": "idle, returned",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "corner-up-right": {
    "category": "Navigation",
@@ -3881,7 +3881,7 @@
    ],
    "hint": "idle, turned",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-down-to-line": {
    "category": "Navigation",
@@ -3893,7 +3893,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-up-to-line": {
    "category": "Navigation",
@@ -3905,7 +3905,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-up-circle": {
    "category": "Navigation",
@@ -3917,7 +3917,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-down-circle": {
    "category": "Navigation",
@@ -3929,7 +3929,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "check-circle": {
    "category": "Feedback",
@@ -3941,7 +3941,7 @@
    ],
    "hint": "idle, checked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "check-square": {
    "category": "Interface",
@@ -3953,7 +3953,7 @@
    ],
    "hint": "idle, checked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "plus-square": {
    "category": "Actions",
@@ -3965,7 +3965,7 @@
    ],
    "hint": "idle, added",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "minus-square": {
    "category": "Actions",
@@ -3977,7 +3977,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "check-check": {
    "category": "Feedback",
@@ -3989,7 +3989,7 @@
    ],
    "hint": "idle, read",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "ban": {
    "category": "Feedback",
@@ -4001,7 +4001,7 @@
    ],
    "hint": "idle, blocked",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "command": {
    "category": "Development",
@@ -4013,7 +4013,7 @@
    ],
    "hint": "idle, pressed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "panel-right": {
    "category": "Interface",
@@ -4025,7 +4025,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "panel-bottom": {
    "category": "Interface",
@@ -4037,7 +4037,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "columns": {
    "category": "Interface",
@@ -4049,7 +4049,7 @@
    ],
    "hint": "idle, split",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "rows": {
    "category": "Interface",
@@ -4061,7 +4061,7 @@
    ],
    "hint": "idle, split",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "expand": {
    "category": "Interface",
@@ -4073,7 +4073,7 @@
    ],
    "hint": "idle, expanded",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "shrink": {
    "category": "Interface",
@@ -4085,7 +4085,7 @@
    ],
    "hint": "idle, shrunk",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "router": {
    "category": "Devices",
@@ -4097,7 +4097,7 @@
    ],
    "hint": "idle, online",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "sd-card": {
    "category": "Devices",
@@ -4109,7 +4109,7 @@
    ],
    "hint": "idle, saving",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "joystick": {
    "category": "Devices",
@@ -4121,7 +4121,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "list-plus": {
    "category": "Interface",
@@ -4133,7 +4133,7 @@
    ],
    "hint": "idle, added",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "list-minus": {
    "category": "Interface",
@@ -4145,7 +4145,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "indent": {
    "category": "Interface",
@@ -4157,7 +4157,7 @@
    ],
    "hint": "idle, indented",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "outdent": {
    "category": "Interface",
@@ -4169,7 +4169,7 @@
    ],
    "hint": "idle, outdented",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "heading": {
    "category": "Interface",
@@ -4181,7 +4181,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "text-cursor": {
    "category": "Interface",
@@ -4193,7 +4193,7 @@
    ],
    "hint": "idle, typing",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "file-text": {
    "category": "Files and privacy",
@@ -4205,7 +4205,7 @@
    ],
    "hint": "idle, active",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "file-x": {
    "category": "Files and privacy",
@@ -4217,7 +4217,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "folder-minus": {
    "category": "Files and privacy",
@@ -4229,7 +4229,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "clipboard-check": {
    "category": "Files and privacy",
@@ -4241,7 +4241,7 @@
    ],
    "hint": "idle, checked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "clipboard-list": {
    "category": "Files and privacy",
@@ -4253,7 +4253,7 @@
    ],
    "hint": "idle, active",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "barcode": {
    "category": "Everyday",
@@ -4265,7 +4265,7 @@
    ],
    "hint": "idle, scanned",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "dollar-sign": {
    "category": "Everyday",
@@ -4277,7 +4277,7 @@
    ],
    "hint": "idle, paid",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "euro": {
    "category": "Everyday",
@@ -4289,7 +4289,7 @@
    ],
    "hint": "idle, paid",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "pound-sterling": {
    "category": "Everyday",
@@ -4301,7 +4301,7 @@
    ],
    "hint": "idle, paid",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "shopping-basket": {
    "category": "Everyday",
@@ -4313,7 +4313,7 @@
    ],
    "hint": "idle, added",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "message-circle": {
    "category": "Communication",
@@ -4325,7 +4325,7 @@
    ],
    "hint": "idle, sent",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "phone-incoming": {
    "category": "Communication",
@@ -4337,7 +4337,7 @@
    ],
    "hint": "idle, ringing",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "phone-outgoing": {
    "category": "Communication",
@@ -4349,7 +4349,7 @@
    ],
    "hint": "idle, calling",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "play": {
    "category": "Media",
@@ -4361,7 +4361,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "fast-forward": {
    "category": "Media",
@@ -4373,7 +4373,7 @@
    ],
    "hint": "idle, forwarding",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "rewind": {
    "category": "Media",
@@ -4385,7 +4385,7 @@
    ],
    "hint": "idle, rewinding",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "play-circle": {
    "category": "Media",
@@ -4397,7 +4397,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "pause-circle": {
    "category": "Media",
@@ -4409,7 +4409,7 @@
    ],
    "hint": "idle, paused",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "stop-circle": {
    "category": "Media",
@@ -4421,7 +4421,7 @@
    ],
    "hint": "idle, stopped",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "focus": {
    "category": "Media",
@@ -4433,7 +4433,7 @@
    ],
    "hint": "idle, focused",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "airplay": {
    "category": "Media",
@@ -4445,7 +4445,7 @@
    ],
    "hint": "idle, streaming",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "cloud-hail": {
    "category": "Weather",
@@ -4457,7 +4457,7 @@
    ],
    "hint": "idle, falling",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "cloud-drizzle": {
    "category": "Weather",
@@ -4469,7 +4469,7 @@
    ],
    "hint": "idle, falling",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "gantt-chart": {
    "category": "Data",
@@ -4481,7 +4481,7 @@
    ],
    "hint": "idle, planned",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "sigma": {
    "category": "Data",
@@ -4493,7 +4493,7 @@
    ],
    "hint": "idle, summed",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "workflow": {
    "category": "Development",
@@ -4505,7 +4505,7 @@
    ],
    "hint": "idle, running",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "git-fork": {
    "category": "Development",
@@ -4517,7 +4517,7 @@
    ],
    "hint": "idle, forked",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "cloud-upload": {
    "category": "Files and privacy",
@@ -4529,7 +4529,7 @@
    ],
    "hint": "idle, uploading",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "cloud-download": {
    "category": "Files and privacy",
@@ -4541,7 +4541,7 @@
    ],
    "hint": "idle, downloading",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "user-x": {
    "category": "Communication",
@@ -4553,7 +4553,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "id-card": {
    "category": "Files and privacy",
@@ -4565,7 +4565,7 @@
    ],
    "hint": "idle, verified",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "flashlight": {
    "category": "Everyday",
@@ -4577,7 +4577,7 @@
    ],
    "hint": "idle, lit",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "refrigerator": {
    "category": "Everyday",
@@ -4589,7 +4589,7 @@
    ],
    "hint": "idle, cooling",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "washing-machine": {
    "category": "Everyday",
@@ -4601,7 +4601,7 @@
    ],
    "hint": "idle, washing",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "microwave": {
    "category": "Everyday",
@@ -4613,7 +4613,7 @@
    ],
    "hint": "idle, heating",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "bath": {
    "category": "Everyday",
@@ -4625,7 +4625,7 @@
    ],
    "hint": "idle, filled",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "warehouse": {
    "category": "Places",
@@ -4637,7 +4637,7 @@
    ],
    "hint": "idle, stocked",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "crosshair": {
    "category": "Navigation",
@@ -4649,7 +4649,7 @@
    ],
    "hint": "idle, locked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "traffic-cone": {
    "category": "Places",
@@ -4661,7 +4661,7 @@
    ],
    "hint": "idle, active",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "luggage": {
    "category": "Places",
@@ -4673,7 +4673,7 @@
    ],
    "hint": "idle, packed",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "passport": {
    "category": "Places",
@@ -4685,7 +4685,7 @@
    ],
    "hint": "idle, stamped",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "school": {
    "category": "Places",
@@ -4697,7 +4697,7 @@
    ],
    "hint": "idle, open",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "soup": {
    "category": "Everyday",
@@ -4709,7 +4709,7 @@
    ],
    "hint": "idle, steaming",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "beer": {
    "category": "Everyday",
@@ -4721,7 +4721,7 @@
    ],
    "hint": "idle, cheers",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "cup-soda": {
    "category": "Everyday",
@@ -4733,7 +4733,7 @@
    ],
    "hint": "idle, sipping",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "milk": {
    "category": "Everyday",
@@ -4745,7 +4745,7 @@
    ],
    "hint": "idle, poured",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "cooking-pot": {
    "category": "Everyday",
@@ -4757,7 +4757,7 @@
    ],
    "hint": "idle, cooking",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "basketball": {
    "category": "Everyday",
@@ -4769,7 +4769,7 @@
    ],
    "hint": "idle, bouncing",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "medal": {
    "category": "Feedback",
@@ -4781,7 +4781,7 @@
    ],
    "hint": "idle, awarded",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "chess": {
    "category": "Everyday",
@@ -4793,7 +4793,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "campfire": {
    "category": "Nature",
@@ -4805,7 +4805,7 @@
    ],
    "hint": "idle, burning",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "calendar-minus": {
    "category": "Everyday",
@@ -4817,7 +4817,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "calendar-x": {
    "category": "Everyday",
@@ -4829,7 +4829,7 @@
    ],
    "hint": "idle, cancelled",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "history": {
    "category": "Interface",
@@ -4841,7 +4841,7 @@
    ],
    "hint": "idle, rewound",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "message-text": {
    "category": "Communication",
@@ -4853,7 +4853,7 @@
    ],
    "hint": "idle, sent",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "message-dots": {
    "category": "Communication",
@@ -4865,7 +4865,7 @@
    ],
    "hint": "idle, typing",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "forward": {
    "category": "Communication",
@@ -4877,7 +4877,7 @@
    ],
    "hint": "idle, forwarded",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "link-2": {
    "category": "Interface",
@@ -4889,7 +4889,7 @@
    ],
    "hint": "idle, linked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "thumbs-up": {
    "category": "Feedback",
@@ -4901,7 +4901,7 @@
    ],
    "hint": "idle, liked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "thumbs-down": {
    "category": "Feedback",
@@ -4913,7 +4913,7 @@
    ],
    "hint": "idle, disliked",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "frown": {
    "category": "Feedback",
@@ -4925,7 +4925,7 @@
    ],
    "hint": "idle, frowning",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "meh": {
    "category": "Feedback",
@@ -4937,7 +4937,7 @@
    ],
    "hint": "idle, unsure",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "backpack": {
    "category": "Everyday",
@@ -4949,7 +4949,7 @@
    ],
    "hint": "idle, packed",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "copyright": {
    "category": "Interface",
@@ -4961,7 +4961,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "asterisk": {
    "category": "Interface",
@@ -4973,7 +4973,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "equal": {
    "category": "Data",
@@ -4985,7 +4985,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "divide": {
    "category": "Data",
@@ -4997,7 +4997,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "frame": {
    "category": "Interface",
@@ -5009,7 +5009,7 @@
    ],
    "hint": "idle, framed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "move-diagonal": {
    "category": "Interface",
@@ -5021,7 +5021,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "move-vertical": {
    "category": "Interface",
@@ -5033,7 +5033,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "move-horizontal": {
    "category": "Interface",
@@ -5045,7 +5045,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "battery-medium": {
    "category": "Devices",
@@ -5057,7 +5057,7 @@
    ],
    "hint": "idle, draining",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "battery-warning": {
    "category": "Devices",
@@ -5069,7 +5069,7 @@
    ],
    "hint": "idle, warning",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "signal": {
    "category": "Devices",
@@ -5081,7 +5081,7 @@
    ],
    "hint": "idle, connected",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "volume-x": {
    "category": "Media",
@@ -5093,7 +5093,7 @@
    ],
    "hint": "idle, muted",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "volume-1": {
    "category": "Media",
@@ -5105,7 +5105,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "vibrate": {
    "category": "Devices",
@@ -5117,7 +5117,7 @@
    ],
    "hint": "idle, buzzing",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "contactless": {
    "category": "Everyday",
@@ -5129,7 +5129,7 @@
    ],
    "hint": "idle, paid",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "brackets": {
    "category": "Development",
@@ -5141,7 +5141,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "code-xml": {
    "category": "Development",
@@ -5153,7 +5153,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "test-tube": {
    "category": "Development",
@@ -5165,7 +5165,7 @@
    ],
    "hint": "idle, bubbling",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "beaker": {
    "category": "Development",
@@ -5177,7 +5177,7 @@
    ],
    "hint": "idle, bubbling",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "scan-face": {
    "category": "Files and privacy",
@@ -5189,7 +5189,7 @@
    ],
    "hint": "idle, scanning",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "shield-x": {
    "category": "Files and privacy",
@@ -5201,7 +5201,7 @@
    ],
    "hint": "idle, blocked",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "shield-plus": {
    "category": "Files and privacy",
@@ -5213,7 +5213,7 @@
    ],
    "hint": "idle, protected",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "siren": {
    "category": "Feedback",
@@ -5225,7 +5225,7 @@
    ],
    "hint": "idle, flashing",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "cross": {
    "category": "Health",
@@ -5237,7 +5237,7 @@
    ],
    "hint": "idle, active",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "clipboard-plus": {
    "category": "Files and privacy",
@@ -5249,7 +5249,7 @@
    ],
    "hint": "idle, added",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "map-pin-check": {
    "category": "Places",
@@ -5261,7 +5261,7 @@
    ],
    "hint": "idle, checked in",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "monitor-check": {
    "category": "Devices",
@@ -5273,7 +5273,7 @@
    ],
    "hint": "idle, ready",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "monitor-play": {
    "category": "Devices",
@@ -5285,7 +5285,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "lamp-ceiling": {
    "category": "Everyday",
@@ -5297,7 +5297,7 @@
    ],
    "hint": "idle, lit",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "candle": {
    "category": "Everyday",
@@ -5309,7 +5309,7 @@
    ],
    "hint": "idle, flickering",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "lamp-floor": {
    "category": "Everyday",
@@ -5321,7 +5321,7 @@
    ],
    "hint": "idle, lit",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "paint-roller": {
    "category": "Development",
@@ -5333,7 +5333,7 @@
    ],
    "hint": "idle, rolling",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "stamp": {
    "category": "Files and privacy",
@@ -5345,7 +5345,7 @@
    ],
    "hint": "idle, stamped",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "scan-text": {
    "category": "Files and privacy",
@@ -5357,7 +5357,7 @@
    ],
    "hint": "idle, scanning",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "calendar-days": {
    "category": "Everyday",
@@ -5369,7 +5369,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "library": {
    "category": "Files and privacy",
@@ -5381,7 +5381,7 @@
    ],
    "hint": "idle, active",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "presentation": {
    "category": "Data",
@@ -5393,7 +5393,7 @@
    ],
    "hint": "idle, presenting",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-big-up": {
    "category": "Navigation",
@@ -5405,7 +5405,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-big-right": {
    "category": "Navigation",
@@ -5417,7 +5417,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-big-down": {
    "category": "Navigation",
@@ -5429,7 +5429,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-big-left": {
    "category": "Navigation",
@@ -5441,7 +5441,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "sort-ascending": {
    "category": "Data",
@@ -5453,7 +5453,7 @@
    ],
    "hint": "idle, sorted",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "sort-descending": {
    "category": "Data",
@@ -5465,7 +5465,7 @@
    ],
    "hint": "idle, sorted",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-left-circle": {
    "category": "Navigation",
@@ -5477,7 +5477,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-right-circle": {
    "category": "Navigation",
@@ -5489,7 +5489,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "chevron-down-circle": {
    "category": "Navigation",
@@ -5501,7 +5501,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "chevron-up-circle": {
    "category": "Navigation",
@@ -5513,7 +5513,7 @@
    ],
    "hint": "idle, closed",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "chevron-left-circle": {
    "category": "Navigation",
@@ -5525,7 +5525,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "chevron-right-circle": {
    "category": "Navigation",
@@ -5537,7 +5537,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "merge": {
    "category": "Development",
@@ -5549,7 +5549,7 @@
    ],
    "hint": "idle, merged",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "split": {
    "category": "Development",
@@ -5561,7 +5561,7 @@
    ],
    "hint": "idle, split",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "circle-dashed": {
    "category": "Interface",
@@ -5573,7 +5573,7 @@
    ],
    "hint": "idle, spinning",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "grip-vertical": {
    "category": "Interface",
@@ -5585,7 +5585,7 @@
    ],
    "hint": "idle, dragging",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "grip-horizontal": {
    "category": "Interface",
@@ -5597,7 +5597,7 @@
    ],
    "hint": "idle, dragging",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "circle-dot": {
    "category": "Interface",
@@ -5609,7 +5609,7 @@
    ],
    "hint": "idle, selected",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "toggle-left": {
    "category": "Interface",
@@ -5621,7 +5621,7 @@
    ],
    "hint": "idle, switched",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "picture-in-picture": {
    "category": "Media",
@@ -5633,7 +5633,7 @@
    ],
    "hint": "idle, floating",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "layout-list": {
    "category": "Interface",
@@ -5645,7 +5645,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "align-justify": {
    "category": "Interface",
@@ -5657,7 +5657,7 @@
    ],
    "hint": "idle, aligned",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "wrap-text": {
    "category": "Interface",
@@ -5669,7 +5669,7 @@
    ],
    "hint": "idle, wrapped",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "scan-search": {
    "category": "Interface",
@@ -5681,7 +5681,7 @@
    ],
    "hint": "idle, searching",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "bell-minus": {
    "category": "Communication",
@@ -5693,7 +5693,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "alert-circle": {
    "category": "Feedback",
@@ -5705,7 +5705,7 @@
    ],
    "hint": "idle, alerted",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "alert-octagon": {
    "category": "Feedback",
@@ -5717,7 +5717,7 @@
    ],
    "hint": "idle, alerted",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "octagon": {
    "category": "Interface",
@@ -5729,7 +5729,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "pentagon": {
    "category": "Interface",
@@ -5741,7 +5741,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "diamond": {
    "category": "Interface",
@@ -5753,7 +5753,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "ring": {
    "category": "Everyday",
@@ -5765,7 +5765,7 @@
    ],
    "hint": "idle, sparkling",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "balloon": {
    "category": "Everyday",
@@ -5777,7 +5777,7 @@
    ],
    "hint": "idle, floating",
    "gesture": "fly",
-   "status": "draft"
+   "status": "approved"
   },
   "mailbox": {
    "category": "Communication",
@@ -5789,7 +5789,7 @@
    ],
    "hint": "idle, delivered",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "tea": {
    "category": "Everyday",
@@ -5801,7 +5801,7 @@
    ],
    "hint": "idle, steaming",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "martini": {
    "category": "Everyday",
@@ -5813,7 +5813,7 @@
    ],
    "hint": "idle, cheers",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "bottle": {
    "category": "Everyday",
@@ -5825,7 +5825,7 @@
    ],
    "hint": "idle, poured",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "cake-slice": {
    "category": "Everyday",
@@ -5837,7 +5837,7 @@
    ],
    "hint": "idle, served",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "popsicle": {
    "category": "Everyday",
@@ -5849,7 +5849,7 @@
    ],
    "hint": "idle, melting",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "watermelon": {
    "category": "Everyday",
@@ -5861,7 +5861,7 @@
    ],
    "hint": "idle, sliced",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "burger": {
    "category": "Everyday",
@@ -5873,7 +5873,7 @@
    ],
    "hint": "idle, served",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "noodles": {
    "category": "Everyday",
@@ -5885,7 +5885,7 @@
    ],
    "hint": "idle, served",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "skateboard": {
    "category": "Everyday",
@@ -5897,7 +5897,7 @@
    ],
    "hint": "idle, rolling",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "piano": {
    "category": "Media",
@@ -5909,7 +5909,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "metronome": {
    "category": "Media",
@@ -5921,7 +5921,7 @@
    ],
    "hint": "idle, ticking",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "list-music": {
    "category": "Media",
@@ -5933,7 +5933,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "orbit": {
    "category": "Nature",
@@ -5945,7 +5945,7 @@
    ],
    "hint": "idle, orbiting",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "sim-card": {
    "category": "Devices",
@@ -5957,7 +5957,7 @@
    ],
    "hint": "idle, connected",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "outlet": {
    "category": "Devices",
@@ -5969,7 +5969,7 @@
    ],
    "hint": "idle, powered",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "solar-panel": {
    "category": "Devices",
@@ -5981,7 +5981,7 @@
    ],
    "hint": "idle, charging",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "stairs": {
    "category": "Places",
@@ -5993,7 +5993,7 @@
    ],
    "hint": "idle, climbing",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "elevator": {
    "category": "Places",
@@ -6005,7 +6005,7 @@
    ],
    "hint": "idle, moving",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "brick-wall": {
    "category": "Places",
@@ -6017,7 +6017,7 @@
    ],
    "hint": "idle, built",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "hard-hat": {
    "category": "Places",
@@ -6029,7 +6029,7 @@
    ],
    "hint": "idle, working",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "shovel": {
    "category": "Nature",
@@ -6041,7 +6041,7 @@
    ],
    "hint": "idle, digging",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "nut": {
    "category": "Development",
@@ -6053,7 +6053,7 @@
    ],
    "hint": "idle, tightening",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "mountain-snow": {
    "category": "Nature",
@@ -6065,7 +6065,7 @@
    ],
    "hint": "idle, active",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "file-image": {
    "category": "Files and privacy",
@@ -6077,7 +6077,7 @@
    ],
    "hint": "idle, active",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "file-audio": {
    "category": "Files and privacy",
@@ -6089,7 +6089,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "file-video": {
    "category": "Files and privacy",
@@ -6101,7 +6101,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "file-search": {
    "category": "Files and privacy",
@@ -6113,7 +6113,7 @@
    ],
    "hint": "idle, searching",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "file-spreadsheet": {
    "category": "Files and privacy",
@@ -6125,7 +6125,7 @@
    ],
    "hint": "idle, active",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "file-down": {
    "category": "Files and privacy",
@@ -6137,7 +6137,7 @@
    ],
    "hint": "idle, downloading",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "file-up": {
    "category": "Files and privacy",
@@ -6149,7 +6149,7 @@
    ],
    "hint": "idle, uploading",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "file-alert": {
    "category": "Files and privacy",
@@ -6161,7 +6161,7 @@
    ],
    "hint": "idle, alerted",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "folder-x": {
    "category": "Files and privacy",
@@ -6173,7 +6173,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "folder-search": {
    "category": "Files and privacy",
@@ -6185,7 +6185,7 @@
    ],
    "hint": "idle, searching",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "folder-down": {
    "category": "Files and privacy",
@@ -6197,7 +6197,7 @@
    ],
    "hint": "idle, downloading",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "folder-up": {
    "category": "Files and privacy",
@@ -6209,7 +6209,7 @@
    ],
    "hint": "idle, uploading",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "message-x": {
    "category": "Communication",
@@ -6221,7 +6221,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "message-check": {
    "category": "Communication",
@@ -6233,7 +6233,7 @@
    ],
    "hint": "idle, read",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "message-warning": {
    "category": "Communication",
@@ -6245,7 +6245,7 @@
    ],
    "hint": "idle, alerted",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "bell-check": {
    "category": "Communication",
@@ -6257,7 +6257,7 @@
    ],
    "hint": "idle, subscribed",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "shield-minus": {
    "category": "Files and privacy",
@@ -6269,7 +6269,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "cloud-check": {
    "category": "Files and privacy",
@@ -6281,7 +6281,7 @@
    ],
    "hint": "idle, synced",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "cloud-x": {
    "category": "Files and privacy",
@@ -6293,7 +6293,7 @@
    ],
    "hint": "idle, failed",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "x-square": {
    "category": "Interface",
@@ -6305,7 +6305,7 @@
    ],
    "hint": "idle, closed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "play-square": {
    "category": "Media",
@@ -6317,7 +6317,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "terminal-square": {
    "category": "Development",
@@ -6329,7 +6329,7 @@
    ],
    "hint": "idle, running",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "more-circle": {
    "category": "Interface",
@@ -6341,7 +6341,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "user-circle": {
    "category": "Communication",
@@ -6353,7 +6353,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "phone-missed": {
    "category": "Communication",
@@ -6365,7 +6365,7 @@
    ],
    "hint": "idle, missed",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "phone-forwarded": {
    "category": "Communication",
@@ -6377,7 +6377,7 @@
    ],
    "hint": "idle, forwarded",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "bookmark-check": {
    "category": "Interface",
@@ -6389,7 +6389,7 @@
    ],
    "hint": "idle, saved",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "bookmark-minus": {
    "category": "Interface",
@@ -6401,7 +6401,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "bookmark-x": {
    "category": "Interface",
@@ -6413,7 +6413,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "car-front": {
    "category": "Places",
@@ -6425,7 +6425,7 @@
    ],
    "hint": "idle, driving",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "tram": {
    "category": "Places",
@@ -6437,7 +6437,7 @@
    ],
    "hint": "idle, moving",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "parachute": {
    "category": "Places",
@@ -6449,7 +6449,7 @@
    ],
    "hint": "idle, floating",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "road": {
    "category": "Places",
@@ -6461,7 +6461,7 @@
    ],
    "hint": "idle, driving",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "virus": {
    "category": "Health",
@@ -6473,7 +6473,7 @@
    ],
    "hint": "idle, spreading",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "syringe": {
    "category": "Health",
@@ -6485,7 +6485,7 @@
    ],
    "hint": "idle, injecting",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "pill-bottle": {
    "category": "Health",
@@ -6497,7 +6497,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "toy-brick": {
    "category": "Everyday",
@@ -6509,7 +6509,7 @@
    ],
    "hint": "idle, stacked",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "shapes": {
    "category": "Interface",
@@ -6521,7 +6521,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "window": {
    "category": "Places",
@@ -6533,7 +6533,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "fence": {
    "category": "Places",
@@ -6545,7 +6545,7 @@
    ],
    "hint": "idle, built",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "castle": {
    "category": "Places",
@@ -6557,7 +6557,7 @@
    ],
    "hint": "idle, active",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "ferris-wheel": {
    "category": "Places",
@@ -6569,7 +6569,7 @@
    ],
    "hint": "idle, turning",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "area-chart": {
    "category": "Data",
@@ -6581,7 +6581,7 @@
    ],
    "hint": "idle, rising",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "chart-spline": {
    "category": "Data",
@@ -6593,7 +6593,7 @@
    ],
    "hint": "idle, rising",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "vault": {
    "category": "Everyday",
@@ -6605,7 +6605,7 @@
    ],
    "hint": "idle, locked",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "scan-barcode": {
    "category": "Everyday",
@@ -6617,7 +6617,7 @@
    ],
    "hint": "idle, scanned",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "radio-tower": {
    "category": "Devices",
@@ -6629,7 +6629,7 @@
    ],
    "hint": "idle, broadcasting",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "bucket": {
    "category": "Everyday",
@@ -6641,7 +6641,7 @@
    ],
    "hint": "idle, filled",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "potted-plant": {
    "category": "Nature",
@@ -6653,7 +6653,7 @@
    ],
    "hint": "idle, growing",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "toolbox": {
    "category": "Development",
@@ -6665,7 +6665,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-up-square": {
    "category": "Navigation",
@@ -6677,7 +6677,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-right-square": {
    "category": "Navigation",
@@ -6689,7 +6689,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-down-square": {
    "category": "Navigation",
@@ -6701,7 +6701,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-left-square": {
    "category": "Navigation",
@@ -6713,7 +6713,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "code-square": {
    "category": "Development",
@@ -6725,7 +6725,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "user-square": {
    "category": "Communication",
@@ -6737,7 +6737,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-up-right-circle": {
    "category": "Navigation",
@@ -6749,7 +6749,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-down-left-circle": {
    "category": "Navigation",
@@ -6761,7 +6761,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "columns-3": {
    "category": "Interface",
@@ -6773,7 +6773,7 @@
    ],
    "hint": "idle, split",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "rows-3": {
    "category": "Interface",
@@ -6785,7 +6785,7 @@
    ],
    "hint": "idle, split",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "panel-top": {
    "category": "Interface",
@@ -6797,7 +6797,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "layout-dashboard": {
    "category": "Interface",
@@ -6809,7 +6809,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "heart-crack": {
    "category": "Feedback",
@@ -6821,7 +6821,7 @@
    ],
    "hint": "idle, broken",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "sparkle": {
    "category": "Feedback",
@@ -6833,7 +6833,7 @@
    ],
    "hint": "idle, sparkling",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "laugh": {
    "category": "Feedback",
@@ -6845,7 +6845,7 @@
    ],
    "hint": "idle, laughing",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "wink": {
    "category": "Feedback",
@@ -6857,7 +6857,7 @@
    ],
    "hint": "idle, winking",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "parentheses": {
    "category": "Development",
@@ -6869,7 +6869,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "acorn": {
    "category": "Nature",
@@ -6881,7 +6881,7 @@
    ],
    "hint": "idle, falling",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "citrus": {
    "category": "Everyday",
@@ -6893,7 +6893,7 @@
    ],
    "hint": "idle, sliced",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "candy": {
    "category": "Everyday",
@@ -6905,7 +6905,7 @@
    ],
    "hint": "idle, unwrapped",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "handbag": {
    "category": "Everyday",
@@ -6917,7 +6917,7 @@
    ],
    "hint": "idle, carried",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "hat": {
    "category": "Everyday",
@@ -6929,7 +6929,7 @@
    ],
    "hint": "idle, tipped",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "tie": {
    "category": "Everyday",
@@ -6941,7 +6941,7 @@
    ],
    "hint": "idle, straightened",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "spool": {
    "category": "Everyday",
@@ -6953,7 +6953,7 @@
    ],
    "hint": "idle, unwinding",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "notepad": {
    "category": "Files and privacy",
@@ -6965,7 +6965,7 @@
    ],
    "hint": "idle, writing",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "set-square": {
    "category": "Development",
@@ -6977,7 +6977,7 @@
    ],
    "hint": "idle, measuring",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "remote": {
    "category": "Devices",
@@ -6989,7 +6989,7 @@
    ],
    "hint": "idle, pressed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "usb-drive": {
    "category": "Devices",
@@ -7001,7 +7001,7 @@
    ],
    "hint": "idle, saving",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "message-code": {
    "category": "Communication",
@@ -7013,7 +7013,7 @@
    ],
    "hint": "idle, sent",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "shield-half": {
    "category": "Files and privacy",
@@ -7025,7 +7025,7 @@
    ],
    "hint": "idle, protected",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "map-pin-plus": {
    "category": "Places",
@@ -7037,7 +7037,7 @@
    ],
    "hint": "idle, added",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "map-pin-minus": {
    "category": "Places",
@@ -7049,7 +7049,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "map-pin-x": {
    "category": "Places",
@@ -7061,7 +7061,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "monitor-x": {
    "category": "Devices",
@@ -7073,7 +7073,7 @@
    ],
    "hint": "idle, offline",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "monitor-up": {
    "category": "Devices",
@@ -7085,7 +7085,7 @@
    ],
    "hint": "idle, sharing",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "monitor-down": {
    "category": "Devices",
@@ -7097,7 +7097,7 @@
    ],
    "hint": "idle, downloading",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "folder-code": {
    "category": "Development",
@@ -7109,7 +7109,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "file-chart": {
    "category": "Files and privacy",
@@ -7121,7 +7121,7 @@
    ],
    "hint": "idle, rising",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "file-type": {
    "category": "Files and privacy",
@@ -7133,7 +7133,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "clipboard-x": {
    "category": "Files and privacy",
@@ -7145,7 +7145,7 @@
    ],
    "hint": "idle, rejected",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "search-check": {
    "category": "Interface",
@@ -7157,7 +7157,7 @@
    ],
    "hint": "idle, found",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "search-x": {
    "category": "Interface",
@@ -7169,7 +7169,7 @@
    ],
    "hint": "idle, cleared",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "trash-x": {
    "category": "Actions",
@@ -7181,7 +7181,7 @@
    ],
    "hint": "idle, deleted",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "concierge-bell": {
    "category": "Places",
@@ -7193,7 +7193,7 @@
    ],
    "hint": "idle, ringing",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "air-vent": {
    "category": "Everyday",
@@ -7205,7 +7205,7 @@
    ],
    "hint": "idle, blowing",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "light-switch": {
    "category": "Everyday",
@@ -7217,7 +7217,7 @@
    ],
    "hint": "idle, switched",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "puzzle": {
    "category": "Everyday",
@@ -7229,7 +7229,7 @@
    ],
    "hint": "idle, fitted",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "kettlebell": {
    "category": "Health",
@@ -7241,7 +7241,7 @@
    ],
    "hint": "idle, lifting",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "construction": {
    "category": "Places",
@@ -7253,7 +7253,7 @@
    ],
    "hint": "idle, active",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "ladder": {
    "category": "Development",
@@ -7265,7 +7265,7 @@
    ],
    "hint": "idle, climbing",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "tape-measure": {
    "category": "Development",
@@ -7277,7 +7277,7 @@
    ],
    "hint": "idle, measuring",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "spirit-level": {
    "category": "Development",
@@ -7289,7 +7289,7 @@
    ],
    "hint": "idle, levelling",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "bell-ring": {
    "category": "Communication",
@@ -7301,7 +7301,7 @@
    ],
    "hint": "idle, ringing",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "flip-horizontal": {
    "category": "Interface",
@@ -7313,7 +7313,7 @@
    ],
    "hint": "idle, flipped",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "flip-vertical": {
    "category": "Interface",
@@ -7325,7 +7325,7 @@
    ],
    "hint": "idle, flipped",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "spline": {
    "category": "Development",
@@ -7337,7 +7337,7 @@
    ],
    "hint": "idle, drawing",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "aspect-ratio": {
    "category": "Interface",
@@ -7349,7 +7349,7 @@
    ],
    "hint": "idle, resized",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "venus": {
    "category": "Health",
@@ -7361,7 +7361,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "mars": {
    "category": "Health",
@@ -7373,7 +7373,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "sun-dim": {
    "category": "Weather",
@@ -7385,7 +7385,7 @@
    ],
    "hint": "idle, dimmed",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "ghost": {
    "category": "Feedback",
@@ -7397,7 +7397,7 @@
    ],
    "hint": "idle, floating",
    "gesture": "fly",
-   "status": "draft"
+   "status": "approved"
   },
   "firework": {
    "category": "Feedback",
@@ -7409,7 +7409,7 @@
    ],
    "hint": "idle, bursting",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "list-filter": {
    "category": "Interface",
@@ -7421,7 +7421,7 @@
    ],
    "hint": "idle, filtered",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "text-quote": {
    "category": "Interface",
@@ -7433,7 +7433,7 @@
    ],
    "hint": "idle, quoted",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "subtitles": {
    "category": "Media",
@@ -7445,7 +7445,7 @@
    ],
    "hint": "idle, shown",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "touchpad": {
    "category": "Devices",
@@ -7457,7 +7457,7 @@
    ],
    "hint": "idle, tapped",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "ethernet-port": {
    "category": "Devices",
@@ -7469,7 +7469,7 @@
    ],
    "hint": "idle, connected",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "life-buoy": {
    "category": "Health",
@@ -7481,7 +7481,7 @@
    ],
    "hint": "idle, floating",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "pencil-line": {
    "category": "Actions",
@@ -7493,7 +7493,7 @@
    ],
    "hint": "idle, writing",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "blend": {
    "category": "Interface",
@@ -7505,7 +7505,7 @@
    ],
    "hint": "idle, blended",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "clapperboard": {
    "category": "Media",
@@ -7517,7 +7517,7 @@
    ],
    "hint": "idle, clapped",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "audio-lines": {
    "category": "Media",
@@ -7529,7 +7529,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "scooter": {
    "category": "Places",
@@ -7541,7 +7541,7 @@
    ],
    "hint": "idle, riding",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "ship-wheel": {
    "category": "Places",
@@ -7553,7 +7553,7 @@
    ],
    "hint": "idle, steering",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "blinds": {
    "category": "Everyday",
@@ -7565,7 +7565,7 @@
    ],
    "hint": "idle, closed",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "dna": {
    "category": "Health",
@@ -7577,7 +7577,7 @@
    ],
    "hint": "idle, twisting",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "plus-minus": {
    "category": "Data",
@@ -7589,7 +7589,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "option": {
    "category": "Development",
@@ -7601,7 +7601,7 @@
    ],
    "hint": "idle, pressed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "delete": {
    "category": "Development",
@@ -7613,7 +7613,7 @@
    ],
    "hint": "idle, deleted",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "space": {
    "category": "Development",
@@ -7625,7 +7625,7 @@
    ],
    "hint": "idle, pressed",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "tab": {
    "category": "Development",
@@ -7637,7 +7637,7 @@
    ],
    "hint": "idle, pressed",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "square-root": {
    "category": "Data",
@@ -7649,7 +7649,7 @@
    ],
    "hint": "idle, active",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "not-equal": {
    "category": "Data",
@@ -7661,7 +7661,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "signature": {
    "category": "Files and privacy",
@@ -7673,7 +7673,7 @@
    ],
    "hint": "idle, signing",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-down-right-circle": {
    "category": "Navigation",
@@ -7685,7 +7685,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-up-left-circle": {
    "category": "Navigation",
@@ -7697,7 +7697,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-right-to-line": {
    "category": "Navigation",
@@ -7709,7 +7709,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-left-to-line": {
    "category": "Navigation",
@@ -7721,7 +7721,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "chevron-first": {
    "category": "Navigation",
@@ -7733,7 +7733,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "chevron-last": {
    "category": "Navigation",
@@ -7745,7 +7745,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "chevrons-down-up": {
    "category": "Navigation",
@@ -7757,7 +7757,7 @@
    ],
    "hint": "idle, folded",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "reply-all": {
    "category": "Communication",
@@ -7769,7 +7769,7 @@
    ],
    "hint": "idle, replied",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "chart-bubble": {
    "category": "Data",
@@ -7781,7 +7781,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "chart-decreasing": {
    "category": "Data",
@@ -7793,7 +7793,7 @@
    ],
    "hint": "idle, falling",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "badge": {
    "category": "Feedback",
@@ -7805,7 +7805,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "badge-check": {
    "category": "Feedback",
@@ -7817,7 +7817,7 @@
    ],
    "hint": "idle, verified",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "jar": {
    "category": "Everyday",
@@ -7829,7 +7829,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "champagne": {
    "category": "Everyday",
@@ -7841,7 +7841,7 @@
    ],
    "hint": "idle, cheers",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "coffee-to-go": {
    "category": "Everyday",
@@ -7853,7 +7853,7 @@
    ],
    "hint": "idle, sipping",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "bread": {
    "category": "Everyday",
@@ -7865,7 +7865,7 @@
    ],
    "hint": "idle, toasted",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "flower": {
    "category": "Nature",
@@ -7877,7 +7877,7 @@
    ],
    "hint": "idle, blooming",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "bone": {
    "category": "Nature",
@@ -7889,7 +7889,7 @@
    ],
    "hint": "idle, wagging",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "bomb": {
    "category": "Feedback",
@@ -7901,7 +7901,7 @@
    ],
    "hint": "idle, ticking",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "sword": {
    "category": "Everyday",
@@ -7913,7 +7913,7 @@
    ],
    "hint": "idle, swinging",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "percent-circle": {
    "category": "Data",
@@ -7925,7 +7925,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "divide-circle": {
    "category": "Data",
@@ -7937,7 +7937,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "square-dot": {
    "category": "Interface",
@@ -7949,7 +7949,7 @@
    ],
    "hint": "idle, selected",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "square-asterisk": {
    "category": "Interface",
@@ -7961,7 +7961,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "square-slash": {
    "category": "Interface",
@@ -7973,7 +7973,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "square-percent": {
    "category": "Data",
@@ -7985,7 +7985,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "square-menu": {
    "category": "Interface",
@@ -7997,7 +7997,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "square-equal": {
    "category": "Data",
@@ -8009,7 +8009,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "octagon-x": {
    "category": "Feedback",
@@ -8021,7 +8021,7 @@
    ],
    "hint": "idle, stopped",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "octagon-pause": {
    "category": "Media",
@@ -8033,7 +8033,7 @@
    ],
    "hint": "idle, paused",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "file-terminal": {
    "category": "Development",
@@ -8045,7 +8045,7 @@
    ],
    "hint": "idle, running",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "folder-dot": {
    "category": "Files and privacy",
@@ -8057,7 +8057,7 @@
    ],
    "hint": "idle, marked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "monitor-pause": {
    "category": "Devices",
@@ -8069,7 +8069,7 @@
    ],
    "hint": "idle, paused",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "cloud-plus": {
    "category": "Files and privacy",
@@ -8081,7 +8081,7 @@
    ],
    "hint": "idle, added",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "pyramid": {
    "category": "Interface",
@@ -8093,7 +8093,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "domino": {
    "category": "Everyday",
@@ -8105,7 +8105,7 @@
    ],
    "hint": "idle, toppled",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "golf": {
    "category": "Everyday",
@@ -8117,7 +8117,7 @@
    ],
    "hint": "idle, putting",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "bowling": {
    "category": "Everyday",
@@ -8129,7 +8129,7 @@
    ],
    "hint": "idle, rolling",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "tennis-ball": {
    "category": "Everyday",
@@ -8141,7 +8141,7 @@
    ],
    "hint": "idle, bounced",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "pen": {
    "category": "Actions",
@@ -8153,7 +8153,7 @@
    ],
    "hint": "idle, writing",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "badge-id": {
    "category": "Files and privacy",
@@ -8165,7 +8165,7 @@
    ],
    "hint": "idle, scanned",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "shredder": {
    "category": "Files and privacy",
@@ -8177,7 +8177,7 @@
    ],
    "hint": "idle, shredding",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "vase": {
    "category": "Everyday",
@@ -8189,7 +8189,7 @@
    ],
    "hint": "idle, active",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "sock": {
    "category": "Everyday",
@@ -8201,7 +8201,7 @@
    ],
    "hint": "idle, active",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "shoe": {
    "category": "Everyday",
@@ -8213,7 +8213,7 @@
    ],
    "hint": "idle, walking",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "necklace": {
    "category": "Everyday",
@@ -8225,7 +8225,7 @@
    ],
    "hint": "idle, swinging",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "vr-headset": {
    "category": "Devices",
@@ -8237,7 +8237,7 @@
    ],
    "hint": "idle, immersed",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "smartwatch": {
    "category": "Devices",
@@ -8249,7 +8249,7 @@
    ],
    "hint": "idle, active",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "cat": {
    "category": "Nature",
@@ -8261,7 +8261,7 @@
    ],
    "hint": "idle, purring",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "turtle": {
    "category": "Nature",
@@ -8273,7 +8273,7 @@
    ],
    "hint": "idle, crawling",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "certificate": {
    "category": "Files and privacy",
@@ -8285,7 +8285,7 @@
    ],
    "hint": "idle, awarded",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "billboard": {
    "category": "Places",
@@ -8297,7 +8297,7 @@
    ],
    "hint": "idle, shown",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "podium": {
    "category": "Feedback",
@@ -8309,7 +8309,7 @@
    ],
    "hint": "idle, ranked",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "polaroid": {
    "category": "Media",
@@ -8321,7 +8321,7 @@
    ],
    "hint": "idle, developing",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "alert-square": {
    "category": "Feedback",
@@ -8333,7 +8333,7 @@
    ],
    "hint": "idle, alerted",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "pause-square": {
    "category": "Media",
@@ -8345,7 +8345,7 @@
    ],
    "hint": "idle, paused",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "stop-square": {
    "category": "Media",
@@ -8357,7 +8357,7 @@
    ],
    "hint": "idle, stopped",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "chevron-down-square": {
    "category": "Navigation",
@@ -8369,7 +8369,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "chevron-up-square": {
    "category": "Navigation",
@@ -8381,7 +8381,7 @@
    ],
    "hint": "idle, closed",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "chevron-left-square": {
    "category": "Navigation",
@@ -8393,7 +8393,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "chevron-right-square": {
    "category": "Navigation",
@@ -8405,7 +8405,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "more-square": {
    "category": "Interface",
@@ -8417,7 +8417,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "divide-square": {
    "category": "Data",
@@ -8429,7 +8429,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "octagon-minus": {
    "category": "Feedback",
@@ -8441,7 +8441,7 @@
    ],
    "hint": "idle, stopped",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "file-output": {
    "category": "Files and privacy",
@@ -8453,7 +8453,7 @@
    ],
    "hint": "idle, exported",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "file-input": {
    "category": "Files and privacy",
@@ -8465,7 +8465,7 @@
    ],
    "hint": "idle, imported",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "folder-input": {
    "category": "Files and privacy",
@@ -8477,7 +8477,7 @@
    ],
    "hint": "idle, imported",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "folder-output": {
    "category": "Files and privacy",
@@ -8489,7 +8489,7 @@
    ],
    "hint": "idle, exported",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "clipboard-minus": {
    "category": "Files and privacy",
@@ -8501,7 +8501,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "message-minus": {
    "category": "Communication",
@@ -8513,7 +8513,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "message-circle-plus": {
    "category": "Communication",
@@ -8525,7 +8525,7 @@
    ],
    "hint": "idle, added",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "message-circle-x": {
    "category": "Communication",
@@ -8537,7 +8537,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "message-circle-check": {
    "category": "Communication",
@@ -8549,7 +8549,7 @@
    ],
    "hint": "idle, read",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "message-circle-dots": {
    "category": "Communication",
@@ -8561,7 +8561,7 @@
    ],
    "hint": "idle, typing",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "cloud-minus": {
    "category": "Files and privacy",
@@ -8573,7 +8573,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "list-x": {
    "category": "Interface",
@@ -8585,7 +8585,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "list-check": {
    "category": "Interface",
@@ -8597,7 +8597,7 @@
    ],
    "hint": "idle, checked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "laptop-code": {
    "category": "Development",
@@ -8609,7 +8609,7 @@
    ],
    "hint": "idle, coding",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "laptop-check": {
    "category": "Devices",
@@ -8621,7 +8621,7 @@
    ],
    "hint": "idle, ready",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "notebook-text": {
    "category": "Files and privacy",
@@ -8633,7 +8633,7 @@
    ],
    "hint": "idle, writing",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "cone": {
    "category": "Interface",
@@ -8645,7 +8645,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "sphere": {
    "category": "Interface",
@@ -8657,7 +8657,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "igloo": {
    "category": "Places",
@@ -8669,7 +8669,7 @@
    ],
    "hint": "idle, warm",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "skyscraper": {
    "category": "Places",
@@ -8681,7 +8681,7 @@
    ],
    "hint": "idle, active",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "lighthouse": {
    "category": "Places",
@@ -8693,7 +8693,7 @@
    ],
    "hint": "idle, shining",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "avocado": {
    "category": "Everyday",
@@ -8705,7 +8705,7 @@
    ],
    "hint": "idle, halved",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "lollipop": {
    "category": "Everyday",
@@ -8717,7 +8717,7 @@
    ],
    "hint": "idle, swirling",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "cupcake": {
    "category": "Everyday",
@@ -8729,7 +8729,7 @@
    ],
    "hint": "idle, baked",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "rake": {
    "category": "Nature",
@@ -8741,7 +8741,7 @@
    ],
    "hint": "idle, raking",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "corner-right-down": {
    "category": "Navigation",
@@ -8753,7 +8753,7 @@
    ],
    "hint": "idle, turned",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "corner-left-down": {
    "category": "Navigation",
@@ -8765,7 +8765,7 @@
    ],
    "hint": "idle, turned",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "corner-right-up": {
    "category": "Navigation",
@@ -8777,7 +8777,7 @@
    ],
    "hint": "idle, turned",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "corner-left-up": {
    "category": "Navigation",
@@ -8789,7 +8789,7 @@
    ],
    "hint": "idle, turned",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-down-from-line": {
    "category": "Navigation",
@@ -8801,7 +8801,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-up-from-line": {
    "category": "Navigation",
@@ -8813,7 +8813,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-left-from-line": {
    "category": "Navigation",
@@ -8825,7 +8825,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-right-from-line": {
    "category": "Navigation",
@@ -8837,7 +8837,7 @@
    ],
    "hint": "idle, moved",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "chevrons-right-left": {
    "category": "Navigation",
@@ -8849,7 +8849,7 @@
    ],
    "hint": "idle, folded",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "triangle-right": {
    "category": "Interface",
@@ -8861,7 +8861,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "squircle": {
    "category": "Interface",
@@ -8873,7 +8873,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "rectangle-horizontal": {
    "category": "Interface",
@@ -8885,7 +8885,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "rectangle-vertical": {
    "category": "Interface",
@@ -8897,7 +8897,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "parallelogram": {
    "category": "Interface",
@@ -8909,7 +8909,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "trapezoid": {
    "category": "Interface",
@@ -8921,7 +8921,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "ellipse": {
    "category": "Interface",
@@ -8933,7 +8933,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "spiral": {
    "category": "Interface",
@@ -8945,7 +8945,7 @@
    ],
    "hint": "idle, spinning",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "slider": {
    "category": "Interface",
@@ -8957,7 +8957,7 @@
    ],
    "hint": "idle, sliding",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "progress": {
    "category": "Interface",
@@ -8969,7 +8969,7 @@
    ],
    "hint": "idle, loading",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "gallery-horizontal": {
    "category": "Media",
@@ -8981,7 +8981,7 @@
    ],
    "hint": "idle, sliding",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "text-input": {
    "category": "Interface",
@@ -8993,7 +8993,7 @@
    ],
    "hint": "idle, typing",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "timeline": {
    "category": "Data",
@@ -9005,7 +9005,7 @@
    ],
    "hint": "idle, progressing",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "resize-handle": {
    "category": "Interface",
@@ -9017,7 +9017,7 @@
    ],
    "hint": "idle, resized",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "atom": {
    "category": "Development",
@@ -9029,7 +9029,7 @@
    ],
    "hint": "idle, orbiting",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "flask-round": {
    "category": "Development",
@@ -9041,7 +9041,7 @@
    ],
    "hint": "idle, bubbling",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "navigation-2": {
    "category": "Navigation",
@@ -9053,7 +9053,7 @@
    ],
    "hint": "idle, heading",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "milestone": {
    "category": "Places",
@@ -9065,7 +9065,7 @@
    ],
    "hint": "idle, reached",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "train-track": {
    "category": "Places",
@@ -9077,7 +9077,7 @@
    ],
    "hint": "idle, active",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "car-battery": {
    "category": "Devices",
@@ -9089,7 +9089,7 @@
    ],
    "hint": "idle, charging",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "send-horizontal": {
    "category": "Communication",
@@ -9101,7 +9101,7 @@
    ],
    "hint": "idle, sent",
    "gesture": "fly",
-   "status": "draft"
+   "status": "approved"
   },
   "share-2": {
    "category": "Actions",
@@ -9113,7 +9113,7 @@
    ],
    "hint": "idle, shared",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "aperture": {
    "category": "Media",
@@ -9125,7 +9125,7 @@
    ],
    "hint": "idle, focusing",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "tv-retro": {
    "category": "Media",
@@ -9137,7 +9137,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "music-note": {
    "category": "Media",
@@ -9149,7 +9149,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "wardrobe": {
    "category": "Everyday",
@@ -9161,7 +9161,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "mirror": {
    "category": "Everyday",
@@ -9173,7 +9173,7 @@
    ],
    "hint": "idle, reflecting",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "iron": {
    "category": "Everyday",
@@ -9185,7 +9185,7 @@
    ],
    "hint": "idle, pressing",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "soap-dispenser": {
    "category": "Everyday",
@@ -9197,7 +9197,7 @@
    ],
    "hint": "idle, pumping",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "garage": {
    "category": "Places",
@@ -9209,7 +9209,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "piggy-bank": {
    "category": "Data",
@@ -9221,7 +9221,7 @@
    ],
    "hint": "idle, saving",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "droplets": {
    "category": "Weather",
@@ -9233,7 +9233,7 @@
    ],
    "hint": "idle, dripping",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "shell": {
    "category": "Nature",
@@ -9245,7 +9245,7 @@
    ],
    "hint": "idle, washed up",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "pen-tool": {
    "category": "Development",
@@ -9257,7 +9257,7 @@
    ],
    "hint": "idle, drawing",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "square-dashed": {
    "category": "Interface",
@@ -9269,7 +9269,7 @@
    ],
    "hint": "idle, selecting",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "heart-off": {
    "category": "Health",
@@ -9281,7 +9281,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "message-heart": {
    "category": "Communication",
@@ -9293,7 +9293,7 @@
    ],
    "hint": "idle, loved",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "folder-heart": {
    "category": "Files and privacy",
@@ -9305,7 +9305,7 @@
    ],
    "hint": "idle, loved",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "bookmark-heart": {
    "category": "Interface",
@@ -9317,7 +9317,7 @@
    ],
    "hint": "idle, loved",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "badge-percent": {
    "category": "Data",
@@ -9329,7 +9329,7 @@
    ],
    "hint": "idle, on sale",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "badge-plus": {
    "category": "Feedback",
@@ -9341,7 +9341,7 @@
    ],
    "hint": "idle, added",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "badge-x": {
    "category": "Feedback",
@@ -9353,7 +9353,7 @@
    ],
    "hint": "idle, revoked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "badge-info": {
    "category": "Feedback",
@@ -9365,7 +9365,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "mail-plus": {
    "category": "Communication",
@@ -9377,7 +9377,7 @@
    ],
    "hint": "idle, added",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "mail-check": {
    "category": "Communication",
@@ -9389,7 +9389,7 @@
    ],
    "hint": "idle, sent",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "home-heart": {
    "category": "Places",
@@ -9401,7 +9401,7 @@
    ],
    "hint": "idle, loved",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "shield-heart": {
    "category": "Health",
@@ -9413,7 +9413,7 @@
    ],
    "hint": "idle, protected",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "steering-wheel": {
    "category": "Everyday",
@@ -9425,7 +9425,7 @@
    ],
    "hint": "idle, steering",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "windsock": {
    "category": "Weather",
@@ -9437,7 +9437,7 @@
    ],
    "hint": "idle, blowing",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "fire-extinguisher": {
    "category": "Health",
@@ -9449,7 +9449,7 @@
    ],
    "hint": "idle, ready",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "pickaxe": {
    "category": "Everyday",
@@ -9461,7 +9461,7 @@
    ],
    "hint": "idle, digging",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "broom": {
    "category": "Everyday",
@@ -9473,7 +9473,7 @@
    ],
    "hint": "idle, sweeping",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "palm-tree": {
    "category": "Nature",
@@ -9485,7 +9485,7 @@
    ],
    "hint": "idle, swaying",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "wood": {
    "category": "Nature",
@@ -9497,7 +9497,7 @@
    ],
    "hint": "idle, stacked",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "app-window": {
    "category": "Interface",
@@ -9509,7 +9509,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "notification-square": {
    "category": "Communication",
@@ -9521,7 +9521,7 @@
    ],
    "hint": "idle, unread",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "file-heart": {
    "category": "Files and privacy",
@@ -9533,7 +9533,7 @@
    ],
    "hint": "idle, loved",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "file-lock": {
    "category": "Files and privacy",
@@ -9545,7 +9545,7 @@
    ],
    "hint": "idle, locked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "file-key": {
    "category": "Files and privacy",
@@ -9557,7 +9557,7 @@
    ],
    "hint": "idle, unlocked",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "git-compare": {
    "category": "Development",
@@ -9569,7 +9569,7 @@
    ],
    "hint": "idle, comparing",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "git-pull-request-closed": {
    "category": "Development",
@@ -9581,7 +9581,7 @@
    ],
    "hint": "idle, closed",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "git-branch-plus": {
    "category": "Development",
@@ -9593,7 +9593,7 @@
    ],
    "hint": "idle, created",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "calendar-search": {
    "category": "Data",
@@ -9605,7 +9605,7 @@
    ],
    "hint": "idle, searching",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "user-search": {
    "category": "Interface",
@@ -9617,7 +9617,7 @@
    ],
    "hint": "idle, searching",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "battery-full": {
    "category": "Devices",
@@ -9629,7 +9629,7 @@
    ],
    "hint": "idle, full",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "image-plus": {
    "category": "Media",
@@ -9641,7 +9641,7 @@
    ],
    "hint": "idle, added",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "repeat-1": {
    "category": "Media",
@@ -9653,7 +9653,7 @@
    ],
    "hint": "idle, repeating",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "podcast": {
    "category": "Media",
@@ -9665,7 +9665,7 @@
    ],
    "hint": "idle, live",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "satellite-dish": {
    "category": "Communication",
@@ -9677,7 +9677,7 @@
    ],
    "hint": "idle, receiving",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "radar": {
    "category": "Navigation",
@@ -9689,7 +9689,7 @@
    ],
    "hint": "idle, scanning",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "popcorn": {
    "category": "Everyday",
@@ -9701,7 +9701,7 @@
    ],
    "hint": "idle, popping",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "mails": {
    "category": "Communication",
@@ -9713,7 +9713,7 @@
    ],
    "hint": "idle, received",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "ear": {
    "category": "Health",
@@ -9725,7 +9725,7 @@
    ],
    "hint": "idle, listening",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "square-split-horizontal": {
    "category": "Interface",
@@ -9737,7 +9737,7 @@
    ],
    "hint": "idle, splitting",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "square-split-vertical": {
    "category": "Interface",
@@ -9749,7 +9749,7 @@
    ],
    "hint": "idle, splitting",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "square-pen": {
    "category": "Actions",
@@ -9761,7 +9761,7 @@
    ],
    "hint": "idle, editing",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "square-power": {
    "category": "Devices",
@@ -9773,7 +9773,7 @@
    ],
    "hint": "idle, on",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "square-activity": {
    "category": "Health",
@@ -9785,7 +9785,7 @@
    ],
    "hint": "idle, tracking",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "square-bar-chart": {
    "category": "Data",
@@ -9797,7 +9797,7 @@
    ],
    "hint": "idle, growing",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "circle-dollar-sign": {
    "category": "Data",
@@ -9809,7 +9809,7 @@
    ],
    "hint": "idle, paid",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "clock-plus": {
    "category": "Interface",
@@ -9821,7 +9821,7 @@
    ],
    "hint": "idle, added",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "clock-check": {
    "category": "Interface",
@@ -9833,7 +9833,7 @@
    ],
    "hint": "idle, confirmed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "user-lock": {
    "category": "Files and privacy",
@@ -9845,7 +9845,7 @@
    ],
    "hint": "idle, locked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "flag-triangle-right": {
    "category": "Places",
@@ -9857,7 +9857,7 @@
    ],
    "hint": "idle, waving",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "flag-triangle-left": {
    "category": "Places",
@@ -9869,7 +9869,7 @@
    ],
    "hint": "idle, waving",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "swiss-franc": {
    "category": "Data",
@@ -9881,7 +9881,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "russian-ruble": {
    "category": "Data",
@@ -9893,7 +9893,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "cable-car": {
    "category": "Places",
@@ -9905,7 +9905,7 @@
    ],
    "hint": "idle, travelling",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "cylinder": {
    "category": "Data",
@@ -9917,7 +9917,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "semicircle": {
    "category": "Data",
@@ -9929,7 +9929,7 @@
    ],
    "hint": "idle, active",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "whistle": {
    "category": "Everyday",
@@ -9941,7 +9941,7 @@
    ],
    "hint": "idle, blowing",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "chef-hat": {
    "category": "Everyday",
@@ -9953,7 +9953,7 @@
    ],
    "hint": "idle, cooking",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "cheese": {
    "category": "Everyday",
@@ -9965,7 +9965,7 @@
    ],
    "hint": "idle, active",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "wheat": {
    "category": "Nature",
@@ -9977,7 +9977,7 @@
    ],
    "hint": "idle, swaying",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "wrench": {
    "category": "Development",
@@ -9989,7 +9989,7 @@
    ],
    "hint": "idle, fixing",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "pilcrow": {
    "category": "Development",
@@ -10001,7 +10001,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "bold": {
    "category": "Development",
@@ -10013,7 +10013,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "superscript": {
    "category": "Development",
@@ -10025,7 +10025,7 @@
    ],
    "hint": "idle, raised",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "subscript": {
    "category": "Development",
@@ -10037,7 +10037,7 @@
    ],
    "hint": "idle, lowered",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "panel-left-open": {
    "category": "Interface",
@@ -10049,7 +10049,7 @@
    ],
    "hint": "idle, opening",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "panel-left-close": {
    "category": "Interface",
@@ -10061,7 +10061,7 @@
    ],
    "hint": "idle, closing",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "panel-right-open": {
    "category": "Interface",
@@ -10073,7 +10073,7 @@
    ],
    "hint": "idle, opening",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "panel-right-close": {
    "category": "Interface",
@@ -10085,7 +10085,7 @@
    ],
    "hint": "idle, closing",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "layout-panel-left": {
    "category": "Interface",
@@ -10097,7 +10097,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "layout-panel-top": {
    "category": "Interface",
@@ -10109,7 +10109,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-down-to-dot": {
    "category": "Navigation",
@@ -10121,7 +10121,7 @@
    ],
    "hint": "idle, arriving",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-up-from-dot": {
    "category": "Navigation",
@@ -10133,7 +10133,7 @@
    ],
    "hint": "idle, departing",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "mail-x": {
    "category": "Communication",
@@ -10145,7 +10145,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "mail-minus": {
    "category": "Communication",
@@ -10157,7 +10157,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "scan-heart": {
    "category": "Health",
@@ -10169,7 +10169,7 @@
    ],
    "hint": "idle, scanning",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "usb": {
    "category": "Devices",
@@ -10181,7 +10181,7 @@
    ],
    "hint": "idle, connected",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "separator-horizontal": {
    "category": "Interface",
@@ -10193,7 +10193,7 @@
    ],
    "hint": "idle, separating",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "separator-vertical": {
    "category": "Interface",
@@ -10205,7 +10205,7 @@
    ],
    "hint": "idle, separating",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "bell-dot": {
    "category": "Communication",
@@ -10217,7 +10217,7 @@
    ],
    "hint": "idle, unread",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "party-popper": {
    "category": "Everyday",
@@ -10229,7 +10229,7 @@
    ],
    "hint": "idle, popping",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "snowman": {
    "category": "Weather",
@@ -10241,7 +10241,7 @@
    ],
    "hint": "idle, waving",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "drafting-compass": {
    "category": "Development",
@@ -10253,7 +10253,7 @@
    ],
    "hint": "idle, drawing",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "archive-restore": {
    "category": "Files and privacy",
@@ -10265,7 +10265,7 @@
    ],
    "hint": "idle, restoring",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "archive-x": {
    "category": "Files and privacy",
@@ -10277,7 +10277,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "function": {
    "category": "Development",
@@ -10289,7 +10289,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "pi": {
    "category": "Data",
@@ -10301,7 +10301,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "omega": {
    "category": "Data",
@@ -10313,7 +10313,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "align-objects-left": {
    "category": "Interface",
@@ -10325,7 +10325,7 @@
    ],
    "hint": "idle, aligning",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "align-objects-right": {
    "category": "Interface",
@@ -10337,7 +10337,7 @@
    ],
    "hint": "idle, aligning",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "align-objects-top": {
    "category": "Interface",
@@ -10349,7 +10349,7 @@
    ],
    "hint": "idle, aligning",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "align-objects-bottom": {
    "category": "Interface",
@@ -10361,7 +10361,7 @@
    ],
    "hint": "idle, aligning",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "align-center-horizontal": {
    "category": "Interface",
@@ -10373,7 +10373,7 @@
    ],
    "hint": "idle, aligning",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "align-center-vertical": {
    "category": "Interface",
@@ -10385,7 +10385,7 @@
    ],
    "hint": "idle, aligning",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "distribute-horizontal": {
    "category": "Interface",
@@ -10397,7 +10397,7 @@
    ],
    "hint": "idle, spacing",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "distribute-vertical": {
    "category": "Interface",
@@ -10409,7 +10409,7 @@
    ],
    "hint": "idle, spacing",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "component": {
    "category": "Development",
@@ -10421,7 +10421,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "cursor-click": {
    "category": "Interface",
@@ -10433,7 +10433,7 @@
    ],
    "hint": "idle, clicking",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "eye-closed": {
    "category": "Interface",
@@ -10445,7 +10445,7 @@
    ],
    "hint": "idle, closed",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "smartphone-charging": {
    "category": "Devices",
@@ -10457,7 +10457,7 @@
    ],
    "hint": "idle, charging",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "cloud-alert": {
    "category": "Weather",
@@ -10469,7 +10469,7 @@
    ],
    "hint": "idle, warning",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "file-json": {
    "category": "Files and privacy",
@@ -10481,7 +10481,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "files": {
    "category": "Files and privacy",
@@ -10493,7 +10493,7 @@
    ],
    "hint": "idle, stacked",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "folder-lock": {
    "category": "Files and privacy",
@@ -10505,7 +10505,7 @@
    ],
    "hint": "idle, locked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "message-circle-heart": {
    "category": "Communication",
@@ -10517,7 +10517,7 @@
    ],
    "hint": "idle, loved",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "map-pin-heart": {
    "category": "Places",
@@ -10529,7 +10529,7 @@
    ],
    "hint": "idle, loved",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "message-circle-warning": {
    "category": "Communication",
@@ -10541,7 +10541,7 @@
    ],
    "hint": "idle, warning",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "message-circle-question": {
    "category": "Communication",
@@ -10553,7 +10553,7 @@
    ],
    "hint": "idle, asking",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "clock-alert": {
    "category": "Interface",
@@ -10565,7 +10565,7 @@
    ],
    "hint": "idle, overdue",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "clock-x": {
    "category": "Interface",
@@ -10577,7 +10577,7 @@
    ],
    "hint": "idle, expired",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "move-diagonal-2": {
    "category": "Interface",
@@ -10589,7 +10589,7 @@
    ],
    "hint": "idle, moving",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "scan-eye": {
    "category": "Interface",
@@ -10601,7 +10601,7 @@
    ],
    "hint": "idle, scanning",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "butterfly": {
    "category": "Nature",
@@ -10613,7 +10613,7 @@
    ],
    "hint": "idle, fluttering",
    "gesture": "fly",
-   "status": "draft"
+   "status": "approved"
   },
   "dice-1": {
    "category": "Everyday",
@@ -10625,7 +10625,7 @@
    ],
    "hint": "idle, rolling",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "dice-2": {
    "category": "Everyday",
@@ -10637,7 +10637,7 @@
    ],
    "hint": "idle, rolling",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "dice-4": {
    "category": "Everyday",
@@ -10649,7 +10649,7 @@
    ],
    "hint": "idle, rolling",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "dice-5": {
    "category": "Everyday",
@@ -10661,7 +10661,7 @@
    ],
    "hint": "idle, rolling",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "dice-6": {
    "category": "Everyday",
@@ -10673,7 +10673,7 @@
    ],
    "hint": "idle, rolling",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "badge-alert": {
    "category": "Feedback",
@@ -10685,7 +10685,7 @@
    ],
    "hint": "idle, warning",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "badge-minus": {
    "category": "Feedback",
@@ -10697,7 +10697,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "badge-help": {
    "category": "Feedback",
@@ -10709,7 +10709,7 @@
    ],
    "hint": "idle, asking",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "memory-stick": {
    "category": "Devices",
@@ -10721,7 +10721,7 @@
    ],
    "hint": "idle, loading",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "oven": {
    "category": "Everyday",
@@ -10733,7 +10733,7 @@
    ],
    "hint": "idle, baking",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "toaster": {
    "category": "Everyday",
@@ -10745,7 +10745,7 @@
    ],
    "hint": "idle, toasting",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "alarm-clock-check": {
    "category": "Interface",
@@ -10757,7 +10757,7 @@
    ],
    "hint": "idle, set",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "alarm-clock-plus": {
    "category": "Interface",
@@ -10769,7 +10769,7 @@
    ],
    "hint": "idle, added",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "rectangle-ellipsis": {
    "category": "Interface",
@@ -10781,7 +10781,7 @@
    ],
    "hint": "idle, typing",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "grip": {
    "category": "Interface",
@@ -10793,7 +10793,7 @@
    ],
    "hint": "idle, dragging",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "baseline": {
    "category": "Development",
@@ -10805,7 +10805,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "spell-check": {
    "category": "Development",
@@ -10817,7 +10817,7 @@
    ],
    "hint": "idle, checked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "copy-check": {
    "category": "Actions",
@@ -10829,7 +10829,7 @@
    ],
    "hint": "idle, copied",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "copy-plus": {
    "category": "Actions",
@@ -10841,7 +10841,7 @@
    ],
    "hint": "idle, copied",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "bow-tie": {
    "category": "Everyday",
@@ -10853,7 +10853,7 @@
    ],
    "hint": "idle, dressed up",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "boot": {
    "category": "Everyday",
@@ -10865,7 +10865,7 @@
    ],
    "hint": "idle, walking",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "sewing-button": {
    "category": "Everyday",
@@ -10877,7 +10877,7 @@
    ],
    "hint": "idle, active",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "tape": {
    "category": "Everyday",
@@ -10889,7 +10889,7 @@
    ],
    "hint": "idle, unrolling",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "keyhole": {
    "category": "Files and privacy",
@@ -10901,7 +10901,7 @@
    ],
    "hint": "idle, locked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "spray-can": {
    "category": "Everyday",
@@ -10913,7 +10913,7 @@
    ],
    "hint": "idle, spraying",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "postcard": {
    "category": "Communication",
@@ -10925,7 +10925,7 @@
    ],
    "hint": "idle, sent",
    "gesture": "fly",
-   "status": "draft"
+   "status": "approved"
   },
   "comb": {
    "category": "Everyday",
@@ -10937,7 +10937,7 @@
    ],
    "hint": "idle, combing",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-up-right-square": {
    "category": "Navigation",
@@ -10949,7 +10949,7 @@
    ],
    "hint": "idle, moving",
    "gesture": "fly",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-down-right-square": {
    "category": "Navigation",
@@ -10961,7 +10961,7 @@
    ],
    "hint": "idle, moving",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-down-left-square": {
    "category": "Navigation",
@@ -10973,7 +10973,7 @@
    ],
    "hint": "idle, moving",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-up-left-square": {
    "category": "Navigation",
@@ -10985,7 +10985,7 @@
    ],
    "hint": "idle, moving",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-left-to-dot": {
    "category": "Navigation",
@@ -10997,7 +10997,7 @@
    ],
    "hint": "idle, arriving",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-right-to-dot": {
    "category": "Navigation",
@@ -11009,7 +11009,7 @@
    ],
    "hint": "idle, arriving",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-up-to-dot": {
    "category": "Navigation",
@@ -11021,7 +11021,7 @@
    ],
    "hint": "idle, arriving",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-right-from-dot": {
    "category": "Navigation",
@@ -11033,7 +11033,7 @@
    ],
    "hint": "idle, departing",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-left-from-dot": {
    "category": "Navigation",
@@ -11045,7 +11045,7 @@
    ],
    "hint": "idle, departing",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-down-from-dot": {
    "category": "Navigation",
@@ -11057,7 +11057,7 @@
    ],
    "hint": "idle, departing",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "list-todo": {
    "category": "Interface",
@@ -11069,7 +11069,7 @@
    ],
    "hint": "idle, checking",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "list-video": {
    "category": "Media",
@@ -11081,7 +11081,7 @@
    ],
    "hint": "idle, playing",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "chart-column-increasing": {
    "category": "Data",
@@ -11093,7 +11093,7 @@
    ],
    "hint": "idle, growing",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "chart-column-decreasing": {
    "category": "Data",
@@ -11105,7 +11105,7 @@
    ],
    "hint": "idle, falling",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "search-code": {
    "category": "Development",
@@ -11117,7 +11117,7 @@
    ],
    "hint": "idle, searching",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "pear": {
    "category": "Nature",
@@ -11129,7 +11129,7 @@
    ],
    "hint": "idle, ripe",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "mail-unread": {
    "category": "Communication",
@@ -11141,7 +11141,7 @@
    ],
    "hint": "idle, unread",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "circle-equal": {
    "category": "Data",
@@ -11153,7 +11153,7 @@
    ],
    "hint": "idle, equal",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "cabinet": {
    "category": "Everyday",
@@ -11165,7 +11165,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "treasure-chest": {
    "category": "Everyday",
@@ -11177,7 +11177,7 @@
    ],
    "hint": "idle, opened",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "football": {
    "category": "Everyday",
@@ -11189,7 +11189,7 @@
    ],
    "hint": "idle, thrown",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "peace": {
    "category": "Feedback",
@@ -11201,7 +11201,7 @@
    ],
    "hint": "idle, calm",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "sliders-vertical": {
    "category": "Interface",
@@ -11213,7 +11213,7 @@
    ],
    "hint": "idle, adjusting",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "funnel": {
    "category": "Data",
@@ -11225,7 +11225,7 @@
    ],
    "hint": "idle, filtering",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "calendar-heart": {
    "category": "Everyday",
@@ -11237,7 +11237,7 @@
    ],
    "hint": "idle, loved",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "walkie-talkie": {
    "category": "Devices",
@@ -11249,7 +11249,7 @@
    ],
    "hint": "idle, talking",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "cctv": {
    "category": "Devices",
@@ -11261,7 +11261,7 @@
    ],
    "hint": "idle, watching",
    "gesture": "swing",
-   "status": "draft"
+   "status": "approved"
   },
   "file-pen": {
    "category": "Files and privacy",
@@ -11273,7 +11273,7 @@
    ],
    "hint": "idle, editing",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "phone-plus": {
    "category": "Communication",
@@ -11285,7 +11285,7 @@
    ],
    "hint": "idle, added",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "panel-top-open": {
    "category": "Interface",
@@ -11297,7 +11297,7 @@
    ],
    "hint": "idle, opening",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "panel-top-close": {
    "category": "Interface",
@@ -11309,7 +11309,7 @@
    ],
    "hint": "idle, closing",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "panel-bottom-open": {
    "category": "Interface",
@@ -11321,7 +11321,7 @@
    ],
    "hint": "idle, opening",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "panel-bottom-close": {
    "category": "Interface",
@@ -11333,7 +11333,7 @@
    ],
    "hint": "idle, closing",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-big-up-dash": {
    "category": "Navigation",
@@ -11345,7 +11345,7 @@
    ],
    "hint": "idle, rising",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-big-right-dash": {
    "category": "Navigation",
@@ -11357,7 +11357,7 @@
    ],
    "hint": "idle, moving",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-big-down-dash": {
    "category": "Navigation",
@@ -11369,7 +11369,7 @@
    ],
    "hint": "idle, dropping",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "arrow-big-left-dash": {
    "category": "Navigation",
@@ -11381,7 +11381,7 @@
    ],
    "hint": "idle, moving",
    "gesture": "back",
-   "status": "draft"
+   "status": "approved"
   },
   "fold-vertical": {
    "category": "Interface",
@@ -11393,7 +11393,7 @@
    ],
    "hint": "idle, folding",
    "gesture": "drop",
-   "status": "draft"
+   "status": "approved"
   },
   "fold-horizontal": {
    "category": "Interface",
@@ -11405,7 +11405,7 @@
    ],
    "hint": "idle, folding",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "mail-search": {
    "category": "Communication",
@@ -11417,7 +11417,7 @@
    ],
    "hint": "idle, searching",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "unfold-vertical": {
    "category": "Interface",
@@ -11429,7 +11429,7 @@
    ],
    "hint": "idle, unfolding",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "unfold-horizontal": {
    "category": "Interface",
@@ -11441,7 +11441,7 @@
    ],
    "hint": "idle, unfolding",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "face-mask": {
    "category": "Health",
@@ -11453,7 +11453,7 @@
    ],
    "hint": "idle, protected",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "grill": {
    "category": "Everyday",
@@ -11465,7 +11465,7 @@
    ],
    "hint": "idle, grilling",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "fries": {
    "category": "Everyday",
@@ -11477,7 +11477,7 @@
    ],
    "hint": "idle, served",
    "gesture": "rise",
-   "status": "draft"
+   "status": "approved"
   },
   "angry": {
    "category": "Feedback",
@@ -11489,7 +11489,7 @@
    ],
    "hint": "idle, fuming",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "surprised": {
    "category": "Feedback",
@@ -11501,7 +11501,7 @@
    ],
    "hint": "idle, amazed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "sleepy": {
    "category": "Feedback",
@@ -11513,7 +11513,7 @@
    ],
    "hint": "idle, dozing",
    "gesture": "blink",
-   "status": "draft"
+   "status": "approved"
   },
   "closed-caption": {
    "category": "Media",
@@ -11525,7 +11525,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "radiation": {
    "category": "Health",
@@ -11537,7 +11537,7 @@
    ],
    "hint": "idle, warning",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "image-minus": {
    "category": "Media",
@@ -11549,7 +11549,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "image-check": {
    "category": "Media",
@@ -11561,7 +11561,7 @@
    ],
    "hint": "idle, approved",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "image-x": {
    "category": "Media",
@@ -11573,7 +11573,7 @@
    ],
    "hint": "idle, removed",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "refresh-ccw": {
    "category": "Actions",
@@ -11585,7 +11585,7 @@
    ],
    "hint": "idle, refreshing",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "video-plus": {
    "category": "Media",
@@ -11597,7 +11597,7 @@
    ],
    "hint": "idle, added",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "circle-pound-sterling": {
    "category": "Data",
@@ -11609,7 +11609,7 @@
    ],
    "hint": "idle, paid",
    "gesture": "spin",
-   "status": "draft"
+   "status": "approved"
   },
   "circle-star": {
    "category": "Feedback",
@@ -11621,7 +11621,7 @@
    ],
    "hint": "idle, starred",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "circle-heart": {
    "category": "Feedback",
@@ -11633,7 +11633,7 @@
    ],
    "hint": "idle, loved",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "circle-power": {
    "category": "Devices",
@@ -11645,7 +11645,7 @@
    ],
    "hint": "idle, on",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "circle-parking": {
    "category": "Places",
@@ -11657,7 +11657,7 @@
    ],
    "hint": "idle, parked",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "square-heart": {
    "category": "Feedback",
@@ -11669,7 +11669,7 @@
    ],
    "hint": "idle, loved",
    "gesture": "beat",
-   "status": "draft"
+   "status": "approved"
   },
   "square-star": {
    "category": "Feedback",
@@ -11681,7 +11681,7 @@
    ],
    "hint": "idle, starred",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "message-circle-code": {
    "category": "Development",
@@ -11693,7 +11693,7 @@
    ],
    "hint": "idle, sharing",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "barrel": {
    "category": "Everyday",
@@ -11705,7 +11705,7 @@
    ],
    "hint": "idle, rolling",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "shield-star": {
    "category": "Files and privacy",
@@ -11717,7 +11717,7 @@
    ],
    "hint": "idle, protected",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "message-circle-star": {
    "category": "Communication",
@@ -11729,7 +11729,7 @@
    ],
    "hint": "idle, starred",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "square-help": {
    "category": "Feedback",
@@ -11741,7 +11741,7 @@
    ],
    "hint": "idle, asking",
    "gesture": "wobble",
-   "status": "draft"
+   "status": "approved"
   },
   "square-info": {
    "category": "Feedback",
@@ -11753,7 +11753,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "square-sigma": {
    "category": "Data",
@@ -11765,7 +11765,7 @@
    ],
    "hint": "idle, active",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "square-round-corner": {
    "category": "Interface",
@@ -11777,7 +11777,7 @@
    ],
    "hint": "idle, active",
    "gesture": "draw",
-   "status": "draft"
+   "status": "approved"
   },
   "hockey-puck": {
    "category": "Everyday",
@@ -11789,7 +11789,7 @@
    ],
    "hint": "idle, sliding",
    "gesture": "nudge",
-   "status": "draft"
+   "status": "approved"
   },
   "surfboard": {
    "category": "Everyday",
@@ -11801,7 +11801,7 @@
    ],
    "hint": "idle, surfing",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   },
   "badge-star": {
    "category": "Feedback",
@@ -11813,7 +11813,7 @@
    ],
    "hint": "idle, awarded",
    "gesture": "pop",
-   "status": "draft"
+   "status": "approved"
   },
   "wand-sparkles": {
    "category": "Interface",
@@ -11825,7 +11825,7 @@
    ],
    "hint": "idle, casting",
    "gesture": "tilt",
-   "status": "draft"
+   "status": "approved"
   }
  }
 }
