@@ -14904,6 +14904,66 @@
    "hint": "idle, fast",
    "gesture": "pop",
    "status": "draft"
+  },
+  "taxi": {
+   "category": "Navigation",
+   "tags": [
+    "cab",
+    "car",
+    "ride",
+    "city"
+   ],
+   "hint": "idle, waiting",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "ambulance": {
+   "category": "Health",
+   "tags": [
+    "emergency",
+    "rescue",
+    "vehicle",
+    "hospital"
+   ],
+   "hint": "idle, rushing",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "hot-air-balloon": {
+   "category": "Navigation",
+   "tags": [
+    "balloon",
+    "fly",
+    "travel",
+    "basket"
+   ],
+   "hint": "idle, floating",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "submarine": {
+   "category": "Navigation",
+   "tags": [
+    "sub",
+    "ocean",
+    "vessel",
+    "sea"
+   ],
+   "hint": "idle, diving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "barn": {
+   "category": "Places",
+   "tags": [
+    "farm",
+    "shed",
+    "rural",
+    "stable"
+   ],
+   "hint": "idle, open",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }
