@@ -3414,6 +3414,414 @@
    "hint": "idle, growing",
    "gesture": "draw",
    "status": "draft"
+  },
+  "align-center": {
+   "category": "Interface",
+   "tags": [
+    "text",
+    "centre",
+    "paragraph",
+    "format"
+   ],
+   "hint": "idle, aligned",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "align-right": {
+   "category": "Interface",
+   "tags": [
+    "text",
+    "right",
+    "paragraph",
+    "format"
+   ],
+   "hint": "idle, aligned",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "strikethrough": {
+   "category": "Interface",
+   "tags": [
+    "text",
+    "strike",
+    "delete",
+    "format"
+   ],
+   "hint": "idle, struck",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "list-checks": {
+   "category": "Interface",
+   "tags": [
+    "todo",
+    "tasks",
+    "done",
+    "checklist"
+   ],
+   "hint": "idle, checked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "file-minus": {
+   "category": "Files and privacy",
+   "tags": [
+    "remove",
+    "delete",
+    "document",
+    "page"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "folder-check": {
+   "category": "Files and privacy",
+   "tags": [
+    "done",
+    "synced",
+    "directory",
+    "approved"
+   ],
+   "hint": "idle, checked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "phone-call": {
+   "category": "Communication",
+   "tags": [
+    "ringing",
+    "call",
+    "incoming",
+    "talk"
+   ],
+   "hint": "idle, ringing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "phone-off": {
+   "category": "Communication",
+   "tags": [
+    "hang up",
+    "end call",
+    "muted",
+    "decline"
+   ],
+   "hint": "idle, ended",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "wifi-off": {
+   "category": "Devices",
+   "tags": [
+    "offline",
+    "no signal",
+    "disconnected",
+    "network"
+   ],
+   "hint": "idle, offline",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "battery-charging": {
+   "category": "Devices",
+   "tags": [
+    "charge",
+    "power",
+    "plugged in",
+    "energy"
+   ],
+   "hint": "idle, charging",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "battery-low": {
+   "category": "Devices",
+   "tags": [
+    "empty",
+    "power",
+    "warning",
+    "energy"
+   ],
+   "hint": "idle, low",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "shield-alert": {
+   "category": "Files and privacy",
+   "tags": [
+    "warning",
+    "security",
+    "risk",
+    "threat"
+   ],
+   "hint": "idle, alerted",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "bell-plus": {
+   "category": "Communication",
+   "tags": [
+    "subscribe",
+    "alert",
+    "notify",
+    "add"
+   ],
+   "hint": "idle, added",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "calendar-plus": {
+   "category": "Everyday",
+   "tags": [
+    "new event",
+    "schedule",
+    "add",
+    "date"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "alarm-clock": {
+   "category": "Everyday",
+   "tags": [
+    "wake",
+    "alarm",
+    "morning",
+    "time"
+   ],
+   "hint": "idle, ringing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "bookmark-plus": {
+   "category": "Interface",
+   "tags": [
+    "save",
+    "add",
+    "favourite",
+    "later"
+   ],
+   "hint": "idle, saved",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "graduation-cap": {
+   "category": "Everyday",
+   "tags": [
+    "school",
+    "education",
+    "degree",
+    "learn"
+   ],
+   "hint": "idle, graduated",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "eraser": {
+   "category": "Interface",
+   "tags": [
+    "clear",
+    "rub out",
+    "remove",
+    "undo"
+   ],
+   "hint": "idle, erasing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "hammer": {
+   "category": "Development",
+   "tags": [
+    "build",
+    "tool",
+    "fix",
+    "construct"
+   ],
+   "hint": "idle, hammering",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "scale": {
+   "category": "Everyday",
+   "tags": [
+    "balance",
+    "law",
+    "justice",
+    "weigh"
+   ],
+   "hint": "idle, balanced",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "magnet": {
+   "category": "Development",
+   "tags": [
+    "attract",
+    "pull",
+    "magnetic",
+    "stick"
+   ],
+   "hint": "idle, attracting",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "flask": {
+   "category": "Development",
+   "tags": [
+    "lab",
+    "science",
+    "experiment",
+    "chemistry"
+   ],
+   "hint": "idle, bubbling",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "coins": {
+   "category": "Everyday",
+   "tags": [
+    "money",
+    "cash",
+    "savings",
+    "pay"
+   ],
+   "hint": "idle, paid",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "banknote": {
+   "category": "Everyday",
+   "tags": [
+    "money",
+    "cash",
+    "bill",
+    "pay"
+   ],
+   "hint": "idle, paid",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "truck": {
+   "category": "Places",
+   "tags": [
+    "delivery",
+    "shipping",
+    "lorry",
+    "transport"
+   ],
+   "hint": "idle, driving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "carrot": {
+   "category": "Everyday",
+   "tags": [
+    "vegetable",
+    "food",
+    "healthy",
+    "garden"
+   ],
+   "hint": "idle, growing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "egg": {
+   "category": "Everyday",
+   "tags": [
+    "breakfast",
+    "food",
+    "easter",
+    "hatch"
+   ],
+   "hint": "idle, hatching",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "cherry": {
+   "category": "Everyday",
+   "tags": [
+    "fruit",
+    "food",
+    "sweet",
+    "pair"
+   ],
+   "hint": "idle, swinging",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "feather": {
+   "category": "Nature",
+   "tags": [
+    "light",
+    "write",
+    "quill",
+    "bird"
+   ],
+   "hint": "idle, floating",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "moon-star": {
+   "category": "Weather",
+   "tags": [
+    "night",
+    "sleep",
+    "dark mode",
+    "evening"
+   ],
+   "hint": "idle, twinkling",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "sunrise": {
+   "category": "Weather",
+   "tags": [
+    "morning",
+    "dawn",
+    "rise",
+    "day"
+   ],
+   "hint": "idle, rising",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "sailboat": {
+   "category": "Places",
+   "tags": [
+    "boat",
+    "sea",
+    "sail",
+    "holiday"
+   ],
+   "hint": "idle, sailing",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "hanger": {
+   "category": "Everyday",
+   "tags": [
+    "clothes",
+    "wardrobe",
+    "fashion",
+    "hang"
+   ],
+   "hint": "idle, swinging",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "kite": {
+   "category": "Nature",
+   "tags": [
+    "fly",
+    "wind",
+    "play",
+    "sky"
+   ],
+   "hint": "idle, flying",
+   "gesture": "fly",
+   "status": "draft"
   }
  }
 }
