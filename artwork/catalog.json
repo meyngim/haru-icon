@@ -9726,6 +9726,186 @@
    "hint": "idle, listening",
    "gesture": "tilt",
    "status": "draft"
+  },
+  "square-split-horizontal": {
+   "category": "Interface",
+   "tags": [
+    "split",
+    "columns",
+    "compare",
+    "divide"
+   ],
+   "hint": "idle, splitting",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "square-split-vertical": {
+   "category": "Interface",
+   "tags": [
+    "split",
+    "rows",
+    "stack",
+    "divide"
+   ],
+   "hint": "idle, splitting",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "square-pen": {
+   "category": "Actions",
+   "tags": [
+    "edit",
+    "write",
+    "compose",
+    "note"
+   ],
+   "hint": "idle, editing",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "square-power": {
+   "category": "Devices",
+   "tags": [
+    "power",
+    "on off",
+    "switch",
+    "button"
+   ],
+   "hint": "idle, on",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "square-activity": {
+   "category": "Health",
+   "tags": [
+    "pulse",
+    "monitor",
+    "vitals",
+    "heartbeat"
+   ],
+   "hint": "idle, tracking",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "square-bar-chart": {
+   "category": "Data",
+   "tags": [
+    "stats",
+    "analytics",
+    "report",
+    "metrics"
+   ],
+   "hint": "idle, growing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "circle-dollar-sign": {
+   "category": "Data",
+   "tags": [
+    "money",
+    "price",
+    "payment",
+    "cost"
+   ],
+   "hint": "idle, paid",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "clock-plus": {
+   "category": "Interface",
+   "tags": [
+    "add time",
+    "schedule",
+    "reminder",
+    "new"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "clock-check": {
+   "category": "Interface",
+   "tags": [
+    "on time",
+    "done",
+    "scheduled",
+    "confirmed"
+   ],
+   "hint": "idle, confirmed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "user-lock": {
+   "category": "Files and privacy",
+   "tags": [
+    "private",
+    "account",
+    "locked",
+    "secure"
+   ],
+   "hint": "idle, locked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "flag-triangle-right": {
+   "category": "Places",
+   "tags": [
+    "pennant",
+    "marker",
+    "goal",
+    "flag"
+   ],
+   "hint": "idle, waving",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "flag-triangle-left": {
+   "category": "Places",
+   "tags": [
+    "pennant",
+    "marker",
+    "back",
+    "flag"
+   ],
+   "hint": "idle, waving",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "swiss-franc": {
+   "category": "Data",
+   "tags": [
+    "currency",
+    "franc",
+    "money",
+    "chf"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "russian-ruble": {
+   "category": "Data",
+   "tags": [
+    "currency",
+    "ruble",
+    "money",
+    "rub"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "cable-car": {
+   "category": "Places",
+   "tags": [
+    "gondola",
+    "mountain",
+    "ropeway",
+    "lift"
+   ],
+   "hint": "idle, travelling",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
