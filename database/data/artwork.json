@@ -9031,6 +9031,740 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "traffic-cone",
+   "group": "Places",
+   "hint": "idle, active",
+   "gesture": "wobble",
+   "d": "M10 3.5 H14 L18.5 19.5 M10 3.5 L5.5 19.5 M3.5 19.5 H20.5 M8.45 9 H15.55 M7.05 14 H16.95",
+   "dot": [
+    12,
+    3.5
+   ],
+   "tags": [
+    "roadworks",
+    "construction",
+    "warning",
+    "cone"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "luggage",
+   "group": "Places",
+   "hint": "idle, packed",
+   "gesture": "tilt",
+   "d": "M6 7 H18 A2 2 0 0 1 20 9 V19 A2 2 0 0 1 18 21 H6 A2 2 0 0 1 4 19 V9 A2 2 0 0 1 6 7 Z M9 7 V4 H15 V7 M8.5 10.5 V17.5 M15.5 10.5 V17.5",
+   "dot": [
+    15,
+    4
+   ],
+   "area": "M6 7 L18 7 C19.105 7 20 7.895 20 9 L20 19 C20 20.105 19.105 21 18 21 L6 21 C4.895 21 4 20.105 4 19 L4 9 C4 7.895 4.895 7 6 7 Z",
+   "inner": "M8.5 10.5 L8.5 17.5 M15.5 10.5 L15.5 17.5",
+   "tags": [
+    "suitcase",
+    "travel",
+    "bag",
+    "trip"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "passport",
+   "group": "Places",
+   "hint": "idle, stamped",
+   "gesture": "tilt",
+   "d": "M7 2.5 H17 A2 2 0 0 1 19 4.5 V19.5 A2 2 0 0 1 17 21.5 H7 A2 2 0 0 1 5 19.5 V4.5 A2 2 0 0 1 7 2.5 Z M9 17 H15 M12 6.5 A3.5 3.5 0 1 1 12 13.5 A3.5 3.5 0 1 1 12 6.5 Z",
+   "dot": [
+    19,
+    12
+   ],
+   "area": "M7 2.5 L17 2.5 C18.105 2.5 19 3.395 19 4.5 L19 19.5 C19 20.605 18.105 21.5 17 21.5 L7 21.5 C5.895 21.5 5 20.605 5 19.5 L5 4.5 C5 3.395 5.895 2.5 7 2.5 Z",
+   "inner": "M9 17 L15 17 M12 6.5 C13.933 6.5 15.5 8.067 15.5 10 C15.5 11.933 13.933 13.5 12 13.5 C10.067 13.5 8.5 11.933 8.5 10 C8.5 8.067 10.067 6.5 12 6.5 Z",
+   "tags": [
+    "travel",
+    "identity",
+    "border",
+    "document"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "school",
+   "group": "Places",
+   "hint": "idle, open",
+   "gesture": "rise",
+   "d": "M3 20.5 H21 M5 20.5 V11 L12 6 L19 11 V20.5 M10 20.5 V15.5 H14 V20.5 M12 6 V2.5 H16 V5 H12",
+   "dot": [
+    16,
+    2.5
+   ],
+   "tags": [
+    "education",
+    "class",
+    "building",
+    "learn"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "soup",
+   "group": "Everyday",
+   "hint": "idle, steaming",
+   "gesture": "rise",
+   "d": "M3 11.5 H21 A9 9 0 0 1 3 11.5 Z M8 3.5 C9 5 7 6.5 8 8 M12 3.5 C13 5 11 6.5 12 8 M16 3.5 C17 5 15 6.5 16 8",
+   "dot": [
+    12,
+    3.5
+   ],
+   "area": "M3 11.5 L21 11.5 C21 16.471 16.971 20.5 12 20.5 C7.029 20.5 3 16.471 3 11.5 Z",
+   "tags": [
+    "bowl",
+    "food",
+    "hot",
+    "meal"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "beer",
+   "group": "Everyday",
+   "hint": "idle, cheers",
+   "gesture": "tilt",
+   "d": "M5 6 H15 V19 A1.5 1.5 0 0 1 13.5 20.5 H6.5 A1.5 1.5 0 0 1 5 19 Z M15 9.5 H17.5 A2 2 0 0 1 19.5 11.5 V14 A2 2 0 0 1 17.5 16 H15 M8.5 10 V16.5 M11.5 10 V16.5",
+   "dot": [
+    5,
+    6
+   ],
+   "area": "M5 6 L15 6 L15 19 C15 19.828 14.328 20.5 13.5 20.5 L6.5 20.5 C5.672 20.5 5 19.828 5 19 Z",
+   "inner": "M8.5 10 L8.5 16.5 M11.5 10 L11.5 16.5",
+   "tags": [
+    "drink",
+    "pub",
+    "mug",
+    "cheers"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "cup-soda",
+   "group": "Everyday",
+   "hint": "idle, sipping",
+   "gesture": "wobble",
+   "d": "M5.5 7 H18.5 L16.5 21 H7.5 Z M12 7 L14 2.5 H17",
+   "dot": [
+    17,
+    2.5
+   ],
+   "area": "M5.5 7 L18.5 7 L16.5 21 L7.5 21 Z",
+   "tags": [
+    "drink",
+    "soda",
+    "straw",
+    "takeaway"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "milk",
+   "group": "Everyday",
+   "hint": "idle, poured",
+   "gesture": "tilt",
+   "d": "M8 2.5 H16 V5 L18 8.5 V21 H6 V8.5 L8 5 Z M8 5 H16 M6 8.5 H18",
+   "dot": [
+    16,
+    2.5
+   ],
+   "area": "M8 2.5 L16 2.5 L16 5 L18 8.5 L18 21 L6 21 L6 8.5 L8 5 Z",
+   "inner": "M8 5 L16 5 M6 8.5 L18 8.5",
+   "tags": [
+    "carton",
+    "dairy",
+    "drink",
+    "grocery"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "cooking-pot",
+   "group": "Everyday",
+   "hint": "idle, cooking",
+   "gesture": "wobble",
+   "d": "M3 9 H21 M5 9 V18 A2.5 2.5 0 0 0 7.5 20.5 H16.5 A2.5 2.5 0 0 0 19 18 V9 M2 12.5 H5 M19 12.5 H22 M9.5 5.5 H14.5",
+   "dot": [
+    14.5,
+    5.5
+   ],
+   "tags": [
+    "cook",
+    "kitchen",
+    "stew",
+    "pan"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "basketball",
+   "group": "Everyday",
+   "hint": "idle, bouncing",
+   "gesture": "drop",
+   "d": "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18Z M3 12 H21 M12 3 V21 M5.64 5.64 C8.5 8.5 8.5 15.5 5.64 18.36 M18.36 5.64 C15.5 8.5 15.5 15.5 18.36 18.36",
+   "dot": [
+    15.08,
+    3.54
+   ],
+   "area": "M12 3 C16.971 3 21 7.029 21 12 C21 16.971 16.971 21 12 21 C7.029 21 3 16.971 3 12 C3 7.029 7.029 3 12 3 Z",
+   "inner": "M3 12 L21 12 M12 3 L12 21 M5.64 5.64 C8.5 8.5 8.5 15.5 5.64 18.36 M18.36 5.64 C15.5 8.5 15.5 15.5 18.36 18.36",
+   "tags": [
+    "sport",
+    "ball",
+    "game",
+    "hoop"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "medal",
+   "group": "Feedback",
+   "hint": "idle, awarded",
+   "gesture": "swing",
+   "d": "M9 11 L6.5 3 H10.5 L12 7.5 L13.5 3 H17.5 L15 11 M12 10 A5 5 0 1 1 12 20 A5 5 0 1 1 12 10 Z",
+   "dot": [
+    12,
+    15
+   ],
+   "part": "M12 15 V15.01",
+   "area": "M12 10 C14.761 10 17 12.239 17 15 C17 17.761 14.761 20 12 20 C9.239 20 7 17.761 7 15 C7 12.239 9.239 10 12 10 Z",
+   "inner": "M12 15 L12 15.01",
+   "tags": [
+    "award",
+    "winner",
+    "prize",
+    "first"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "chess",
+   "group": "Everyday",
+   "hint": "idle, moved",
+   "gesture": "drop",
+   "d": "M10 10.5 L8.5 17 M14 10.5 L15.5 17 M9 10.5 H15 M6 20.5 H18 V19 A2 2 0 0 0 16 17 H8 A2 2 0 0 0 6 19 Z M12 3.5 A2 2 0 1 1 12 7.5 A2 2 0 1 1 12 3.5 Z",
+   "dot": [
+    12,
+    3.5
+   ],
+   "area": "M6 20.5 L18 20.5 L18 19 C18 17.895 17.105 17 16 17 L8 17 C6.895 17 6 17.895 6 19 Z M12 3.5 C13.105 3.5 14 4.395 14 5.5 C14 6.605 13.105 7.5 12 7.5 C10.895 7.5 10 6.605 10 5.5 C10 4.395 10.895 3.5 12 3.5 Z",
+   "tags": [
+    "game",
+    "strategy",
+    "pawn",
+    "board"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "campfire",
+   "group": "Nature",
+   "hint": "idle, burning",
+   "gesture": "beat",
+   "d": "M12 5 C14.5 7.5 15.5 9.5 15.5 11.5 A3.5 3.5 0 0 1 8.5 11.5 C8.5 9.5 9.5 7.5 12 5 Z M5 20.5 L19 17 M5 17 L19 20.5",
+   "dot": [
+    12,
+    5
+   ],
+   "area": "M12 5 C14.5 7.5 15.5 9.5 15.5 11.5 C15.5 13.433 13.933 15 12 15 C10.067 15 8.5 13.433 8.5 11.5 C8.5 9.5 9.5 7.5 12 5 Z",
+   "tags": [
+    "camping",
+    "fire",
+    "outdoor",
+    "warm"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "calendar-minus",
+   "group": "Everyday",
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "d": "M5.5 5 H18.5 A2 2 0 0 1 20.5 7 V18.5 A2 2 0 0 1 18.5 20.5 H5.5 A2 2 0 0 1 3.5 18.5 V7 A2 2 0 0 1 5.5 5 Z M3.5 10 H20.5 M8 3 V7 M16 3 V7 M9.75 15.25 H14.25",
+   "dot": [
+    16,
+    3
+   ],
+   "area": "M5.5 5 L18.5 5 C19.605 5 20.5 5.895 20.5 7 L20.5 18.5 C20.5 19.605 19.605 20.5 18.5 20.5 L5.5 20.5 C4.395 20.5 3.5 19.605 3.5 18.5 L3.5 7 C3.5 5.895 4.395 5 5.5 5 Z",
+   "inner": "M3.5 10 L20.5 10 M9.75 15.25 L14.25 15.25",
+   "cross": "M8 3 L8 7 M16 3 L16 7",
+   "tags": [
+    "remove event",
+    "schedule",
+    "delete",
+    "date"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "calendar-x",
+   "group": "Everyday",
+   "hint": "idle, cancelled",
+   "gesture": "wobble",
+   "d": "M5.5 5 H18.5 A2 2 0 0 1 20.5 7 V18.5 A2 2 0 0 1 18.5 20.5 H5.5 A2 2 0 0 1 3.5 18.5 V7 A2 2 0 0 1 5.5 5 Z M3.5 10 H20.5 M8 3 V7 M16 3 V7 M10 13.25 L14 17.25 M14 13.25 L10 17.25",
+   "dot": [
+    16,
+    3
+   ],
+   "area": "M5.5 5 L18.5 5 C19.605 5 20.5 5.895 20.5 7 L20.5 18.5 C20.5 19.605 19.605 20.5 18.5 20.5 L5.5 20.5 C4.395 20.5 3.5 19.605 3.5 18.5 L3.5 7 C3.5 5.895 4.395 5 5.5 5 Z",
+   "inner": "M3.5 10 L20.5 10 M10 13.25 L14 17.25 M14 13.25 L10 17.25",
+   "cross": "M8 3 L8 7 M16 3 L16 7",
+   "tags": [
+    "cancel",
+    "event",
+    "missed",
+    "date"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "history",
+   "group": "Interface",
+   "hint": "idle, rewound",
+   "gesture": "back",
+   "d": "M12 5 A7.5 7.5 0 1 0 19.5 12.5 M14.5 2.5 L12 5 L14.5 7.5 M12 9.5 V12.5 L14.5 14",
+   "dot": [
+    19.5,
+    12.5
+   ],
+   "tags": [
+    "recent",
+    "past",
+    "log",
+    "time"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "message-text",
+   "group": "Communication",
+   "hint": "idle, sent",
+   "gesture": "pop",
+   "d": "M6 4 H18 A2 2 0 0 1 20 6 V14.5 A2 2 0 0 1 18 16.5 H10.5 L6 20 V16.5 A2 2 0 0 1 4 14.5 V6 A2 2 0 0 1 6 4 Z M8 8.5 H16 M8 12 H13",
+   "dot": [
+    20,
+    10
+   ],
+   "area": "M6 4 L18 4 C19.105 4 20 4.895 20 6 L20 14.5 C20 15.605 19.105 16.5 18 16.5 L10.5 16.5 L6 20 L6 16.5 C4.895 16.5 4 15.605 4 14.5 L4 6 C4 4.895 4.895 4 6 4 Z",
+   "inner": "M8 8.5 L16 8.5 M8 12 L13 12",
+   "tags": [
+    "chat",
+    "message",
+    "text",
+    "comment"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "message-dots",
+   "group": "Communication",
+   "hint": "idle, typing",
+   "gesture": "blink",
+   "d": "M6 4 H18 A2 2 0 0 1 20 6 V14.5 A2 2 0 0 1 18 16.5 H10.5 L6 20 V16.5 A2 2 0 0 1 4 14.5 V6 A2 2 0 0 1 6 4 Z M8 10.25 V10.26 M12 10.25 V10.26",
+   "dot": [
+    16,
+    10.25
+   ],
+   "part": "M16 10.25 V10.26",
+   "area": "M6 4 L18 4 C19.105 4 20 4.895 20 6 L20 14.5 C20 15.605 19.105 16.5 18 16.5 L10.5 16.5 L6 20 L6 16.5 C4.895 16.5 4 15.605 4 14.5 L4 6 C4 4.895 4.895 4 6 4 Z",
+   "inner": "M8 10.25 L8 10.26 M12 10.25 L12 10.26 M16 10.25 L16 10.26",
+   "tags": [
+    "typing",
+    "chat",
+    "waiting",
+    "reply"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "forward",
+   "group": "Communication",
+   "hint": "idle, forwarded",
+   "gesture": "nudge",
+   "d": "M14.5 6 L20 11.5 L14.5 17 M20 11.5 H11 A7 7 0 0 0 4 18.5",
+   "dot": [
+    4,
+    18.5
+   ],
+   "tags": [
+    "send on",
+    "share",
+    "mail",
+    "pass"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "link-2",
+   "group": "Interface",
+   "hint": "idle, linked",
+   "gesture": "pop",
+   "d": "M9 17 H7 A5 5 0 0 1 7 7 H9 M15 7 H17 A5 5 0 0 1 17 17 H15 M8 12 H16",
+   "dot": [
+    9,
+    7
+   ],
+   "tags": [
+    "url",
+    "chain",
+    "connect",
+    "hyperlink"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "thumbs-up",
+   "group": "Feedback",
+   "hint": "idle, liked",
+   "gesture": "pop",
+   "d": "M7 10.5 L10.5 3.5 A2 2 0 0 1 13.5 5.5 V9 H18.5 A2 2 0 0 1 20.5 11.3 L19 18.8 A2 2 0 0 1 17 20.5 H7 Z M7 10.5 H3.5 V20.5 H7",
+   "dot": [
+    10.5,
+    3.5
+   ],
+   "area": "M7 10.5 L10.5 3.5 C11.162 3.108 11.989 3.13 12.629 3.556 C13.269 3.983 13.607 4.739 13.5 5.5 L13.5 9 L18.5 9 C19.087 8.993 19.647 9.245 20.032 9.688 C20.417 10.13 20.588 10.72 20.5 11.3 L19 18.8 C18.85 19.786 17.997 20.511 17 20.5 L7 20.5 Z",
+   "tags": [
+    "like",
+    "approve",
+    "good",
+    "yes"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "thumbs-down",
+   "group": "Feedback",
+   "hint": "idle, disliked",
+   "gesture": "drop",
+   "d": "M 7 13.5 L 10.5 20.5 A 2 2 0 0 0 13.5 18.5 V 15 H 18.5 A 2 2 0 0 0 20.5 12.7 L 19 5.2 A 2 2 0 0 0 17 3.5 H 7 Z M 7 13.5 H 3.5 V 3.5 H 7",
+   "dot": [
+    10.5,
+    20.5
+   ],
+   "area": "M7 13.5 L10.5 20.5 C11.162 20.892 11.989 20.87 12.629 20.444 C13.269 20.017 13.607 19.261 13.5 18.5 L13.5 15 L18.5 15 C19.087 15.007 19.647 14.755 20.032 14.312 C20.417 13.87 20.588 13.28 20.5 12.7 L19 5.2 C18.85 4.214 17.997 3.489 17 3.5 L7 3.5 Z",
+   "tags": [
+    "dislike",
+    "reject",
+    "bad",
+    "no"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "frown",
+   "group": "Feedback",
+   "hint": "idle, frowning",
+   "gesture": "tilt",
+   "d": "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18Z M8.5 16.5 A4 4 0 0 1 15.5 16.5 M9 8.9 A0.6 0.6 0 1 1 9 10.1 A0.6 0.6 0 1 1 9 8.9 Z M9 9.5 h0.01",
+   "dot": [
+    15,
+    9.5
+   ],
+   "part": "M15 8.9 A0.6 0.6 0 1 1 15 10.1 A0.6 0.6 0 1 1 15 8.9 Z M15 9.5 h0.01",
+   "area": "M12 3 C16.971 3 21 7.029 21 12 C21 16.971 16.971 21 12 21 C7.029 21 3 16.971 3 12 C3 7.029 7.029 3 12 3 Z",
+   "inner": "M8.5 16.5 C9.204 15.227 10.545 14.436 12 14.436 C13.455 14.436 14.796 15.227 15.5 16.5 M9 8.9 C9.214 8.9 9.412 9.014 9.52 9.2 C9.627 9.386 9.627 9.614 9.52 9.8 C9.412 9.986 9.214 10.1 9 10.1 C8.786 10.1 8.588 9.986 8.48 9.8 C8.373 9.614 8.373 9.386 8.48 9.2 C8.588 9.014 8.786 8.9 9 8.9 Z M9 9.5 L9.01 9.5 M15 8.9 C15.214 8.9 15.412 9.014 15.52 9.2 C15.627 9.386 15.627 9.614 15.52 9.8 C15.412 9.986 15.214 10.1 15 10.1 C14.786 10.1 14.588 9.986 14.48 9.8 C14.373 9.614 14.373 9.386 14.48 9.2 C14.588 9.014 14.786 8.9 15 8.9 Z M15 9.5 L15.01 9.5",
+   "tags": [
+    "sad",
+    "unhappy",
+    "upset",
+    "emotion"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "meh",
+   "group": "Feedback",
+   "hint": "idle, unsure",
+   "gesture": "tilt",
+   "d": "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18Z M8.5 15 H15.5 M9 8.9 A0.6 0.6 0 1 1 9 10.1 A0.6 0.6 0 1 1 9 8.9 Z M9 9.5 h0.01",
+   "dot": [
+    15,
+    9.5
+   ],
+   "part": "M15 8.9 A0.6 0.6 0 1 1 15 10.1 A0.6 0.6 0 1 1 15 8.9 Z M15 9.5 h0.01",
+   "area": "M12 3 C16.971 3 21 7.029 21 12 C21 16.971 16.971 21 12 21 C7.029 21 3 16.971 3 12 C3 7.029 7.029 3 12 3 Z",
+   "inner": "M8.5 15 L15.5 15 M9 8.9 C9.214 8.9 9.412 9.014 9.52 9.2 C9.627 9.386 9.627 9.614 9.52 9.8 C9.412 9.986 9.214 10.1 9 10.1 C8.786 10.1 8.588 9.986 8.48 9.8 C8.373 9.614 8.373 9.386 8.48 9.2 C8.588 9.014 8.786 8.9 9 8.9 Z M9 9.5 L9.01 9.5 M15 8.9 C15.214 8.9 15.412 9.014 15.52 9.2 C15.627 9.386 15.627 9.614 15.52 9.8 C15.412 9.986 15.214 10.1 15 10.1 C14.786 10.1 14.588 9.986 14.48 9.8 C14.373 9.614 14.373 9.386 14.48 9.2 C14.588 9.014 14.786 8.9 15 8.9 Z M15 9.5 L15.01 9.5",
+   "tags": [
+    "neutral",
+    "okay",
+    "unsure",
+    "emotion"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "backpack",
+   "group": "Everyday",
+   "hint": "idle, packed",
+   "gesture": "swing",
+   "d": "M5.5 21 V11.5 A6.5 6.5 0 0 1 18.5 11.5 V21 Z M10 5.32 V3.5 H14 V5.32 M9 21 V16.5 H15 V21 M5.5 13 H18.5",
+   "dot": [
+    18.5,
+    17
+   ],
+   "area": "M5.5 21 L5.5 11.5 C5.5 7.91 8.41 5 12 5 C15.59 5 18.5 7.91 18.5 11.5 L18.5 21 Z",
+   "inner": "M9 21 L9 16.5 L15 16.5 L15 21 M5.5 13 L18.5 13",
+   "tags": [
+    "bag",
+    "school",
+    "hiking",
+    "travel"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "copyright",
+   "group": "Interface",
+   "hint": "idle, active",
+   "gesture": "pop",
+   "d": "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18Z M14.5 9.5 A3.5 3.5 0 1 0 14.5 14.5",
+   "dot": [
+    18.36,
+    5.64
+   ],
+   "area": "M12 3 C16.971 3 21 7.029 21 12 C21 16.971 16.971 21 12 21 C7.029 21 3 16.971 3 12 C3 7.029 7.029 3 12 3 Z",
+   "inner": "M14.5 9.5 C13.126 8.154 10.923 8.169 9.567 9.534 C8.212 10.898 8.212 13.102 9.567 14.466 C10.923 15.831 13.126 15.846 14.5 14.5",
+   "tags": [
+    "rights",
+    "legal",
+    "owner",
+    "licence"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "asterisk",
+   "group": "Interface",
+   "hint": "idle, active",
+   "gesture": "spin",
+   "d": "M12 4 V20 M5 8 L19 16 M19 8 L5 16",
+   "dot": [
+    12,
+    4
+   ],
+   "tags": [
+    "required",
+    "star",
+    "note",
+    "footnote"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "equal",
+   "group": "Data",
+   "hint": "idle, active",
+   "gesture": "pop",
+   "d": "M5 9 H19 M5 15 H19",
+   "dot": [
+    19,
+    9
+   ],
+   "tags": [
+    "equals",
+    "same",
+    "maths",
+    "result"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "divide",
+   "group": "Data",
+   "hint": "idle, active",
+   "gesture": "pop",
+   "d": "M5 12 H19 M12 17.5 V17.51",
+   "dot": [
+    12,
+    6.5
+   ],
+   "part": "M12 6.5 V6.51",
+   "tags": [
+    "division",
+    "split",
+    "maths",
+    "ratio"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "frame",
+   "group": "Interface",
+   "hint": "idle, framed",
+   "gesture": "pop",
+   "d": "M4 8 H20 M4 16 H20 M8 4 V20 M16 4 V20",
+   "dot": [
+    20,
+    8
+   ],
+   "tags": [
+    "crop",
+    "artboard",
+    "design",
+    "canvas"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "move-diagonal",
+   "group": "Interface",
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "d": "M13 5 H19 V11 M5 13 V19 H11 M19 5 L5 19",
+   "dot": [
+    19,
+    5
+   ],
+   "tags": [
+    "resize",
+    "scale",
+    "stretch",
+    "drag"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "move-vertical",
+   "group": "Interface",
+   "hint": "idle, moved",
+   "gesture": "rise",
+   "d": "M12 3 V21 M8.5 6.5 L12 3 L15.5 6.5 M8.5 17.5 L12 21 L15.5 17.5",
+   "dot": [
+    12,
+    3
+   ],
+   "tags": [
+    "resize",
+    "height",
+    "drag",
+    "reorder"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "move-horizontal",
+   "group": "Interface",
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "d": "M3 12 H21 M6.5 8.5 L3 12 L6.5 15.5 M17.5 8.5 L21 12 L17.5 15.5",
+   "dot": [
+    21,
+    12
+   ],
+   "tags": [
+    "resize",
+    "width",
+    "drag",
+    "swipe"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }

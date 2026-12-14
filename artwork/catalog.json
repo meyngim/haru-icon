@@ -4650,6 +4650,402 @@
    "hint": "idle, locked",
    "gesture": "pop",
    "status": "draft"
+  },
+  "traffic-cone": {
+   "category": "Places",
+   "tags": [
+    "roadworks",
+    "construction",
+    "warning",
+    "cone"
+   ],
+   "hint": "idle, active",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "luggage": {
+   "category": "Places",
+   "tags": [
+    "suitcase",
+    "travel",
+    "bag",
+    "trip"
+   ],
+   "hint": "idle, packed",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "passport": {
+   "category": "Places",
+   "tags": [
+    "travel",
+    "identity",
+    "border",
+    "document"
+   ],
+   "hint": "idle, stamped",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "school": {
+   "category": "Places",
+   "tags": [
+    "education",
+    "class",
+    "building",
+    "learn"
+   ],
+   "hint": "idle, open",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "soup": {
+   "category": "Everyday",
+   "tags": [
+    "bowl",
+    "food",
+    "hot",
+    "meal"
+   ],
+   "hint": "idle, steaming",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "beer": {
+   "category": "Everyday",
+   "tags": [
+    "drink",
+    "pub",
+    "mug",
+    "cheers"
+   ],
+   "hint": "idle, cheers",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "cup-soda": {
+   "category": "Everyday",
+   "tags": [
+    "drink",
+    "soda",
+    "straw",
+    "takeaway"
+   ],
+   "hint": "idle, sipping",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "milk": {
+   "category": "Everyday",
+   "tags": [
+    "carton",
+    "dairy",
+    "drink",
+    "grocery"
+   ],
+   "hint": "idle, poured",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "cooking-pot": {
+   "category": "Everyday",
+   "tags": [
+    "cook",
+    "kitchen",
+    "stew",
+    "pan"
+   ],
+   "hint": "idle, cooking",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "basketball": {
+   "category": "Everyday",
+   "tags": [
+    "sport",
+    "ball",
+    "game",
+    "hoop"
+   ],
+   "hint": "idle, bouncing",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "medal": {
+   "category": "Feedback",
+   "tags": [
+    "award",
+    "winner",
+    "prize",
+    "first"
+   ],
+   "hint": "idle, awarded",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "chess": {
+   "category": "Everyday",
+   "tags": [
+    "game",
+    "strategy",
+    "pawn",
+    "board"
+   ],
+   "hint": "idle, moved",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "campfire": {
+   "category": "Nature",
+   "tags": [
+    "camping",
+    "fire",
+    "outdoor",
+    "warm"
+   ],
+   "hint": "idle, burning",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "calendar-minus": {
+   "category": "Everyday",
+   "tags": [
+    "remove event",
+    "schedule",
+    "delete",
+    "date"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "calendar-x": {
+   "category": "Everyday",
+   "tags": [
+    "cancel",
+    "event",
+    "missed",
+    "date"
+   ],
+   "hint": "idle, cancelled",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "history": {
+   "category": "Interface",
+   "tags": [
+    "recent",
+    "past",
+    "log",
+    "time"
+   ],
+   "hint": "idle, rewound",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "message-text": {
+   "category": "Communication",
+   "tags": [
+    "chat",
+    "message",
+    "text",
+    "comment"
+   ],
+   "hint": "idle, sent",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "message-dots": {
+   "category": "Communication",
+   "tags": [
+    "typing",
+    "chat",
+    "waiting",
+    "reply"
+   ],
+   "hint": "idle, typing",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "forward": {
+   "category": "Communication",
+   "tags": [
+    "send on",
+    "share",
+    "mail",
+    "pass"
+   ],
+   "hint": "idle, forwarded",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "link-2": {
+   "category": "Interface",
+   "tags": [
+    "url",
+    "chain",
+    "connect",
+    "hyperlink"
+   ],
+   "hint": "idle, linked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "thumbs-up": {
+   "category": "Feedback",
+   "tags": [
+    "like",
+    "approve",
+    "good",
+    "yes"
+   ],
+   "hint": "idle, liked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "thumbs-down": {
+   "category": "Feedback",
+   "tags": [
+    "dislike",
+    "reject",
+    "bad",
+    "no"
+   ],
+   "hint": "idle, disliked",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "frown": {
+   "category": "Feedback",
+   "tags": [
+    "sad",
+    "unhappy",
+    "upset",
+    "emotion"
+   ],
+   "hint": "idle, frowning",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "meh": {
+   "category": "Feedback",
+   "tags": [
+    "neutral",
+    "okay",
+    "unsure",
+    "emotion"
+   ],
+   "hint": "idle, unsure",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "backpack": {
+   "category": "Everyday",
+   "tags": [
+    "bag",
+    "school",
+    "hiking",
+    "travel"
+   ],
+   "hint": "idle, packed",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "copyright": {
+   "category": "Interface",
+   "tags": [
+    "rights",
+    "legal",
+    "owner",
+    "licence"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "asterisk": {
+   "category": "Interface",
+   "tags": [
+    "required",
+    "star",
+    "note",
+    "footnote"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "equal": {
+   "category": "Data",
+   "tags": [
+    "equals",
+    "same",
+    "maths",
+    "result"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "divide": {
+   "category": "Data",
+   "tags": [
+    "division",
+    "split",
+    "maths",
+    "ratio"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "frame": {
+   "category": "Interface",
+   "tags": [
+    "crop",
+    "artboard",
+    "design",
+    "canvas"
+   ],
+   "hint": "idle, framed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "move-diagonal": {
+   "category": "Interface",
+   "tags": [
+    "resize",
+    "scale",
+    "stretch",
+    "drag"
+   ],
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "move-vertical": {
+   "category": "Interface",
+   "tags": [
+    "resize",
+    "height",
+    "drag",
+    "reorder"
+   ],
+   "hint": "idle, moved",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "move-horizontal": {
+   "category": "Interface",
+   "tags": [
+    "resize",
+    "width",
+    "drag",
+    "swipe"
+   ],
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
