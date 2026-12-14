@@ -14364,6 +14364,546 @@
    "hint": "idle, loved",
    "gesture": "beat",
    "status": "draft"
+  },
+  "handbag-plus": {
+   "category": "Everyday",
+   "tags": [
+    "purse",
+    "bag",
+    "add",
+    "added"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "handbag-minus": {
+   "category": "Everyday",
+   "tags": [
+    "purse",
+    "bag",
+    "remove",
+    "removed"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "handbag-check": {
+   "category": "Everyday",
+   "tags": [
+    "purse",
+    "bag",
+    "confirm",
+    "done"
+   ],
+   "hint": "idle, done",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "handbag-x": {
+   "category": "Everyday",
+   "tags": [
+    "purse",
+    "bag",
+    "cancel",
+    "closed"
+   ],
+   "hint": "idle, closed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "handbag-heart": {
+   "category": "Everyday",
+   "tags": [
+    "purse",
+    "bag",
+    "like",
+    "loved"
+   ],
+   "hint": "idle, loved",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "handbag-star": {
+   "category": "Everyday",
+   "tags": [
+    "purse",
+    "bag",
+    "starred",
+    "favourite"
+   ],
+   "hint": "idle, favourite",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "handbag-up": {
+   "category": "Everyday",
+   "tags": [
+    "purse",
+    "bag",
+    "up",
+    "rising"
+   ],
+   "hint": "idle, rising",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "handbag-down": {
+   "category": "Everyday",
+   "tags": [
+    "purse",
+    "bag",
+    "down",
+    "falling"
+   ],
+   "hint": "idle, falling",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "handbag-search": {
+   "category": "Everyday",
+   "tags": [
+    "purse",
+    "bag",
+    "find",
+    "searching"
+   ],
+   "hint": "idle, searching",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "handbag-left": {
+   "category": "Everyday",
+   "tags": [
+    "purse",
+    "bag",
+    "previous",
+    "back"
+   ],
+   "hint": "idle, back",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "handbag-right": {
+   "category": "Everyday",
+   "tags": [
+    "purse",
+    "bag",
+    "next",
+    "forward"
+   ],
+   "hint": "idle, forward",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "tv-plus": {
+   "category": "Devices",
+   "tags": [
+    "television",
+    "screen",
+    "add",
+    "added"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "tv-minus": {
+   "category": "Devices",
+   "tags": [
+    "television",
+    "screen",
+    "remove",
+    "removed"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "tv-check": {
+   "category": "Devices",
+   "tags": [
+    "television",
+    "screen",
+    "confirm",
+    "done"
+   ],
+   "hint": "idle, done",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "tv-x": {
+   "category": "Devices",
+   "tags": [
+    "television",
+    "screen",
+    "cancel",
+    "closed"
+   ],
+   "hint": "idle, closed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "tv-up": {
+   "category": "Devices",
+   "tags": [
+    "television",
+    "screen",
+    "up",
+    "rising"
+   ],
+   "hint": "idle, rising",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "tv-down": {
+   "category": "Devices",
+   "tags": [
+    "television",
+    "screen",
+    "down",
+    "falling"
+   ],
+   "hint": "idle, falling",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "tv-left": {
+   "category": "Devices",
+   "tags": [
+    "television",
+    "screen",
+    "previous",
+    "back"
+   ],
+   "hint": "idle, back",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "tv-right": {
+   "category": "Devices",
+   "tags": [
+    "television",
+    "screen",
+    "next",
+    "forward"
+   ],
+   "hint": "idle, forward",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "tv-play": {
+   "category": "Devices",
+   "tags": [
+    "television",
+    "screen",
+    "start",
+    "playing"
+   ],
+   "hint": "idle, playing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "tv-star": {
+   "category": "Devices",
+   "tags": [
+    "television",
+    "screen",
+    "starred",
+    "favourite"
+   ],
+   "hint": "idle, favourite",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "tv-heart": {
+   "category": "Devices",
+   "tags": [
+    "television",
+    "screen",
+    "like",
+    "loved"
+   ],
+   "hint": "idle, loved",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "tv-search": {
+   "category": "Devices",
+   "tags": [
+    "television",
+    "screen",
+    "find",
+    "searching"
+   ],
+   "hint": "idle, searching",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "tv-bolt": {
+   "category": "Devices",
+   "tags": [
+    "television",
+    "screen",
+    "power",
+    "fast"
+   ],
+   "hint": "idle, fast",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "smartwatch-plus": {
+   "category": "Devices",
+   "tags": [
+    "watch",
+    "wearable",
+    "add",
+    "added"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "smartwatch-minus": {
+   "category": "Devices",
+   "tags": [
+    "watch",
+    "wearable",
+    "remove",
+    "removed"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "smartwatch-check": {
+   "category": "Devices",
+   "tags": [
+    "watch",
+    "wearable",
+    "confirm",
+    "done"
+   ],
+   "hint": "idle, done",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "smartwatch-x": {
+   "category": "Devices",
+   "tags": [
+    "watch",
+    "wearable",
+    "cancel",
+    "closed"
+   ],
+   "hint": "idle, closed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "smartwatch-up": {
+   "category": "Devices",
+   "tags": [
+    "watch",
+    "wearable",
+    "up",
+    "rising"
+   ],
+   "hint": "idle, rising",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "smartwatch-down": {
+   "category": "Devices",
+   "tags": [
+    "watch",
+    "wearable",
+    "down",
+    "falling"
+   ],
+   "hint": "idle, falling",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "smartwatch-left": {
+   "category": "Devices",
+   "tags": [
+    "watch",
+    "wearable",
+    "previous",
+    "back"
+   ],
+   "hint": "idle, back",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "smartwatch-right": {
+   "category": "Devices",
+   "tags": [
+    "watch",
+    "wearable",
+    "next",
+    "forward"
+   ],
+   "hint": "idle, forward",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "smartwatch-play": {
+   "category": "Devices",
+   "tags": [
+    "watch",
+    "wearable",
+    "start",
+    "playing"
+   ],
+   "hint": "idle, playing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "smartwatch-star": {
+   "category": "Devices",
+   "tags": [
+    "watch",
+    "wearable",
+    "starred",
+    "favourite"
+   ],
+   "hint": "idle, favourite",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "smartwatch-heart": {
+   "category": "Devices",
+   "tags": [
+    "watch",
+    "wearable",
+    "like",
+    "loved"
+   ],
+   "hint": "idle, loved",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "smartwatch-search": {
+   "category": "Devices",
+   "tags": [
+    "watch",
+    "wearable",
+    "find",
+    "searching"
+   ],
+   "hint": "idle, searching",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "smartwatch-bolt": {
+   "category": "Devices",
+   "tags": [
+    "watch",
+    "wearable",
+    "power",
+    "fast"
+   ],
+   "hint": "idle, fast",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "user-up": {
+   "category": "Communication",
+   "tags": [
+    "person",
+    "account",
+    "up",
+    "rising"
+   ],
+   "hint": "idle, rising",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "user-down": {
+   "category": "Communication",
+   "tags": [
+    "person",
+    "account",
+    "down",
+    "falling"
+   ],
+   "hint": "idle, falling",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "user-left": {
+   "category": "Communication",
+   "tags": [
+    "person",
+    "account",
+    "previous",
+    "back"
+   ],
+   "hint": "idle, back",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "user-right": {
+   "category": "Communication",
+   "tags": [
+    "person",
+    "account",
+    "next",
+    "forward"
+   ],
+   "hint": "idle, forward",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "user-play": {
+   "category": "Communication",
+   "tags": [
+    "person",
+    "account",
+    "start",
+    "playing"
+   ],
+   "hint": "idle, playing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "user-star": {
+   "category": "Communication",
+   "tags": [
+    "person",
+    "account",
+    "starred",
+    "favourite"
+   ],
+   "hint": "idle, favourite",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "user-heart": {
+   "category": "Communication",
+   "tags": [
+    "person",
+    "account",
+    "like",
+    "loved"
+   ],
+   "hint": "idle, loved",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "user-bolt": {
+   "category": "Communication",
+   "tags": [
+    "person",
+    "account",
+    "power",
+    "fast"
+   ],
+   "hint": "idle, fast",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }
