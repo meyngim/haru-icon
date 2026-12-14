@@ -10206,6 +10206,114 @@
    "hint": "idle, separating",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "bell-dot": {
+   "category": "Communication",
+   "tags": [
+    "unread",
+    "notification",
+    "alert",
+    "new"
+   ],
+   "hint": "idle, unread",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "party-popper": {
+   "category": "Everyday",
+   "tags": [
+    "celebrate",
+    "party",
+    "confetti",
+    "congrats"
+   ],
+   "hint": "idle, popping",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "snowman": {
+   "category": "Weather",
+   "tags": [
+    "winter",
+    "snow",
+    "holiday",
+    "christmas"
+   ],
+   "hint": "idle, waving",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "drafting-compass": {
+   "category": "Development",
+   "tags": [
+    "geometry",
+    "draw",
+    "design",
+    "measure"
+   ],
+   "hint": "idle, drawing",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "archive-restore": {
+   "category": "Files and privacy",
+   "tags": [
+    "unarchive",
+    "restore",
+    "recover",
+    "box"
+   ],
+   "hint": "idle, restoring",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "archive-x": {
+   "category": "Files and privacy",
+   "tags": [
+    "delete",
+    "discard",
+    "box",
+    "remove"
+   ],
+   "hint": "idle, removed",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "function": {
+   "category": "Development",
+   "tags": [
+    "math",
+    "formula",
+    "f of x",
+    "code"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "pi": {
+   "category": "Data",
+   "tags": [
+    "maths",
+    "constant",
+    "circle",
+    "number"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "omega": {
+   "category": "Data",
+   "tags": [
+    "ohm",
+    "resistance",
+    "maths",
+    "greek"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }
