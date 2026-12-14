@@ -2970,6 +2970,450 @@
    "hint": "idle, swimming",
    "gesture": "nudge",
    "status": "approved"
+  },
+  "arrow-down-left": {
+   "category": "Navigation",
+   "tags": [
+    "diagonal",
+    "direction",
+    "arrow",
+    "southwest"
+   ],
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "arrow-up-left": {
+   "category": "Navigation",
+   "tags": [
+    "diagonal",
+    "direction",
+    "arrow",
+    "northwest"
+   ],
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "arrow-down-right": {
+   "category": "Navigation",
+   "tags": [
+    "diagonal",
+    "direction",
+    "arrow",
+    "southeast"
+   ],
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "chevrons-right": {
+   "category": "Navigation",
+   "tags": [
+    "forward",
+    "next",
+    "skip",
+    "fast"
+   ],
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "chevrons-left": {
+   "category": "Navigation",
+   "tags": [
+    "back",
+    "previous",
+    "rewind",
+    "fast"
+   ],
+   "hint": "idle, moved",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "arrow-left-right": {
+   "category": "Navigation",
+   "tags": [
+    "swap",
+    "exchange",
+    "both ways",
+    "transfer"
+   ],
+   "hint": "idle, swapped",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "cursor": {
+   "category": "Interface",
+   "tags": [
+    "pointer",
+    "mouse",
+    "click",
+    "select"
+   ],
+   "hint": "idle, clicked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "scan": {
+   "category": "Interface",
+   "tags": [
+    "scanner",
+    "focus",
+    "capture",
+    "frame"
+   ],
+   "hint": "idle, scanning",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "layout": {
+   "category": "Interface",
+   "tags": [
+    "template",
+    "page",
+    "dashboard",
+    "sections"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "target": {
+   "category": "Interface",
+   "tags": [
+    "goal",
+    "aim",
+    "focus",
+    "bullseye"
+   ],
+   "hint": "idle, hit",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "infinity": {
+   "category": "Interface",
+   "tags": [
+    "loop",
+    "forever",
+    "endless",
+    "unlimited"
+   ],
+   "hint": "idle, looping",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "calendar-check": {
+   "category": "Everyday",
+   "tags": [
+    "scheduled",
+    "event",
+    "booked",
+    "date"
+   ],
+   "hint": "idle, booked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "user-check": {
+   "category": "Communication",
+   "tags": [
+    "verified",
+    "approved",
+    "member",
+    "person"
+   ],
+   "hint": "idle, verified",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "user-minus": {
+   "category": "Communication",
+   "tags": [
+    "remove",
+    "unfollow",
+    "member",
+    "person"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "cast": {
+   "category": "Media",
+   "tags": [
+    "screen",
+    "stream",
+    "tv",
+    "mirror"
+   ],
+   "hint": "idle, casting",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "newspaper": {
+   "category": "Communication",
+   "tags": [
+    "news",
+    "article",
+    "press",
+    "read"
+   ],
+   "hint": "idle, active",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "landmark": {
+   "category": "Places",
+   "tags": [
+    "bank",
+    "museum",
+    "government",
+    "building"
+   ],
+   "hint": "idle, active",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "factory": {
+   "category": "Places",
+   "tags": [
+    "industry",
+    "plant",
+    "manufacturing",
+    "building"
+   ],
+   "hint": "idle, working",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "traffic-light": {
+   "category": "Places",
+   "tags": [
+    "signal",
+    "road",
+    "stop",
+    "go"
+   ],
+   "hint": "idle, changing",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "signpost": {
+   "category": "Places",
+   "tags": [
+    "direction",
+    "way",
+    "road",
+    "sign"
+   ],
+   "hint": "idle, pointing",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "route": {
+   "category": "Places",
+   "tags": [
+    "path",
+    "journey",
+    "directions",
+    "trip"
+   ],
+   "hint": "idle, travelling",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "cookie": {
+   "category": "Everyday",
+   "tags": [
+    "biscuit",
+    "snack",
+    "food",
+    "consent"
+   ],
+   "hint": "idle, active",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "pizza": {
+   "category": "Everyday",
+   "tags": [
+    "food",
+    "slice",
+    "italian",
+    "delivery"
+   ],
+   "hint": "idle, active",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "ice-cream": {
+   "category": "Everyday",
+   "tags": [
+    "dessert",
+    "cone",
+    "summer",
+    "sweet"
+   ],
+   "hint": "idle, active",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "glass-water": {
+   "category": "Everyday",
+   "tags": [
+    "drink",
+    "water",
+    "cup",
+    "hydrate"
+   ],
+   "hint": "idle, filled",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "sofa": {
+   "category": "Everyday",
+   "tags": [
+    "couch",
+    "living room",
+    "furniture",
+    "relax"
+   ],
+   "hint": "idle, active",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "file-code": {
+   "category": "Files and privacy",
+   "tags": [
+    "source",
+    "script",
+    "developer",
+    "document"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "notebook": {
+   "category": "Files and privacy",
+   "tags": [
+    "journal",
+    "notes",
+    "diary",
+    "book"
+   ],
+   "hint": "idle, active",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "sticky-note": {
+   "category": "Files and privacy",
+   "tags": [
+    "note",
+    "memo",
+    "reminder",
+    "post-it"
+   ],
+   "hint": "idle, active",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "bluetooth": {
+   "category": "Devices",
+   "tags": [
+    "wireless",
+    "connect",
+    "pair",
+    "signal"
+   ],
+   "hint": "idle, paired",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "hard-drive": {
+   "category": "Devices",
+   "tags": [
+    "disk",
+    "storage",
+    "backup",
+    "drive"
+   ],
+   "hint": "idle, saving",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "webcam": {
+   "category": "Devices",
+   "tags": [
+    "camera",
+    "video call",
+    "meeting",
+    "stream"
+   ],
+   "hint": "idle, live",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "accessibility": {
+   "category": "Health",
+   "tags": [
+    "a11y",
+    "person",
+    "inclusive",
+    "access"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "tree-pine": {
+   "category": "Nature",
+   "tags": [
+    "forest",
+    "pine",
+    "christmas",
+    "outdoor"
+   ],
+   "hint": "idle, swaying",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "mushroom": {
+   "category": "Nature",
+   "tags": [
+    "fungus",
+    "forest",
+    "food",
+    "toadstool"
+   ],
+   "hint": "idle, growing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "candlestick-chart": {
+   "category": "Data",
+   "tags": [
+    "stocks",
+    "trading",
+    "finance",
+    "market"
+   ],
+   "hint": "idle, rising",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "bar-chart-horizontal": {
+   "category": "Data",
+   "tags": [
+    "bars",
+    "ranking",
+    "compare",
+    "stats"
+   ],
+   "hint": "idle, growing",
+   "gesture": "draw",
+   "status": "draft"
   }
  }
 }
