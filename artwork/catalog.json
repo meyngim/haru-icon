@@ -9906,6 +9906,138 @@
    "hint": "idle, travelling",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "cylinder": {
+   "category": "Data",
+   "tags": [
+    "shape",
+    "tube",
+    "3d",
+    "can"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "semicircle": {
+   "category": "Data",
+   "tags": [
+    "shape",
+    "half",
+    "dome",
+    "arc"
+   ],
+   "hint": "idle, active",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "whistle": {
+   "category": "Everyday",
+   "tags": [
+    "referee",
+    "sport",
+    "alert",
+    "blow"
+   ],
+   "hint": "idle, blowing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "chef-hat": {
+   "category": "Everyday",
+   "tags": [
+    "cooking",
+    "chef",
+    "kitchen",
+    "recipe"
+   ],
+   "hint": "idle, cooking",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "cheese": {
+   "category": "Everyday",
+   "tags": [
+    "food",
+    "dairy",
+    "wedge",
+    "snack"
+   ],
+   "hint": "idle, active",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "wheat": {
+   "category": "Nature",
+   "tags": [
+    "grain",
+    "farm",
+    "harvest",
+    "bread"
+   ],
+   "hint": "idle, swaying",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "wrench": {
+   "category": "Development",
+   "tags": [
+    "tool",
+    "settings",
+    "fix",
+    "repair"
+   ],
+   "hint": "idle, fixing",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "pilcrow": {
+   "category": "Development",
+   "tags": [
+    "paragraph",
+    "text",
+    "format",
+    "typography"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "bold": {
+   "category": "Development",
+   "tags": [
+    "text",
+    "format",
+    "strong",
+    "typography"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "superscript": {
+   "category": "Development",
+   "tags": [
+    "exponent",
+    "power",
+    "text",
+    "format"
+   ],
+   "hint": "idle, raised",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "subscript": {
+   "category": "Development",
+   "tags": [
+    "index",
+    "chemistry",
+    "text",
+    "format"
+   ],
+   "hint": "idle, lowered",
+   "gesture": "drop",
+   "status": "draft"
   }
  }
 }
