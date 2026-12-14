@@ -8742,6 +8742,282 @@
    "hint": "idle, raking",
    "gesture": "swing",
    "status": "draft"
+  },
+  "corner-right-down": {
+   "category": "Navigation",
+   "tags": [
+    "turn",
+    "down",
+    "route",
+    "direction"
+   ],
+   "hint": "idle, turned",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "corner-left-down": {
+   "category": "Navigation",
+   "tags": [
+    "turn",
+    "down",
+    "route",
+    "direction"
+   ],
+   "hint": "idle, turned",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "corner-right-up": {
+   "category": "Navigation",
+   "tags": [
+    "turn",
+    "up",
+    "route",
+    "direction"
+   ],
+   "hint": "idle, turned",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "corner-left-up": {
+   "category": "Navigation",
+   "tags": [
+    "turn",
+    "up",
+    "route",
+    "direction"
+   ],
+   "hint": "idle, turned",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "arrow-down-from-line": {
+   "category": "Navigation",
+   "tags": [
+    "download",
+    "down",
+    "away",
+    "drop"
+   ],
+   "hint": "idle, moved",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "arrow-up-from-line": {
+   "category": "Navigation",
+   "tags": [
+    "upload",
+    "up",
+    "away",
+    "lift"
+   ],
+   "hint": "idle, moved",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "arrow-left-from-line": {
+   "category": "Navigation",
+   "tags": [
+    "back",
+    "left",
+    "away",
+    "exit"
+   ],
+   "hint": "idle, moved",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "arrow-right-from-line": {
+   "category": "Navigation",
+   "tags": [
+    "forward",
+    "right",
+    "away",
+    "exit"
+   ],
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "chevrons-right-left": {
+   "category": "Navigation",
+   "tags": [
+    "collapse",
+    "shrink",
+    "close",
+    "narrow"
+   ],
+   "hint": "idle, folded",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "triangle-right": {
+   "category": "Interface",
+   "tags": [
+    "shape",
+    "right angle",
+    "geometry",
+    "corner"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "squircle": {
+   "category": "Interface",
+   "tags": [
+    "shape",
+    "app icon",
+    "rounded",
+    "geometry"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "rectangle-horizontal": {
+   "category": "Interface",
+   "tags": [
+    "shape",
+    "landscape",
+    "box",
+    "geometry"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "rectangle-vertical": {
+   "category": "Interface",
+   "tags": [
+    "shape",
+    "portrait",
+    "box",
+    "geometry"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "parallelogram": {
+   "category": "Interface",
+   "tags": [
+    "shape",
+    "slant",
+    "geometry",
+    "skew"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "trapezoid": {
+   "category": "Interface",
+   "tags": [
+    "shape",
+    "geometry",
+    "trapezium",
+    "base"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "ellipse": {
+   "category": "Interface",
+   "tags": [
+    "shape",
+    "oval",
+    "geometry",
+    "round"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "spiral": {
+   "category": "Interface",
+   "tags": [
+    "swirl",
+    "hypnotic",
+    "loop",
+    "shape"
+   ],
+   "hint": "idle, spinning",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "slider": {
+   "category": "Interface",
+   "tags": [
+    "range",
+    "volume",
+    "control",
+    "adjust"
+   ],
+   "hint": "idle, sliding",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "progress": {
+   "category": "Interface",
+   "tags": [
+    "loading",
+    "bar",
+    "status",
+    "percent"
+   ],
+   "hint": "idle, loading",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "gallery-horizontal": {
+   "category": "Media",
+   "tags": [
+    "carousel",
+    "slides",
+    "photos",
+    "swipe"
+   ],
+   "hint": "idle, sliding",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "text-input": {
+   "category": "Interface",
+   "tags": [
+    "field",
+    "form",
+    "type",
+    "input"
+   ],
+   "hint": "idle, typing",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "timeline": {
+   "category": "Data",
+   "tags": [
+    "history",
+    "events",
+    "steps",
+    "roadmap"
+   ],
+   "hint": "idle, progressing",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "resize-handle": {
+   "category": "Interface",
+   "tags": [
+    "resize",
+    "corner",
+    "drag",
+    "grip"
+   ],
+   "hint": "idle, resized",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
