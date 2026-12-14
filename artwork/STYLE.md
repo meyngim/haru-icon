@@ -13,6 +13,7 @@ Every icon follows these rules, so 50 or 5,000 icons read as one family. `npm ru
 - **Stroke 1.75**, round caps, round joins. One weight for every icon; size changes scale it.
 - Outline style is strokes only: no fills.
 - **Gaps of at least 2.5 between line centres** (0.75 of clear space). Smaller gaps merge at 16px.
+- **For Bold, keep 3 between line centres.** Bold draws 2.25 lines, so a 2.5 gap leaves only 0.25 of clear space. The lint warns below 3, counting the part the dot stands for.
 - Small details (a key, a bullet) are a zero-length line, like `M12 7.6 V7.61`, which draws a round dot the width of the stroke.
 
 ## Soft corners

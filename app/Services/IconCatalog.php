@@ -24,6 +24,45 @@ class IconCatalog
     }
 
     /**
+     * Icons still waiting for review (drafts and needs-work), straight from the artwork data,
+     * so a designer can browse them with the shipped ones. Only for local review: see IconController.
+     *
+     * @return list<array<string, mixed>>
+     */
+    public function drafts(): array
+    {
+        $path = base_path('database/data/artwork.json');
+        if (! is_file($path)) {
+            return [];
+        }
+        $data = json_decode((string) file_get_contents($path), true, flags: JSON_THROW_ON_ERROR);
+        $out = [];
+        foreach ($data['icons'] ?? [] as $icon) {
+            if (($icon['status'] ?? null) === 'approved' || ! empty($icon['errors'])) {
+                continue;
+            }
+            $out[] = [
+                'name' => $icon['name'],
+                'group' => $icon['group'],
+                'hint' => $icon['hint'] ?? 'idle, active',
+                'gesture' => $icon['gesture'],
+                'loop' => $icon['loop'] ?? null,
+                'origin' => $icon['origin'] ?? null,
+                'd' => $icon['d'],
+                'dot' => $icon['dot'],
+                'part' => $icon['part'] ?? null,
+                'track' => $icon['track'] ?? null,
+                'area' => $icon['area'] ?? null,
+                'inner' => $icon['inner'] ?? null,
+                'cross' => $icon['cross'] ?? null,
+                'status' => $icon['status'],
+            ];
+        }
+
+        return $out;
+    }
+
+    /**
      * One icon with its neighbours, ready for the detail page.
      *
      * @return array{icon: array<string, mixed>, prev: string|null, next: string|null, related: list<array<string, mixed>>}|null

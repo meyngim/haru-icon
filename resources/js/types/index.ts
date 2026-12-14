@@ -23,6 +23,8 @@ export interface IconData {
   area?: string | null;
   inner?: string | null;
   cross?: string | null;
+  /** Only on drafts shown for local review. */
+  status?: 'draft' | 'needs-work' | 'approved';
 }
 
 export const STATES: readonly HaruiconState[] = ['idle', 'active', 'loading', 'success', 'error'];

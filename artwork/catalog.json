@@ -2622,6 +2622,354 @@
    "hint": "idle, playing",
    "gesture": "beat",
    "status": "draft"
+  },
+  "circle": {
+   "category": "Interface",
+   "tags": [
+    "shape",
+    "round",
+    "ring",
+    "dot"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "square": {
+   "category": "Interface",
+   "tags": [
+    "shape",
+    "box",
+    "frame",
+    "tile"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "triangle": {
+   "category": "Interface",
+   "tags": [
+    "shape",
+    "warning",
+    "delta",
+    "pyramid"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "hexagon": {
+   "category": "Interface",
+   "tags": [
+    "shape",
+    "polygon",
+    "cell",
+    "honeycomb"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "qr-code": {
+   "category": "Interface",
+   "tags": [
+    "scan",
+    "code",
+    "barcode",
+    "link"
+   ],
+   "hint": "idle, scanned",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "door": {
+   "category": "Places",
+   "tags": [
+    "exit",
+    "enter",
+    "room",
+    "entrance"
+   ],
+   "hint": "idle, open",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "corner-up-left": {
+   "category": "Navigation",
+   "tags": [
+    "back",
+    "return",
+    "turn",
+    "reply"
+   ],
+   "hint": "idle, turned",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "wine": {
+   "category": "Everyday",
+   "tags": [
+    "glass",
+    "drink",
+    "bar",
+    "cheers"
+   ],
+   "hint": "idle, poured",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "lamp": {
+   "category": "Everyday",
+   "tags": [
+    "light",
+    "desk",
+    "bulb",
+    "room"
+   ],
+   "hint": "idle, on",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "crown": {
+   "category": "Everyday",
+   "tags": [
+    "king",
+    "premium",
+    "vip",
+    "winner"
+   ],
+   "hint": "idle, crowned",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "gem": {
+   "category": "Everyday",
+   "tags": [
+    "diamond",
+    "jewel",
+    "premium",
+    "value"
+   ],
+   "hint": "idle, shining",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "ruler": {
+   "category": "Everyday",
+   "tags": [
+    "measure",
+    "length",
+    "size",
+    "scale"
+   ],
+   "hint": "idle, measuring",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "palette": {
+   "category": "Everyday",
+   "tags": [
+    "colour",
+    "paint",
+    "art",
+    "design"
+   ],
+   "hint": "idle, painting",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "speaker": {
+   "category": "Media",
+   "tags": [
+    "audio",
+    "sound",
+    "music",
+    "loud"
+   ],
+   "hint": "idle, playing",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "cassette": {
+   "category": "Media",
+   "tags": [
+    "tape",
+    "music",
+    "mixtape",
+    "retro"
+   ],
+   "hint": "idle, playing",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "voicemail": {
+   "category": "Communication",
+   "tags": [
+    "message",
+    "audio",
+    "record",
+    "phone"
+   ],
+   "hint": "idle, new",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "train": {
+   "category": "Places",
+   "tags": [
+    "rail",
+    "transit",
+    "travel",
+    "metro"
+   ],
+   "hint": "idle, moving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "ship": {
+   "category": "Places",
+   "tags": [
+    "boat",
+    "sea",
+    "cruise",
+    "shipping"
+   ],
+   "hint": "idle, sailing",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "hospital": {
+   "category": "Places",
+   "tags": [
+    "health",
+    "clinic",
+    "medical",
+    "emergency"
+   ],
+   "hint": "idle, open",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "fuel": {
+   "category": "Places",
+   "tags": [
+    "gas",
+    "petrol",
+    "station",
+    "energy"
+   ],
+   "hint": "idle, filling",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "parking": {
+   "category": "Places",
+   "tags": [
+    "car park",
+    "parking lot",
+    "sign",
+    "car"
+   ],
+   "hint": "idle, parked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "tornado": {
+   "category": "Weather",
+   "tags": [
+    "storm",
+    "wind",
+    "twister",
+    "cyclone"
+   ],
+   "hint": "idle, spinning",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "stethoscope": {
+   "category": "Health",
+   "tags": [
+    "doctor",
+    "medical",
+    "check-up",
+    "health"
+   ],
+   "hint": "idle, listening",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "tooth": {
+   "category": "Health",
+   "tags": [
+    "dental",
+    "dentist",
+    "teeth",
+    "care"
+   ],
+   "hint": "idle, clean",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "network": {
+   "category": "Development",
+   "tags": [
+    "sitemap",
+    "structure",
+    "hierarchy",
+    "tree"
+   ],
+   "hint": "idle, connected",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "scatter-chart": {
+   "category": "Data",
+   "tags": [
+    "points",
+    "plot",
+    "correlation",
+    "data"
+   ],
+   "hint": "idle, plotted",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "donut-chart": {
+   "category": "Data",
+   "tags": [
+    "pie",
+    "ring",
+    "share",
+    "data"
+   ],
+   "hint": "idle, filled",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "cactus": {
+   "category": "Nature",
+   "tags": [
+    "desert",
+    "plant",
+    "succulent",
+    "dry"
+   ],
+   "hint": "idle, growing",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "fish": {
+   "category": "Nature",
+   "tags": [
+    "sea",
+    "animal",
+    "food",
+    "aquarium"
+   ],
+   "hint": "idle, swimming",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }

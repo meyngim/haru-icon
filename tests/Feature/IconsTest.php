@@ -86,4 +86,14 @@ class IconsTest extends TestCase
         $this->assertDatabaseMissing('icons', ['name' => 'rocket']);
         $this->assertSame(count(json_decode((string) file_get_contents(base_path('database/data/icons.json')), true)), Icon::count());
     }
+
+    public function test_drafts_are_only_sent_for_local_review(): void
+    {
+        $this->get('/icons')->assertInertia(fn (Assert $page) => $page->where('drafts', null));
+
+        $this->app['env'] = 'local';
+        $this->get('/icons')->assertInertia(fn (Assert $page) => $page
+            ->has('drafts.0', fn (Assert $icon) => $icon->where('status', 'draft')->etc())
+        );
+    }
 }

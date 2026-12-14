@@ -18,6 +18,8 @@ import { fileURLToPath } from 'node:url';
 import { toSegments } from './lib/path.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+/** Centre-to-centre room parts need in the Bold style. */
+const BOLD_GAP = 3;
 const STYLE = { grid: 24, stroke: 1.75, boldStroke: 2.25, dotRadius: 1.5, knockout: 2.9, accent: '#e4572e' };
 // Geometry (line centres) should sit in the live area; the stroke then ends 1.125px from the edge.
 const LIVE = { min: 2, max: 22 };
@@ -238,6 +240,23 @@ export function checkIcon(name, meta, art, categories) {
       if (min > 0.35 && min < 2.5) warnings.push(`Two parts are ${r3(min)}px apart (centre to centre); under 2.5px they merge at 16px`);
     }
   }
+
+  // Bold draws 2.25 lines, so parts (and small round details) need more room: 3px centre to
+  // centre leaves 0.75 of clear space. The part the dot stood for is drawn in Bold too.
+  let boldSegs = segs;
+  if (art.part) { try { boldSegs = [...segs, ...toSegments(art.part)]; } catch { /* reported above */ } }
+  const boldSubs = sample(boldSegs);
+  let boldMin = Infinity;
+  for (let a = 0; a < boldSubs.length; a++) {
+    for (let b = a + 1; b < boldSubs.length; b++) {
+      let min = Infinity;
+      for (const p of boldSubs[a]) for (const q of boldSubs[b]) min = Math.min(min, Math.hypot(p[0] - q[0], p[1] - q[1]));
+      // A tiny circle's centre stroke sits inside its own ring.
+      if ((boldSubs[a].length < 3 || boldSubs[b].length < 3) && min < STYLE.boldStroke / 2) continue;
+      if (min > 0.35) boldMin = Math.min(boldMin, min);
+    }
+  }
+  if (boldMin < BOLD_GAP) warnings.push(`In Bold two parts are ${r3(boldMin)}px apart (centre to centre); keep ${BOLD_GAP}px so the 2.25 lines do not merge`);
   return { errors, warnings: [...new Set(warnings)], box };
 }
 

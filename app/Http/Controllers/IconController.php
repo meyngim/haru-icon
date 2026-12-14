@@ -14,6 +14,8 @@ class IconController extends Controller
     {
         return Inertia::render('Icons/Index', [
             'icons' => $this->catalog->all(),
+            // Local review only: icons not approved yet, shown when "Show drafts" is on.
+            'drafts' => app()->environment('local') ? $this->catalog->drafts() : null,
         ]);
     }
 

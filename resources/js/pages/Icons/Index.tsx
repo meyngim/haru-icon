@@ -13,7 +13,16 @@ import type { IconData } from '@/types';
 
 interface Props {
   icons: IconData[];
+  /** Icons waiting for review. Only sent on a developer's machine (APP_ENV=local). */
+  drafts?: IconData[] | null;
 }
+
+type Review = 'approved' | 'all' | 'drafts';
+const REVIEWS: { value: Review; label: string }[] = [
+  { value: 'approved', label: 'Shipped' },
+  { value: 'all', label: 'All' },
+  { value: 'drafts', label: 'Drafts' },
+];
 
 const SIZE = 32;
 const SIZES = [24, 32, 40, 48];
@@ -146,8 +155,14 @@ function ResetGlyph() {
   );
 }
 
-export default function IconsIndex({ icons }: Props) {
+export default function IconsIndex({ icons: shipped, drafts }: Props) {
   const initial = currentQuery(usePage().url);
+  // Local review: drafts can be shown next to, or instead of, the shipped icons.
+  const [review, setReview] = useState<Review>(() => {
+    const r = initial.get('review');
+    return drafts && (r === 'all' || r === 'drafts') ? r : 'approved';
+  });
+  const icons = useMemo(() => (!drafts || review === 'approved' ? shipped : review === 'drafts' ? drafts : [...shipped, ...drafts]), [shipped, drafts, review]);
   const groups = useMemo(() => Array.from(new Set(icons.map((i) => i.group))), [icons]);
 
   const [query, setQuery] = useState(initial.get('q') ?? '');
@@ -227,8 +242,8 @@ export default function IconsIndex({ icons }: Props) {
   useSyncedUrl(
     '/icons',
     buildQuery(
-      { q: query.trim(), group, style: variant, state, size, accent, icon: selected },
-      { state: 'idle', style: defaultVariant, size: SIZE, accent: ACCENT },
+      { q: query.trim(), group, style: variant, state, size, accent, icon: selected, review },
+      { state: 'idle', style: defaultVariant, size: SIZE, accent: ACCENT, review: 'approved' },
     ),
   );
 
@@ -284,6 +299,29 @@ export default function IconsIndex({ icons }: Props) {
 
   const filters = (
     <div className="space-y-3">
+      {drafts ? (
+        <Section id="side-review" title="Review" summary={REVIEWS.find((r) => r.value === review)?.label} changed={review !== 'approved'} open={folds.isOpen('side-review')} onToggle={() => folds.toggle('side-review')}>
+          <div role="group" aria-label="Which icons" className="flex gap-1 px-3">
+            {REVIEWS.map((r) => (
+              <button
+                key={r.value}
+                type="button"
+                aria-pressed={review === r.value}
+                onClick={() => {
+                  setReview(r.value);
+                  setGroup(null);
+                }}
+                className={`flex-1 rounded-md px-2 py-1 text-xs text-zinc-600 ring-1 ring-zinc-200 hover:text-zinc-900 dark:text-zinc-400 dark:ring-zinc-800 dark:hover:text-zinc-100 ${PRESSED}`}
+              >
+                {r.label}
+                <span className="ml-1 text-zinc-400 tabular-nums dark:text-zinc-500">{r.value === 'approved' ? shipped.length : r.value === 'drafts' ? drafts.length : shipped.length + drafts.length}</span>
+              </button>
+            ))}
+          </div>
+          <p className="mt-2 px-3 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">Only on your machine. Approve drafts in the studio to ship them.</p>
+        </Section>
+      ) : null}
+
       <Section id="side-style" title="Style" summary={VARIANT_LABEL[variant]} changed={styleChanged} open={folds.isOpen('side-style')} onToggle={() => folds.toggle('side-style')}>
         <div role="group" aria-label="Style" className="grid grid-cols-3 gap-1">
           {variants.map((v) => (
@@ -515,9 +553,10 @@ export default function IconsIndex({ icons }: Props) {
                     aria-pressed={selected === icon.name}
                     aria-label={icon.name}
                     title={icon.name}
-                    className="haru-group grid aspect-square w-full place-items-center rounded-xl border border-zinc-200 bg-white transition-colors hover:border-zinc-400 aria-pressed:border-accent aria-pressed:ring-2 aria-pressed:ring-accent/25 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-zinc-600"
+                    className="haru-group relative grid aspect-square w-full place-items-center rounded-xl border border-zinc-200 bg-white transition-colors hover:border-zinc-400 aria-pressed:border-accent aria-pressed:ring-2 aria-pressed:ring-accent/25 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-zinc-600"
                   >
                     <IconGlyph key={replay} icon={icon} state={state} size={size} strokeWidth={stroke} variant={variant} trigger="group" accent={accent} />
+                    {review === 'all' && icon.status && icon.status !== 'approved' ? <span className="absolute top-1.5 left-1.5 rounded px-1 text-[9px] leading-4 font-medium tracking-wide text-zinc-400 uppercase ring-1 ring-zinc-200 dark:text-zinc-500 dark:ring-zinc-700">draft</span> : null}
                   </button>
                 </li>
               ))}
@@ -573,7 +612,8 @@ export default function IconsIndex({ icons }: Props) {
               accent={accent}
               strokeWidth={stroke}
               state={state}
-              detailHref={`/icons/${current.name}${look}`}
+              detailHref={current.status && current.status !== 'approved' ? `/studio?icon=${current.name}` : `/icons/${current.name}${look}`}
+              detailLabel={current.status && current.status !== 'approved' ? 'Review and approve in the studio' : undefined}
               onClose={() => setDetails(false)}
             />
           </div>

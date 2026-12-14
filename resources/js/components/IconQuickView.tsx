@@ -18,11 +18,13 @@ interface Props {
   /** State the page shows; the panel starts there. */
   state: HaruiconState;
   detailHref: string;
+  /** Text of the link at the bottom. */
+  detailLabel?: string;
   onClose: () => void;
 }
 
 /** A picked icon, large, with its states and ready-to-copy code, without leaving the grid. */
-export default function IconQuickView({ icon, variant, accent, strokeWidth, state: pageState, detailHref, onClose }: Props) {
+export default function IconQuickView({ icon, variant, accent, strokeWidth, state: pageState, detailHref, detailLabel = 'Colours, sizes, PNG and every style', onClose }: Props) {
   const [state, setState] = useState<HaruiconState>(pageState);
   const [replay, setReplay] = useState(0);
   const look: IconLook = { color: null, accent, strokeWidth, size: 24, variant };
@@ -91,7 +93,7 @@ export default function IconQuickView({ icon, variant, accent, strokeWidth, stat
       />
 
       <Link href={detailHref} className="link inline-flex items-center gap-1 text-sm">
-        Colours, sizes, PNG and every style
+        {detailLabel}
         <Haruicon name="arrow-right" size={16} variant="outline" trigger="none" />
       </Link>
     </section>
