@@ -15,7 +15,13 @@
   "Development",
   "Health",
   "Nature",
-  "Data"
+  "Data",
+  "Animals",
+  "Food and drink",
+  "Sports and games",
+  "Tools and craft",
+  "Science and school",
+  "Money"
  ],
  "icons": {
   "check": {
@@ -11826,6 +11832,162 @@
    "hint": "idle, casting",
    "gesture": "tilt",
    "status": "approved"
+  },
+  "dog": {
+   "category": "Animals",
+   "tags": [
+    "pet",
+    "puppy",
+    "animal",
+    "woof"
+   ],
+   "hint": "idle, sniffing",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "rabbit": {
+   "category": "Animals",
+   "tags": [
+    "bunny",
+    "pet",
+    "animal",
+    "easter"
+   ],
+   "hint": "idle, listening",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "bird": {
+   "category": "Animals",
+   "tags": [
+    "tweet",
+    "fly",
+    "animal",
+    "sparrow"
+   ],
+   "hint": "idle, perched",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "pig": {
+   "category": "Animals",
+   "tags": [
+    "farm",
+    "pork",
+    "animal",
+    "piglet"
+   ],
+   "hint": "idle, snuffling",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "whale": {
+   "category": "Animals",
+   "tags": [
+    "sea",
+    "ocean",
+    "animal",
+    "spout"
+   ],
+   "hint": "idle, spouting",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "snail": {
+   "category": "Animals",
+   "tags": [
+    "slow",
+    "garden",
+    "animal",
+    "shell"
+   ],
+   "hint": "idle, creeping",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "bee": {
+   "category": "Animals",
+   "tags": [
+    "honey",
+    "insect",
+    "animal",
+    "buzz"
+   ],
+   "hint": "idle, buzzing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "crab": {
+   "category": "Animals",
+   "tags": [
+    "beach",
+    "sea",
+    "animal",
+    "claw"
+   ],
+   "hint": "idle, scuttling",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "frog": {
+   "category": "Animals",
+   "tags": [
+    "pond",
+    "amphibian",
+    "animal",
+    "ribbit"
+   ],
+   "hint": "idle, croaking",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "penguin": {
+   "category": "Animals",
+   "tags": [
+    "arctic",
+    "bird",
+    "animal",
+    "antarctica"
+   ],
+   "hint": "idle, waddling",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "fox": {
+   "category": "Animals",
+   "tags": [
+    "wild",
+    "forest",
+    "animal",
+    "vixen"
+   ],
+   "hint": "idle, alert",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "bat": {
+   "category": "Animals",
+   "tags": [
+    "night",
+    "halloween",
+    "animal",
+    "vampire"
+   ],
+   "hint": "idle, hanging",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "ladybug": {
+   "category": "Animals",
+   "tags": [
+    "beetle",
+    "insect",
+    "animal",
+    "luck"
+   ],
+   "hint": "idle, crawling",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
