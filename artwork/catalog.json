@@ -6066,6 +6066,354 @@
    "hint": "idle, active",
    "gesture": "rise",
    "status": "draft"
+  },
+  "file-image": {
+   "category": "Files and privacy",
+   "tags": [
+    "photo",
+    "picture",
+    "document",
+    "jpg"
+   ],
+   "hint": "idle, active",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "file-audio": {
+   "category": "Files and privacy",
+   "tags": [
+    "sound",
+    "music",
+    "mp3",
+    "document"
+   ],
+   "hint": "idle, playing",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "file-video": {
+   "category": "Files and privacy",
+   "tags": [
+    "movie",
+    "clip",
+    "mp4",
+    "document"
+   ],
+   "hint": "idle, playing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "file-search": {
+   "category": "Files and privacy",
+   "tags": [
+    "find",
+    "lookup",
+    "document",
+    "search"
+   ],
+   "hint": "idle, searching",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "file-spreadsheet": {
+   "category": "Files and privacy",
+   "tags": [
+    "sheet",
+    "table",
+    "excel",
+    "csv"
+   ],
+   "hint": "idle, active",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "file-down": {
+   "category": "Files and privacy",
+   "tags": [
+    "download",
+    "save",
+    "document",
+    "export"
+   ],
+   "hint": "idle, downloading",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "file-up": {
+   "category": "Files and privacy",
+   "tags": [
+    "upload",
+    "send",
+    "document",
+    "import"
+   ],
+   "hint": "idle, uploading",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "file-alert": {
+   "category": "Files and privacy",
+   "tags": [
+    "warning",
+    "error",
+    "document",
+    "problem"
+   ],
+   "hint": "idle, alerted",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "folder-x": {
+   "category": "Files and privacy",
+   "tags": [
+    "delete",
+    "remove",
+    "directory",
+    "missing"
+   ],
+   "hint": "idle, removed",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "folder-search": {
+   "category": "Files and privacy",
+   "tags": [
+    "find",
+    "browse",
+    "directory",
+    "lookup"
+   ],
+   "hint": "idle, searching",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "folder-down": {
+   "category": "Files and privacy",
+   "tags": [
+    "download",
+    "save to",
+    "directory",
+    "import"
+   ],
+   "hint": "idle, downloading",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "folder-up": {
+   "category": "Files and privacy",
+   "tags": [
+    "upload",
+    "parent",
+    "directory",
+    "export"
+   ],
+   "hint": "idle, uploading",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "message-x": {
+   "category": "Communication",
+   "tags": [
+    "delete",
+    "remove",
+    "chat",
+    "close"
+   ],
+   "hint": "idle, removed",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "message-check": {
+   "category": "Communication",
+   "tags": [
+    "read",
+    "chat",
+    "sent",
+    "done"
+   ],
+   "hint": "idle, read",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "message-warning": {
+   "category": "Communication",
+   "tags": [
+    "report",
+    "chat",
+    "alert",
+    "flag"
+   ],
+   "hint": "idle, alerted",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "bell-check": {
+   "category": "Communication",
+   "tags": [
+    "subscribed",
+    "alert",
+    "notify",
+    "done"
+   ],
+   "hint": "idle, subscribed",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "shield-minus": {
+   "category": "Files and privacy",
+   "tags": [
+    "remove",
+    "security",
+    "unprotect",
+    "cover"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "cloud-check": {
+   "category": "Files and privacy",
+   "tags": [
+    "synced",
+    "saved",
+    "backup",
+    "done"
+   ],
+   "hint": "idle, synced",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "cloud-x": {
+   "category": "Files and privacy",
+   "tags": [
+    "sync error",
+    "offline",
+    "failed",
+    "backup"
+   ],
+   "hint": "idle, failed",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "x-square": {
+   "category": "Interface",
+   "tags": [
+    "close",
+    "cancel",
+    "remove",
+    "delete"
+   ],
+   "hint": "idle, closed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "play-square": {
+   "category": "Media",
+   "tags": [
+    "video",
+    "start",
+    "watch",
+    "player"
+   ],
+   "hint": "idle, playing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "terminal-square": {
+   "category": "Development",
+   "tags": [
+    "console",
+    "shell",
+    "command",
+    "cli"
+   ],
+   "hint": "idle, running",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "more-circle": {
+   "category": "Interface",
+   "tags": [
+    "options",
+    "menu",
+    "more",
+    "ellipsis"
+   ],
+   "hint": "idle, opened",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "user-circle": {
+   "category": "Communication",
+   "tags": [
+    "account",
+    "profile",
+    "avatar",
+    "person"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "phone-missed": {
+   "category": "Communication",
+   "tags": [
+    "missed call",
+    "call",
+    "unanswered",
+    "ring"
+   ],
+   "hint": "idle, missed",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "phone-forwarded": {
+   "category": "Communication",
+   "tags": [
+    "forward call",
+    "call",
+    "divert",
+    "transfer"
+   ],
+   "hint": "idle, forwarded",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "bookmark-check": {
+   "category": "Interface",
+   "tags": [
+    "saved",
+    "done",
+    "favourite",
+    "read"
+   ],
+   "hint": "idle, saved",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "bookmark-minus": {
+   "category": "Interface",
+   "tags": [
+    "unsave",
+    "remove",
+    "favourite",
+    "delete"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "bookmark-x": {
+   "category": "Interface",
+   "tags": [
+    "unsave",
+    "remove",
+    "favourite",
+    "delete"
+   ],
+   "hint": "idle, removed",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }

@@ -11660,6 +11660,682 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "file-image",
+   "group": "Files and privacy",
+   "hint": "idle, active",
+   "gesture": "tilt",
+   "d": "M14 3.5 H7 A1.5 1.5 0 0 0 5.5 5 V19 A1.5 1.5 0 0 0 7 20.5 H17 A1.5 1.5 0 0 0 18.5 19 V8 Z M14 3.5 V8 H18.5 M8.5 17.5 L11 14.5 L13 16.5 L15.5 13.5",
+   "dot": [
+    9.5,
+    11.5
+   ],
+   "part": "M9.5 11.5 V11.51",
+   "area": "M14 3.5 L7 3.5 C6.172 3.5 5.5 4.172 5.5 5 L5.5 19 C5.5 19.828 6.172 20.5 7 20.5 L17 20.5 C17.828 20.5 18.5 19.828 18.5 19 L18.5 8 Z",
+   "inner": "M8.5 17.5 L11 14.5 L13 16.5 L15.5 13.5 M9.5 11.5 L9.5 11.51",
+   "cross": "M14 3.5 L14 8 L18.5 8",
+   "tags": [
+    "photo",
+    "picture",
+    "document",
+    "jpg"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "file-audio",
+   "group": "Files and privacy",
+   "hint": "idle, playing",
+   "gesture": "beat",
+   "d": "M14 3.5 H7 A1.5 1.5 0 0 0 5.5 5 V19 A1.5 1.5 0 0 0 7 20.5 H17 A1.5 1.5 0 0 0 18.5 19 V8 Z M14 3.5 V8 H18.5 M13 16 V11 L15.5 12 M11.5 14.5 A1.5 1.5 0 1 1 11.5 17.5 A1.5 1.5 0 1 1 11.5 14.5 Z",
+   "dot": [
+    18.5,
+    12.5
+   ],
+   "area": "M14 3.5 L7 3.5 C6.172 3.5 5.5 4.172 5.5 5 L5.5 19 C5.5 19.828 6.172 20.5 7 20.5 L17 20.5 C17.828 20.5 18.5 19.828 18.5 19 L18.5 8 Z",
+   "inner": "M13 16 L13 11 L15.5 12 M11.5 14.5 C12.328 14.5 13 15.172 13 16 C13 16.828 12.328 17.5 11.5 17.5 C10.672 17.5 10 16.828 10 16 C10 15.172 10.672 14.5 11.5 14.5 Z",
+   "cross": "M14 3.5 L14 8 L18.5 8",
+   "tags": [
+    "sound",
+    "music",
+    "mp3",
+    "document"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "file-video",
+   "group": "Files and privacy",
+   "hint": "idle, playing",
+   "gesture": "pop",
+   "d": "M14 3.5 H7 A1.5 1.5 0 0 0 5.5 5 V19 A1.5 1.5 0 0 0 7 20.5 H17 A1.5 1.5 0 0 0 18.5 19 V8 Z M14 3.5 V8 H18.5 M10 11.5 L14.5 14.5 L10 17.5 Z",
+   "dot": [
+    18.5,
+    12.5
+   ],
+   "area": "M14 3.5 L7 3.5 C6.172 3.5 5.5 4.172 5.5 5 L5.5 19 C5.5 19.828 6.172 20.5 7 20.5 L17 20.5 C17.828 20.5 18.5 19.828 18.5 19 L18.5 8 Z",
+   "inner": "M10 11.5 L14.5 14.5 L10 17.5 Z",
+   "cross": "M14 3.5 L14 8 L18.5 8",
+   "tags": [
+    "movie",
+    "clip",
+    "mp4",
+    "document"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "file-search",
+   "group": "Files and privacy",
+   "hint": "idle, searching",
+   "gesture": "pop",
+   "d": "M14 3.5 H7 A1.5 1.5 0 0 0 5.5 5 V19 A1.5 1.5 0 0 0 7 20.5 H17 A1.5 1.5 0 0 0 18.5 19 V8 Z M14 3.5 V8 H18.5 M12.77 15.27 L14.75 17.25 M11 11 A2.5 2.5 0 1 1 11 16 A2.5 2.5 0 1 1 11 11 Z",
+   "dot": [
+    18.5,
+    12.5
+   ],
+   "area": "M14 3.5 L7 3.5 C6.172 3.5 5.5 4.172 5.5 5 L5.5 19 C5.5 19.828 6.172 20.5 7 20.5 L17 20.5 C17.828 20.5 18.5 19.828 18.5 19 L18.5 8 Z",
+   "inner": "M12.77 15.27 L14.75 17.25 M11 11 C12.381 11 13.5 12.119 13.5 13.5 C13.5 14.881 12.381 16 11 16 C9.619 16 8.5 14.881 8.5 13.5 C8.5 12.119 9.619 11 11 11 Z",
+   "cross": "M14 3.5 L14 8 L18.5 8",
+   "tags": [
+    "find",
+    "lookup",
+    "document",
+    "search"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "file-spreadsheet",
+   "group": "Files and privacy",
+   "hint": "idle, active",
+   "gesture": "tilt",
+   "d": "M14 3.5 H7 A1.5 1.5 0 0 0 5.5 5 V19 A1.5 1.5 0 0 0 7 20.5 H17 A1.5 1.5 0 0 0 18.5 19 V8 Z M14 3.5 V8 H18.5 M8.5 11.5 H15.5 V17.5 H8.5 Z M12 11.5 V17.5",
+   "dot": [
+    18.5,
+    12.5
+   ],
+   "area": "M14 3.5 L7 3.5 C6.172 3.5 5.5 4.172 5.5 5 L5.5 19 C5.5 19.828 6.172 20.5 7 20.5 L17 20.5 C17.828 20.5 18.5 19.828 18.5 19 L18.5 8 Z",
+   "inner": "M8.5 11.5 L15.5 11.5 L15.5 17.5 L8.5 17.5 Z M12 11.5 L12 17.5",
+   "cross": "M14 3.5 L14 8 L18.5 8",
+   "tags": [
+    "sheet",
+    "table",
+    "excel",
+    "csv"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "file-down",
+   "group": "Files and privacy",
+   "hint": "idle, downloading",
+   "gesture": "drop",
+   "d": "M14 3.5 H7 A1.5 1.5 0 0 0 5.5 5 V19 A1.5 1.5 0 0 0 7 20.5 H17 A1.5 1.5 0 0 0 18.5 19 V8 Z M14 3.5 V8 H18.5 M12 11 V17 M9.5 14.5 L12 17 L14.5 14.5",
+   "dot": [
+    18.5,
+    12.5
+   ],
+   "area": "M14 3.5 L7 3.5 C6.172 3.5 5.5 4.172 5.5 5 L5.5 19 C5.5 19.828 6.172 20.5 7 20.5 L17 20.5 C17.828 20.5 18.5 19.828 18.5 19 L18.5 8 Z",
+   "inner": "M12 11 L12 17 M9.5 14.5 L12 17 L14.5 14.5",
+   "cross": "M14 3.5 L14 8 L18.5 8",
+   "tags": [
+    "download",
+    "save",
+    "document",
+    "export"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "file-up",
+   "group": "Files and privacy",
+   "hint": "idle, uploading",
+   "gesture": "rise",
+   "d": "M14 3.5 H7 A1.5 1.5 0 0 0 5.5 5 V19 A1.5 1.5 0 0 0 7 20.5 H17 A1.5 1.5 0 0 0 18.5 19 V8 Z M14 3.5 V8 H18.5 M12 17 V11 M9.5 13.5 L12 11 L14.5 13.5",
+   "dot": [
+    18.5,
+    12.5
+   ],
+   "area": "M14 3.5 L7 3.5 C6.172 3.5 5.5 4.172 5.5 5 L5.5 19 C5.5 19.828 6.172 20.5 7 20.5 L17 20.5 C17.828 20.5 18.5 19.828 18.5 19 L18.5 8 Z",
+   "inner": "M12 17 L12 11 M9.5 13.5 L12 11 L14.5 13.5",
+   "cross": "M14 3.5 L14 8 L18.5 8",
+   "tags": [
+    "upload",
+    "send",
+    "document",
+    "import"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "file-alert",
+   "group": "Files and privacy",
+   "hint": "idle, alerted",
+   "gesture": "wobble",
+   "d": "M14 3.5 H7 A1.5 1.5 0 0 0 5.5 5 V19 A1.5 1.5 0 0 0 7 20.5 H17 A1.5 1.5 0 0 0 18.5 19 V8 Z M14 3.5 V8 H18.5 M12 11 V14.4",
+   "dot": [
+    12,
+    17.45
+   ],
+   "part": "M12 17.45 V17.46",
+   "area": "M14 3.5 L7 3.5 C6.172 3.5 5.5 4.172 5.5 5 L5.5 19 C5.5 19.828 6.172 20.5 7 20.5 L17 20.5 C17.828 20.5 18.5 19.828 18.5 19 L18.5 8 Z",
+   "inner": "M12 11 L12 14.4 M12 17.45 L12 17.46",
+   "cross": "M14 3.5 L14 8 L18.5 8",
+   "tags": [
+    "warning",
+    "error",
+    "document",
+    "problem"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "folder-x",
+   "group": "Files and privacy",
+   "hint": "idle, removed",
+   "gesture": "wobble",
+   "d": "M5 5.5 H9.5 L11.5 7.5 H19 A1.5 1.5 0 0 1 20.5 9 V17.5 A1.5 1.5 0 0 1 19 19 H5 A1.5 1.5 0 0 1 3.5 17.5 V7 A1.5 1.5 0 0 1 5 5.5 Z M9.75 11 L14.25 15.5 M14.25 11 L9.75 15.5",
+   "dot": [
+    20.5,
+    12
+   ],
+   "area": "M5 5.5 L9.5 5.5 L11.5 7.5 L19 7.5 C19.828 7.5 20.5 8.172 20.5 9 L20.5 17.5 C20.5 18.328 19.828 19 19 19 L5 19 C4.172 19 3.5 18.328 3.5 17.5 L3.5 7 C3.5 6.172 4.172 5.5 5 5.5 Z",
+   "inner": "M9.75 11 L14.25 15.5 M14.25 11 L9.75 15.5",
+   "tags": [
+    "delete",
+    "remove",
+    "directory",
+    "missing"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "folder-search",
+   "group": "Files and privacy",
+   "hint": "idle, searching",
+   "gesture": "pop",
+   "d": "M5 5.5 H9.5 L11.5 7.5 H19 A1.5 1.5 0 0 1 20.5 9 V17.5 A1.5 1.5 0 0 1 19 19 H5 A1.5 1.5 0 0 1 3.5 17.5 V7 A1.5 1.5 0 0 1 5 5.5 Z M12.91 13.91 L14.75 15.75 M11.5 10.5 A2 2 0 1 1 11.5 14.5 A2 2 0 1 1 11.5 10.5 Z",
+   "dot": [
+    20.5,
+    12
+   ],
+   "area": "M5 5.5 L9.5 5.5 L11.5 7.5 L19 7.5 C19.828 7.5 20.5 8.172 20.5 9 L20.5 17.5 C20.5 18.328 19.828 19 19 19 L5 19 C4.172 19 3.5 18.328 3.5 17.5 L3.5 7 C3.5 6.172 4.172 5.5 5 5.5 Z",
+   "inner": "M12.91 13.91 L14.75 15.75 M11.5 10.5 C12.605 10.5 13.5 11.395 13.5 12.5 C13.5 13.605 12.605 14.5 11.5 14.5 C10.395 14.5 9.5 13.605 9.5 12.5 C9.5 11.395 10.395 10.5 11.5 10.5 Z",
+   "tags": [
+    "find",
+    "browse",
+    "directory",
+    "lookup"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "folder-down",
+   "group": "Files and privacy",
+   "hint": "idle, downloading",
+   "gesture": "drop",
+   "d": "M5 5.5 H9.5 L11.5 7.5 H19 A1.5 1.5 0 0 1 20.5 9 V17.5 A1.5 1.5 0 0 1 19 19 H5 A1.5 1.5 0 0 1 3.5 17.5 V7 A1.5 1.5 0 0 1 5 5.5 Z M12 10.5 V16 M9.5 13.5 L12 16 L14.5 13.5",
+   "dot": [
+    20.5,
+    12
+   ],
+   "area": "M5 5.5 L9.5 5.5 L11.5 7.5 L19 7.5 C19.828 7.5 20.5 8.172 20.5 9 L20.5 17.5 C20.5 18.328 19.828 19 19 19 L5 19 C4.172 19 3.5 18.328 3.5 17.5 L3.5 7 C3.5 6.172 4.172 5.5 5 5.5 Z",
+   "inner": "M12 10.5 L12 16 M9.5 13.5 L12 16 L14.5 13.5",
+   "tags": [
+    "download",
+    "save to",
+    "directory",
+    "import"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "folder-up",
+   "group": "Files and privacy",
+   "hint": "idle, uploading",
+   "gesture": "rise",
+   "d": "M5 5.5 H9.5 L11.5 7.5 H19 A1.5 1.5 0 0 1 20.5 9 V17.5 A1.5 1.5 0 0 1 19 19 H5 A1.5 1.5 0 0 1 3.5 17.5 V7 A1.5 1.5 0 0 1 5 5.5 Z M12 16 V10.5 M9.5 13 L12 10.5 L14.5 13",
+   "dot": [
+    20.5,
+    12
+   ],
+   "area": "M5 5.5 L9.5 5.5 L11.5 7.5 L19 7.5 C19.828 7.5 20.5 8.172 20.5 9 L20.5 17.5 C20.5 18.328 19.828 19 19 19 L5 19 C4.172 19 3.5 18.328 3.5 17.5 L3.5 7 C3.5 6.172 4.172 5.5 5 5.5 Z",
+   "inner": "M12 16 L12 10.5 M9.5 13 L12 10.5 L14.5 13",
+   "tags": [
+    "upload",
+    "parent",
+    "directory",
+    "export"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "message-x",
+   "group": "Communication",
+   "hint": "idle, removed",
+   "gesture": "wobble",
+   "d": "M6 4 H18 A2 2 0 0 1 20 6 V14.5 A2 2 0 0 1 18 16.5 H10.5 L6 20 V16.5 A2 2 0 0 1 4 14.5 V6 A2 2 0 0 1 6 4 Z M9.5 7.75 L14.5 12.75 M14.5 7.75 L9.5 12.75",
+   "dot": [
+    20,
+    10
+   ],
+   "area": "M6 4 L18 4 C19.105 4 20 4.895 20 6 L20 14.5 C20 15.605 19.105 16.5 18 16.5 L10.5 16.5 L6 20 L6 16.5 C4.895 16.5 4 15.605 4 14.5 L4 6 C4 4.895 4.895 4 6 4 Z",
+   "inner": "M9.5 7.75 L14.5 12.75 M14.5 7.75 L9.5 12.75",
+   "tags": [
+    "delete",
+    "remove",
+    "chat",
+    "close"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "message-check",
+   "group": "Communication",
+   "hint": "idle, read",
+   "gesture": "pop",
+   "d": "M6 4 H18 A2 2 0 0 1 20 6 V14.5 A2 2 0 0 1 18 16.5 H10.5 L6 20 V16.5 A2 2 0 0 1 4 14.5 V6 A2 2 0 0 1 6 4 Z M8.5 10.25 L11 12.75 L15.5 8.25",
+   "dot": [
+    20,
+    10
+   ],
+   "area": "M6 4 L18 4 C19.105 4 20 4.895 20 6 L20 14.5 C20 15.605 19.105 16.5 18 16.5 L10.5 16.5 L6 20 L6 16.5 C4.895 16.5 4 15.605 4 14.5 L4 6 C4 4.895 4.895 4 6 4 Z",
+   "inner": "M8.5 10.25 L11 12.75 L15.5 8.25",
+   "tags": [
+    "read",
+    "chat",
+    "sent",
+    "done"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "message-warning",
+   "group": "Communication",
+   "hint": "idle, alerted",
+   "gesture": "wobble",
+   "d": "M6 4 H18 A2 2 0 0 1 20 6 V14.5 A2 2 0 0 1 18 16.5 H10.5 L6 20 V16.5 A2 2 0 0 1 4 14.5 V6 A2 2 0 0 1 6 4 Z M12 7.5 V10.4",
+   "dot": [
+    12,
+    13.45
+   ],
+   "part": "M12 13.45 V13.46",
+   "area": "M6 4 L18 4 C19.105 4 20 4.895 20 6 L20 14.5 C20 15.605 19.105 16.5 18 16.5 L10.5 16.5 L6 20 L6 16.5 C4.895 16.5 4 15.605 4 14.5 L4 6 C4 4.895 4.895 4 6 4 Z",
+   "inner": "M12 7.5 L12 10.4 M12 13.45 L12 13.46",
+   "tags": [
+    "report",
+    "chat",
+    "alert",
+    "flag"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "bell-check",
+   "group": "Communication",
+   "hint": "idle, subscribed",
+   "gesture": "swing",
+   "d": "M4 16.5 V11 A6 6 0 0 1 16 11 V16.5 M2.5 16.5 H17.5 M8 19.5 H12 M17 5 L18.75 6.75 L22 3.5",
+   "dot": [
+    22,
+    3.5
+   ],
+   "area": "M4 16.5 L4 11 C4 7.686 6.686 5 10 5 C13.314 5 16 7.686 16 11 L16 16.5 Z",
+   "tags": [
+    "subscribed",
+    "alert",
+    "notify",
+    "done"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "shield-minus",
+   "group": "Files and privacy",
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "d": "M12 3 L19.5 6 V11.5 C19.5 16 16.3 19.5 12 21 C7.7 19.5 4.5 16 4.5 11.5 V6 Z M8.5 12 H15.5",
+   "dot": [
+    19.5,
+    6
+   ],
+   "area": "M12 3 L19.5 6 L19.5 11.5 C19.5 16 16.3 19.5 12 21 C7.7 19.5 4.5 16 4.5 11.5 L4.5 6 Z",
+   "inner": "M8.5 12 L15.5 12",
+   "tags": [
+    "remove",
+    "security",
+    "unprotect",
+    "cover"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "cloud-check",
+   "group": "Files and privacy",
+   "hint": "idle, synced",
+   "gesture": "pop",
+   "d": "M6.62 18.27 C4.23 18.38 2.2 16.52 2.09 14.12 C1.98 11.72 3.84 9.69 6.24 9.59 C6.9 7.35 8.84 5.73 11.16 5.48 C13.48 5.23 15.72 6.39 16.85 8.43 C19.57 8.46 21.75 10.68 21.73 13.4 C21.7 16.12 19.48 18.3 16.76 18.27 Z M8.5 13 L10.5 15 L14.5 11",
+   "dot": [
+    11.55,
+    5.44
+   ],
+   "area": "M6.62 18.27 C4.23 18.38 2.2 16.52 2.09 14.12 C1.98 11.72 3.84 9.69 6.24 9.59 C6.9 7.35 8.84 5.73 11.16 5.48 C13.48 5.23 15.72 6.39 16.85 8.43 C19.57 8.46 21.75 10.68 21.73 13.4 C21.7 16.12 19.48 18.3 16.76 18.27 Z",
+   "inner": "M8.5 13 L10.5 15 L14.5 11",
+   "tags": [
+    "synced",
+    "saved",
+    "backup",
+    "done"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "cloud-x",
+   "group": "Files and privacy",
+   "hint": "idle, failed",
+   "gesture": "wobble",
+   "d": "M6.62 18.27 C4.23 18.38 2.2 16.52 2.09 14.12 C1.98 11.72 3.84 9.69 6.24 9.59 C6.9 7.35 8.84 5.73 11.16 5.48 C13.48 5.23 15.72 6.39 16.85 8.43 C19.57 8.46 21.75 10.68 21.73 13.4 C21.7 16.12 19.48 18.3 16.76 18.27 Z M9.5 10.5 L14 15 M14 10.5 L9.5 15",
+   "dot": [
+    11.55,
+    5.44
+   ],
+   "area": "M6.62 18.27 C4.23 18.38 2.2 16.52 2.09 14.12 C1.98 11.72 3.84 9.69 6.24 9.59 C6.9 7.35 8.84 5.73 11.16 5.48 C13.48 5.23 15.72 6.39 16.85 8.43 C19.57 8.46 21.75 10.68 21.73 13.4 C21.7 16.12 19.48 18.3 16.76 18.27 Z",
+   "inner": "M9.5 10.5 L14 15 M14 10.5 L9.5 15",
+   "tags": [
+    "sync error",
+    "offline",
+    "failed",
+    "backup"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "x-square",
+   "group": "Interface",
+   "hint": "idle, closed",
+   "gesture": "pop",
+   "d": "M6 3.5 H18 A2.5 2.5 0 0 1 20.5 6 V18 A2.5 2.5 0 0 1 18 20.5 H6 A2.5 2.5 0 0 1 3.5 18 V6 A2.5 2.5 0 0 1 6 3.5 Z M9 9 L15 15 M15 9 L9 15",
+   "dot": [
+    20.5,
+    12
+   ],
+   "area": "M6 3.5 L18 3.5 C19.381 3.5 20.5 4.619 20.5 6 L20.5 18 C20.5 19.381 19.381 20.5 18 20.5 L6 20.5 C4.619 20.5 3.5 19.381 3.5 18 L3.5 6 C3.5 4.619 4.619 3.5 6 3.5 Z",
+   "inner": "M9 9 L15 15 M15 9 L9 15",
+   "tags": [
+    "close",
+    "cancel",
+    "remove",
+    "delete"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "play-square",
+   "group": "Media",
+   "hint": "idle, playing",
+   "gesture": "pop",
+   "d": "M6 3.5 H18 A2.5 2.5 0 0 1 20.5 6 V18 A2.5 2.5 0 0 1 18 20.5 H6 A2.5 2.5 0 0 1 3.5 18 V6 A2.5 2.5 0 0 1 6 3.5 Z M10 8.5 L15.5 12 L10 15.5 Z",
+   "dot": [
+    20.5,
+    12
+   ],
+   "area": "M6 3.5 L18 3.5 C19.381 3.5 20.5 4.619 20.5 6 L20.5 18 C20.5 19.381 19.381 20.5 18 20.5 L6 20.5 C4.619 20.5 3.5 19.381 3.5 18 L3.5 6 C3.5 4.619 4.619 3.5 6 3.5 Z",
+   "inner": "M10 8.5 L15.5 12 L10 15.5 Z",
+   "tags": [
+    "video",
+    "start",
+    "watch",
+    "player"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "terminal-square",
+   "group": "Development",
+   "hint": "idle, running",
+   "gesture": "blink",
+   "d": "M6 3.5 H18 A2.5 2.5 0 0 1 20.5 6 V18 A2.5 2.5 0 0 1 18 20.5 H6 A2.5 2.5 0 0 1 3.5 18 V6 A2.5 2.5 0 0 1 6 3.5 Z M7.5 9 L10.5 12 L7.5 15 M13 15 H16.5",
+   "dot": [
+    20.5,
+    12
+   ],
+   "area": "M6 3.5 L18 3.5 C19.381 3.5 20.5 4.619 20.5 6 L20.5 18 C20.5 19.381 19.381 20.5 18 20.5 L6 20.5 C4.619 20.5 3.5 19.381 3.5 18 L3.5 6 C3.5 4.619 4.619 3.5 6 3.5 Z",
+   "inner": "M7.5 9 L10.5 12 L7.5 15 M13 15 L16.5 15",
+   "tags": [
+    "console",
+    "shell",
+    "command",
+    "cli"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "more-circle",
+   "group": "Interface",
+   "hint": "idle, opened",
+   "gesture": "pop",
+   "d": "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18Z M8 12 V12.01 M12 12 V12.01",
+   "dot": [
+    16,
+    12
+   ],
+   "part": "M16 12 V12.01",
+   "area": "M12 3 C16.971 3 21 7.029 21 12 C21 16.971 16.971 21 12 21 C7.029 21 3 16.971 3 12 C3 7.029 7.029 3 12 3 Z",
+   "inner": "M8 12 L8 12.01 M12 12 L12 12.01 M16 12 L16 12.01",
+   "tags": [
+    "options",
+    "menu",
+    "more",
+    "ellipsis"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "user-circle",
+   "group": "Communication",
+   "hint": "idle, active",
+   "gesture": "pop",
+   "d": "M12 3a9 9 0 1 1 0 18a9 9 0 1 1 0-18Z M6.34 19 A6 6 0 0 1 17.66 19 M12 6.05 A2.9 2.9 0 1 1 12 11.85 A2.9 2.9 0 1 1 12 6.05 Z",
+   "dot": [
+    18.36,
+    5.64
+   ],
+   "area": "M12 3 C16.971 3 21 7.029 21 12 C21 16.971 16.971 21 12 21 C7.029 21 3 16.971 3 12 C3 7.029 7.029 3 12 3 Z",
+   "inner": "M6.34 19 C7.185 16.598 9.454 14.991 12 14.991 C14.546 14.991 16.815 16.598 17.66 19 M12 6.05 C13.602 6.05 14.9 7.348 14.9 8.95 C14.9 10.552 13.602 11.85 12 11.85 C10.398 11.85 9.1 10.552 9.1 8.95 C9.1 7.348 10.398 6.05 12 6.05 Z",
+   "tags": [
+    "account",
+    "profile",
+    "avatar",
+    "person"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "phone-missed",
+   "group": "Communication",
+   "hint": "idle, missed",
+   "gesture": "wobble",
+   "d": "M5 4 H8.5 L10 8.5 L7.8 10 A11 11 0 0 0 14 16.2 L15.5 14 L20 15.5 V19 A1.5 1.5 0 0 1 18.5 20.5 A15.5 15.5 0 0 1 3.5 5.5 A1.5 1.5 0 0 1 5 4 Z M16 3.5 L21 8.5 M21 3.5 L16 8.5",
+   "dot": [
+    21,
+    3.5
+   ],
+   "area": "M5 4 L8.5 4 L10 8.5 L7.8 10 C8.918 12.837 11.163 15.082 14 16.2 L15.5 14 L20 15.5 L20 19 C20 19.828 19.328 20.5 18.5 20.5 C10.326 20.24 3.76 13.674 3.5 5.5 C3.5 4.672 4.172 4 5 4 Z",
+   "tags": [
+    "missed call",
+    "call",
+    "unanswered",
+    "ring"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "phone-forwarded",
+   "group": "Communication",
+   "hint": "idle, forwarded",
+   "gesture": "nudge",
+   "d": "M5 4 H8.5 L10 8.5 L7.8 10 A11 11 0 0 0 14 16.2 L15.5 14 L20 15.5 V19 A1.5 1.5 0 0 1 18.5 20.5 A15.5 15.5 0 0 1 3.5 5.5 A1.5 1.5 0 0 1 5 4 Z M15 6 H21 M18.5 3.5 L21 6 L18.5 8.5",
+   "dot": [
+    15,
+    6
+   ],
+   "area": "M5 4 L8.5 4 L10 8.5 L7.8 10 C8.918 12.837 11.163 15.082 14 16.2 L15.5 14 L20 15.5 L20 19 C20 19.828 19.328 20.5 18.5 20.5 C10.326 20.24 3.76 13.674 3.5 5.5 C3.5 4.672 4.172 4 5 4 Z",
+   "tags": [
+    "forward call",
+    "call",
+    "divert",
+    "transfer"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "bookmark-check",
+   "group": "Interface",
+   "hint": "idle, saved",
+   "gesture": "pop",
+   "d": "M6.5 3.5 H17.5 V20.5 L12 16.5 L6.5 20.5 Z M9.5 9.5 L11.5 11.5 L14.5 8",
+   "dot": [
+    17.5,
+    3.5
+   ],
+   "area": "M6.5 3.5 L17.5 3.5 L17.5 20.5 L12 16.5 L6.5 20.5 Z",
+   "inner": "M9.5 9.5 L11.5 11.5 L14.5 8",
+   "tags": [
+    "saved",
+    "done",
+    "favourite",
+    "read"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "bookmark-minus",
+   "group": "Interface",
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "d": "M6.5 3.5 H17.5 V20.5 L12 16.5 L6.5 20.5 Z M9.5 9.5 H14.5",
+   "dot": [
+    17.5,
+    3.5
+   ],
+   "area": "M6.5 3.5 L17.5 3.5 L17.5 20.5 L12 16.5 L6.5 20.5 Z",
+   "inner": "M9.5 9.5 L14.5 9.5",
+   "tags": [
+    "unsave",
+    "remove",
+    "favourite",
+    "delete"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "bookmark-x",
+   "group": "Interface",
+   "hint": "idle, removed",
+   "gesture": "wobble",
+   "d": "M6.5 3.5 H17.5 V20.5 L12 16.5 L6.5 20.5 Z M10 7.5 L14 11.5 M14 7.5 L10 11.5",
+   "dot": [
+    17.5,
+    3.5
+   ],
+   "area": "M6.5 3.5 L17.5 3.5 L17.5 20.5 L12 16.5 L6.5 20.5 Z",
+   "inner": "M10 7.5 L14 11.5 M14 7.5 L10 11.5",
+   "tags": [
+    "unsave",
+    "remove",
+    "favourite",
+    "delete"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }
