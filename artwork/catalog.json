@@ -15300,6 +15300,102 @@
    "hint": "idle, bubbling",
    "gesture": "rise",
    "status": "draft"
+  },
+  "lantern": {
+   "category": "Everyday",
+   "tags": [
+    "light",
+    "lamp",
+    "camp",
+    "glow"
+   ],
+   "hint": "idle, glowing",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "protractor": {
+   "category": "Science and school",
+   "tags": [
+    "angle",
+    "geometry",
+    "measure",
+    "math"
+   ],
+   "hint": "idle, measuring",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "jellyfish": {
+   "category": "Animals",
+   "tags": [
+    "sea",
+    "sting",
+    "ocean",
+    "bloom"
+   ],
+   "hint": "idle, floating",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "bubble-tea": {
+   "category": "Food and drink",
+   "tags": [
+    "boba",
+    "tea",
+    "drink",
+    "pearls"
+   ],
+   "hint": "idle, sipping",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "cocktail-shaker": {
+   "category": "Food and drink",
+   "tags": [
+    "bar",
+    "mix",
+    "drink",
+    "shake"
+   ],
+   "hint": "idle, shaking",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "dumpling": {
+   "category": "Food and drink",
+   "tags": [
+    "dim-sum",
+    "gyoza",
+    "steamed",
+    "dough"
+   ],
+   "hint": "idle, steaming",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "coconut": {
+   "category": "Food and drink",
+   "tags": [
+    "tropical",
+    "fruit",
+    "drink",
+    "shell"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "cube": {
+   "category": "Science and school",
+   "tags": [
+    "3d",
+    "box",
+    "shape",
+    "geometry"
+   ],
+   "hint": "idle, turning",
+   "gesture": "spin",
+   "status": "draft"
   }
  }
 }
