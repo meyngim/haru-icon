@@ -1,3 +1,5 @@
+import 'dart:convert';
+import 'dart:io';
 import 'dart:typed_data';
 import 'dart:ui' as ui;
 
@@ -45,7 +47,10 @@ void main() {
     });
 
     test('every icon gesture exists', () {
-      expect(Haruicon.all, hasLength(50));
+      // Every approved icon in icons/icons.json, however many there are.
+      final Map<String, dynamic> data = jsonDecode(
+          File('../../icons/icons.json').readAsStringSync()) as Map<String, dynamic>;
+      expect(Haruicon.all, hasLength((data['icons'] as List<dynamic>).length));
       for (final HaruiconData icon in Haruicon.all.values) {
         expect(haruiconAnimations.containsKey(icon.gesture), isTrue,
             reason: icon.name);
