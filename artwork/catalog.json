@@ -5754,6 +5754,318 @@
    "hint": "idle, active",
    "gesture": "spin",
    "status": "draft"
+  },
+  "ring": {
+   "category": "Everyday",
+   "tags": [
+    "wedding",
+    "jewellery",
+    "engagement",
+    "diamond"
+   ],
+   "hint": "idle, sparkling",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "balloon": {
+   "category": "Everyday",
+   "tags": [
+    "party",
+    "birthday",
+    "celebrate",
+    "float"
+   ],
+   "hint": "idle, floating",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "mailbox": {
+   "category": "Communication",
+   "tags": [
+    "post",
+    "letters",
+    "delivery",
+    "inbox"
+   ],
+   "hint": "idle, delivered",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "tea": {
+   "category": "Everyday",
+   "tags": [
+    "cup",
+    "drink",
+    "hot",
+    "break"
+   ],
+   "hint": "idle, steaming",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "martini": {
+   "category": "Everyday",
+   "tags": [
+    "cocktail",
+    "drink",
+    "bar",
+    "party"
+   ],
+   "hint": "idle, cheers",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "bottle": {
+   "category": "Everyday",
+   "tags": [
+    "drink",
+    "water",
+    "glass",
+    "container"
+   ],
+   "hint": "idle, poured",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "cake-slice": {
+   "category": "Everyday",
+   "tags": [
+    "dessert",
+    "birthday",
+    "sweet",
+    "party"
+   ],
+   "hint": "idle, served",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "popsicle": {
+   "category": "Everyday",
+   "tags": [
+    "ice lolly",
+    "summer",
+    "dessert",
+    "cold"
+   ],
+   "hint": "idle, melting",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "watermelon": {
+   "category": "Everyday",
+   "tags": [
+    "fruit",
+    "summer",
+    "slice",
+    "food"
+   ],
+   "hint": "idle, sliced",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "burger": {
+   "category": "Everyday",
+   "tags": [
+    "food",
+    "fast food",
+    "meal",
+    "takeaway"
+   ],
+   "hint": "idle, served",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "noodles": {
+   "category": "Everyday",
+   "tags": [
+    "ramen",
+    "bowl",
+    "asian",
+    "meal"
+   ],
+   "hint": "idle, served",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "skateboard": {
+   "category": "Everyday",
+   "tags": [
+    "sport",
+    "skate",
+    "ride",
+    "street"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "piano": {
+   "category": "Media",
+   "tags": [
+    "keys",
+    "music",
+    "instrument",
+    "keyboard"
+   ],
+   "hint": "idle, playing",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "metronome": {
+   "category": "Media",
+   "tags": [
+    "tempo",
+    "rhythm",
+    "music",
+    "beat"
+   ],
+   "hint": "idle, ticking",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "list-music": {
+   "category": "Media",
+   "tags": [
+    "playlist",
+    "queue",
+    "songs",
+    "music"
+   ],
+   "hint": "idle, playing",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "orbit": {
+   "category": "Nature",
+   "tags": [
+    "space",
+    "planet",
+    "satellite",
+    "galaxy"
+   ],
+   "hint": "idle, orbiting",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "sim-card": {
+   "category": "Devices",
+   "tags": [
+    "mobile",
+    "carrier",
+    "phone",
+    "chip"
+   ],
+   "hint": "idle, connected",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "outlet": {
+   "category": "Devices",
+   "tags": [
+    "socket",
+    "power",
+    "plug",
+    "electric"
+   ],
+   "hint": "idle, powered",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "solar-panel": {
+   "category": "Devices",
+   "tags": [
+    "solar",
+    "energy",
+    "renewable",
+    "power"
+   ],
+   "hint": "idle, charging",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "stairs": {
+   "category": "Places",
+   "tags": [
+    "steps",
+    "up",
+    "floor",
+    "climb"
+   ],
+   "hint": "idle, climbing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "elevator": {
+   "category": "Places",
+   "tags": [
+    "lift",
+    "floor",
+    "up",
+    "down"
+   ],
+   "hint": "idle, moving",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "brick-wall": {
+   "category": "Places",
+   "tags": [
+    "wall",
+    "firewall",
+    "build",
+    "bricks"
+   ],
+   "hint": "idle, built",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "hard-hat": {
+   "category": "Places",
+   "tags": [
+    "construction",
+    "safety",
+    "helmet",
+    "work"
+   ],
+   "hint": "idle, working",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "shovel": {
+   "category": "Nature",
+   "tags": [
+    "dig",
+    "garden",
+    "spade",
+    "tool"
+   ],
+   "hint": "idle, digging",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "nut": {
+   "category": "Development",
+   "tags": [
+    "hardware",
+    "bolt",
+    "fix",
+    "build"
+   ],
+   "hint": "idle, tightening",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "mountain-snow": {
+   "category": "Nature",
+   "tags": [
+    "peak",
+    "alpine",
+    "snow",
+    "hiking"
+   ],
+   "hint": "idle, active",
+   "gesture": "rise",
+   "status": "draft"
   }
  }
 }

@@ -11075,6 +11075,591 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "ring",
+   "group": "Everyday",
+   "hint": "idle, sparkling",
+   "gesture": "pop",
+   "d": "M9.5 6.5 L12 3.5 L14.5 6.5 L12 9 Z M12 9 A6 6 0 1 1 12 21 A6 6 0 1 1 12 9 Z",
+   "dot": [
+    12,
+    3.5
+   ],
+   "area": "M9.5 6.5 L12 3.5 L14.5 6.5 L12 9 Z M12 9 C15.314 9 18 11.686 18 15 C18 18.314 15.314 21 12 21 C8.686 21 6 18.314 6 15 C6 11.686 8.686 9 12 9 Z",
+   "tags": [
+    "wedding",
+    "jewellery",
+    "engagement",
+    "diamond"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "balloon",
+   "group": "Everyday",
+   "hint": "idle, floating",
+   "gesture": "fly",
+   "d": "M12 16 C7.5 16 5.5 12 5.5 9 A6.5 6.5 0 0 1 18.5 9 C18.5 12 16.5 16 12 16 Z M12 16 C10.5 18 13.5 19.5 12 21.5",
+   "dot": [
+    18.5,
+    9
+   ],
+   "area": "M12 16 C7.5 16 5.5 12 5.5 9 C5.5 5.41 8.41 2.5 12 2.5 C15.59 2.5 18.5 5.41 18.5 9 C18.5 12 16.5 16 12 16 Z",
+   "tags": [
+    "party",
+    "birthday",
+    "celebrate",
+    "float"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "mailbox",
+   "group": "Communication",
+   "hint": "idle, delivered",
+   "gesture": "drop",
+   "d": "M3 17 V11 A4.5 4.5 0 0 1 12 11 V17 Z M7.5 6.5 H16 A4.5 4.5 0 0 1 20.5 11 V17 H12 M16 11 V3 M16 17 V21",
+   "dot": [
+    16,
+    3
+   ],
+   "area": "M3 17 L3 11 C3 8.515 5.015 6.5 7.5 6.5 C9.985 6.5 12 8.515 12 11 L12 17 Z",
+   "tags": [
+    "post",
+    "letters",
+    "delivery",
+    "inbox"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "tea",
+   "group": "Everyday",
+   "hint": "idle, steaming",
+   "gesture": "rise",
+   "d": "M5 9 H17 V15 A5 5 0 0 1 12 20 H10 A5 5 0 0 1 5 15 Z M17 10.5 H18.5 A2.5 2.5 0 0 1 18.5 15.5 H17 M9 3.5 V6 M13 3.5 V6",
+   "dot": [
+    13,
+    3.5
+   ],
+   "area": "M5 9 L17 9 L17 15 C17 17.761 14.761 20 12 20 L10 20 C7.239 20 5 17.761 5 15 Z",
+   "tags": [
+    "cup",
+    "drink",
+    "hot",
+    "break"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "martini",
+   "group": "Everyday",
+   "hint": "idle, cheers",
+   "gesture": "tilt",
+   "d": "M4.5 4 H19.5 L12 12 Z M12 12 V20 M8 20 H16",
+   "dot": [
+    19.5,
+    4
+   ],
+   "area": "M4.5 4 L19.5 4 L12 12 Z",
+   "tags": [
+    "cocktail",
+    "drink",
+    "bar",
+    "party"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "bottle",
+   "group": "Everyday",
+   "hint": "idle, poured",
+   "gesture": "tilt",
+   "d": "M10 3 H14 M10.5 3 V6.5 L8 9.5 V19.5 A1.5 1.5 0 0 0 9.5 21 H14.5 A1.5 1.5 0 0 0 16 19.5 V9.5 L13.5 6.5 V3 M8 13 H16",
+   "dot": [
+    16,
+    16
+   ],
+   "tags": [
+    "drink",
+    "water",
+    "glass",
+    "container"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "cake-slice",
+   "group": "Everyday",
+   "hint": "idle, served",
+   "gesture": "drop",
+   "d": "M3.5 20 V12 L20.5 7.5 V20 Z M3.5 15.5 H20.5",
+   "dot": [
+    17,
+    4.4
+   ],
+   "part": "M17 4.4 V4.41",
+   "area": "M3.5 20 L3.5 12 L20.5 7.5 L20.5 20 Z",
+   "inner": "M3.5 15.5 L20.5 15.5",
+   "tags": [
+    "dessert",
+    "birthday",
+    "sweet",
+    "party"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "popsicle",
+   "group": "Everyday",
+   "hint": "idle, melting",
+   "gesture": "wobble",
+   "d": "M7.5 16 V7 A4.5 4.5 0 0 1 16.5 7 V16 Z M12 16 V21.5",
+   "dot": [
+    12,
+    21.5
+   ],
+   "area": "M7.5 16 L7.5 7 C7.5 4.515 9.515 2.5 12 2.5 C14.485 2.5 16.5 4.515 16.5 7 L16.5 16 Z",
+   "tags": [
+    "ice lolly",
+    "summer",
+    "dessert",
+    "cold"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "watermelon",
+   "group": "Everyday",
+   "hint": "idle, sliced",
+   "gesture": "tilt",
+   "d": "M2.5 8 A9.5 9.5 0 0 0 21.5 8 Z M5.5 8 A6.5 6.5 0 0 0 18.5 8",
+   "dot": [
+    12,
+    11.25
+   ],
+   "part": "M12 11.25 V11.26",
+   "area": "M2.5 8 C2.5 13.247 6.753 17.5 12 17.5 C17.247 17.5 21.5 13.247 21.5 8 Z",
+   "inner": "M5.5 8 C5.5 11.59 8.41 14.5 12 14.5 C15.59 14.5 18.5 11.59 18.5 8 M12 11.25 L12 11.26",
+   "tags": [
+    "fruit",
+    "summer",
+    "slice",
+    "food"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "burger",
+   "group": "Everyday",
+   "hint": "idle, served",
+   "gesture": "drop",
+   "d": "M20 10.5 A8 7 0 0 0 4 10.5 Z M3.5 14 H20.5 M4.5 17.5 H19.5 V18.5 A2 2 0 0 1 17.5 20.5 H6.5 A2 2 0 0 1 4.5 18.5 Z",
+   "dot": [
+    12,
+    3.5
+   ],
+   "area": "M20 10.5 C20 6.634 16.418 3.5 12 3.5 C7.582 3.5 4 6.634 4 10.5 Z M4.5 17.5 L19.5 17.5 L19.5 18.5 C19.5 19.605 18.605 20.5 17.5 20.5 L6.5 20.5 C5.395 20.5 4.5 19.605 4.5 18.5 Z",
+   "tags": [
+    "food",
+    "fast food",
+    "meal",
+    "takeaway"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "noodles",
+   "group": "Everyday",
+   "hint": "idle, served",
+   "gesture": "rise",
+   "d": "M3 11.5 H21 A9 9 0 0 1 3 11.5 Z M14 8.5 L20 2.5 M9.5 8.5 L15.5 2.5",
+   "dot": [
+    20,
+    2.5
+   ],
+   "area": "M3 11.5 L21 11.5 C21 16.471 16.971 20.5 12 20.5 C7.029 20.5 3 16.471 3 11.5 Z",
+   "tags": [
+    "ramen",
+    "bowl",
+    "asian",
+    "meal"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "skateboard",
+   "group": "Everyday",
+   "hint": "idle, rolling",
+   "gesture": "nudge",
+   "d": "M3 11 C3 13 4.5 13.5 6 13.5 H18 C19.5 13.5 21 13 21 11 M7.5 16.5 A2 2 0 1 1 7.5 20.5 A2 2 0 1 1 7.5 16.5 Z M16.5 16.5 A2 2 0 1 1 16.5 20.5 A2 2 0 1 1 16.5 16.5 Z",
+   "dot": [
+    21,
+    11
+   ],
+   "area": "M7.5 16.5 C8.605 16.5 9.5 17.395 9.5 18.5 C9.5 19.605 8.605 20.5 7.5 20.5 C6.395 20.5 5.5 19.605 5.5 18.5 C5.5 17.395 6.395 16.5 7.5 16.5 Z M16.5 16.5 C17.605 16.5 18.5 17.395 18.5 18.5 C18.5 19.605 17.605 20.5 16.5 20.5 C15.395 20.5 14.5 19.605 14.5 18.5 C14.5 17.395 15.395 16.5 16.5 16.5 Z",
+   "tags": [
+    "sport",
+    "skate",
+    "ride",
+    "street"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "piano",
+   "group": "Media",
+   "hint": "idle, playing",
+   "gesture": "beat",
+   "d": "M5 4 H19 A2 2 0 0 1 21 6 V18 A2 2 0 0 1 19 20 H5 A2 2 0 0 1 3 18 V6 A2 2 0 0 1 5 4 Z M3 13 H21 M8 4 V13 M12 4 V13 M16 4 V13",
+   "dot": [
+    21,
+    16.5
+   ],
+   "area": "M5 4 L19 4 C20.105 4 21 4.895 21 6 L21 18 C21 19.105 20.105 20 19 20 L5 20 C3.895 20 3 19.105 3 18 L3 6 C3 4.895 3.895 4 5 4 Z",
+   "inner": "M3 13 L21 13 M8 4 L8 13 M12 4 L12 13 M16 4 L16 13",
+   "tags": [
+    "keys",
+    "music",
+    "instrument",
+    "keyboard"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "metronome",
+   "group": "Media",
+   "hint": "idle, ticking",
+   "gesture": "swing",
+   "d": "M8 21 L10.5 3.5 H13.5 L16 21 Z M12 16 L17 8",
+   "dot": [
+    17,
+    8
+   ],
+   "area": "M8 21 L10.5 3.5 L13.5 3.5 L16 21 Z",
+   "cross": "M12 16 L17 8",
+   "tags": [
+    "tempo",
+    "rhythm",
+    "music",
+    "beat"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "list-music",
+   "group": "Media",
+   "hint": "idle, playing",
+   "gesture": "beat",
+   "d": "M4 6 H15 M4 11 H15 M4 16 H11 M18 17 V8.5 M16 15 A2 2 0 1 1 16 19 A2 2 0 1 1 16 15 Z",
+   "dot": [
+    18,
+    8.5
+   ],
+   "area": "M16 15 C17.105 15 18 15.895 18 17 C18 18.105 17.105 19 16 19 C14.895 19 14 18.105 14 17 C14 15.895 14.895 15 16 15 Z",
+   "tags": [
+    "playlist",
+    "queue",
+    "songs",
+    "music"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "orbit",
+   "group": "Nature",
+   "hint": "idle, orbiting",
+   "gesture": "spin",
+   "d": "M12 3.5 A8.5 8.5 0 1 1 12 20.5 A8.5 8.5 0 1 1 12 3.5 Z M12 9 A3 3 0 1 1 12 15 A3 3 0 1 1 12 9 Z",
+   "dot": [
+    18.01,
+    5.99
+   ],
+   "part": "M18.01 3.99 A2 2 0 1 1 18.01 7.99 A2 2 0 1 1 18.01 3.99 Z",
+   "area": "M12 3.5 C16.694 3.5 20.5 7.306 20.5 12 C20.5 16.694 16.694 20.5 12 20.5 C7.306 20.5 3.5 16.694 3.5 12 C3.5 7.306 7.306 3.5 12 3.5 Z M18.01 3.99 C19.115 3.99 20.01 4.885 20.01 5.99 C20.01 7.095 19.115 7.99 18.01 7.99 C16.905 7.99 16.01 7.095 16.01 5.99 C16.01 4.885 16.905 3.99 18.01 3.99 Z",
+   "inner": "M12 9 C13.657 9 15 10.343 15 12 C15 13.657 13.657 15 12 15 C10.343 15 9 13.657 9 12 C9 10.343 10.343 9 12 9 Z",
+   "tags": [
+    "space",
+    "planet",
+    "satellite",
+    "galaxy"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "sim-card",
+   "group": "Devices",
+   "hint": "idle, connected",
+   "gesture": "pop",
+   "d": "M8 3.5 H15.5 L19 7 V19 A1.5 1.5 0 0 1 17.5 20.5 H6.5 A1.5 1.5 0 0 1 5 19 V5 A1.5 1.5 0 0 1 6.5 3.5 Z M9.5 11 H14.5 A1 1 0 0 1 15.5 12 V16 A1 1 0 0 1 14.5 17 H9.5 A1 1 0 0 1 8.5 16 V12 A1 1 0 0 1 9.5 11 Z",
+   "dot": [
+    19,
+    14
+   ],
+   "area": "M8 3.5 L15.5 3.5 L19 7 L19 19 C19 19.828 18.328 20.5 17.5 20.5 L6.5 20.5 C5.672 20.5 5 19.828 5 19 L5 5 C5 4.172 5.672 3.5 6.5 3.5 Z",
+   "inner": "M9.5 11 L14.5 11 C15.052 11 15.5 11.448 15.5 12 L15.5 16 C15.5 16.552 15.052 17 14.5 17 L9.5 17 C8.948 17 8.5 16.552 8.5 16 L8.5 12 C8.5 11.448 8.948 11 9.5 11 Z",
+   "tags": [
+    "mobile",
+    "carrier",
+    "phone",
+    "chip"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "outlet",
+   "group": "Devices",
+   "hint": "idle, powered",
+   "gesture": "beat",
+   "d": "M6 3.5 H18 A2.5 2.5 0 0 1 20.5 6 V18 A2.5 2.5 0 0 1 18 20.5 H6 A2.5 2.5 0 0 1 3.5 18 V6 A2.5 2.5 0 0 1 6 3.5 Z M9.5 9 V12 M14.5 9 V12",
+   "dot": [
+    12,
+    16
+   ],
+   "part": "M12 16 V16.01",
+   "area": "M6 3.5 L18 3.5 C19.381 3.5 20.5 4.619 20.5 6 L20.5 18 C20.5 19.381 19.381 20.5 18 20.5 L6 20.5 C4.619 20.5 3.5 19.381 3.5 18 L3.5 6 C3.5 4.619 4.619 3.5 6 3.5 Z",
+   "inner": "M9.5 9 L9.5 12 M14.5 9 L14.5 12 M12 16 L12 16.01",
+   "tags": [
+    "socket",
+    "power",
+    "plug",
+    "electric"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "solar-panel",
+   "group": "Devices",
+   "hint": "idle, charging",
+   "gesture": "rise",
+   "d": "M4 4 H20 L21.5 15 H2.5 Z M12 4 V15 M3.25 9.5 H20.75 M12 15 V20.5 M8.5 20.5 H15.5",
+   "dot": [
+    20,
+    4
+   ],
+   "area": "M4 4 L20 4 L21.5 15 L2.5 15 Z",
+   "inner": "M12 4 L12 15 M3.25 9.5 L20.75 9.5",
+   "tags": [
+    "solar",
+    "energy",
+    "renewable",
+    "power"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "stairs",
+   "group": "Places",
+   "hint": "idle, climbing",
+   "gesture": "rise",
+   "d": "M3 20.5 H8 V15.5 H13 V10.5 H18 V5.5 H21",
+   "dot": [
+    21,
+    5.5
+   ],
+   "tags": [
+    "steps",
+    "up",
+    "floor",
+    "climb"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "elevator",
+   "group": "Places",
+   "hint": "idle, moving",
+   "gesture": "rise",
+   "d": "M6 3 H18 A2 2 0 0 1 20 5 V19 A2 2 0 0 1 18 21 H6 A2 2 0 0 1 4 19 V5 A2 2 0 0 1 6 3 Z M9 9.5 L12 6.5 L15 9.5 M9 14.5 L12 17.5 L15 14.5",
+   "dot": [
+    20,
+    12
+   ],
+   "area": "M6 3 L18 3 C19.105 3 20 3.895 20 5 L20 19 C20 20.105 19.105 21 18 21 L6 21 C4.895 21 4 20.105 4 19 L4 5 C4 3.895 4.895 3 6 3 Z",
+   "inner": "M9 9.5 L12 6.5 L15 9.5 M9 14.5 L12 17.5 L15 14.5",
+   "tags": [
+    "lift",
+    "floor",
+    "up",
+    "down"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "brick-wall",
+   "group": "Places",
+   "hint": "idle, built",
+   "gesture": "pop",
+   "d": "M5 4 H19 A2 2 0 0 1 21 6 V18 A2 2 0 0 1 19 20 H5 A2 2 0 0 1 3 18 V6 A2 2 0 0 1 5 4 Z M3 9.5 H21 M3 14.5 H21 M12 4 V9.5 M8 9.5 V14.5 M16 9.5 V14.5 M12 14.5 V20",
+   "dot": [
+    21,
+    12
+   ],
+   "area": "M5 4 L19 4 C20.105 4 21 4.895 21 6 L21 18 C21 19.105 20.105 20 19 20 L5 20 C3.895 20 3 19.105 3 18 L3 6 C3 4.895 3.895 4 5 4 Z",
+   "inner": "M3 9.5 L21 9.5 M3 14.5 L21 14.5 M12 4 L12 9.5 M8 9.5 L8 14.5 M16 9.5 L16 14.5 M12 14.5 L12 20",
+   "tags": [
+    "wall",
+    "firewall",
+    "build",
+    "bricks"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "hard-hat",
+   "group": "Places",
+   "hint": "idle, working",
+   "gesture": "drop",
+   "d": "M4 17 A8 8 0 0 1 20 17 M2.5 17 H21.5 M9.5 9.4 V13 M14.5 9.4 V13",
+   "dot": [
+    12,
+    9
+   ],
+   "tags": [
+    "construction",
+    "safety",
+    "helmet",
+    "work"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "shovel",
+   "group": "Nature",
+   "hint": "idle, digging",
+   "gesture": "tilt",
+   "d": "M12 3 V12 M10 3 H14 M8.5 12 H15.5 V16 A3.5 3.5 0 0 1 8.5 16 Z",
+   "dot": [
+    14,
+    3
+   ],
+   "area": "M8.5 12 L15.5 12 L15.5 16 C15.5 17.933 13.933 19.5 12 19.5 C10.067 19.5 8.5 17.933 8.5 16 Z",
+   "tags": [
+    "dig",
+    "garden",
+    "spade",
+    "tool"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "nut",
+   "group": "Development",
+   "hint": "idle, tightening",
+   "gesture": "spin",
+   "d": "M12 3 L19.79 7.5 L19.79 16.5 L12 21 L4.21 16.5 L4.21 7.5 Z M12 8.5 A3.5 3.5 0 1 1 12 15.5 A3.5 3.5 0 1 1 12 8.5 Z",
+   "dot": [
+    19.79,
+    12
+   ],
+   "area": "M12 3 L19.79 7.5 L19.79 16.5 L12 21 L4.21 16.5 L4.21 7.5 Z",
+   "inner": "M12 8.5 C13.933 8.5 15.5 10.067 15.5 12 C15.5 13.933 13.933 15.5 12 15.5 C10.067 15.5 8.5 13.933 8.5 12 C8.5 10.067 10.067 8.5 12 8.5 Z",
+   "tags": [
+    "hardware",
+    "bolt",
+    "fix",
+    "build"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "mountain-snow",
+   "group": "Nature",
+   "hint": "idle, active",
+   "gesture": "rise",
+   "d": "M3 19.5 L9.5 8 L13.5 14.5 L15.5 11.5 L21 19.5 Z M7.24 12 L8.75 13.25 L10.25 12 L11.96 12",
+   "dot": [
+    17.5,
+    5.5
+   ],
+   "area": "M3 19.5 L9.5 8 L13.5 14.5 L15.5 11.5 L21 19.5 Z",
+   "cross": "M7.24 12 L8.75 13.25 L10.25 12 L11.96 12",
+   "tags": [
+    "peak",
+    "alpine",
+    "snow",
+    "hiking"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }
