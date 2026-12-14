@@ -102,3 +102,61 @@ export const CalendarIcon = /* @__PURE__ */ createHaruicon(icons['calendar']);
 export const ClockIcon = /* @__PURE__ */ createHaruicon(icons['clock']);
 /** Everyday: idle, paid. Gesture: nudge. */
 export const CardIcon = /* @__PURE__ */ createHaruicon(icons['card']);
+/** Interface: idle, active. Gesture: pop. */
+export const CircleIcon = /* @__PURE__ */ createHaruicon(icons['circle']);
+/** Interface: idle, active. Gesture: pop. */
+export const SquareIcon = /* @__PURE__ */ createHaruicon(icons['square']);
+/** Interface: idle, active. Gesture: pop. */
+export const TriangleIcon = /* @__PURE__ */ createHaruicon(icons['triangle']);
+/** Interface: idle, active. Gesture: spin. */
+export const HexagonIcon = /* @__PURE__ */ createHaruicon(icons['hexagon']);
+/** Interface: idle, scanned. Gesture: pop. */
+export const QrCodeIcon = /* @__PURE__ */ createHaruicon(icons['qr-code']);
+/** Places: idle, open. Gesture: swing. */
+export const DoorIcon = /* @__PURE__ */ createHaruicon(icons['door']);
+/** Navigation: idle, turned. Gesture: back. */
+export const CornerUpLeftIcon = /* @__PURE__ */ createHaruicon(icons['corner-up-left']);
+/** Everyday: idle, poured. Gesture: tilt. */
+export const WineIcon = /* @__PURE__ */ createHaruicon(icons['wine']);
+/** Everyday: idle, on. Gesture: swing. */
+export const LampIcon = /* @__PURE__ */ createHaruicon(icons['lamp']);
+/** Everyday: idle, crowned. Gesture: rise. */
+export const CrownIcon = /* @__PURE__ */ createHaruicon(icons['crown']);
+/** Everyday: idle, shining. Gesture: pop. */
+export const GemIcon = /* @__PURE__ */ createHaruicon(icons['gem']);
+/** Everyday: idle, measuring. Gesture: nudge. */
+export const RulerIcon = /* @__PURE__ */ createHaruicon(icons['ruler']);
+/** Everyday: idle, painting. Gesture: wobble. */
+export const PaletteIcon = /* @__PURE__ */ createHaruicon(icons['palette']);
+/** Media: idle, playing. Gesture: beat. */
+export const SpeakerIcon = /* @__PURE__ */ createHaruicon(icons['speaker']);
+/** Media: idle, playing. Gesture: spin. */
+export const CassetteIcon = /* @__PURE__ */ createHaruicon(icons['cassette']);
+/** Communication: idle, new. Gesture: pop. */
+export const VoicemailIcon = /* @__PURE__ */ createHaruicon(icons['voicemail']);
+/** Places: idle, moving. Gesture: nudge. */
+export const TrainIcon = /* @__PURE__ */ createHaruicon(icons['train']);
+/** Places: idle, sailing. Gesture: tilt. */
+export const ShipIcon = /* @__PURE__ */ createHaruicon(icons['ship']);
+/** Places: idle, open. Gesture: pop. */
+export const HospitalIcon = /* @__PURE__ */ createHaruicon(icons['hospital']);
+/** Places: idle, filling. Gesture: drop. */
+export const FuelIcon = /* @__PURE__ */ createHaruicon(icons['fuel']);
+/** Places: idle, parked. Gesture: pop. */
+export const ParkingIcon = /* @__PURE__ */ createHaruicon(icons['parking']);
+/** Weather: idle, spinning. Gesture: wobble. */
+export const TornadoIcon = /* @__PURE__ */ createHaruicon(icons['tornado']);
+/** Health: idle, listening. Gesture: swing. */
+export const StethoscopeIcon = /* @__PURE__ */ createHaruicon(icons['stethoscope']);
+/** Health: idle, clean. Gesture: pop. */
+export const ToothIcon = /* @__PURE__ */ createHaruicon(icons['tooth']);
+/** Development: idle, connected. Gesture: drop. */
+export const NetworkIcon = /* @__PURE__ */ createHaruicon(icons['network']);
+/** Data: idle, plotted. Gesture: pop. */
+export const ScatterChartIcon = /* @__PURE__ */ createHaruicon(icons['scatter-chart']);
+/** Data: idle, filled. Gesture: spin. */
+export const DonutChartIcon = /* @__PURE__ */ createHaruicon(icons['donut-chart']);
+/** Nature: idle, growing. Gesture: swing. */
+export const CactusIcon = /* @__PURE__ */ createHaruicon(icons['cactus']);
+/** Nature: idle, swimming. Gesture: nudge. */
+export const FishIcon = /* @__PURE__ */ createHaruicon(icons['fish']);

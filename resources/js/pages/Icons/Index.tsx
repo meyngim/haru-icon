@@ -485,7 +485,8 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
           </aside>
         ) : null}
 
-        <div className={`h-full min-w-0 flex-1 overflow-y-auto overscroll-contain px-5 sm:px-6 ${current ? 'pb-40' : 'pb-10'}`}>
+        <div className="relative h-full min-w-0 flex-1">
+        <div className={`h-full overflow-y-auto overscroll-contain px-5 sm:px-6 ${current && !details ? 'pb-72 sm:pb-48' : 'pb-10'}`}>
           <div className="sticky top-0 z-20 -mx-5 flex items-center gap-2 bg-white/95 px-5 py-3 backdrop-blur sm:-mx-6 sm:px-6 dark:bg-zinc-950/95">
             {!wide ? (
               <button type="button" className="btn-secondary haru-group relative shrink-0 px-3" aria-expanded={menuOpen} aria-controls="filters-menu" onClick={() => setMenuOpen(true)}>
@@ -563,42 +564,53 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
             </ul>
           )}
         </div>
-      </div>
 
-      {/* The picked icon: a small bar at the bottom with the quick actions. */}
-      {current && !details ? (
-        <div className="fixed inset-x-3 bottom-3 z-30 mx-auto max-w-3xl sm:bottom-5">
-          <div role="region" aria-label={`${current.name} actions`} className="card relative flex flex-wrap items-center gap-3 p-3 shadow-[0_12px_40px_rgba(0,0,0,0.16)] sm:flex-nowrap">
-            <span className="grid size-11 shrink-0 place-items-center rounded-lg bg-zinc-50 dark:bg-zinc-800/60">
-              <IconGlyph icon={current} size={28} strokeWidth={stroke} variant={variant} accent={accent} trigger="hover" state={state} />
-            </span>
-            <div className="min-w-0 flex-1">
-              <p className="truncate font-mono text-sm font-semibold">{current.name}</p>
-              <p className="truncate font-mono text-xs text-zinc-500 dark:text-zinc-400">{importLine}</p>
-            </div>
-            <div className="flex w-full flex-wrap gap-2 sm:w-auto sm:flex-nowrap">
-              <CopyButton text={importLine} label="Copy import" className="btn-secondary px-3 text-xs" />
-              <CopyButton text={svg} label="Copy SVG" className="btn-secondary px-3 text-xs" />
-              <button type="button" className="btn-secondary haru-group px-3 text-xs" onClick={() => downloadText(`${file}.svg`, svg)}>
-                <Haruicon name="download" size={16} variant="outline" trigger="group" />
-                Download
-              </button>
-              <button type="button" className="btn-primary px-3 text-xs" onClick={() => setDetails(true)}>
-                More
-              </button>
-            </div>
-            <button
-              type="button"
-              onClick={() => setSelected(null)}
-              className="haru-group absolute -top-2 -right-2 rounded-full border border-zinc-200 bg-white p-1 text-zinc-500 shadow-sm hover:text-zinc-900 sm:static sm:border-0 sm:shadow-none dark:border-zinc-700 dark:bg-zinc-900 dark:hover:text-zinc-100"
-              aria-label="Close"
-              title="Close (Esc)"
+        {/* The picked icon: a bar across the bottom of the grid with the quick actions. It sizes to the
+            grid's width (not the window's), so it lines up with the tiles beside a sidebar or rail. */}
+        {current && !details ? (
+          <div className="@container absolute inset-x-3 bottom-3 z-30 sm:inset-x-6 sm:bottom-5">
+            <div
+              role="region"
+              aria-label={`${current.name} actions`}
+              className="card relative mx-auto flex max-w-6xl flex-col gap-3 p-3 shadow-[0_12px_40px_rgba(0,0,0,0.16)] @3xl:flex-row @3xl:items-center @3xl:gap-4 @3xl:p-3.5 dark:shadow-[0_12px_40px_rgba(0,0,0,0.5)]"
             >
-              <Haruicon name="close" size={18} variant="outline" trigger="group" />
-            </button>
+              <div className="flex min-w-0 flex-1 items-center gap-3 pr-9 @3xl:pr-0">
+                <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-zinc-50 dark:bg-zinc-800/60">
+                  <IconGlyph icon={current} size={28} strokeWidth={stroke} variant={variant} accent={accent} trigger="hover" state={state} />
+                </span>
+                <div className="min-w-0 flex-1">
+                  <p className="font-mono text-sm font-semibold">{current.name}</p>
+                  {/* The whole import line, never cut: it wraps on narrow bars. */}
+                  <code className="mt-1 block rounded-md bg-zinc-50 px-2 py-1 font-mono text-xs break-words text-zinc-600 select-all dark:bg-zinc-800/60 dark:text-zinc-300">
+                    {importLine}
+                  </code>
+                </div>
+              </div>
+              <div className="grid grid-cols-2 gap-2 @md:grid-cols-4 @3xl:flex @3xl:shrink-0">
+                <CopyButton text={importLine} label="Copy import" className="btn-secondary justify-center px-3 text-xs" />
+                <CopyButton text={svg} label="Copy SVG" className="btn-secondary justify-center px-3 text-xs" />
+                <button type="button" className="btn-secondary haru-group justify-center px-3 text-xs" onClick={() => downloadText(`${file}.svg`, svg)}>
+                  <Haruicon name="download" size={16} variant="outline" trigger="group" />
+                  Download
+                </button>
+                <button type="button" className="btn-primary justify-center px-4 text-xs" onClick={() => setDetails(true)}>
+                  More
+                </button>
+              </div>
+              <button
+                type="button"
+                onClick={() => setSelected(null)}
+                className="haru-group absolute top-3 right-3 rounded-lg p-1.5 text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900 @3xl:static @3xl:shrink-0 dark:hover:bg-zinc-800 dark:hover:text-zinc-100"
+                aria-label="Close"
+                title="Close (Esc)"
+              >
+                <Haruicon name="close" size={18} variant="outline" trigger="group" />
+              </button>
+            </div>
           </div>
+        ) : null}
         </div>
-      ) : null}
+      </div>
 
       {/* The full panel, on request: a drawer on the right, or a sheet from the bottom on phones. */}
       {current && details ? (

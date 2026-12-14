@@ -5282,7 +5282,7 @@
     "ring",
     "dot"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5304,7 +5304,7 @@
     "frame",
     "tile"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5326,7 +5326,7 @@
     "delta",
     "pyramid"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5348,7 +5348,7 @@
     "cell",
     "honeycomb"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5371,7 +5371,7 @@
     "barcode",
     "link"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": [
@@ -5394,7 +5394,7 @@
     "room",
     "entrance"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5415,7 +5415,7 @@
     "turn",
     "reply"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5437,7 +5437,7 @@
     "bar",
     "cheers"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5459,7 +5459,7 @@
     "bulb",
     "room"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5481,7 +5481,7 @@
     "vip",
     "winner"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5504,7 +5504,7 @@
     "premium",
     "value"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5528,7 +5528,7 @@
     "size",
     "scale"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5551,7 +5551,7 @@
     "art",
     "design"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5574,7 +5574,7 @@
     "music",
     "loud"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5597,7 +5597,7 @@
     "mixtape",
     "retro"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5619,7 +5619,7 @@
     "record",
     "phone"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5642,7 +5642,7 @@
     "travel",
     "metro"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5664,7 +5664,7 @@
     "cruise",
     "shipping"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5687,7 +5687,7 @@
     "medical",
     "emergency"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5708,7 +5708,7 @@
     "station",
     "energy"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5731,7 +5731,7 @@
     "sign",
     "car"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5752,7 +5752,7 @@
     "twister",
     "cyclone"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5774,7 +5774,7 @@
     "check-up",
     "health"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5796,7 +5796,7 @@
     "teeth",
     "care"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5818,7 +5818,7 @@
     "hierarchy",
     "tree"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5840,7 +5840,7 @@
     "correlation",
     "data"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5863,7 +5863,7 @@
     "share",
     "data"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5884,7 +5884,7 @@
     "succulent",
     "dry"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []
@@ -5907,7 +5907,7 @@
     "food",
     "aquarium"
    ],
-   "status": "draft",
+   "status": "approved",
    "note": null,
    "errors": [],
    "warnings": []

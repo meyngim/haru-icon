@@ -4,7 +4,7 @@ import 'dart:ui';
 
 import 'icon_data.dart';
 
-/// All 50 Haruicon icons.
+/// All 79 Haruicon icons.
 abstract final class Haruicon {
   /// Feedback: idle, success. Gesture: draw.
   static final HaruiconData check = HaruiconData(
@@ -1605,6 +1605,1079 @@ abstract final class Haruicon {
       ..lineTo(10.0, 15.0),
   );
 
+  /// Interface: idle, active. Gesture: pop.
+  static final HaruiconData circle = HaruiconData(
+    name: 'circle',
+    gesture: 'pop',
+    dot: const Offset(18.36, 5.64),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(12.0, 3.0)
+      ..cubicTo(16.971, 3.0, 21.0, 7.029, 21.0, 12.0)
+      ..cubicTo(21.0, 16.971, 16.971, 21.0, 12.0, 21.0)
+      ..cubicTo(7.029, 21.0, 3.0, 16.971, 3.0, 12.0)
+      ..cubicTo(3.0, 7.029, 7.029, 3.0, 12.0, 3.0)
+      ..close(),
+    path: Path()
+      ..moveTo(12.0, 3.0)
+      ..cubicTo(16.971, 3.0, 21.0, 7.029, 21.0, 12.0)
+      ..cubicTo(21.0, 16.971, 16.971, 21.0, 12.0, 21.0)
+      ..cubicTo(7.029, 21.0, 3.0, 16.971, 3.0, 12.0)
+      ..cubicTo(3.0, 7.029, 7.029, 3.0, 12.0, 3.0)
+      ..close(),
+  );
+
+  /// Interface: idle, active. Gesture: pop.
+  static final HaruiconData square = HaruiconData(
+    name: 'square',
+    gesture: 'pop',
+    dot: const Offset(20.0, 12.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(6.5, 4.0)
+      ..lineTo(17.5, 4.0)
+      ..cubicTo(18.881, 4.0, 20.0, 5.119, 20.0, 6.5)
+      ..lineTo(20.0, 17.5)
+      ..cubicTo(20.0, 18.881, 18.881, 20.0, 17.5, 20.0)
+      ..lineTo(6.5, 20.0)
+      ..cubicTo(5.119, 20.0, 4.0, 18.881, 4.0, 17.5)
+      ..lineTo(4.0, 6.5)
+      ..cubicTo(4.0, 5.119, 5.119, 4.0, 6.5, 4.0)
+      ..close(),
+    path: Path()
+      ..moveTo(6.5, 4.0)
+      ..lineTo(17.5, 4.0)
+      ..cubicTo(18.881, 4.0, 20.0, 5.119, 20.0, 6.5)
+      ..lineTo(20.0, 17.5)
+      ..cubicTo(20.0, 18.881, 18.881, 20.0, 17.5, 20.0)
+      ..lineTo(6.5, 20.0)
+      ..cubicTo(5.119, 20.0, 4.0, 18.881, 4.0, 17.5)
+      ..lineTo(4.0, 6.5)
+      ..cubicTo(4.0, 5.119, 5.119, 4.0, 6.5, 4.0)
+      ..close(),
+  );
+
+  /// Interface: idle, active. Gesture: pop.
+  static final HaruiconData triangle = HaruiconData(
+    name: 'triangle',
+    gesture: 'pop',
+    dot: const Offset(12.0, 3.5),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(12.0, 3.5)
+      ..lineTo(21.0, 19.5)
+      ..lineTo(3.0, 19.5)
+      ..close(),
+    path: Path()
+      ..moveTo(12.0, 3.5)
+      ..lineTo(21.0, 19.5)
+      ..lineTo(3.0, 19.5)
+      ..close(),
+  );
+
+  /// Interface: idle, active. Gesture: spin.
+  static final HaruiconData hexagon = HaruiconData(
+    name: 'hexagon',
+    gesture: 'spin',
+    dot: const Offset(19.79, 12.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(12.0, 3.0)
+      ..lineTo(19.79, 7.5)
+      ..lineTo(19.79, 16.5)
+      ..lineTo(12.0, 21.0)
+      ..lineTo(4.21, 16.5)
+      ..lineTo(4.21, 7.5)
+      ..close(),
+    path: Path()
+      ..moveTo(12.0, 3.0)
+      ..lineTo(19.79, 7.5)
+      ..lineTo(19.79, 16.5)
+      ..lineTo(12.0, 21.0)
+      ..lineTo(4.21, 16.5)
+      ..lineTo(4.21, 7.5)
+      ..close(),
+  );
+
+  /// Interface: idle, scanned. Gesture: pop.
+  static final HaruiconData qrCode = HaruiconData(
+    name: 'qr-code',
+    gesture: 'pop',
+    dot: const Offset(18.0, 18.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    part: Path()
+      ..moveTo(18.0, 17.4)
+      ..cubicTo(18.331, 17.4, 18.6, 17.669, 18.6, 18.0)
+      ..cubicTo(18.6, 18.331, 18.331, 18.6, 18.0, 18.6)
+      ..cubicTo(17.669, 18.6, 17.4, 18.331, 17.4, 18.0)
+      ..cubicTo(17.4, 17.669, 17.669, 17.4, 18.0, 17.4)
+      ..close()
+      ..moveTo(18.0, 18.0)
+      ..lineTo(18.01, 18.0),
+    area: Path()
+      ..moveTo(5.0, 3.5)
+      ..lineTo(8.0, 3.5)
+      ..cubicTo(8.828, 3.5, 9.5, 4.172, 9.5, 5.0)
+      ..lineTo(9.5, 8.0)
+      ..cubicTo(9.5, 8.828, 8.828, 9.5, 8.0, 9.5)
+      ..lineTo(5.0, 9.5)
+      ..cubicTo(4.172, 9.5, 3.5, 8.828, 3.5, 8.0)
+      ..lineTo(3.5, 5.0)
+      ..cubicTo(3.5, 4.172, 4.172, 3.5, 5.0, 3.5)
+      ..close()
+      ..moveTo(16.0, 3.5)
+      ..lineTo(19.0, 3.5)
+      ..cubicTo(19.828, 3.5, 20.5, 4.172, 20.5, 5.0)
+      ..lineTo(20.5, 8.0)
+      ..cubicTo(20.5, 8.828, 19.828, 9.5, 19.0, 9.5)
+      ..lineTo(16.0, 9.5)
+      ..cubicTo(15.172, 9.5, 14.5, 8.828, 14.5, 8.0)
+      ..lineTo(14.5, 5.0)
+      ..cubicTo(14.5, 4.172, 15.172, 3.5, 16.0, 3.5)
+      ..close()
+      ..moveTo(5.0, 14.5)
+      ..lineTo(8.0, 14.5)
+      ..cubicTo(8.828, 14.5, 9.5, 15.172, 9.5, 16.0)
+      ..lineTo(9.5, 19.0)
+      ..cubicTo(9.5, 19.828, 8.828, 20.5, 8.0, 20.5)
+      ..lineTo(5.0, 20.5)
+      ..cubicTo(4.172, 20.5, 3.5, 19.828, 3.5, 19.0)
+      ..lineTo(3.5, 16.0)
+      ..cubicTo(3.5, 15.172, 4.172, 14.5, 5.0, 14.5)
+      ..close(),
+    path: Path()
+      ..moveTo(5.0, 3.5)
+      ..lineTo(8.0, 3.5)
+      ..cubicTo(8.828, 3.5, 9.5, 4.172, 9.5, 5.0)
+      ..lineTo(9.5, 8.0)
+      ..cubicTo(9.5, 8.828, 8.828, 9.5, 8.0, 9.5)
+      ..lineTo(5.0, 9.5)
+      ..cubicTo(4.172, 9.5, 3.5, 8.828, 3.5, 8.0)
+      ..lineTo(3.5, 5.0)
+      ..cubicTo(3.5, 4.172, 4.172, 3.5, 5.0, 3.5)
+      ..close()
+      ..moveTo(16.0, 3.5)
+      ..lineTo(19.0, 3.5)
+      ..cubicTo(19.828, 3.5, 20.5, 4.172, 20.5, 5.0)
+      ..lineTo(20.5, 8.0)
+      ..cubicTo(20.5, 8.828, 19.828, 9.5, 19.0, 9.5)
+      ..lineTo(16.0, 9.5)
+      ..cubicTo(15.172, 9.5, 14.5, 8.828, 14.5, 8.0)
+      ..lineTo(14.5, 5.0)
+      ..cubicTo(14.5, 4.172, 15.172, 3.5, 16.0, 3.5)
+      ..close()
+      ..moveTo(5.0, 14.5)
+      ..lineTo(8.0, 14.5)
+      ..cubicTo(8.828, 14.5, 9.5, 15.172, 9.5, 16.0)
+      ..lineTo(9.5, 19.0)
+      ..cubicTo(9.5, 19.828, 8.828, 20.5, 8.0, 20.5)
+      ..lineTo(5.0, 20.5)
+      ..cubicTo(4.172, 20.5, 3.5, 19.828, 3.5, 19.0)
+      ..lineTo(3.5, 16.0)
+      ..cubicTo(3.5, 15.172, 4.172, 14.5, 5.0, 14.5)
+      ..close()
+      ..moveTo(14.5, 14.5)
+      ..lineTo(14.5, 14.51)
+      ..moveTo(18.0, 14.5)
+      ..lineTo(18.0, 14.51)
+      ..moveTo(14.5, 18.0)
+      ..lineTo(14.5, 18.01)
+      ..moveTo(20.5, 20.5)
+      ..lineTo(20.5, 20.51)
+      ..moveTo(20.5, 14.5)
+      ..lineTo(20.5, 14.51),
+  );
+
+  /// Places: idle, open. Gesture: swing.
+  static final HaruiconData door = HaruiconData(
+    name: 'door',
+    gesture: 'swing',
+    dot: const Offset(12.0, 3.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    path: Path()
+      ..moveTo(4.5, 21.0)
+      ..lineTo(19.5, 21.0)
+      ..moveTo(7.0, 21.0)
+      ..lineTo(7.0, 5.0)
+      ..cubicTo(7.0, 3.895, 7.895, 3.0, 9.0, 3.0)
+      ..lineTo(15.0, 3.0)
+      ..cubicTo(16.105, 3.0, 17.0, 3.895, 17.0, 5.0)
+      ..lineTo(17.0, 21.0)
+      ..moveTo(14.0, 12.0)
+      ..lineTo(14.0, 12.01),
+  );
+
+  /// Navigation: idle, turned. Gesture: back.
+  static final HaruiconData cornerUpLeft = HaruiconData(
+    name: 'corner-up-left',
+    gesture: 'back',
+    dot: const Offset(20.0, 20.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    path: Path()
+      ..moveTo(9.0, 14.0)
+      ..lineTo(4.0, 9.0)
+      ..lineTo(9.0, 4.0)
+      ..moveTo(4.0, 9.0)
+      ..lineTo(14.0, 9.0)
+      ..cubicTo(17.314, 9.0, 20.0, 11.686, 20.0, 15.0)
+      ..lineTo(20.0, 20.0),
+  );
+
+  /// Everyday: idle, poured. Gesture: tilt.
+  static final HaruiconData wine = HaruiconData(
+    name: 'wine',
+    gesture: 'tilt',
+    dot: const Offset(16.5, 3.5),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(7.5, 3.5)
+      ..lineTo(16.5, 3.5)
+      ..lineTo(16.5, 8.0)
+      ..cubicTo(16.5, 10.485, 14.485, 12.5, 12.0, 12.5)
+      ..cubicTo(9.515, 12.5, 7.5, 10.485, 7.5, 8.0)
+      ..close(),
+    path: Path()
+      ..moveTo(7.5, 3.5)
+      ..lineTo(16.5, 3.5)
+      ..lineTo(16.5, 8.0)
+      ..cubicTo(16.5, 10.485, 14.485, 12.5, 12.0, 12.5)
+      ..cubicTo(9.515, 12.5, 7.5, 10.485, 7.5, 8.0)
+      ..close()
+      ..moveTo(12.0, 12.5)
+      ..lineTo(12.0, 20.5)
+      ..moveTo(8.5, 20.5)
+      ..lineTo(15.5, 20.5),
+  );
+
+  /// Everyday: idle, on. Gesture: swing.
+  static final HaruiconData lamp = HaruiconData(
+    name: 'lamp',
+    gesture: 'swing',
+    dot: const Offset(19.0, 12.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(8.0, 4.0)
+      ..lineTo(16.0, 4.0)
+      ..lineTo(19.0, 12.0)
+      ..lineTo(5.0, 12.0)
+      ..close(),
+    path: Path()
+      ..moveTo(8.0, 4.0)
+      ..lineTo(16.0, 4.0)
+      ..lineTo(19.0, 12.0)
+      ..lineTo(5.0, 12.0)
+      ..close()
+      ..moveTo(12.0, 12.0)
+      ..lineTo(12.0, 20.0)
+      ..moveTo(8.5, 20.0)
+      ..lineTo(15.5, 20.0),
+  );
+
+  /// Everyday: idle, crowned. Gesture: rise.
+  static final HaruiconData crown = HaruiconData(
+    name: 'crown',
+    gesture: 'rise',
+    dot: const Offset(12.0, 5.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(4.0, 17.5)
+      ..lineTo(3.0, 7.5)
+      ..lineTo(8.5, 11.0)
+      ..lineTo(12.0, 5.0)
+      ..lineTo(15.5, 11.0)
+      ..lineTo(21.0, 7.5)
+      ..lineTo(20.0, 17.5)
+      ..close(),
+    path: Path()
+      ..moveTo(4.0, 17.5)
+      ..lineTo(3.0, 7.5)
+      ..lineTo(8.5, 11.0)
+      ..lineTo(12.0, 5.0)
+      ..lineTo(15.5, 11.0)
+      ..lineTo(21.0, 7.5)
+      ..lineTo(20.0, 17.5)
+      ..close()
+      ..moveTo(4.5, 21.0)
+      ..lineTo(19.5, 21.0),
+  );
+
+  /// Everyday: idle, shining. Gesture: pop.
+  static final HaruiconData gem = HaruiconData(
+    name: 'gem',
+    gesture: 'pop',
+    dot: const Offset(21.0, 9.5),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(7.0, 4.0)
+      ..lineTo(17.0, 4.0)
+      ..lineTo(21.0, 9.5)
+      ..lineTo(12.0, 20.5)
+      ..lineTo(3.0, 9.5)
+      ..close(),
+    inner: Path()
+      ..moveTo(3.0, 9.5)
+      ..lineTo(21.0, 9.5)
+      ..moveTo(9.5, 4.0)
+      ..lineTo(8.0, 9.5)
+      ..lineTo(12.0, 20.5)
+      ..lineTo(16.0, 9.5)
+      ..lineTo(14.5, 4.0),
+    path: Path()
+      ..moveTo(7.0, 4.0)
+      ..lineTo(17.0, 4.0)
+      ..lineTo(21.0, 9.5)
+      ..lineTo(12.0, 20.5)
+      ..lineTo(3.0, 9.5)
+      ..close()
+      ..moveTo(3.0, 9.5)
+      ..lineTo(21.0, 9.5)
+      ..moveTo(9.5, 4.0)
+      ..lineTo(8.0, 9.5)
+      ..lineTo(12.0, 20.5)
+      ..lineTo(16.0, 9.5)
+      ..lineTo(14.5, 4.0),
+  );
+
+  /// Everyday: idle, measuring. Gesture: nudge.
+  static final HaruiconData ruler = HaruiconData(
+    name: 'ruler',
+    gesture: 'nudge',
+    dot: const Offset(21.5, 12.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(4.0, 8.0)
+      ..lineTo(20.0, 8.0)
+      ..cubicTo(20.828, 8.0, 21.5, 8.672, 21.5, 9.5)
+      ..lineTo(21.5, 14.5)
+      ..cubicTo(21.5, 15.328, 20.828, 16.0, 20.0, 16.0)
+      ..lineTo(4.0, 16.0)
+      ..cubicTo(3.172, 16.0, 2.5, 15.328, 2.5, 14.5)
+      ..lineTo(2.5, 9.5)
+      ..cubicTo(2.5, 8.672, 3.172, 8.0, 4.0, 8.0)
+      ..close(),
+    inner: Path()
+      ..moveTo(10.5, 8.0)
+      ..lineTo(10.5, 12.0)
+      ..moveTo(18.5, 8.0)
+      ..lineTo(18.5, 12.0),
+    cross: Path()
+      ..moveTo(6.5, 8.0)
+      ..lineTo(6.5, 11.0)
+      ..moveTo(14.5, 8.0)
+      ..lineTo(14.5, 11.0),
+    path: Path()
+      ..moveTo(4.0, 8.0)
+      ..lineTo(20.0, 8.0)
+      ..cubicTo(20.828, 8.0, 21.5, 8.672, 21.5, 9.5)
+      ..lineTo(21.5, 14.5)
+      ..cubicTo(21.5, 15.328, 20.828, 16.0, 20.0, 16.0)
+      ..lineTo(4.0, 16.0)
+      ..cubicTo(3.172, 16.0, 2.5, 15.328, 2.5, 14.5)
+      ..lineTo(2.5, 9.5)
+      ..cubicTo(2.5, 8.672, 3.172, 8.0, 4.0, 8.0)
+      ..close()
+      ..moveTo(6.5, 8.0)
+      ..lineTo(6.5, 11.0)
+      ..moveTo(10.5, 8.0)
+      ..lineTo(10.5, 12.0)
+      ..moveTo(14.5, 8.0)
+      ..lineTo(14.5, 11.0)
+      ..moveTo(18.5, 8.0)
+      ..lineTo(18.5, 12.0),
+  );
+
+  /// Everyday: idle, painting. Gesture: wobble.
+  static final HaruiconData palette = HaruiconData(
+    name: 'palette',
+    gesture: 'wobble',
+    dot: const Offset(12.0, 3.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(12.0, 3.0)
+      ..cubicTo(7.029, 3.0, 3.0, 7.029, 3.0, 12.0)
+      ..cubicTo(3.0, 16.971, 7.029, 21.0, 12.0, 21.0)
+      ..cubicTo(13.5, 21.0, 14.0, 20.0, 14.0, 19.0)
+      ..cubicTo(14.0, 17.5, 13.0, 17.0, 13.0, 16.0)
+      ..cubicTo(13.0, 15.0, 14.0, 14.5, 15.0, 14.5)
+      ..lineTo(17.0, 14.5)
+      ..cubicTo(19.209, 14.5, 21.0, 12.709, 21.0, 10.5)
+      ..cubicTo(21.0, 6.4, 17.0, 3.0, 12.0, 3.0)
+      ..close(),
+    inner: Path()
+      ..moveTo(7.5, 11.0)
+      ..lineTo(7.5, 11.01)
+      ..moveTo(9.5, 7.0)
+      ..lineTo(9.5, 7.01)
+      ..moveTo(14.0, 6.75)
+      ..lineTo(14.0, 6.76)
+      ..moveTo(17.25, 9.5)
+      ..lineTo(17.25, 9.51),
+    path: Path()
+      ..moveTo(12.0, 3.0)
+      ..cubicTo(7.029, 3.0, 3.0, 7.029, 3.0, 12.0)
+      ..cubicTo(3.0, 16.971, 7.029, 21.0, 12.0, 21.0)
+      ..cubicTo(13.5, 21.0, 14.0, 20.0, 14.0, 19.0)
+      ..cubicTo(14.0, 17.5, 13.0, 17.0, 13.0, 16.0)
+      ..cubicTo(13.0, 15.0, 14.0, 14.5, 15.0, 14.5)
+      ..lineTo(17.0, 14.5)
+      ..cubicTo(19.209, 14.5, 21.0, 12.709, 21.0, 10.5)
+      ..cubicTo(21.0, 6.4, 17.0, 3.0, 12.0, 3.0)
+      ..close()
+      ..moveTo(7.5, 11.0)
+      ..lineTo(7.5, 11.01)
+      ..moveTo(9.5, 7.0)
+      ..lineTo(9.5, 7.01)
+      ..moveTo(14.0, 6.75)
+      ..lineTo(14.0, 6.76)
+      ..moveTo(17.25, 9.5)
+      ..lineTo(17.25, 9.51),
+  );
+
+  /// Media: idle, playing. Gesture: beat.
+  static final HaruiconData speaker = HaruiconData(
+    name: 'speaker',
+    gesture: 'beat',
+    dot: const Offset(19.0, 12.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(7.0, 3.0)
+      ..lineTo(17.0, 3.0)
+      ..cubicTo(18.105, 3.0, 19.0, 3.895, 19.0, 5.0)
+      ..lineTo(19.0, 19.0)
+      ..cubicTo(19.0, 20.105, 18.105, 21.0, 17.0, 21.0)
+      ..lineTo(7.0, 21.0)
+      ..cubicTo(5.895, 21.0, 5.0, 20.105, 5.0, 19.0)
+      ..lineTo(5.0, 5.0)
+      ..cubicTo(5.0, 3.895, 5.895, 3.0, 7.0, 3.0)
+      ..close(),
+    inner: Path()
+      ..moveTo(12.0, 7.5)
+      ..lineTo(12.0, 7.51)
+      ..moveTo(12.0, 11.0)
+      ..cubicTo(13.933, 11.0, 15.5, 12.567, 15.5, 14.5)
+      ..cubicTo(15.5, 16.433, 13.933, 18.0, 12.0, 18.0)
+      ..cubicTo(10.067, 18.0, 8.5, 16.433, 8.5, 14.5)
+      ..cubicTo(8.5, 12.567, 10.067, 11.0, 12.0, 11.0)
+      ..close(),
+    path: Path()
+      ..moveTo(7.0, 3.0)
+      ..lineTo(17.0, 3.0)
+      ..cubicTo(18.105, 3.0, 19.0, 3.895, 19.0, 5.0)
+      ..lineTo(19.0, 19.0)
+      ..cubicTo(19.0, 20.105, 18.105, 21.0, 17.0, 21.0)
+      ..lineTo(7.0, 21.0)
+      ..cubicTo(5.895, 21.0, 5.0, 20.105, 5.0, 19.0)
+      ..lineTo(5.0, 5.0)
+      ..cubicTo(5.0, 3.895, 5.895, 3.0, 7.0, 3.0)
+      ..close()
+      ..moveTo(12.0, 7.5)
+      ..lineTo(12.0, 7.51)
+      ..moveTo(12.0, 11.0)
+      ..cubicTo(13.933, 11.0, 15.5, 12.567, 15.5, 14.5)
+      ..cubicTo(15.5, 16.433, 13.933, 18.0, 12.0, 18.0)
+      ..cubicTo(10.067, 18.0, 8.5, 16.433, 8.5, 14.5)
+      ..cubicTo(8.5, 12.567, 10.067, 11.0, 12.0, 11.0)
+      ..close(),
+  );
+
+  /// Media: idle, playing. Gesture: spin.
+  static final HaruiconData cassette = HaruiconData(
+    name: 'cassette',
+    gesture: 'spin',
+    dot: const Offset(12.0, 5.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(5.0, 5.0)
+      ..lineTo(19.0, 5.0)
+      ..cubicTo(20.105, 5.0, 21.0, 5.895, 21.0, 7.0)
+      ..lineTo(21.0, 17.0)
+      ..cubicTo(21.0, 18.105, 20.105, 19.0, 19.0, 19.0)
+      ..lineTo(5.0, 19.0)
+      ..cubicTo(3.895, 19.0, 3.0, 18.105, 3.0, 17.0)
+      ..lineTo(3.0, 7.0)
+      ..cubicTo(3.0, 5.895, 3.895, 5.0, 5.0, 5.0)
+      ..close(),
+    inner: Path()
+      ..moveTo(7.0, 19.0)
+      ..lineTo(8.5, 15.5)
+      ..lineTo(15.5, 15.5)
+      ..lineTo(17.0, 19.0)
+      ..moveTo(8.5, 8.5)
+      ..cubicTo(9.605, 8.5, 10.5, 9.395, 10.5, 10.5)
+      ..cubicTo(10.5, 11.605, 9.605, 12.5, 8.5, 12.5)
+      ..cubicTo(7.395, 12.5, 6.5, 11.605, 6.5, 10.5)
+      ..cubicTo(6.5, 9.395, 7.395, 8.5, 8.5, 8.5)
+      ..close()
+      ..moveTo(15.5, 8.5)
+      ..cubicTo(16.605, 8.5, 17.5, 9.395, 17.5, 10.5)
+      ..cubicTo(17.5, 11.605, 16.605, 12.5, 15.5, 12.5)
+      ..cubicTo(14.395, 12.5, 13.5, 11.605, 13.5, 10.5)
+      ..cubicTo(13.5, 9.395, 14.395, 8.5, 15.5, 8.5)
+      ..close(),
+    path: Path()
+      ..moveTo(5.0, 5.0)
+      ..lineTo(19.0, 5.0)
+      ..cubicTo(20.105, 5.0, 21.0, 5.895, 21.0, 7.0)
+      ..lineTo(21.0, 17.0)
+      ..cubicTo(21.0, 18.105, 20.105, 19.0, 19.0, 19.0)
+      ..lineTo(5.0, 19.0)
+      ..cubicTo(3.895, 19.0, 3.0, 18.105, 3.0, 17.0)
+      ..lineTo(3.0, 7.0)
+      ..cubicTo(3.0, 5.895, 3.895, 5.0, 5.0, 5.0)
+      ..close()
+      ..moveTo(7.0, 19.0)
+      ..lineTo(8.5, 15.5)
+      ..lineTo(15.5, 15.5)
+      ..lineTo(17.0, 19.0)
+      ..moveTo(8.5, 8.5)
+      ..cubicTo(9.605, 8.5, 10.5, 9.395, 10.5, 10.5)
+      ..cubicTo(10.5, 11.605, 9.605, 12.5, 8.5, 12.5)
+      ..cubicTo(7.395, 12.5, 6.5, 11.605, 6.5, 10.5)
+      ..cubicTo(6.5, 9.395, 7.395, 8.5, 8.5, 8.5)
+      ..close()
+      ..moveTo(15.5, 8.5)
+      ..cubicTo(16.605, 8.5, 17.5, 9.395, 17.5, 10.5)
+      ..cubicTo(17.5, 11.605, 16.605, 12.5, 15.5, 12.5)
+      ..cubicTo(14.395, 12.5, 13.5, 11.605, 13.5, 10.5)
+      ..cubicTo(13.5, 9.395, 14.395, 8.5, 15.5, 8.5)
+      ..close(),
+  );
+
+  /// Communication: idle, new. Gesture: pop.
+  static final HaruiconData voicemail = HaruiconData(
+    name: 'voicemail',
+    gesture: 'pop',
+    dot: const Offset(17.5, 8.5),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(6.5, 8.5)
+      ..cubicTo(8.433, 8.5, 10.0, 10.067, 10.0, 12.0)
+      ..cubicTo(10.0, 13.933, 8.433, 15.5, 6.5, 15.5)
+      ..cubicTo(4.567, 15.5, 3.0, 13.933, 3.0, 12.0)
+      ..cubicTo(3.0, 10.067, 4.567, 8.5, 6.5, 8.5)
+      ..close()
+      ..moveTo(17.5, 8.5)
+      ..cubicTo(19.433, 8.5, 21.0, 10.067, 21.0, 12.0)
+      ..cubicTo(21.0, 13.933, 19.433, 15.5, 17.5, 15.5)
+      ..cubicTo(15.567, 15.5, 14.0, 13.933, 14.0, 12.0)
+      ..cubicTo(14.0, 10.067, 15.567, 8.5, 17.5, 8.5)
+      ..close(),
+    path: Path()
+      ..moveTo(6.5, 15.5)
+      ..lineTo(17.5, 15.5)
+      ..moveTo(6.5, 8.5)
+      ..cubicTo(8.433, 8.5, 10.0, 10.067, 10.0, 12.0)
+      ..cubicTo(10.0, 13.933, 8.433, 15.5, 6.5, 15.5)
+      ..cubicTo(4.567, 15.5, 3.0, 13.933, 3.0, 12.0)
+      ..cubicTo(3.0, 10.067, 4.567, 8.5, 6.5, 8.5)
+      ..close()
+      ..moveTo(17.5, 8.5)
+      ..cubicTo(19.433, 8.5, 21.0, 10.067, 21.0, 12.0)
+      ..cubicTo(21.0, 13.933, 19.433, 15.5, 17.5, 15.5)
+      ..cubicTo(15.567, 15.5, 14.0, 13.933, 14.0, 12.0)
+      ..cubicTo(14.0, 10.067, 15.567, 8.5, 17.5, 8.5)
+      ..close(),
+  );
+
+  /// Places: idle, moving. Gesture: nudge.
+  static final HaruiconData train = HaruiconData(
+    name: 'train',
+    gesture: 'nudge',
+    dot: const Offset(12.0, 3.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(8.0, 3.0)
+      ..lineTo(16.0, 3.0)
+      ..cubicTo(17.657, 3.0, 19.0, 4.343, 19.0, 6.0)
+      ..lineTo(19.0, 14.0)
+      ..cubicTo(19.0, 15.657, 17.657, 17.0, 16.0, 17.0)
+      ..lineTo(8.0, 17.0)
+      ..cubicTo(6.343, 17.0, 5.0, 15.657, 5.0, 14.0)
+      ..lineTo(5.0, 6.0)
+      ..cubicTo(5.0, 4.343, 6.343, 3.0, 8.0, 3.0)
+      ..close(),
+    inner: Path()
+      ..moveTo(5.0, 10.5)
+      ..lineTo(19.0, 10.5)
+      ..moveTo(9.0, 13.75)
+      ..lineTo(9.0, 13.76)
+      ..moveTo(15.0, 13.75)
+      ..lineTo(15.0, 13.76),
+    path: Path()
+      ..moveTo(8.0, 3.0)
+      ..lineTo(16.0, 3.0)
+      ..cubicTo(17.657, 3.0, 19.0, 4.343, 19.0, 6.0)
+      ..lineTo(19.0, 14.0)
+      ..cubicTo(19.0, 15.657, 17.657, 17.0, 16.0, 17.0)
+      ..lineTo(8.0, 17.0)
+      ..cubicTo(6.343, 17.0, 5.0, 15.657, 5.0, 14.0)
+      ..lineTo(5.0, 6.0)
+      ..cubicTo(5.0, 4.343, 6.343, 3.0, 8.0, 3.0)
+      ..close()
+      ..moveTo(5.0, 10.5)
+      ..lineTo(19.0, 10.5)
+      ..moveTo(9.0, 13.75)
+      ..lineTo(9.0, 13.76)
+      ..moveTo(15.0, 13.75)
+      ..lineTo(15.0, 13.76)
+      ..moveTo(8.0, 21.0)
+      ..lineTo(9.5, 17.0)
+      ..moveTo(16.0, 21.0)
+      ..lineTo(14.5, 17.0),
+  );
+
+  /// Places: idle, sailing. Gesture: tilt.
+  static final HaruiconData ship = HaruiconData(
+    name: 'ship',
+    gesture: 'tilt',
+    dot: const Offset(12.0, 4.5),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(3.0, 15.0)
+      ..lineTo(21.0, 15.0)
+      ..lineTo(19.0, 20.0)
+      ..lineTo(5.0, 20.0)
+      ..close(),
+    path: Path()
+      ..moveTo(3.0, 15.0)
+      ..lineTo(21.0, 15.0)
+      ..lineTo(19.0, 20.0)
+      ..lineTo(5.0, 20.0)
+      ..close()
+      ..moveTo(7.0, 15.0)
+      ..lineTo(7.0, 10.5)
+      ..lineTo(17.0, 10.5)
+      ..lineTo(17.0, 15.0)
+      ..moveTo(12.0, 10.5)
+      ..lineTo(12.0, 4.5),
+  );
+
+  /// Places: idle, open. Gesture: pop.
+  static final HaruiconData hospital = HaruiconData(
+    name: 'hospital',
+    gesture: 'pop',
+    dot: const Offset(20.0, 12.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(6.5, 4.0)
+      ..lineTo(17.5, 4.0)
+      ..cubicTo(18.881, 4.0, 20.0, 5.119, 20.0, 6.5)
+      ..lineTo(20.0, 17.5)
+      ..cubicTo(20.0, 18.881, 18.881, 20.0, 17.5, 20.0)
+      ..lineTo(6.5, 20.0)
+      ..cubicTo(5.119, 20.0, 4.0, 18.881, 4.0, 17.5)
+      ..lineTo(4.0, 6.5)
+      ..cubicTo(4.0, 5.119, 5.119, 4.0, 6.5, 4.0)
+      ..close(),
+    inner: Path()
+      ..moveTo(12.0, 8.0)
+      ..lineTo(12.0, 16.0)
+      ..moveTo(8.0, 12.0)
+      ..lineTo(16.0, 12.0),
+    path: Path()
+      ..moveTo(6.5, 4.0)
+      ..lineTo(17.5, 4.0)
+      ..cubicTo(18.881, 4.0, 20.0, 5.119, 20.0, 6.5)
+      ..lineTo(20.0, 17.5)
+      ..cubicTo(20.0, 18.881, 18.881, 20.0, 17.5, 20.0)
+      ..lineTo(6.5, 20.0)
+      ..cubicTo(5.119, 20.0, 4.0, 18.881, 4.0, 17.5)
+      ..lineTo(4.0, 6.5)
+      ..cubicTo(4.0, 5.119, 5.119, 4.0, 6.5, 4.0)
+      ..close()
+      ..moveTo(12.0, 8.0)
+      ..lineTo(12.0, 16.0)
+      ..moveTo(8.0, 12.0)
+      ..lineTo(16.0, 12.0),
+  );
+
+  /// Places: idle, filling. Gesture: drop.
+  static final HaruiconData fuel = HaruiconData(
+    name: 'fuel',
+    gesture: 'drop',
+    dot: const Offset(18.5, 5.5),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    path: Path()
+      ..moveTo(5.0, 21.0)
+      ..lineTo(5.0, 5.0)
+      ..cubicTo(5.0, 3.895, 5.895, 3.0, 7.0, 3.0)
+      ..lineTo(13.0, 3.0)
+      ..cubicTo(14.105, 3.0, 15.0, 3.895, 15.0, 5.0)
+      ..lineTo(15.0, 21.0)
+      ..moveTo(3.5, 21.0)
+      ..lineTo(16.5, 21.0)
+      ..moveTo(5.0, 10.0)
+      ..lineTo(15.0, 10.0)
+      ..moveTo(15.0, 13.5)
+      ..lineTo(16.5, 13.5)
+      ..cubicTo(17.328, 13.5, 18.0, 14.172, 18.0, 15.0)
+      ..lineTo(18.0, 17.5)
+      ..cubicTo(18.0, 18.328, 18.672, 19.0, 19.5, 19.0)
+      ..cubicTo(20.328, 19.0, 21.0, 18.328, 21.0, 17.5)
+      ..lineTo(21.0, 8.0)
+      ..lineTo(18.5, 5.5),
+  );
+
+  /// Places: idle, parked. Gesture: pop.
+  static final HaruiconData parking = HaruiconData(
+    name: 'parking',
+    gesture: 'pop',
+    dot: const Offset(20.0, 12.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(6.5, 4.0)
+      ..lineTo(17.5, 4.0)
+      ..cubicTo(18.881, 4.0, 20.0, 5.119, 20.0, 6.5)
+      ..lineTo(20.0, 17.5)
+      ..cubicTo(20.0, 18.881, 18.881, 20.0, 17.5, 20.0)
+      ..lineTo(6.5, 20.0)
+      ..cubicTo(5.119, 20.0, 4.0, 18.881, 4.0, 17.5)
+      ..lineTo(4.0, 6.5)
+      ..cubicTo(4.0, 5.119, 5.119, 4.0, 6.5, 4.0)
+      ..close(),
+    inner: Path()
+      ..moveTo(9.5, 16.5)
+      ..lineTo(9.5, 7.5)
+      ..lineTo(13.0, 7.5)
+      ..cubicTo(14.381, 7.5, 15.5, 8.619, 15.5, 10.0)
+      ..cubicTo(15.5, 11.381, 14.381, 12.5, 13.0, 12.5)
+      ..lineTo(9.5, 12.5),
+    path: Path()
+      ..moveTo(6.5, 4.0)
+      ..lineTo(17.5, 4.0)
+      ..cubicTo(18.881, 4.0, 20.0, 5.119, 20.0, 6.5)
+      ..lineTo(20.0, 17.5)
+      ..cubicTo(20.0, 18.881, 18.881, 20.0, 17.5, 20.0)
+      ..lineTo(6.5, 20.0)
+      ..cubicTo(5.119, 20.0, 4.0, 18.881, 4.0, 17.5)
+      ..lineTo(4.0, 6.5)
+      ..cubicTo(4.0, 5.119, 5.119, 4.0, 6.5, 4.0)
+      ..close()
+      ..moveTo(9.5, 16.5)
+      ..lineTo(9.5, 7.5)
+      ..lineTo(13.0, 7.5)
+      ..cubicTo(14.381, 7.5, 15.5, 8.619, 15.5, 10.0)
+      ..cubicTo(15.5, 11.381, 14.381, 12.5, 13.0, 12.5)
+      ..lineTo(9.5, 12.5),
+  );
+
+  /// Weather: idle, spinning. Gesture: wobble.
+  static final HaruiconData tornado = HaruiconData(
+    name: 'tornado',
+    gesture: 'wobble',
+    dot: const Offset(20.5, 5.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    path: Path()
+      ..moveTo(3.5, 5.0)
+      ..lineTo(20.5, 5.0)
+      ..moveTo(6.0, 9.0)
+      ..lineTo(18.5, 9.0)
+      ..moveTo(8.5, 13.0)
+      ..lineTo(17.0, 13.0)
+      ..moveTo(10.5, 17.0)
+      ..lineTo(15.5, 17.0)
+      ..moveTo(12.0, 21.0)
+      ..lineTo(14.0, 21.0),
+  );
+
+  /// Health: idle, listening. Gesture: swing.
+  static final HaruiconData stethoscope = HaruiconData(
+    name: 'stethoscope',
+    gesture: 'swing',
+    dot: const Offset(5.5, 3.5),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(19.0, 9.0)
+      ..cubicTo(20.105, 9.0, 21.0, 9.895, 21.0, 11.0)
+      ..cubicTo(21.0, 12.105, 20.105, 13.0, 19.0, 13.0)
+      ..cubicTo(17.895, 13.0, 17.0, 12.105, 17.0, 11.0)
+      ..cubicTo(17.0, 9.895, 17.895, 9.0, 19.0, 9.0)
+      ..close(),
+    path: Path()
+      ..moveTo(5.5, 3.5)
+      ..lineTo(5.5, 9.0)
+      ..cubicTo(5.5, 11.209, 7.291, 13.0, 9.5, 13.0)
+      ..cubicTo(11.709, 13.0, 13.5, 11.209, 13.5, 9.0)
+      ..lineTo(13.5, 3.5)
+      ..moveTo(9.5, 13.0)
+      ..lineTo(9.5, 15.0)
+      ..cubicTo(9.5, 17.623, 11.627, 19.75, 14.25, 19.75)
+      ..cubicTo(16.873, 19.75, 19.0, 17.623, 19.0, 15.0)
+      ..lineTo(19.0, 13.0)
+      ..moveTo(19.0, 9.0)
+      ..cubicTo(20.105, 9.0, 21.0, 9.895, 21.0, 11.0)
+      ..cubicTo(21.0, 12.105, 20.105, 13.0, 19.0, 13.0)
+      ..cubicTo(17.895, 13.0, 17.0, 12.105, 17.0, 11.0)
+      ..cubicTo(17.0, 9.895, 17.895, 9.0, 19.0, 9.0)
+      ..close(),
+  );
+
+  /// Health: idle, clean. Gesture: pop.
+  static final HaruiconData tooth = HaruiconData(
+    name: 'tooth',
+    gesture: 'pop',
+    dot: const Offset(12.0, 5.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(7.5, 4.0)
+      ..cubicTo(5.0, 4.0, 3.5, 6.0, 4.0, 9.0)
+      ..cubicTo(4.5, 12.0, 6.0, 13.0, 6.5, 16.0)
+      ..cubicTo(7.0, 19.0, 7.5, 20.5, 8.5, 20.5)
+      ..cubicTo(9.8, 20.5, 10.0, 15.5, 12.0, 15.5)
+      ..cubicTo(14.0, 15.5, 14.2, 20.5, 15.5, 20.5)
+      ..cubicTo(16.5, 20.5, 17.0, 19.0, 17.5, 16.0)
+      ..cubicTo(18.0, 13.0, 19.5, 12.0, 20.0, 9.0)
+      ..cubicTo(20.5, 6.0, 19.0, 4.0, 16.5, 4.0)
+      ..cubicTo(14.5, 4.0, 13.5, 5.0, 12.0, 5.0)
+      ..cubicTo(10.5, 5.0, 9.5, 4.0, 7.5, 4.0)
+      ..close(),
+    path: Path()
+      ..moveTo(7.5, 4.0)
+      ..cubicTo(5.0, 4.0, 3.5, 6.0, 4.0, 9.0)
+      ..cubicTo(4.5, 12.0, 6.0, 13.0, 6.5, 16.0)
+      ..cubicTo(7.0, 19.0, 7.5, 20.5, 8.5, 20.5)
+      ..cubicTo(9.8, 20.5, 10.0, 15.5, 12.0, 15.5)
+      ..cubicTo(14.0, 15.5, 14.2, 20.5, 15.5, 20.5)
+      ..cubicTo(16.5, 20.5, 17.0, 19.0, 17.5, 16.0)
+      ..cubicTo(18.0, 13.0, 19.5, 12.0, 20.0, 9.0)
+      ..cubicTo(20.5, 6.0, 19.0, 4.0, 16.5, 4.0)
+      ..cubicTo(14.5, 4.0, 13.5, 5.0, 12.0, 5.0)
+      ..cubicTo(10.5, 5.0, 9.5, 4.0, 7.5, 4.0)
+      ..close(),
+  );
+
+  /// Development: idle, connected. Gesture: drop.
+  static final HaruiconData network = HaruiconData(
+    name: 'network',
+    gesture: 'drop',
+    dot: const Offset(12.0, 11.5),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(10.5, 3.0)
+      ..lineTo(13.5, 3.0)
+      ..cubicTo(14.328, 3.0, 15.0, 3.672, 15.0, 4.5)
+      ..lineTo(15.0, 6.5)
+      ..cubicTo(15.0, 7.328, 14.328, 8.0, 13.5, 8.0)
+      ..lineTo(10.5, 8.0)
+      ..cubicTo(9.672, 8.0, 9.0, 7.328, 9.0, 6.5)
+      ..lineTo(9.0, 4.5)
+      ..cubicTo(9.0, 3.672, 9.672, 3.0, 10.5, 3.0)
+      ..close()
+      ..moveTo(4.5, 15.0)
+      ..lineTo(7.5, 15.0)
+      ..cubicTo(8.328, 15.0, 9.0, 15.672, 9.0, 16.5)
+      ..lineTo(9.0, 18.5)
+      ..cubicTo(9.0, 19.328, 8.328, 20.0, 7.5, 20.0)
+      ..lineTo(4.5, 20.0)
+      ..cubicTo(3.672, 20.0, 3.0, 19.328, 3.0, 18.5)
+      ..lineTo(3.0, 16.5)
+      ..cubicTo(3.0, 15.672, 3.672, 15.0, 4.5, 15.0)
+      ..close()
+      ..moveTo(16.5, 15.0)
+      ..lineTo(19.5, 15.0)
+      ..cubicTo(20.328, 15.0, 21.0, 15.672, 21.0, 16.5)
+      ..lineTo(21.0, 18.5)
+      ..cubicTo(21.0, 19.328, 20.328, 20.0, 19.5, 20.0)
+      ..lineTo(16.5, 20.0)
+      ..cubicTo(15.672, 20.0, 15.0, 19.328, 15.0, 18.5)
+      ..lineTo(15.0, 16.5)
+      ..cubicTo(15.0, 15.672, 15.672, 15.0, 16.5, 15.0)
+      ..close(),
+    path: Path()
+      ..moveTo(10.5, 3.0)
+      ..lineTo(13.5, 3.0)
+      ..cubicTo(14.328, 3.0, 15.0, 3.672, 15.0, 4.5)
+      ..lineTo(15.0, 6.5)
+      ..cubicTo(15.0, 7.328, 14.328, 8.0, 13.5, 8.0)
+      ..lineTo(10.5, 8.0)
+      ..cubicTo(9.672, 8.0, 9.0, 7.328, 9.0, 6.5)
+      ..lineTo(9.0, 4.5)
+      ..cubicTo(9.0, 3.672, 9.672, 3.0, 10.5, 3.0)
+      ..close()
+      ..moveTo(4.5, 15.0)
+      ..lineTo(7.5, 15.0)
+      ..cubicTo(8.328, 15.0, 9.0, 15.672, 9.0, 16.5)
+      ..lineTo(9.0, 18.5)
+      ..cubicTo(9.0, 19.328, 8.328, 20.0, 7.5, 20.0)
+      ..lineTo(4.5, 20.0)
+      ..cubicTo(3.672, 20.0, 3.0, 19.328, 3.0, 18.5)
+      ..lineTo(3.0, 16.5)
+      ..cubicTo(3.0, 15.672, 3.672, 15.0, 4.5, 15.0)
+      ..close()
+      ..moveTo(16.5, 15.0)
+      ..lineTo(19.5, 15.0)
+      ..cubicTo(20.328, 15.0, 21.0, 15.672, 21.0, 16.5)
+      ..lineTo(21.0, 18.5)
+      ..cubicTo(21.0, 19.328, 20.328, 20.0, 19.5, 20.0)
+      ..lineTo(16.5, 20.0)
+      ..cubicTo(15.672, 20.0, 15.0, 19.328, 15.0, 18.5)
+      ..lineTo(15.0, 16.5)
+      ..cubicTo(15.0, 15.672, 15.672, 15.0, 16.5, 15.0)
+      ..close()
+      ..moveTo(12.0, 8.0)
+      ..lineTo(12.0, 11.5)
+      ..moveTo(6.0, 15.0)
+      ..lineTo(6.0, 11.5)
+      ..lineTo(18.0, 11.5)
+      ..lineTo(18.0, 15.0),
+  );
+
+  /// Data: idle, plotted. Gesture: pop.
+  static final HaruiconData scatterChart = HaruiconData(
+    name: 'scatter-chart',
+    gesture: 'pop',
+    dot: const Offset(18.5, 6.5),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    part: Path()
+      ..moveTo(18.5, 5.9)
+      ..cubicTo(18.714, 5.9, 18.912, 6.014, 19.02, 6.2)
+      ..cubicTo(19.127, 6.386, 19.127, 6.614, 19.02, 6.8)
+      ..cubicTo(18.912, 6.986, 18.714, 7.1, 18.5, 7.1)
+      ..cubicTo(18.286, 7.1, 18.088, 6.986, 17.98, 6.8)
+      ..cubicTo(17.873, 6.614, 17.873, 6.386, 17.98, 6.2)
+      ..cubicTo(18.088, 6.014, 18.286, 5.9, 18.5, 5.9)
+      ..close()
+      ..moveTo(18.5, 6.5)
+      ..lineTo(18.51, 6.5),
+    path: Path()
+      ..moveTo(4.0, 3.5)
+      ..lineTo(4.0, 20.0)
+      ..lineTo(20.5, 20.0)
+      ..moveTo(8.5, 15.0)
+      ..lineTo(8.5, 15.01)
+      ..moveTo(12.0, 10.5)
+      ..lineTo(12.0, 10.51)
+      ..moveTo(15.5, 13.5)
+      ..lineTo(15.5, 13.51),
+  );
+
+  /// Data: idle, filled. Gesture: spin.
+  static final HaruiconData donutChart = HaruiconData(
+    name: 'donut-chart',
+    gesture: 'spin',
+    dot: const Offset(5.64, 18.36),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(12.0, 3.0)
+      ..cubicTo(16.971, 3.0, 21.0, 7.029, 21.0, 12.0)
+      ..cubicTo(21.0, 16.971, 16.971, 21.0, 12.0, 21.0)
+      ..cubicTo(7.029, 21.0, 3.0, 16.971, 3.0, 12.0)
+      ..cubicTo(3.0, 7.029, 7.029, 3.0, 12.0, 3.0)
+      ..close(),
+    inner: Path()
+      ..moveTo(12.0, 3.0)
+      ..lineTo(12.0, 7.5)
+      ..moveTo(15.18, 15.18)
+      ..lineTo(18.36, 18.36)
+      ..moveTo(12.0, 7.5)
+      ..cubicTo(14.485, 7.5, 16.5, 9.515, 16.5, 12.0)
+      ..cubicTo(16.5, 14.485, 14.485, 16.5, 12.0, 16.5)
+      ..cubicTo(9.515, 16.5, 7.5, 14.485, 7.5, 12.0)
+      ..cubicTo(7.5, 9.515, 9.515, 7.5, 12.0, 7.5)
+      ..close(),
+    path: Path()
+      ..moveTo(12.0, 3.0)
+      ..cubicTo(16.971, 3.0, 21.0, 7.029, 21.0, 12.0)
+      ..cubicTo(21.0, 16.971, 16.971, 21.0, 12.0, 21.0)
+      ..cubicTo(7.029, 21.0, 3.0, 16.971, 3.0, 12.0)
+      ..cubicTo(3.0, 7.029, 7.029, 3.0, 12.0, 3.0)
+      ..close()
+      ..moveTo(12.0, 3.0)
+      ..lineTo(12.0, 7.5)
+      ..moveTo(15.18, 15.18)
+      ..lineTo(18.36, 18.36)
+      ..moveTo(12.0, 7.5)
+      ..cubicTo(14.485, 7.5, 16.5, 9.515, 16.5, 12.0)
+      ..cubicTo(16.5, 14.485, 14.485, 16.5, 12.0, 16.5)
+      ..cubicTo(9.515, 16.5, 7.5, 14.485, 7.5, 12.0)
+      ..cubicTo(7.5, 9.515, 9.515, 7.5, 12.0, 7.5)
+      ..close(),
+  );
+
+  /// Nature: idle, growing. Gesture: swing.
+  static final HaruiconData cactus = HaruiconData(
+    name: 'cactus',
+    gesture: 'swing',
+    dot: const Offset(18.5, 7.0),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    path: Path()
+      ..moveTo(9.5, 21.0)
+      ..lineTo(9.5, 5.5)
+      ..cubicTo(9.5, 4.119, 10.619, 3.0, 12.0, 3.0)
+      ..cubicTo(13.381, 3.0, 14.5, 4.119, 14.5, 5.5)
+      ..lineTo(14.5, 21.0)
+      ..moveTo(6.0, 21.0)
+      ..lineTo(18.0, 21.0)
+      ..moveTo(9.5, 13.0)
+      ..lineTo(7.5, 13.0)
+      ..cubicTo(6.395, 13.0, 5.5, 12.105, 5.5, 11.0)
+      ..lineTo(5.5, 8.5)
+      ..moveTo(14.5, 11.0)
+      ..lineTo(16.5, 11.0)
+      ..cubicTo(17.605, 11.0, 18.5, 10.105, 18.5, 9.0)
+      ..lineTo(18.5, 7.0),
+  );
+
+  /// Nature: idle, swimming. Gesture: nudge.
+  static final HaruiconData fish = HaruiconData(
+    name: 'fish',
+    gesture: 'nudge',
+    dot: const Offset(21.0, 8.5),
+    origin: const Offset(12.0, 12.0),
+    loop: null,
+    area: Path()
+      ..moveTo(3.0, 12.0)
+      ..cubicTo(6.0, 6.5, 13.0, 6.0, 17.0, 12.0)
+      ..cubicTo(13.0, 18.0, 6.0, 17.5, 3.0, 12.0)
+      ..close()
+      ..moveTo(17.0, 12.0)
+      ..lineTo(21.0, 8.5)
+      ..lineTo(21.0, 15.5)
+      ..close(),
+    inner: Path()
+      ..moveTo(7.5, 12.0)
+      ..lineTo(7.5, 12.01),
+    path: Path()
+      ..moveTo(3.0, 12.0)
+      ..cubicTo(6.0, 6.5, 13.0, 6.0, 17.0, 12.0)
+      ..cubicTo(13.0, 18.0, 6.0, 17.5, 3.0, 12.0)
+      ..close()
+      ..moveTo(17.0, 12.0)
+      ..lineTo(21.0, 8.5)
+      ..lineTo(21.0, 15.5)
+      ..close()
+      ..moveTo(7.5, 12.0)
+      ..lineTo(7.5, 12.01),
+  );
+
   /// Every icon, by name.
   static final Map<String, HaruiconData> all = {
     'check': check,
@@ -1657,5 +2730,34 @@ abstract final class Haruicon {
     'calendar': calendar,
     'clock': clock,
     'card': card,
+    'circle': circle,
+    'square': square,
+    'triangle': triangle,
+    'hexagon': hexagon,
+    'qr-code': qrCode,
+    'door': door,
+    'corner-up-left': cornerUpLeft,
+    'wine': wine,
+    'lamp': lamp,
+    'crown': crown,
+    'gem': gem,
+    'ruler': ruler,
+    'palette': palette,
+    'speaker': speaker,
+    'cassette': cassette,
+    'voicemail': voicemail,
+    'train': train,
+    'ship': ship,
+    'hospital': hospital,
+    'fuel': fuel,
+    'parking': parking,
+    'tornado': tornado,
+    'stethoscope': stethoscope,
+    'tooth': tooth,
+    'network': network,
+    'scatter-chart': scatterChart,
+    'donut-chart': donutChart,
+    'cactus': cactus,
+    'fish': fish,
   };
 }
