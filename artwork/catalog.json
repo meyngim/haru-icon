@@ -11286,6 +11286,138 @@
    "hint": "idle, added",
    "gesture": "pop",
    "status": "draft"
+  },
+  "panel-top-open": {
+   "category": "Interface",
+   "tags": [
+    "header",
+    "expand",
+    "show",
+    "panel"
+   ],
+   "hint": "idle, opening",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "panel-top-close": {
+   "category": "Interface",
+   "tags": [
+    "header",
+    "collapse",
+    "hide",
+    "panel"
+   ],
+   "hint": "idle, closing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "panel-bottom-open": {
+   "category": "Interface",
+   "tags": [
+    "footer",
+    "expand",
+    "show",
+    "panel"
+   ],
+   "hint": "idle, opening",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "panel-bottom-close": {
+   "category": "Interface",
+   "tags": [
+    "footer",
+    "collapse",
+    "hide",
+    "panel"
+   ],
+   "hint": "idle, closing",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "arrow-big-up-dash": {
+   "category": "Navigation",
+   "tags": [
+    "upgrade",
+    "up",
+    "increase",
+    "top"
+   ],
+   "hint": "idle, rising",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "arrow-big-right-dash": {
+   "category": "Navigation",
+   "tags": [
+    "forward",
+    "next",
+    "right",
+    "skip"
+   ],
+   "hint": "idle, moving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "arrow-big-down-dash": {
+   "category": "Navigation",
+   "tags": [
+    "download",
+    "down",
+    "decrease",
+    "bottom"
+   ],
+   "hint": "idle, dropping",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "arrow-big-left-dash": {
+   "category": "Navigation",
+   "tags": [
+    "back",
+    "previous",
+    "left",
+    "return"
+   ],
+   "hint": "idle, moving",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "fold-vertical": {
+   "category": "Interface",
+   "tags": [
+    "collapse",
+    "fold",
+    "compress",
+    "merge"
+   ],
+   "hint": "idle, folding",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "fold-horizontal": {
+   "category": "Interface",
+   "tags": [
+    "collapse",
+    "fold",
+    "compress",
+    "merge"
+   ],
+   "hint": "idle, folding",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "mail-search": {
+   "category": "Communication",
+   "tags": [
+    "find mail",
+    "search",
+    "email",
+    "lookup"
+   ],
+   "hint": "idle, searching",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
