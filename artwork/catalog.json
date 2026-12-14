@@ -10314,6 +10314,222 @@
    "hint": "idle, active",
    "gesture": "pop",
    "status": "draft"
+  },
+  "align-objects-left": {
+   "category": "Interface",
+   "tags": [
+    "align",
+    "left",
+    "layout",
+    "design"
+   ],
+   "hint": "idle, aligning",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "align-objects-right": {
+   "category": "Interface",
+   "tags": [
+    "align",
+    "right",
+    "layout",
+    "design"
+   ],
+   "hint": "idle, aligning",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "align-objects-top": {
+   "category": "Interface",
+   "tags": [
+    "align",
+    "top",
+    "layout",
+    "design"
+   ],
+   "hint": "idle, aligning",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "align-objects-bottom": {
+   "category": "Interface",
+   "tags": [
+    "align",
+    "bottom",
+    "layout",
+    "design"
+   ],
+   "hint": "idle, aligning",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "align-center-horizontal": {
+   "category": "Interface",
+   "tags": [
+    "align",
+    "centre",
+    "middle",
+    "layout"
+   ],
+   "hint": "idle, aligning",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "align-center-vertical": {
+   "category": "Interface",
+   "tags": [
+    "align",
+    "centre",
+    "middle",
+    "layout"
+   ],
+   "hint": "idle, aligning",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "distribute-horizontal": {
+   "category": "Interface",
+   "tags": [
+    "spacing",
+    "distribute",
+    "layout",
+    "even"
+   ],
+   "hint": "idle, spacing",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "distribute-vertical": {
+   "category": "Interface",
+   "tags": [
+    "spacing",
+    "distribute",
+    "layout",
+    "even"
+   ],
+   "hint": "idle, spacing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "component": {
+   "category": "Development",
+   "tags": [
+    "design system",
+    "module",
+    "block",
+    "part"
+   ],
+   "hint": "idle, active",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "cursor-click": {
+   "category": "Interface",
+   "tags": [
+    "click",
+    "pointer",
+    "select",
+    "tap"
+   ],
+   "hint": "idle, clicking",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "eye-closed": {
+   "category": "Interface",
+   "tags": [
+    "hidden",
+    "sleep",
+    "private",
+    "closed"
+   ],
+   "hint": "idle, closed",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "smartphone-charging": {
+   "category": "Devices",
+   "tags": [
+    "phone",
+    "charging",
+    "battery",
+    "power"
+   ],
+   "hint": "idle, charging",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "cloud-alert": {
+   "category": "Weather",
+   "tags": [
+    "warning",
+    "storm",
+    "outage",
+    "cloud"
+   ],
+   "hint": "idle, warning",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "file-json": {
+   "category": "Files and privacy",
+   "tags": [
+    "json",
+    "data",
+    "code",
+    "braces"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "files": {
+   "category": "Files and privacy",
+   "tags": [
+    "documents",
+    "copies",
+    "stack",
+    "pages"
+   ],
+   "hint": "idle, stacked",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "folder-lock": {
+   "category": "Files and privacy",
+   "tags": [
+    "private",
+    "secure",
+    "locked",
+    "folder"
+   ],
+   "hint": "idle, locked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "message-circle-heart": {
+   "category": "Communication",
+   "tags": [
+    "love",
+    "reaction",
+    "chat",
+    "like"
+   ],
+   "hint": "idle, loved",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "map-pin-heart": {
+   "category": "Places",
+   "tags": [
+    "favourite place",
+    "location",
+    "loved",
+    "saved"
+   ],
+   "hint": "idle, loved",
+   "gesture": "drop",
+   "status": "draft"
   }
  }
 }
