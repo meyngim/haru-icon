@@ -6666,6 +6666,342 @@
    "hint": "idle, opened",
    "gesture": "drop",
    "status": "draft"
+  },
+  "arrow-up-square": {
+   "category": "Navigation",
+   "tags": [
+    "up",
+    "upload",
+    "raise",
+    "top"
+   ],
+   "hint": "idle, moved",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "arrow-right-square": {
+   "category": "Navigation",
+   "tags": [
+    "next",
+    "forward",
+    "right",
+    "go"
+   ],
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "arrow-down-square": {
+   "category": "Navigation",
+   "tags": [
+    "down",
+    "download",
+    "lower",
+    "bottom"
+   ],
+   "hint": "idle, moved",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "arrow-left-square": {
+   "category": "Navigation",
+   "tags": [
+    "back",
+    "previous",
+    "left",
+    "return"
+   ],
+   "hint": "idle, moved",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "code-square": {
+   "category": "Development",
+   "tags": [
+    "code",
+    "embed",
+    "html",
+    "snippet"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "user-square": {
+   "category": "Communication",
+   "tags": [
+    "account",
+    "profile",
+    "avatar",
+    "person"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "arrow-up-right-circle": {
+   "category": "Navigation",
+   "tags": [
+    "open",
+    "external",
+    "diagonal",
+    "go"
+   ],
+   "hint": "idle, moved",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "arrow-down-left-circle": {
+   "category": "Navigation",
+   "tags": [
+    "return",
+    "diagonal",
+    "back",
+    "in"
+   ],
+   "hint": "idle, moved",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "columns-3": {
+   "category": "Interface",
+   "tags": [
+    "layout",
+    "three columns",
+    "grid",
+    "split"
+   ],
+   "hint": "idle, split",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "rows-3": {
+   "category": "Interface",
+   "tags": [
+    "layout",
+    "three rows",
+    "stack",
+    "split"
+   ],
+   "hint": "idle, split",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "panel-top": {
+   "category": "Interface",
+   "tags": [
+    "header",
+    "layout",
+    "toolbar",
+    "panel"
+   ],
+   "hint": "idle, opened",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "layout-dashboard": {
+   "category": "Interface",
+   "tags": [
+    "dashboard",
+    "widgets",
+    "overview",
+    "panels"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "heart-crack": {
+   "category": "Feedback",
+   "tags": [
+    "heartbreak",
+    "sad",
+    "breakup",
+    "broken"
+   ],
+   "hint": "idle, broken",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "sparkle": {
+   "category": "Feedback",
+   "tags": [
+    "magic",
+    "new",
+    "shine",
+    "ai"
+   ],
+   "hint": "idle, sparkling",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "laugh": {
+   "category": "Feedback",
+   "tags": [
+    "happy",
+    "joy",
+    "lol",
+    "emotion"
+   ],
+   "hint": "idle, laughing",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "wink": {
+   "category": "Feedback",
+   "tags": [
+    "playful",
+    "joke",
+    "flirt",
+    "emotion"
+   ],
+   "hint": "idle, winking",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "parentheses": {
+   "category": "Development",
+   "tags": [
+    "code",
+    "brackets",
+    "group",
+    "function"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "acorn": {
+   "category": "Nature",
+   "tags": [
+    "oak",
+    "autumn",
+    "seed",
+    "nut"
+   ],
+   "hint": "idle, falling",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "citrus": {
+   "category": "Everyday",
+   "tags": [
+    "lemon",
+    "orange",
+    "fruit",
+    "slice"
+   ],
+   "hint": "idle, sliced",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "candy": {
+   "category": "Everyday",
+   "tags": [
+    "sweet",
+    "treat",
+    "halloween",
+    "sugar"
+   ],
+   "hint": "idle, unwrapped",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "handbag": {
+   "category": "Everyday",
+   "tags": [
+    "bag",
+    "purse",
+    "fashion",
+    "shop"
+   ],
+   "hint": "idle, carried",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "hat": {
+   "category": "Everyday",
+   "tags": [
+    "top hat",
+    "magic",
+    "fashion",
+    "gentleman"
+   ],
+   "hint": "idle, tipped",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "tie": {
+   "category": "Everyday",
+   "tags": [
+    "business",
+    "formal",
+    "suit",
+    "office"
+   ],
+   "hint": "idle, straightened",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "spool": {
+   "category": "Everyday",
+   "tags": [
+    "thread",
+    "sewing",
+    "craft",
+    "yarn"
+   ],
+   "hint": "idle, unwinding",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "notepad": {
+   "category": "Files and privacy",
+   "tags": [
+    "notes",
+    "memo",
+    "write",
+    "pad"
+   ],
+   "hint": "idle, writing",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "set-square": {
+   "category": "Development",
+   "tags": [
+    "triangle",
+    "ruler",
+    "design",
+    "draft"
+   ],
+   "hint": "idle, measuring",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "remote": {
+   "category": "Devices",
+   "tags": [
+    "tv",
+    "control",
+    "remote control",
+    "channel"
+   ],
+   "hint": "idle, pressed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "usb-drive": {
+   "category": "Devices",
+   "tags": [
+    "flash drive",
+    "memory stick",
+    "storage",
+    "usb"
+   ],
+   "hint": "idle, saving",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }
