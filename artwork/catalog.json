@@ -8142,6 +8142,186 @@
    "hint": "idle, bounced",
    "gesture": "drop",
    "status": "draft"
+  },
+  "pen": {
+   "category": "Actions",
+   "tags": [
+    "write",
+    "sign",
+    "ballpoint",
+    "edit"
+   ],
+   "hint": "idle, writing",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "badge-id": {
+   "category": "Files and privacy",
+   "tags": [
+    "lanyard",
+    "staff",
+    "pass",
+    "identity"
+   ],
+   "hint": "idle, scanned",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "shredder": {
+   "category": "Files and privacy",
+   "tags": [
+    "destroy",
+    "shred",
+    "privacy",
+    "paper"
+   ],
+   "hint": "idle, shredding",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "vase": {
+   "category": "Everyday",
+   "tags": [
+    "flowers",
+    "decor",
+    "pottery",
+    "home"
+   ],
+   "hint": "idle, active",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "sock": {
+   "category": "Everyday",
+   "tags": [
+    "clothes",
+    "laundry",
+    "winter",
+    "gift"
+   ],
+   "hint": "idle, active",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "shoe": {
+   "category": "Everyday",
+   "tags": [
+    "sneaker",
+    "footwear",
+    "fashion",
+    "run"
+   ],
+   "hint": "idle, walking",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "necklace": {
+   "category": "Everyday",
+   "tags": [
+    "jewellery",
+    "pendant",
+    "gift",
+    "fashion"
+   ],
+   "hint": "idle, swinging",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "vr-headset": {
+   "category": "Devices",
+   "tags": [
+    "virtual reality",
+    "goggles",
+    "vr",
+    "metaverse"
+   ],
+   "hint": "idle, immersed",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "smartwatch": {
+   "category": "Devices",
+   "tags": [
+    "watch",
+    "wearable",
+    "fitness",
+    "time"
+   ],
+   "hint": "idle, active",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "cat": {
+   "category": "Nature",
+   "tags": [
+    "pet",
+    "kitten",
+    "animal",
+    "meow"
+   ],
+   "hint": "idle, purring",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "turtle": {
+   "category": "Nature",
+   "tags": [
+    "slow",
+    "animal",
+    "shell",
+    "reptile"
+   ],
+   "hint": "idle, crawling",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "certificate": {
+   "category": "Files and privacy",
+   "tags": [
+    "award",
+    "diploma",
+    "qualified",
+    "document"
+   ],
+   "hint": "idle, awarded",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "billboard": {
+   "category": "Places",
+   "tags": [
+    "advert",
+    "sign",
+    "marketing",
+    "display"
+   ],
+   "hint": "idle, shown",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "podium": {
+   "category": "Feedback",
+   "tags": [
+    "ranking",
+    "winner",
+    "leaderboard",
+    "first place"
+   ],
+   "hint": "idle, ranked",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "polaroid": {
+   "category": "Media",
+   "tags": [
+    "photo",
+    "instant",
+    "snapshot",
+    "memory"
+   ],
+   "hint": "idle, developing",
+   "gesture": "tilt",
+   "status": "draft"
   }
  }
 }
