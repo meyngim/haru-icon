@@ -3822,6 +3822,438 @@
    "hint": "idle, flying",
    "gesture": "fly",
    "status": "draft"
+  },
+  "arrow-up-down": {
+   "category": "Navigation",
+   "tags": [
+    "swap",
+    "sort",
+    "vertical",
+    "reorder"
+   ],
+   "hint": "idle, swapped",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "chevrons-up": {
+   "category": "Navigation",
+   "tags": [
+    "up",
+    "expand",
+    "top",
+    "raise"
+   ],
+   "hint": "idle, moved",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "chevrons-down": {
+   "category": "Navigation",
+   "tags": [
+    "down",
+    "collapse",
+    "bottom",
+    "lower"
+   ],
+   "hint": "idle, moved",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "corner-down-left": {
+   "category": "Navigation",
+   "tags": [
+    "return",
+    "enter",
+    "back",
+    "turn"
+   ],
+   "hint": "idle, returned",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "corner-up-right": {
+   "category": "Navigation",
+   "tags": [
+    "forward",
+    "redirect",
+    "turn",
+    "share"
+   ],
+   "hint": "idle, turned",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "arrow-down-to-line": {
+   "category": "Navigation",
+   "tags": [
+    "download",
+    "bottom",
+    "save",
+    "end"
+   ],
+   "hint": "idle, moved",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "arrow-up-to-line": {
+   "category": "Navigation",
+   "tags": [
+    "upload",
+    "top",
+    "start",
+    "publish"
+   ],
+   "hint": "idle, moved",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "arrow-up-circle": {
+   "category": "Navigation",
+   "tags": [
+    "up",
+    "upload",
+    "raise",
+    "top"
+   ],
+   "hint": "idle, moved",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "arrow-down-circle": {
+   "category": "Navigation",
+   "tags": [
+    "down",
+    "download",
+    "lower",
+    "bottom"
+   ],
+   "hint": "idle, moved",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "check-circle": {
+   "category": "Feedback",
+   "tags": [
+    "done",
+    "success",
+    "complete",
+    "approved"
+   ],
+   "hint": "idle, checked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "check-square": {
+   "category": "Interface",
+   "tags": [
+    "done",
+    "task",
+    "checkbox",
+    "complete"
+   ],
+   "hint": "idle, checked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "plus-square": {
+   "category": "Actions",
+   "tags": [
+    "add",
+    "new",
+    "create",
+    "insert"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "minus-square": {
+   "category": "Actions",
+   "tags": [
+    "remove",
+    "subtract",
+    "collapse",
+    "delete"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "check-check": {
+   "category": "Feedback",
+   "tags": [
+    "read",
+    "seen",
+    "delivered",
+    "done"
+   ],
+   "hint": "idle, read",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "ban": {
+   "category": "Feedback",
+   "tags": [
+    "blocked",
+    "forbidden",
+    "stop",
+    "prohibited"
+   ],
+   "hint": "idle, blocked",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "command": {
+   "category": "Development",
+   "tags": [
+    "shortcut",
+    "keyboard",
+    "mac",
+    "key"
+   ],
+   "hint": "idle, pressed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "panel-right": {
+   "category": "Interface",
+   "tags": [
+    "sidebar",
+    "layout",
+    "drawer",
+    "panel"
+   ],
+   "hint": "idle, opened",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "panel-bottom": {
+   "category": "Interface",
+   "tags": [
+    "footer",
+    "layout",
+    "drawer",
+    "panel"
+   ],
+   "hint": "idle, opened",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "columns": {
+   "category": "Interface",
+   "tags": [
+    "layout",
+    "split",
+    "two columns",
+    "grid"
+   ],
+   "hint": "idle, split",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "rows": {
+   "category": "Interface",
+   "tags": [
+    "layout",
+    "split",
+    "two rows",
+    "stack"
+   ],
+   "hint": "idle, split",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "expand": {
+   "category": "Interface",
+   "tags": [
+    "fullscreen",
+    "grow",
+    "enlarge",
+    "open"
+   ],
+   "hint": "idle, expanded",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "shrink": {
+   "category": "Interface",
+   "tags": [
+    "collapse",
+    "reduce",
+    "minimise",
+    "close"
+   ],
+   "hint": "idle, shrunk",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "router": {
+   "category": "Devices",
+   "tags": [
+    "wifi",
+    "internet",
+    "network",
+    "modem"
+   ],
+   "hint": "idle, online",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "sd-card": {
+   "category": "Devices",
+   "tags": [
+    "memory",
+    "storage",
+    "card",
+    "camera"
+   ],
+   "hint": "idle, saving",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "joystick": {
+   "category": "Devices",
+   "tags": [
+    "game",
+    "arcade",
+    "controller",
+    "play"
+   ],
+   "hint": "idle, playing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "list-plus": {
+   "category": "Interface",
+   "tags": [
+    "add item",
+    "playlist",
+    "list",
+    "new"
+   ],
+   "hint": "idle, added",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "list-minus": {
+   "category": "Interface",
+   "tags": [
+    "remove item",
+    "playlist",
+    "list",
+    "delete"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "indent": {
+   "category": "Interface",
+   "tags": [
+    "text",
+    "tab",
+    "nest",
+    "format"
+   ],
+   "hint": "idle, indented",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "outdent": {
+   "category": "Interface",
+   "tags": [
+    "text",
+    "tab",
+    "unnest",
+    "format"
+   ],
+   "hint": "idle, outdented",
+   "gesture": "back",
+   "status": "draft"
+  },
+  "heading": {
+   "category": "Interface",
+   "tags": [
+    "title",
+    "text",
+    "h1",
+    "format"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "text-cursor": {
+   "category": "Interface",
+   "tags": [
+    "type",
+    "input",
+    "i-beam",
+    "caret"
+   ],
+   "hint": "idle, typing",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "file-text": {
+   "category": "Files and privacy",
+   "tags": [
+    "document",
+    "text",
+    "page",
+    "article"
+   ],
+   "hint": "idle, active",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "file-x": {
+   "category": "Files and privacy",
+   "tags": [
+    "missing",
+    "error",
+    "delete",
+    "document"
+   ],
+   "hint": "idle, removed",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "folder-minus": {
+   "category": "Files and privacy",
+   "tags": [
+    "remove",
+    "directory",
+    "delete",
+    "collapse"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "clipboard-check": {
+   "category": "Files and privacy",
+   "tags": [
+    "done",
+    "task",
+    "approved",
+    "list"
+   ],
+   "hint": "idle, checked",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "clipboard-list": {
+   "category": "Files and privacy",
+   "tags": [
+    "tasks",
+    "list",
+    "checklist",
+    "notes"
+   ],
+   "hint": "idle, active",
+   "gesture": "tilt",
+   "status": "draft"
   }
  }
 }
