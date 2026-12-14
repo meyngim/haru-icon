@@ -11502,6 +11502,78 @@
    "hint": "idle, amazed",
    "gesture": "pop",
    "status": "draft"
+  },
+  "sleepy": {
+   "category": "Feedback",
+   "tags": [
+    "tired",
+    "sleep",
+    "emotion",
+    "face"
+   ],
+   "hint": "idle, dozing",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "closed-caption": {
+   "category": "Media",
+   "tags": [
+    "captions",
+    "cc",
+    "subtitles",
+    "accessibility"
+   ],
+   "hint": "idle, active",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "radiation": {
+   "category": "Health",
+   "tags": [
+    "nuclear",
+    "hazard",
+    "danger",
+    "atomic"
+   ],
+   "hint": "idle, warning",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "image-minus": {
+   "category": "Media",
+   "tags": [
+    "remove photo",
+    "delete",
+    "image",
+    "less"
+   ],
+   "hint": "idle, removed",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "image-check": {
+   "category": "Media",
+   "tags": [
+    "photo ok",
+    "approved",
+    "image",
+    "done"
+   ],
+   "hint": "idle, approved",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "image-x": {
+   "category": "Media",
+   "tags": [
+    "remove photo",
+    "broken",
+    "image",
+    "delete"
+   ],
+   "hint": "idle, removed",
+   "gesture": "tilt",
+   "status": "draft"
   }
  }
 }
