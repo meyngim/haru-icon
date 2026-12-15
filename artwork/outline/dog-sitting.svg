@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="8.5" r="5.5"/>
+  <path d="M7.8 4.8 C4.6 4.6 3.4 7.8 3.9 11 C4.2 12.8 6.4 13.4 8 12.27 M16.2 4.8 C19.4 4.6 20.6 7.8 20.1 11 C19.8 12.8 17.6 13.4 16 12.27 M8 12.27 C6.5 14.5 6 17.5 6.5 20.5 H17.5 C18 17.5 17.5 14.5 16 12.27 M10 17 V20.5 M14 17 V20.5 M17.8 18.8 C19.8 18.8 21 17.3 20.6 15.3"/>
+  <path id="part" d="M10 8.3 V8.31"/>
+  <path id="part" d="M14 8.3 V8.31"/>
+  <path id="part" d="M12 10.9 V10.91"/>
+  <circle id="dot" cx="20.6" cy="15.3" r="1.5" fill="#e4572e" stroke="none"/>
+</svg>

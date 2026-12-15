@@ -12756,6 +12756,18 @@
    "hint": "idle, pecking",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "dog-sitting": {
+   "category": "Animals",
+   "tags": [
+    "puppy",
+    "pet",
+    "canine",
+    "sit"
+   ],
+   "hint": "idle, wagging",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }
