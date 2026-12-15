@@ -11873,11 +11873,11 @@
    "category": "Animals",
    "tags": [
     "farm",
-    "pork",
-    "animal",
-    "piglet"
+    "oink",
+    "piggy",
+    "hog"
    ],
-   "hint": "idle, snuffling",
+   "hint": "idle, sniffing",
    "gesture": "wobble",
    "status": "draft"
   },
@@ -11932,10 +11932,10 @@
   "frog": {
    "category": "Animals",
    "tags": [
+    "toad",
     "pond",
-    "amphibian",
-    "animal",
-    "ribbit"
+    "hop",
+    "green"
    ],
    "hint": "idle, croaking",
    "gesture": "pop",
@@ -11958,11 +11958,11 @@
    "tags": [
     "wild",
     "forest",
-    "animal",
-    "vixen"
+    "clever",
+    "tail"
    ],
-   "hint": "idle, alert",
-   "gesture": "tilt",
+   "hint": "idle, sniffing",
+   "gesture": "wobble",
    "status": "draft"
   },
   "bat": {
@@ -11970,11 +11970,11 @@
    "tags": [
     "night",
     "halloween",
-    "animal",
-    "vampire"
+    "wings",
+    "cave"
    ],
-   "hint": "idle, hanging",
-   "gesture": "swing",
+   "hint": "idle, flapping",
+   "gesture": "fly",
    "status": "draft"
   },
   "ladybug": {
@@ -12748,7 +12748,7 @@
   "bird-standing": {
    "category": "Animals",
    "tags": [
-    "pigeon",
+    "robin",
     "perch",
     "feathers",
     "wings"
