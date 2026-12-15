@@ -2,14 +2,13 @@
 
 namespace Tests\Feature;
 
-use Inertia\Testing\AssertableInertia as Assert;
 use Tests\TestCase;
 
 class SiteTest extends TestCase
 {
-    public function test_pricing_is_a_static_page(): void
+    public function test_pricing_page_is_gone_for_now(): void
     {
-        $this->get('/pricing')->assertOk()->assertInertia(fn (Assert $page) => $page->component('Pricing'));
+        $this->get('/pricing')->assertNotFound();
     }
 
     public function test_sign_in_pages_are_gone_for_now(): void

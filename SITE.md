@@ -2,7 +2,7 @@
 
 Laravel 13 + Inertia 3 + React 19 + Tailwind 4. Pages live in `resources/js/pages`. Icons render from the local package in `packages/react` (aliased as `@haruicon/react`), with path data from the `icons` table.
 
-Right now the site is the core product: browse and preview every icon. There are no accounts and no payments yet, and every icon is free. The pricing page is static.
+Right now the site is the core product: browse and preview every icon. There are no accounts and no payments yet, and every icon is free.  The pricing page was removed while the project goes open source; `git log -- resources/js/pages/Pricing.tsx` finds it to restore.
 
 ## Routes
 
@@ -11,7 +11,6 @@ Right now the site is the core product: browse and preview every icon. There are
 | `GET /` | Home: a live wall of every icon that plays each state, how it works, install |
 | `GET /icons` | Browse: search, group, state, size, stroke, accent |
 | `GET /icons/{name}` | Detail: large preview, every state, colour/stroke/size, React / Flutter / SVG code, SVG and PNG download, related icons |
-| `GET /pricing` | Static plans page (no sign-up or payment behind it) |
 | `GET /up` | Health check |
 | `GET /studio` | Artwork review, **local only** (404 unless `APP_ENV=local`): every icon in any status, grid and keylines, sizes, states, checker notes, neighbours |
 | `POST /studio/{name}` | Saves a review (`status`: draft, approved, needs-work; optional `note`), rebuilds and reseeds. Local only |
@@ -27,4 +26,4 @@ On /icons, `icon` is the picked icon: clicking a tile opens a bar at the bottom 
 
 ## Data
 
-`php artisan db:seed --class=IconSeeder` reloads `database/data/icons.json` by name and removes icons that are no longer in it. The `users.plan`, `icons.is_early_access` and `icons.released_at` columns are still in the schema for the paid plan later, but nothing reads them now.
+`php artisan db:seed --class=IconSeeder` reloads `database/data/icons.json` by name and removes icons that are no longer in it. The `users.plan`, `icons.is_early_access` and `icons.released_at` columns are still in the schema in case plans return, but nothing reads them now.

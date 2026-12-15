@@ -5,7 +5,6 @@ import ThemeToggle from '@/components/ThemeToggle';
 
 const nav = [
   { href: '/icons', label: 'Icons' },
-  { href: '/pricing', label: 'Pricing' },
 ];
 
 function NavLink({ href, children }: { href: string; children: ReactNode }) {
@@ -69,9 +68,6 @@ export default function Layout({ children, full = false }: { children: ReactNode
           <p className="flex gap-4">
             <Link href="/icons" className="hover:text-zinc-900 dark:hover:text-zinc-100">
               Icons
-            </Link>
-            <Link href="/pricing" className="hover:text-zinc-900 dark:hover:text-zinc-100">
-              Pricing
             </Link>
           </p>
         </div>
