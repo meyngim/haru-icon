@@ -12732,6 +12732,30 @@
    "hint": "idle, sipping",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "dog-standing": {
+   "category": "Animals",
+   "tags": [
+    "pet",
+    "puppy",
+    "canine",
+    "walk"
+   ],
+   "hint": "idle, wagging",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "bird-standing": {
+   "category": "Animals",
+   "tags": [
+    "pigeon",
+    "perch",
+    "feathers",
+    "wings"
+   ],
+   "hint": "idle, pecking",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
