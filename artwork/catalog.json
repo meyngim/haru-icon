@@ -11838,11 +11838,11 @@
    "tags": [
     "pet",
     "puppy",
-    "animal",
-    "woof"
+    "canine",
+    "bark"
    ],
-   "hint": "idle, sniffing",
-   "gesture": "tilt",
+   "hint": "idle, panting",
+   "gesture": "wobble",
    "status": "draft"
   },
   "rabbit": {
@@ -12046,7 +12046,7 @@
     "vegetable"
    ],
    "hint": "idle, spicy",
-   "gesture": "wobble",
+   "gesture": "swing",
    "status": "draft"
   },
   "croissant": {
@@ -12061,18 +12061,6 @@
    "gesture": "pop",
    "status": "draft"
   },
-  "taco": {
-   "category": "Food and drink",
-   "tags": [
-    "mexican",
-    "shell",
-    "lunch",
-    "fast food"
-   ],
-   "hint": "idle, folded",
-   "gesture": "pop",
-   "status": "draft"
-  },
   "donut": {
    "category": "Food and drink",
    "tags": [
@@ -12083,30 +12071,6 @@
    ],
    "hint": "idle, glazed",
    "gesture": "spin",
-   "status": "draft"
-  },
-  "shuttlecock": {
-   "category": "Sports and games",
-   "tags": [
-    "badminton",
-    "racket",
-    "sport",
-    "birdie"
-   ],
-   "hint": "idle, in flight",
-   "gesture": "drop",
-   "status": "draft"
-  },
-  "boxing-glove": {
-   "category": "Sports and games",
-   "tags": [
-    "fight",
-    "sport",
-    "punch",
-    "gym"
-   ],
-   "hint": "idle, ready",
-   "gesture": "pop",
    "status": "draft"
   },
   "bow-arrow": {
@@ -12150,22 +12114,10 @@
    "tags": [
     "bowling",
     "strike",
-    "sport",
-    "game"
+    "alley",
+    "sport"
    ],
-   "hint": "idle, standing",
-   "gesture": "wobble",
-   "status": "draft"
-  },
-  "pliers": {
-   "category": "Tools and craft",
-   "tags": [
-    "tool",
-    "grip",
-    "diy",
-    "repair"
-   ],
-   "hint": "idle, gripping",
+   "hint": "idle, wobbling",
    "gesture": "wobble",
    "status": "draft"
   },
@@ -12469,31 +12421,7 @@
    "gesture": "tilt",
    "status": "draft"
   },
-  "cutting-board": {
-   "category": "Food and drink",
-   "tags": [
-    "chop",
-    "board",
-    "kitchen",
-    "prep"
-   ],
-   "hint": "idle, chopping",
-   "gesture": "pop",
-   "status": "draft"
-  },
   "fork": {
-   "category": "Food and drink",
-   "tags": [
-    "cutlery",
-    "eat",
-    "dining",
-    "utensil"
-   ],
-   "hint": "idle, ready",
-   "gesture": "nudge",
-   "status": "draft"
-  },
-  "spoon": {
    "category": "Food and drink",
    "tags": [
     "cutlery",
@@ -12510,11 +12438,11 @@
    "tags": [
     "dish",
     "dinner",
-    "dining",
-    "serve"
+    "fork",
+    "dining"
    ],
    "hint": "idle, set",
-   "gesture": "spin",
+   "gesture": "pop",
    "status": "draft"
   },
   "salt-shaker": {
@@ -12541,18 +12469,6 @@
    "gesture": "pop",
    "status": "draft"
   },
-  "pancakes": {
-   "category": "Food and drink",
-   "tags": [
-    "stack",
-    "breakfast",
-    "flapjack",
-    "syrup"
-   ],
-   "hint": "idle, stacked",
-   "gesture": "pop",
-   "status": "draft"
-  },
   "waffle": {
    "category": "Food and drink",
    "tags": [
@@ -12563,18 +12479,6 @@
    ],
    "hint": "idle, warm",
    "gesture": "wobble",
-   "status": "draft"
-  },
-  "fried-egg": {
-   "category": "Food and drink",
-   "tags": [
-    "egg",
-    "breakfast",
-    "sunny",
-    "pan"
-   ],
-   "hint": "idle, sizzling",
-   "gesture": "pop",
    "status": "draft"
   },
   "soda-can": {
@@ -12625,18 +12529,6 @@
    "gesture": "wobble",
    "status": "draft"
   },
-  "peach": {
-   "category": "Food and drink",
-   "tags": [
-    "fruit",
-    "soft",
-    "sweet",
-    "summer"
-   ],
-   "hint": "idle, ripe",
-   "gesture": "pop",
-   "status": "draft"
-  },
   "pumpkin": {
    "category": "Food and drink",
    "tags": [
@@ -12683,18 +12575,6 @@
    ],
    "hint": "idle, waiting",
    "gesture": "nudge",
-   "status": "draft"
-  },
-  "dress": {
-   "category": "Everyday",
-   "tags": [
-    "clothes",
-    "fashion",
-    "gown",
-    "wear"
-   ],
-   "hint": "idle, swaying",
-   "gesture": "swing",
    "status": "draft"
   },
   "pants": {
@@ -12841,28 +12721,16 @@
    "gesture": "wobble",
    "status": "draft"
   },
-  "dumpling": {
-   "category": "Food and drink",
-   "tags": [
-    "dim-sum",
-    "gyoza",
-    "steamed",
-    "dough"
-   ],
-   "hint": "idle, steaming",
-   "gesture": "pop",
-   "status": "draft"
-  },
   "coconut": {
    "category": "Food and drink",
    "tags": [
     "tropical",
     "fruit",
     "drink",
-    "shell"
+    "straw"
    ],
-   "hint": "idle, rolling",
-   "gesture": "spin",
+   "hint": "idle, sipping",
+   "gesture": "wobble",
    "status": "draft"
   }
  }
