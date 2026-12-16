@@ -1256,9 +1256,9 @@ export const iconList = [
    8,
    8
   ],
-  "part": "M8 7 A1 1 0 1 1 8 9 A1 1 0 1 1 8 7 Z M8 8 h0.01",
+  "part": "M8 7 A1 1 0 1 1 8 9 A1 1 0 1 1 8 7 Z",
   "area": "M5.5 3.5 L11 3.5 L20.5 13 L13 20.5 L3.5 11 L3.5 5.5 C3.5 4.395 4.395 3.5 5.5 3.5 Z",
-  "inner": "M8 7 C8.552 7 9 7.448 9 8 C9 8.552 8.552 9 8 9 C7.448 9 7 8.552 7 8 C7 7.448 7.448 7 8 7 Z M8 8 L8.01 8"
+  "inner": "M8 7 C8.552 7 9 7.448 9 8 C9 8.552 8.552 9 8 9 C7.448 9 7 8.552 7 8 C7 7.448 7.448 7 8 7 Z"
  },
  {
   "name": "gift",
@@ -1469,7 +1469,7 @@ export const iconList = [
    6,
    18
   ],
-  "part": "M6 17 A1 1 0 1 1 6 19 A1 1 0 1 1 6 17 Z M6 18 h0.01"
+  "part": "M6 17 A1 1 0 1 1 6 19 A1 1 0 1 1 6 17 Z"
  },
  {
   "name": "user-plus",
@@ -12243,7 +12243,7 @@ export const iconList = [
    12,
    12
   ],
-  "part": "M12 11 A1 1 0 1 1 12 13 A1 1 0 1 1 12 11 Z M12 12 h0.01",
+  "part": "M12 11 A1 1 0 1 1 12 13 A1 1 0 1 1 12 11 Z",
   "area": "M9.98 8.49 L7.75 4.64 C10.38 3.122 13.62 3.122 16.25 4.64 L14.03 8.49 C12.777 7.767 11.233 7.767 9.98 8.49 Z M16.05 12 L20.5 12 C20.5 15.036 18.88 17.842 16.25 19.36 L14.03 15.51 C15.282 14.785 16.052 13.447 16.05 12 Z M9.98 15.51 L7.75 19.36 C5.12 17.842 3.5 15.036 3.5 12 L7.95 12 C7.95 13.449 8.724 14.787 9.98 15.51 Z"
  },
  {
@@ -12554,4 +12554,4 @@ export type IconName = (typeof iconList)[number]['name'];
 
 export const icons: Record<IconName, IconDef> = Object.fromEntries(iconList.map((i) => [i.name, i])) as Record<IconName, IconDef>;
 
-export const style = {"grid":24,"stroke":1.75,"boldStroke":2.25,"dotRadius":1.5,"knockout":2.9,"accent":"#e4572e"} as const;
+export const style = {"grid":24,"stroke":1.5,"boldStroke":2,"dotRadius":1.5,"knockout":2.9,"accent":"#e4572e"} as const;

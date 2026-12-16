@@ -432,7 +432,7 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
                 title={sideOpen ? 'Close sidebar' : undefined}
                 onClick={() => setSideOpen(!sideOpen)}
               >
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                   <rect x="3" y="4" width="18" height="16" rx="3" />
                   <path d="M9.5 4v16" />
                   {sideOpen ? <path d="M15.5 10l-2 2l2 2" /> : <path d="M13.5 10l2 2l-2 2" />}

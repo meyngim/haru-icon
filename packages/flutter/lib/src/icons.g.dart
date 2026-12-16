@@ -3043,9 +3043,7 @@ abstract final class Haruicon {
       ..cubicTo(9.0, 8.552, 8.552, 9.0, 8.0, 9.0)
       ..cubicTo(7.448, 9.0, 7.0, 8.552, 7.0, 8.0)
       ..cubicTo(7.0, 7.448, 7.448, 7.0, 8.0, 7.0)
-      ..close()
-      ..moveTo(8.0, 8.0)
-      ..lineTo(8.01, 8.0),
+      ..close(),
     area: Path()
       ..moveTo(5.5, 3.5)
       ..lineTo(11.0, 3.5)
@@ -3061,9 +3059,7 @@ abstract final class Haruicon {
       ..cubicTo(9.0, 8.552, 8.552, 9.0, 8.0, 9.0)
       ..cubicTo(7.448, 9.0, 7.0, 8.552, 7.0, 8.0)
       ..cubicTo(7.0, 7.448, 7.448, 7.0, 8.0, 7.0)
-      ..close()
-      ..moveTo(8.0, 8.0)
-      ..lineTo(8.01, 8.0),
+      ..close(),
     path: Path()
       ..moveTo(5.5, 3.5)
       ..lineTo(11.0, 3.5)
@@ -3657,9 +3653,7 @@ abstract final class Haruicon {
       ..cubicTo(7.0, 18.552, 6.552, 19.0, 6.0, 19.0)
       ..cubicTo(5.448, 19.0, 5.0, 18.552, 5.0, 18.0)
       ..cubicTo(5.0, 17.448, 5.448, 17.0, 6.0, 17.0)
-      ..close()
-      ..moveTo(6.0, 18.0)
-      ..lineTo(6.01, 18.0),
+      ..close(),
     path: Path()
       ..moveTo(5.0, 11.0)
       ..cubicTo(9.418, 11.0, 13.0, 14.582, 13.0, 19.0)
@@ -33959,9 +33953,7 @@ abstract final class Haruicon {
       ..cubicTo(13.0, 12.552, 12.552, 13.0, 12.0, 13.0)
       ..cubicTo(11.448, 13.0, 11.0, 12.552, 11.0, 12.0)
       ..cubicTo(11.0, 11.448, 11.448, 11.0, 12.0, 11.0)
-      ..close()
-      ..moveTo(12.0, 12.0)
-      ..lineTo(12.01, 12.0),
+      ..close(),
     area: Path()
       ..moveTo(9.98, 8.49)
       ..lineTo(7.75, 4.64)

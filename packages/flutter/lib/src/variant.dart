@@ -3,13 +3,13 @@
 /// Only [dot] draws the signal dot. The other styles show the whole drawing;
 /// there, loading pulses the whole icon and success and error tint the line.
 enum HaruiconVariant {
-  /// 1.75 lines with the accent signal dot. The default.
+  /// 1.5 lines with the accent signal dot. The default.
   dot,
 
-  /// Clean 1.75 lines, no dot.
+  /// Clean 1.5 lines, no dot.
   outline,
 
-  /// Heavier 2.25 lines.
+  /// Heavier 2.0 lines.
   bold,
 
   /// Solid shapes with the details cut out. Line icons stay as lines.
@@ -23,7 +23,7 @@ enum HaruiconVariant {
 }
 
 /// Line width of the bold style, on the 24 grid.
-const double haruiconBoldStrokeWidth = 2.25;
+const double haruiconBoldStrokeWidth = 2.0;
 
 /// Opacity of the duotone tint.
 const double haruiconDuotoneOpacity = 0.22;
@@ -39,4 +39,4 @@ bool haruiconHasDot(HaruiconVariant variant) => variant == HaruiconVariant.dot;
 
 /// The default line width for [variant].
 double haruiconStrokeFor(HaruiconVariant variant) =>
-    variant == HaruiconVariant.bold ? haruiconBoldStrokeWidth : 1.75;
+    variant == HaruiconVariant.bold ? haruiconBoldStrokeWidth : 1.5;

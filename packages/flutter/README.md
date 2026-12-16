@@ -36,7 +36,7 @@ HaruiconIcon(Haruicon.bell, variant: HaruiconVariant.duotone)
 Options: `size` (default `IconTheme` size, else 24), `color` (line, default
 `IconTheme` colour), `accent` (dot, default `#E4572E`), `successColor`,
 `errorColor`, `variant` (`dot`, `outline`, `bold`, `filled`, `duotone`,
-`glass`; default `dot`), `strokeWidth` (grid units, default 1.75, or 2.25 for bold), `trigger`
+`glass`; default `dot`), `strokeWidth` (grid units, default 1.5, or 2.0 for bold), `trigger`
 (`HaruiconTrigger.hover` or `.none`), `semanticLabel`.
 
 To play the gesture from code:
@@ -66,9 +66,9 @@ loading states.
 
 | Variant   | Look                                                        |
 | --------- | ----------------------------------------------------------- |
-| `dot`     | 1.75 lines with the accent signal dot (the default)         |
-| `outline` | 1.75 lines, the whole drawing, no dot                       |
-| `bold`    | 2.25 lines, no dot, for small sizes and busy screens        |
+| `dot`     | 1.5 lines with the accent signal dot (the default)         |
+| `outline` | 1.5 lines, the whole drawing, no dot                       |
+| `bold`    | 2.0 lines, no dot, for small sizes and busy screens        |
 | `filled`  | Solid shape with the inner details cut out                  |
 | `duotone` | Lines over the shape in the line colour at 22%              |
 | `glass`   | Lines over a translucent `accent` tint with a light sheen   |

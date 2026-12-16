@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
   <circle cx="9" cy="7.3" r="3.5"/>
   <path d="M2.5 20.4 A6.5 6.5 0 0 1 15.5 20.4 M15.5 4.8 A3.4 3.4 0 0 1 15.5 11.2 M17.5 14.3 A6.5 6.5 0 0 1 21.5 20.4"/>
   <path id="area" d="M9 3.8 A3.5 3.5 0 1 1 9 10.8 A3.5 3.5 0 1 1 9 3.8 Z M2.5 20.4 A6.5 6.5 0 0 1 15.5 20.4 Z" fill="none" stroke="none"/>

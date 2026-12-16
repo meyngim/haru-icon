@@ -80,7 +80,7 @@ class HaruiconIcon extends StatefulWidget {
   /// Dot colour in [HaruiconState.error]. Defaults to [accent].
   final Color? errorColor;
 
-  /// Line width on the 24 grid. Default 1.75, or 2.25 for bold.
+  /// Line width on the 24 grid. Default 1.5, or 2.0 for bold.
   final double? strokeWidth;
 
   /// Style: dot (default: the outline with the signal dot), outline, bold,

@@ -11,8 +11,8 @@ export const hasDot = (variant: HaruiconVariant = defaultVariant): boolean => va
 
 /** Measurements shared by every style, on the 24 grid. */
 export const variantStyle = {
-  stroke: 1.75,
-  boldStroke: 2.25,
+  stroke: 1.5,
+  boldStroke: 2,
   dotRadius: 1.5,
   knockout: 2.9,
   /** Opacity of the duotone tint. */
@@ -32,7 +32,7 @@ export interface SvgNode {
 
 export interface DrawOptions {
   variant?: HaruiconVariant;
-  /** Line width. Default 1.75, or 2.25 for bold. */
+  /** Line width. Default 1.5, or 2 for bold. */
   strokeWidth?: number;
   /** Unique suffix for ids, so many icons can share a page. */
   uid: string;

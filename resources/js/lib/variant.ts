@@ -14,8 +14,8 @@ export const VARIANT_LABEL: Record<HaruiconVariant, string> = {
 
 export const VARIANT_NOTE: Record<HaruiconVariant, string> = {
   dot: 'Lines with the accent signal dot that shows the state. The default.',
-  outline: 'Clean 1.75 lines, the whole drawing, no dot.',
-  bold: 'Heavier 2.25 lines, no dot. For small sizes and busy screens.',
+  outline: 'Clean 1.5 lines, the whole drawing, no dot.',
+  bold: 'Heavier 2.0 lines, no dot. For small sizes and busy screens.',
   filled: 'Solid shapes with the details cut out. Line icons stay as lines.',
   duotone: 'Lines over a soft tint of the line colour.',
   glass: 'Lines over a translucent accent tint with a light sheen.',

@@ -12,7 +12,7 @@ const double haruiconDotRadius = 1.5;
 const double haruiconKnockoutRadius = 2.9;
 
 /// Default line width on the 24 grid.
-const double haruiconStrokeWidth = 1.75;
+const double haruiconStrokeWidth = 1.5;
 
 /// Default signal dot colour.
 const Color haruiconAccent = Color(0xFFE4572E);

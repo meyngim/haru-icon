@@ -10,10 +10,10 @@ Every icon follows these rules, so 50 or 5,000 icons read as one family. `npm ru
 
 ## Line
 
-- **Stroke 1.75**, round caps, round joins. One weight for every icon; size changes scale it.
+- **Stroke 1.5**, round caps, round joins. One weight for every icon; size changes scale it.
 - Outline style is strokes only: no fills.
 - **Gaps of at least 2.5 between line centres** (0.75 of clear space). Smaller gaps merge at 16px.
-- **For Bold, keep 3 between line centres.** Bold draws 2.25 lines, so a 2.5 gap leaves only 0.25 of clear space. The lint warns below 3, counting the part the dot stands for.
+- **For Bold, keep 3 between line centres.** Bold draws 2.0 lines, so a 2.5 gap leaves only 0.5 of clear space. The lint warns below 3, counting the part the dot stands for.
 - Small details (a key, a bullet) are a zero-length line, like `M12 7.6 V7.61`, which draws a round dot the width of the stroke.
 
 ## Soft corners
@@ -59,9 +59,9 @@ Every icon is drawn once, as the outline with its signal dot. The six styles are
 
 | Style | How it is drawn |
 | --- | --- |
-| `dot` | The drawing, 1.75 stroke, with the signal dot. The default. |
-| `outline` | The drawing, 1.75 stroke, no dot. |
-| `bold` | The drawing, 2.25 stroke, no dot. |
+| `dot` | The drawing, 1.5 stroke, with the signal dot. The default. |
+| `outline` | The drawing, 1.5 stroke, no dot. |
+| `bold` | The drawing, 2.0 stroke, no dot. |
 | `filled` | The closed outer shape filled; lines inside it are cut out of the fill, lines that cross its edge are cut with a gap and redrawn. |
 | `duotone` | The outline over the shape filled with the line colour at 22%. |
 | `glass` | The outline over an accent tint (50% to 10%) with a white sheen at the top. |
@@ -80,7 +80,7 @@ Icons that swing, tilt or wobble rotate around `data-origin="x y"` on the `<svg>
 
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-     stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+     stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
   <rect x="3" y="5.5" width="18" height="13" rx="2"/>
   <path d="M3 8.2 L12 14 L21 8.2"/>
   <circle id="dot" cx="20.6" cy="5.9" r="1.5" fill="#e4572e" stroke="none"/>

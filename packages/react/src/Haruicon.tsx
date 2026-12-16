@@ -16,7 +16,7 @@ export interface HaruiconOwnProps {
   trigger?: 'hover' | 'group' | 'none';
   /** Colour of the signal dot and the glass tint. Default is the CSS variable --haru-accent. */
   accent?: string;
-  /** Line width on the 24 grid. Default 1.75, or 2.25 for bold. */
+  /** Line width on the 24 grid. Default 1.5, or 2 for bold. */
   strokeWidth?: number;
   /**
    * Style: dot (default: the outline with the signal dot), outline, bold, filled, duotone or glass.
