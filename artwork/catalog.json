@@ -13572,6 +13572,114 @@
    "hint": "idle, rolling",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "apartment": {
+   "category": "Places",
+   "tags": [
+    "flats",
+    "residence",
+    "block",
+    "city"
+   ],
+   "hint": "idle, lights on",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "temple": {
+   "category": "Places",
+   "tags": [
+    "angkor",
+    "pagoda",
+    "worship",
+    "heritage"
+   ],
+   "hint": "idle, glowing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "clock-tower": {
+   "category": "Places",
+   "tags": [
+    "big ben",
+    "time",
+    "town",
+    "tower"
+   ],
+   "hint": "idle, ticking",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "train-station": {
+   "category": "Places",
+   "tags": [
+    "station",
+    "rail",
+    "platform",
+    "travel"
+   ],
+   "hint": "idle, arriving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "tunnel": {
+   "category": "Places",
+   "tags": [
+    "mountain",
+    "road",
+    "pass",
+    "travel"
+   ],
+   "hint": "idle, driving through",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "yurt": {
+   "category": "Places",
+   "tags": [
+    "tent",
+    "nomad",
+    "camp",
+    "ger"
+   ],
+   "hint": "idle, cozy",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "treehouse": {
+   "category": "Places",
+   "tags": [
+    "tree",
+    "kids",
+    "hideout",
+    "play"
+   ],
+   "hint": "idle, swaying",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "stilt-house": {
+   "category": "Places",
+   "tags": [
+    "village",
+    "khmer",
+    "home",
+    "river"
+   ],
+   "hint": "idle, breezy",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "fire-hydrant": {
+   "category": "Places",
+   "tags": [
+    "water",
+    "firefighter",
+    "street",
+    "safety"
+   ],
+   "hint": "idle, spraying",
+   "gesture": "drop",
+   "status": "draft"
   }
  }
 }
