@@ -26217,6 +26217,177 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "house-garage",
+   "group": "Places",
+   "hint": "idle, opening",
+   "gesture": "rise",
+   "d": "M2.5 21 H21.5 M2.5 21 V11 L7.5 5.5 L12.5 11 V21 M12.5 13 H21.5 V21 M15.5 21 V16 H18.5 V21 M6 21 V17 H9 V21",
+   "dot": [
+    7.5,
+    5.5
+   ],
+   "tags": [
+    "home",
+    "garage",
+    "car",
+    "suburb"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "house-two-story",
+   "group": "Places",
+   "hint": "idle, lights on",
+   "gesture": "blink",
+   "d": "M4 21 V9 L12 3 L20 9 V21 M4 14.5 H20 M2.5 21 H21.5 M10.5 21 V17.5 H13.5 V21",
+   "dot": [
+    12,
+    3
+   ],
+   "part": "M8 11.45 V11.46 M16 11.45 V11.46 M7.5 17.75 V17.76 M16.5 17.75 V17.76",
+   "tags": [
+    "home",
+    "family",
+    "floors",
+    "residence"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "row-houses",
+   "group": "Places",
+   "hint": "idle, lights on",
+   "gesture": "blink",
+   "d": "M2.5 21 V10 L5.5 6.5 L8.5 10 L12 6 L15.5 10 L18.5 6.5 L21.5 10 V21 M8.5 10 V21 M15.5 10 V21 M2.5 21 H21.5",
+   "dot": [
+    12,
+    6
+   ],
+   "part": "M5.5 13.5 V13.51 M12 13.5 V13.51 M18.5 13.5 V13.51",
+   "tags": [
+    "townhouses",
+    "street",
+    "neighborhood",
+    "homes"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "skyline",
+   "group": "Places",
+   "hint": "idle, lights on",
+   "gesture": "blink",
+   "d": "M2.5 21 H21.5 M3.5 21 V11 H8 M8 21 V4 H14 V21 M14 9 H20.5 V21",
+   "dot": [
+    8,
+    4
+   ],
+   "part": "M11 7.5 V7.51 M11 11 V11.01 M11 14.5 V14.51 M17.25 12.5 V12.51 M17.25 16 V16.01",
+   "tags": [
+    "city",
+    "downtown",
+    "buildings",
+    "urban"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "torii",
+   "group": "Places",
+   "hint": "idle, welcoming",
+   "gesture": "rise",
+   "d": "M3 5 C8 6.3 16 6.3 21 5 M4.5 9 H19.5 M7 5.75 V21 M17 5.75 V21 M12 6 V9",
+   "dot": [
+    3,
+    5
+   ],
+   "tags": [
+    "shrine",
+    "gate",
+    "japan",
+    "temple"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "stupa",
+   "group": "Places",
+   "hint": "idle, glowing",
+   "gesture": "rise",
+   "d": "M3 21 H21 M5 21 V18 H19 V21 M6.5 18 C6.5 13 9 10.5 12 10.5 C15 10.5 17.5 13 17.5 18 M12 10.5 V3 M10.5 7.5 H13.5 M10.5 4.5 H13.5",
+   "dot": [
+    12,
+    3
+   ],
+   "tags": [
+    "temple",
+    "buddhist",
+    "shrine",
+    "heritage"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "observatory",
+   "group": "Places",
+   "hint": "idle, stargazing",
+   "gesture": "tilt",
+   "d": "M4 21 V14 H20 V21 M2.5 21 H21.5 M5 14 A7 7 0 0 1 19 14 M12 11 L18.5 4.5 M10.5 21 V18 H13.5 V21",
+   "dot": [
+    18.5,
+    4.5
+   ],
+   "tags": [
+    "telescope",
+    "stars",
+    "astronomy",
+    "science"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "wind-turbine",
+   "group": "Places",
+   "hint": "idle, spinning",
+   "gesture": "spin",
+   "d": "M10.5 21 L12 9 L13.5 21 M8 21 H16 M12 9 V2.5 M12 9 L6.4 12.25 M12 9 L17.6 12.25",
+   "dot": [
+    12,
+    2.5
+   ],
+   "tags": [
+    "wind",
+    "energy",
+    "renewable",
+    "power"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }

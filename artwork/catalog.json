@@ -13872,6 +13872,102 @@
    "hint": "idle, shining",
    "gesture": "blink",
    "status": "draft"
+  },
+  "house-garage": {
+   "category": "Places",
+   "tags": [
+    "home",
+    "garage",
+    "car",
+    "suburb"
+   ],
+   "hint": "idle, opening",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "house-two-story": {
+   "category": "Places",
+   "tags": [
+    "home",
+    "family",
+    "floors",
+    "residence"
+   ],
+   "hint": "idle, lights on",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "row-houses": {
+   "category": "Places",
+   "tags": [
+    "townhouses",
+    "street",
+    "neighborhood",
+    "homes"
+   ],
+   "hint": "idle, lights on",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "skyline": {
+   "category": "Places",
+   "tags": [
+    "city",
+    "downtown",
+    "buildings",
+    "urban"
+   ],
+   "hint": "idle, lights on",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "torii": {
+   "category": "Places",
+   "tags": [
+    "shrine",
+    "gate",
+    "japan",
+    "temple"
+   ],
+   "hint": "idle, welcoming",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "stupa": {
+   "category": "Places",
+   "tags": [
+    "temple",
+    "buddhist",
+    "shrine",
+    "heritage"
+   ],
+   "hint": "idle, glowing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "observatory": {
+   "category": "Places",
+   "tags": [
+    "telescope",
+    "stars",
+    "astronomy",
+    "science"
+   ],
+   "hint": "idle, stargazing",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "wind-turbine": {
+   "category": "Places",
+   "tags": [
+    "wind",
+    "energy",
+    "renewable",
+    "power"
+   ],
+   "hint": "idle, spinning",
+   "gesture": "spin",
+   "status": "draft"
   }
  }
 }
