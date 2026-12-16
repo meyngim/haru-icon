@@ -12996,6 +12996,198 @@
    "hint": "idle, lifting",
    "gesture": "swing",
    "status": "draft"
+  },
+  "hairdryer": {
+   "category": "Everyday",
+   "tags": [
+    "blow dryer",
+    "hair",
+    "salon",
+    "dry"
+   ],
+   "hint": "idle, blowing",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "perfume": {
+   "category": "Everyday",
+   "tags": [
+    "fragrance",
+    "scent",
+    "bottle",
+    "beauty"
+   ],
+   "hint": "idle, spraying",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "lipstick": {
+   "category": "Everyday",
+   "tags": [
+    "makeup",
+    "beauty",
+    "cosmetic",
+    "lips"
+   ],
+   "hint": "idle, ready",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "sunglasses": {
+   "category": "Everyday",
+   "tags": [
+    "shades",
+    "summer",
+    "sun",
+    "eyewear"
+   ],
+   "hint": "idle, cool",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "flip-flop": {
+   "category": "Everyday",
+   "tags": [
+    "sandal",
+    "beach",
+    "summer",
+    "shoe"
+   ],
+   "hint": "idle, walking",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "cap": {
+   "category": "Everyday",
+   "tags": [
+    "baseball cap",
+    "hat",
+    "sport",
+    "wear"
+   ],
+   "hint": "idle, tipping",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "beanie": {
+   "category": "Everyday",
+   "tags": [
+    "winter hat",
+    "knit",
+    "warm",
+    "wear"
+   ],
+   "hint": "idle, cozy",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "mitten": {
+   "category": "Everyday",
+   "tags": [
+    "glove",
+    "winter",
+    "warm",
+    "hand"
+   ],
+   "hint": "idle, waving",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "toilet": {
+   "category": "Everyday",
+   "tags": [
+    "bathroom",
+    "restroom",
+    "wc",
+    "loo"
+   ],
+   "hint": "idle, flushing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "shower": {
+   "category": "Everyday",
+   "tags": [
+    "bathroom",
+    "wash",
+    "water",
+    "bath"
+   ],
+   "hint": "idle, pouring",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "rubber-duck": {
+   "category": "Animals",
+   "tags": [
+    "duck",
+    "bath",
+    "toy",
+    "squeak"
+   ],
+   "hint": "idle, bobbing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "match": {
+   "category": "Everyday",
+   "tags": [
+    "matchstick",
+    "fire",
+    "light",
+    "strike"
+   ],
+   "hint": "idle, lighting",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "radiator": {
+   "category": "Everyday",
+   "tags": [
+    "heater",
+    "heating",
+    "warm",
+    "home"
+   ],
+   "hint": "idle, warming",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "teddy-bear": {
+   "category": "Everyday",
+   "tags": [
+    "toy",
+    "bear",
+    "plush",
+    "kids"
+   ],
+   "hint": "idle, hugging",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "baby-bottle": {
+   "category": "Everyday",
+   "tags": [
+    "baby",
+    "milk",
+    "feeding",
+    "infant"
+   ],
+   "hint": "idle, feeding",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "stroller": {
+   "category": "Everyday",
+   "tags": [
+    "pram",
+    "baby",
+    "buggy",
+    "walk"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }

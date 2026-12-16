@@ -1,0 +1,1 @@
+BATCH 2026-12-16 08:10 UTC | added: hairdryer, perfume, lipstick, sunglasses, flip-flop, cap, beanie, mitten, toilet, shower, rubber-duck, match, radiator, teddy-bear, baby-bottle, stroller | dropped: toothbrush (reads as a rake), mop (reads as a chair or rake), doorbell (reads as a speaker), sled (vague at 16px)
