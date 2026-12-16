@@ -14100,6 +14100,54 @@
    "hint": "idle, chugging",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "excavator": {
+   "category": "Navigation",
+   "tags": [
+    "digger",
+    "construction",
+    "dig",
+    "build"
+   ],
+   "hint": "idle, digging",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "caravan": {
+   "category": "Navigation",
+   "tags": [
+    "trailer",
+    "camping",
+    "road trip",
+    "holiday"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "charging-station": {
+   "category": "Places",
+   "tags": [
+    "ev",
+    "electric",
+    "charge",
+    "car"
+   ],
+   "hint": "idle, charging",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "rocking-chair": {
+   "category": "Everyday",
+   "tags": [
+    "chair",
+    "relax",
+    "porch",
+    "rock"
+   ],
+   "hint": "idle, rocking",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }

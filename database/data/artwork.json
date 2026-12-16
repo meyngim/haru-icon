@@ -26634,6 +26634,94 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "excavator",
+   "group": "Navigation",
+   "hint": "idle, digging",
+   "gesture": "tilt",
+   "d": "M4.75 16 H11.75 A2.25 2.25 0 0 1 14 18.25 V18.25 A2.25 2.25 0 0 1 11.75 20.5 H4.75 A2.25 2.25 0 0 1 2.5 18.25 V18.25 A2.25 2.25 0 0 1 4.75 16 Z M4 16 V9.5 H9 L10.5 13 H13 V16 M13 13 L16.5 5 L21 10 L18.5 13.5 L21.5 14.5 Z",
+   "dot": [
+    16.5,
+    5
+   ],
+   "area": "M4.75 16 L11.75 16 C12.993 16 14 17.007 14 18.25 L14 18.25 C14 19.493 12.993 20.5 11.75 20.5 L4.75 20.5 C3.507 20.5 2.5 19.493 2.5 18.25 L2.5 18.25 C2.5 17.007 3.507 16 4.75 16 Z M13 13 L16.5 5 L21 10 L18.5 13.5 L21.5 14.5 Z",
+   "tags": [
+    "digger",
+    "construction",
+    "dig",
+    "build"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "caravan",
+   "group": "Navigation",
+   "hint": "idle, rolling",
+   "gesture": "nudge",
+   "d": "M4 17 V9 A3 3 0 0 1 7 6 H17 A3 3 0 0 1 20 9 V17 Z M20 15.5 H22 M8 9 H10.5 A1 1 0 0 1 11.5 10 V11.5 A1 1 0 0 1 10.5 12.5 H8 A1 1 0 0 1 7 11.5 V10 A1 1 0 0 1 8 9 Z M14.5 17 V10 H17 V17 M9.5 15.5 A2 2 0 1 1 9.5 19.5 A2 2 0 1 1 9.5 15.5 Z",
+   "dot": [
+    22,
+    15.5
+   ],
+   "area": "M4 17 L4 9 C4 7.343 5.343 6 7 6 L17 6 C18.657 6 20 7.343 20 9 L20 17 Z M9.5 15.5 C10.605 15.5 11.5 16.395 11.5 17.5 C11.5 18.605 10.605 19.5 9.5 19.5 C8.395 19.5 7.5 18.605 7.5 17.5 C7.5 16.395 8.395 15.5 9.5 15.5 Z",
+   "inner": "M8 9 L10.5 9 C11.052 9 11.5 9.448 11.5 10 L11.5 11.5 C11.5 12.052 11.052 12.5 10.5 12.5 L8 12.5 C7.448 12.5 7 12.052 7 11.5 L7 10 C7 9.448 7.448 9 8 9 Z M14.5 17 L14.5 10 L17 10 L17 17",
+   "tags": [
+    "trailer",
+    "camping",
+    "road trip",
+    "holiday"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "charging-station",
+   "group": "Places",
+   "hint": "idle, charging",
+   "gesture": "blink",
+   "d": "M4 21 V5 A2 2 0 0 1 6 3 H11 A2 2 0 0 1 13 5 V21 M2.5 21 H14 M9.5 6.5 L7 11 H10 L7.5 15.5 M13 8 H15.5 A2 2 0 0 1 17.5 10 V15 M16 15 H19 V18.5 H16 Z",
+   "dot": [
+    17.5,
+    10
+   ],
+   "area": "M16 15 L19 15 L19 18.5 L16 18.5 Z",
+   "tags": [
+    "ev",
+    "electric",
+    "charge",
+    "car"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "rocking-chair",
+   "group": "Everyday",
+   "hint": "idle, rocking",
+   "gesture": "swing",
+   "d": "M7 3 V13 H17 M7 8.5 H13 V13 M8 13 L7.3 19 M16 13 L16.7 19 M3.5 17.5 C7 20.5 17 20.5 20.5 17.5",
+   "dot": [
+    7,
+    3
+   ],
+   "tags": [
+    "chair",
+    "relax",
+    "porch",
+    "rock"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }
