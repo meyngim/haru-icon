@@ -12768,6 +12768,234 @@
    "hint": "idle, wagging",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "home-tree": {
+   "category": "Places",
+   "tags": [
+    "house",
+    "garden",
+    "yard",
+    "suburb"
+   ],
+   "hint": "idle, swaying",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "house-chimney": {
+   "category": "Places",
+   "tags": [
+    "home",
+    "roof",
+    "cozy",
+    "winter"
+   ],
+   "hint": "idle, smoking",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "church": {
+   "category": "Places",
+   "tags": [
+    "chapel",
+    "worship",
+    "wedding",
+    "faith"
+   ],
+   "hint": "idle, ringing",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "windmill": {
+   "category": "Places",
+   "tags": [
+    "mill",
+    "farm",
+    "wind",
+    "dutch"
+   ],
+   "hint": "idle, turning",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "fountain": {
+   "category": "Places",
+   "tags": [
+    "park",
+    "water",
+    "plaza",
+    "splash"
+   ],
+   "hint": "idle, splashing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "swing": {
+   "category": "Places",
+   "tags": [
+    "playground",
+    "park",
+    "kids",
+    "play"
+   ],
+   "hint": "idle, swinging",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "birdhouse": {
+   "category": "Places",
+   "tags": [
+    "nest",
+    "garden",
+    "bird",
+    "box"
+   ],
+   "hint": "idle, chirping",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "greenhouse": {
+   "category": "Places",
+   "tags": [
+    "garden",
+    "plants",
+    "grow",
+    "glass"
+   ],
+   "hint": "idle, growing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "well": {
+   "category": "Places",
+   "tags": [
+    "water",
+    "wish",
+    "village",
+    "bucket"
+   ],
+   "hint": "idle, drawing",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "door-open": {
+   "category": "Places",
+   "tags": [
+    "enter",
+    "exit",
+    "welcome",
+    "open"
+   ],
+   "hint": "idle, opening",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "bus-stop": {
+   "category": "Places",
+   "tags": [
+    "shelter",
+    "transit",
+    "wait",
+    "station"
+   ],
+   "hint": "idle, waiting",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "street-lamp": {
+   "category": "Places",
+   "tags": [
+    "light",
+    "lamp post",
+    "night",
+    "street"
+   ],
+   "hint": "idle, glowing",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "bridge": {
+   "category": "Places",
+   "tags": [
+    "river",
+    "arch",
+    "crossing",
+    "road"
+   ],
+   "hint": "idle, spanning",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "water-tower": {
+   "category": "Places",
+   "tags": [
+    "tank",
+    "water",
+    "town",
+    "storage"
+   ],
+   "hint": "idle, filling",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "slide": {
+   "category": "Places",
+   "tags": [
+    "playground",
+    "kids",
+    "park",
+    "fun"
+   ],
+   "hint": "idle, sliding",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "mosque": {
+   "category": "Places",
+   "tags": [
+    "dome",
+    "minaret",
+    "worship",
+    "faith"
+   ],
+   "hint": "idle, calling",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "seesaw": {
+   "category": "Places",
+   "tags": [
+    "playground",
+    "balance",
+    "kids",
+    "park"
+   ],
+   "hint": "idle, tipping",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "pagoda": {
+   "category": "Places",
+   "tags": [
+    "temple",
+    "asia",
+    "tower",
+    "shrine"
+   ],
+   "hint": "idle, standing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "crane": {
+   "category": "Places",
+   "tags": [
+    "construction",
+    "tower crane",
+    "build",
+    "lift"
+   ],
+   "hint": "idle, lifting",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }
