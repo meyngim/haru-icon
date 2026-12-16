@@ -14280,6 +14280,90 @@
    "hint": "idle, relaxing",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "taxi": {
+   "category": "Navigation",
+   "tags": [
+    "cab",
+    "car",
+    "ride",
+    "city"
+   ],
+   "hint": "idle, driving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "spider": {
+   "category": "Animals",
+   "tags": [
+    "bug",
+    "web",
+    "legs",
+    "creepy"
+   ],
+   "hint": "idle, crawling",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "anvil": {
+   "category": "Tools and craft",
+   "tags": [
+    "forge",
+    "smith",
+    "metal",
+    "heavy"
+   ],
+   "hint": "idle, striking",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "lifebuoy": {
+   "category": "Everyday",
+   "tags": [
+    "ring",
+    "rescue",
+    "swim",
+    "safety"
+   ],
+   "hint": "idle, floating",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "watchtower": {
+   "category": "Places",
+   "tags": [
+    "lookout",
+    "tower",
+    "guard",
+    "tall"
+   ],
+   "hint": "idle, watching",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "mortar-pestle": {
+   "category": "Food and drink",
+   "tags": [
+    "grind",
+    "spice",
+    "herbs",
+    "kitchen"
+   ],
+   "hint": "idle, grinding",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "laundry-basket": {
+   "category": "Everyday",
+   "tags": [
+    "laundry",
+    "clothes",
+    "hamper",
+    "wash"
+   ],
+   "hint": "idle, carrying",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }
