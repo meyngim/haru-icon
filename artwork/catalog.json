@@ -13452,6 +13452,126 @@
    "hint": "idle, brushing",
    "gesture": "swing",
    "status": "draft"
+  },
+  "hospital-bed": {
+   "category": "Health",
+   "tags": [
+    "patient",
+    "ward",
+    "care",
+    "clinic"
+   ],
+   "hint": "idle, resting",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "wheelchair": {
+   "category": "Health",
+   "tags": [
+    "accessible",
+    "mobility",
+    "disability",
+    "care"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "desk-lamp": {
+   "category": "Everyday",
+   "tags": [
+    "light",
+    "study",
+    "reading",
+    "lamp"
+   ],
+   "hint": "idle, glowing",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "fan": {
+   "category": "Everyday",
+   "tags": [
+    "cool",
+    "air",
+    "breeze",
+    "summer"
+   ],
+   "hint": "idle, spinning",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "air-conditioner": {
+   "category": "Everyday",
+   "tags": [
+    "ac",
+    "cool",
+    "climate",
+    "air"
+   ],
+   "hint": "idle, cooling",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "fireplace": {
+   "category": "Everyday",
+   "tags": [
+    "fire",
+    "cozy",
+    "hearth",
+    "winter"
+   ],
+   "hint": "idle, crackling",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "paintbrush": {
+   "category": "Tools and craft",
+   "tags": [
+    "paint",
+    "art",
+    "brush",
+    "decorate"
+   ],
+   "hint": "idle, painting",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "lawn-mower": {
+   "category": "Tools and craft",
+   "tags": [
+    "grass",
+    "garden",
+    "yard",
+    "mow"
+   ],
+   "hint": "idle, mowing",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "birdcage": {
+   "category": "Animals",
+   "tags": [
+    "bird",
+    "pet",
+    "cage",
+    "canary"
+   ],
+   "hint": "idle, chirping",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "rollerskate": {
+   "category": "Sports and games",
+   "tags": [
+    "skate",
+    "roller",
+    "wheels",
+    "retro"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
