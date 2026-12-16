@@ -13680,6 +13680,78 @@
    "hint": "idle, spraying",
    "gesture": "drop",
    "status": "draft"
+  },
+  "sunflower": {
+   "category": "Nature",
+   "tags": [
+    "flower",
+    "summer",
+    "bloom",
+    "garden"
+   ],
+   "hint": "idle, blooming",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "lotus": {
+   "category": "Nature",
+   "tags": [
+    "flower",
+    "water",
+    "calm",
+    "bloom"
+   ],
+   "hint": "idle, blooming",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "panda": {
+   "category": "Animals",
+   "tags": [
+    "bear",
+    "bamboo",
+    "animal",
+    "cute"
+   ],
+   "hint": "idle, munching",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "koala": {
+   "category": "Animals",
+   "tags": [
+    "animal",
+    "australia",
+    "tree",
+    "cute"
+   ],
+   "hint": "idle, napping",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "dinosaur": {
+   "category": "Animals",
+   "tags": [
+    "dino",
+    "prehistoric",
+    "fossil",
+    "kids"
+   ],
+   "hint": "idle, stomping",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "rice-bowl": {
+   "category": "Food and drink",
+   "tags": [
+    "rice",
+    "meal",
+    "asian",
+    "chopsticks"
+   ],
+   "hint": "idle, steaming",
+   "gesture": "rise",
+   "status": "draft"
   }
  }
 }
