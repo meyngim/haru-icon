@@ -13188,6 +13188,126 @@
    "hint": "idle, rolling",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "guitar": {
+   "category": "Media",
+   "tags": [
+    "music",
+    "acoustic",
+    "strings",
+    "song"
+   ],
+   "hint": "idle, strumming",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "trumpet": {
+   "category": "Media",
+   "tags": [
+    "music",
+    "brass",
+    "fanfare",
+    "band"
+   ],
+   "hint": "idle, playing",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "sink": {
+   "category": "Everyday",
+   "tags": [
+    "basin",
+    "tap",
+    "wash",
+    "bathroom"
+   ],
+   "hint": "idle, running",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "desk": {
+   "category": "Everyday",
+   "tags": [
+    "table",
+    "work",
+    "office",
+    "study"
+   ],
+   "hint": "idle, working",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "drill": {
+   "category": "Tools and craft",
+   "tags": [
+    "power tool",
+    "diy",
+    "build",
+    "hole"
+   ],
+   "hint": "idle, drilling",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "watering-can": {
+   "category": "Tools and craft",
+   "tags": [
+    "garden",
+    "water",
+    "plants",
+    "grow"
+   ],
+   "hint": "idle, watering",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "tractor": {
+   "category": "Navigation",
+   "tags": [
+    "farm",
+    "vehicle",
+    "field",
+    "harvest"
+   ],
+   "hint": "idle, driving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "helicopter": {
+   "category": "Navigation",
+   "tags": [
+    "flight",
+    "rotor",
+    "rescue",
+    "air"
+   ],
+   "hint": "idle, flying",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "owl": {
+   "category": "Animals",
+   "tags": [
+    "bird",
+    "night",
+    "wise",
+    "forest"
+   ],
+   "hint": "idle, blinking",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "elephant": {
+   "category": "Animals",
+   "tags": [
+    "animal",
+    "zoo",
+    "trunk",
+    "safari"
+   ],
+   "hint": "idle, swaying",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }
