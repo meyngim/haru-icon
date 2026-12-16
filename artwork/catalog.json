@@ -14364,6 +14364,126 @@
    "hint": "idle, carrying",
    "gesture": "pop",
    "status": "draft"
+  },
+  "post-office": {
+   "category": "Places",
+   "tags": [
+    "mail",
+    "letters",
+    "postal",
+    "send"
+   ],
+   "hint": "idle, sending",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "gas-station": {
+   "category": "Places",
+   "tags": [
+    "fuel",
+    "petrol",
+    "pump",
+    "car"
+   ],
+   "hint": "idle, fueling",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "mansion": {
+   "category": "Places",
+   "tags": [
+    "estate",
+    "manor",
+    "house",
+    "grand"
+   ],
+   "hint": "idle, settling",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "buoy": {
+   "category": "Navigation",
+   "tags": [
+    "float",
+    "sea",
+    "marker",
+    "harbor"
+   ],
+   "hint": "idle, bobbing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "oil-lamp": {
+   "category": "Everyday",
+   "tags": [
+    "lamp",
+    "genie",
+    "light",
+    "wish"
+   ],
+   "hint": "idle, flickering",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "ironing-board": {
+   "category": "Everyday",
+   "tags": [
+    "laundry",
+    "press",
+    "clothes",
+    "chores"
+   ],
+   "hint": "idle, pressing",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "scarecrow": {
+   "category": "Nature",
+   "tags": [
+    "farm",
+    "field",
+    "crows",
+    "harvest"
+   ],
+   "hint": "idle, swaying",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "picnic-table": {
+   "category": "Places",
+   "tags": [
+    "park",
+    "picnic",
+    "outdoor",
+    "lunch"
+   ],
+   "hint": "idle, resting",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "crate": {
+   "category": "Everyday",
+   "tags": [
+    "box",
+    "wooden",
+    "shipping",
+    "cargo"
+   ],
+   "hint": "idle, packing",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "wheel": {
+   "category": "Navigation",
+   "tags": [
+    "wagon",
+    "cart",
+    "spokes",
+    "old"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "spin",
+   "status": "draft"
   }
  }
 }
