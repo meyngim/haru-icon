@@ -14148,6 +14148,54 @@
    "hint": "idle, rocking",
    "gesture": "swing",
    "status": "draft"
+  },
+  "fishing-rod": {
+   "category": "Sports and games",
+   "tags": [
+    "fish",
+    "angling",
+    "hobby",
+    "lake"
+   ],
+   "hint": "idle, casting",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "basketball-hoop": {
+   "category": "Sports and games",
+   "tags": [
+    "basketball",
+    "hoop",
+    "score",
+    "court"
+   ],
+   "hint": "idle, swishing",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "pool": {
+   "category": "Places",
+   "tags": [
+    "swimming",
+    "swim",
+    "water",
+    "summer"
+   ],
+   "hint": "idle, splashing",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "house-fence": {
+   "category": "Places",
+   "tags": [
+    "home",
+    "yard",
+    "garden",
+    "fence"
+   ],
+   "hint": "idle, welcoming",
+   "gesture": "rise",
+   "status": "draft"
   }
  }
 }
