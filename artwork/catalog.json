@@ -14028,6 +14028,78 @@
    "hint": "idle, twisting",
    "gesture": "spin",
    "status": "draft"
+  },
+  "fire-truck": {
+   "category": "Navigation",
+   "tags": [
+    "fire",
+    "emergency",
+    "rescue",
+    "engine"
+   ],
+   "hint": "idle, sirens on",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "school-bus": {
+   "category": "Navigation",
+   "tags": [
+    "school",
+    "kids",
+    "bus",
+    "ride"
+   ],
+   "hint": "idle, driving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "pickup-truck": {
+   "category": "Navigation",
+   "tags": [
+    "truck",
+    "pickup",
+    "haul",
+    "drive"
+   ],
+   "hint": "idle, driving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "van": {
+   "category": "Navigation",
+   "tags": [
+    "delivery",
+    "minivan",
+    "drive",
+    "cargo"
+   ],
+   "hint": "idle, driving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "blimp": {
+   "category": "Navigation",
+   "tags": [
+    "airship",
+    "zeppelin",
+    "fly",
+    "sky"
+   ],
+   "hint": "idle, floating",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "locomotive": {
+   "category": "Navigation",
+   "tags": [
+    "steam",
+    "train",
+    "rail",
+    "engine"
+   ],
+   "hint": "idle, chugging",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
