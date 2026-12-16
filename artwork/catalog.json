@@ -13968,6 +13968,66 @@
    "hint": "idle, spinning",
    "gesture": "spin",
    "status": "draft"
+  },
+  "whisk": {
+   "category": "Food and drink",
+   "tags": [
+    "bake",
+    "mix",
+    "kitchen",
+    "beat"
+   ],
+   "hint": "idle, whisking",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "ladle": {
+   "category": "Food and drink",
+   "tags": [
+    "soup",
+    "serve",
+    "kitchen",
+    "scoop"
+   ],
+   "hint": "idle, scooping",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "grater": {
+   "category": "Food and drink",
+   "tags": [
+    "cheese",
+    "grate",
+    "kitchen",
+    "cook"
+   ],
+   "hint": "idle, grating",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "colander": {
+   "category": "Food and drink",
+   "tags": [
+    "strain",
+    "pasta",
+    "kitchen",
+    "drain"
+   ],
+   "hint": "idle, draining",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "corkscrew": {
+   "category": "Food and drink",
+   "tags": [
+    "wine",
+    "open",
+    "bottle",
+    "bar"
+   ],
+   "hint": "idle, twisting",
+   "gesture": "spin",
+   "status": "draft"
   }
  }
 }
