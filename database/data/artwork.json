@@ -25159,6 +25159,273 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "kettle",
+   "group": "Everyday",
+   "hint": "idle, boiling",
+   "gesture": "wobble",
+   "d": "M6.5 9.5 H17.5 L19 20.5 H5 Z M8 9.5 V7 A2 2 0 0 1 10 5 H14 A2 2 0 0 1 16 7 V9.5 M18.11 14 L21.5 11",
+   "dot": [
+    21.5,
+    11
+   ],
+   "area": "M6.5 9.5 L17.5 9.5 L19 20.5 L5 20.5 Z",
+   "tags": [
+    "tea",
+    "boil",
+    "water",
+    "kitchen"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "blender",
+   "group": "Everyday",
+   "hint": "idle, blending",
+   "gesture": "spin",
+   "d": "M6.5 3.5 H17.5 L16 14 H8 Z M8 14 L7 20.5 H17 L16 14",
+   "dot": [
+    17.5,
+    3.5
+   ],
+   "part": "M12 17.25 V17.26",
+   "area": "M6.5 3.5 L17.5 3.5 L16 14 L8 14 Z",
+   "tags": [
+    "smoothie",
+    "mix",
+    "kitchen",
+    "juice"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "shark",
+   "group": "Animals",
+   "hint": "idle, swimming",
+   "gesture": "nudge",
+   "d": "M5 12.5 C9 8.5 16 8 21.5 12.5 C16 16 9 16.5 5 12.5 Z M5 12.5 L2.5 8.5 V16.5 Z M11 9.6 L13 4.5 L15.5 9.3",
+   "dot": [
+    13,
+    4.5
+   ],
+   "area": "M5 12.5 C9 8.5 16 8 21.5 12.5 C16 16 9 16.5 5 12.5 Z M5 12.5 L2.5 8.5 L2.5 16.5 Z",
+   "tags": [
+    "sea",
+    "ocean",
+    "fin",
+    "fish"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "cow",
+   "group": "Animals",
+   "hint": "idle, chewing",
+   "gesture": "tilt",
+   "d": "M8.5 15.93 L6 7 H18 L15.5 15.93 M7.5 17.5 A4.5 2.5 0 1 0 16.5 17.5 A4.5 2.5 0 1 0 7.5 17.5 Z M7.5 7 C7 4.5 5 3.5 3.5 4 M16.5 7 C17 4.5 19 3.5 20.5 4 M6.84 10 L2.5 11.5 L7.54 12.5",
+   "dot": [
+    20.5,
+    4
+   ],
+   "part": "M10.5 10.5 V10.51 M13.5 10.5 V10.51",
+   "area": "M7.5 17.5 C7.5 18.881 9.515 20 12 20 C14.485 20 16.5 18.881 16.5 17.5 C16.5 16.119 14.485 15 12 15 C9.515 15 7.5 16.119 7.5 17.5 Z",
+   "tags": [
+    "farm",
+    "milk",
+    "animal",
+    "moo"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "gate",
+   "group": "Places",
+   "hint": "idle, opening",
+   "gesture": "swing",
+   "d": "M4 21 V6 L5.5 4 L7 6 V21 M17 21 V6 L18.5 4 L20 6 V21 M7 9 H17 M7 17 H17 M7 17 L17 9",
+   "dot": [
+    5.5,
+    4
+   ],
+   "tags": [
+    "garden",
+    "fence",
+    "entrance",
+    "yard"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "sewing-machine",
+   "group": "Tools and craft",
+   "hint": "idle, stitching",
+   "gesture": "beat",
+   "d": "M3 20.5 H21 M4 20.5 V17 H20 V20.5 M15 17 V8.5 H9.5 V10.5 H5.5 V6.5 A2 2 0 0 1 7.5 4.5 H16 A2 2 0 0 1 18 6.5 V17 M7.5 10.5 V13.5",
+   "dot": [
+    7.5,
+    13.5
+   ],
+   "tags": [
+    "sew",
+    "stitch",
+    "tailor",
+    "fabric"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "toilet-paper",
+   "group": "Everyday",
+   "hint": "idle, unrolling",
+   "gesture": "drop",
+   "d": "M8 5 A5 5 0 1 1 8 15 A5 5 0 1 1 8 5 Z M8 8.5 A1.5 1.5 0 1 1 8 11.5 A1.5 1.5 0 1 1 8 8.5 Z M8 5 H15 A5 5 0 0 1 20 10 V20.5 H8 V15",
+   "dot": [
+    20,
+    20.5
+   ],
+   "area": "M8 5 C10.761 5 13 7.239 13 10 C13 12.761 10.761 15 8 15 C5.239 15 3 12.761 3 10 C3 7.239 5.239 5 8 5 Z",
+   "inner": "M8 8.5 C8.828 8.5 9.5 9.172 9.5 10 C9.5 10.828 8.828 11.5 8 11.5 C7.172 11.5 6.5 10.828 6.5 10 C6.5 9.172 7.172 8.5 8 8.5 Z",
+   "tags": [
+    "roll",
+    "bathroom",
+    "tissue",
+    "paper"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "barbecue",
+   "group": "Food and drink",
+   "hint": "idle, grilling",
+   "gesture": "rise",
+   "d": "M4 10 H20 C20 14.5 16.5 17 12 17 C7.5 17 4 14.5 4 10 Z M8 16 L6 21 M16 16 L18 21 M12 17 V21 M9 6.5 C8 5.5 10 4.5 9 3 M15 6.5 C14 5.5 16 4.5 15 3",
+   "dot": [
+    9,
+    3
+   ],
+   "area": "M4 10 L20 10 C20 14.5 16.5 17 12 17 C7.5 17 4 14.5 4 10 Z",
+   "tags": [
+    "grill",
+    "bbq",
+    "cookout",
+    "summer"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "binoculars",
+   "group": "Tools and craft",
+   "hint": "idle, looking",
+   "gesture": "tilt",
+   "d": "M5.5 8 H8 A2.5 2.5 0 0 1 10.5 10.5 V16.5 A2.5 2.5 0 0 1 8 19 H5.5 A2.5 2.5 0 0 1 3 16.5 V10.5 A2.5 2.5 0 0 1 5.5 8 Z M16 8 H18.5 A2.5 2.5 0 0 1 21 10.5 V16.5 A2.5 2.5 0 0 1 18.5 19 H16 A2.5 2.5 0 0 1 13.5 16.5 V10.5 A2.5 2.5 0 0 1 16 8 Z M10.5 11 H13.5 M5 8 V5 H8.5 V8 M15.5 8 V5 H19 V8",
+   "dot": [
+    12,
+    2.5
+   ],
+   "area": "M5.5 8 L8 8 C9.381 8 10.5 9.119 10.5 10.5 L10.5 16.5 C10.5 17.881 9.381 19 8 19 L5.5 19 C4.119 19 3 17.881 3 16.5 L3 10.5 C3 9.119 4.119 8 5.5 8 Z M16 8 L18.5 8 C19.881 8 21 9.119 21 10.5 L21 16.5 C21 17.881 19.881 19 18.5 19 L16 19 C14.619 19 13.5 17.881 13.5 16.5 L13.5 10.5 C13.5 9.119 14.619 8 16 8 Z",
+   "tags": [
+    "look",
+    "zoom",
+    "watch",
+    "explore"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "record-player",
+   "group": "Media",
+   "hint": "idle, spinning",
+   "gesture": "spin",
+   "d": "M4.5 4 H19.5 A2 2 0 0 1 21.5 6 V18.5 A2 2 0 0 1 19.5 20.5 H4.5 A2 2 0 0 1 2.5 18.5 V6 A2 2 0 0 1 4.5 4 Z M18.5 7 V15 L16.8 17.3 M10.5 7 A5 5 0 1 1 10.5 17 A5 5 0 1 1 10.5 7 Z M10.5 10.8 A1.2 1.2 0 1 1 10.5 13.2 A1.2 1.2 0 1 1 10.5 10.8 Z",
+   "dot": [
+    18.5,
+    7
+   ],
+   "area": "M4.5 4 L19.5 4 C20.605 4 21.5 4.895 21.5 6 L21.5 18.5 C21.5 19.605 20.605 20.5 19.5 20.5 L4.5 20.5 C3.395 20.5 2.5 19.605 2.5 18.5 L2.5 6 C2.5 4.895 3.395 4 4.5 4 Z",
+   "inner": "M18.5 7 L18.5 15 L16.8 17.3 M10.5 7 C13.261 7 15.5 9.239 15.5 12 C15.5 14.761 13.261 17 10.5 17 C7.739 17 5.5 14.761 5.5 12 C5.5 9.239 7.739 7 10.5 7 Z M10.5 10.8 C10.929 10.8 11.325 11.029 11.539 11.4 C11.754 11.771 11.754 12.229 11.539 12.6 C11.325 12.971 10.929 13.2 10.5 13.2 C10.071 13.2 9.675 12.971 9.461 12.6 C9.246 12.229 9.246 11.771 9.461 11.4 C9.675 11.029 10.071 10.8 10.5 10.8 Z",
+   "tags": [
+    "vinyl",
+    "turntable",
+    "music",
+    "retro"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "plunger",
+   "group": "Tools and craft",
+   "hint": "idle, plunging",
+   "gesture": "beat",
+   "d": "M12 3 V13 M5 18.5 H19 M6.5 18.5 C6.5 14.5 9 13 12 13 C15 13 17.5 14.5 17.5 18.5",
+   "dot": [
+    12,
+    3
+   ],
+   "tags": [
+    "toilet",
+    "unclog",
+    "plumbing",
+    "bathroom"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "hairbrush",
+   "group": "Everyday",
+   "hint": "idle, brushing",
+   "gesture": "swing",
+   "d": "M9 2.5 H15 A3 3 0 0 1 18 5.5 V10 A3 3 0 0 1 15 13 H9 A3 3 0 0 1 6 10 V5.5 A3 3 0 0 1 9 2.5 Z M10.5 13 V20 A1.5 1.5 0 0 0 13.5 20 V13",
+   "dot": [
+    12,
+    21.5
+   ],
+   "part": "M9 6 V6.01 M12 6 V6.01 M15 6 V6.01 M9 9.5 V9.51 M12 9.5 V9.51 M15 9.5 V9.51",
+   "area": "M9 2.5 L15 2.5 C16.657 2.5 18 3.843 18 5.5 L18 10 C18 11.657 16.657 13 15 13 L9 13 C7.343 13 6 11.657 6 10 L6 5.5 C6 3.843 7.343 2.5 9 2.5 Z",
+   "inner": "M9 6 L9 6.01 M12 6 L12 6.01 M15 6 L15 6.01 M9 9.5 L9 9.51 M12 9.5 L12 9.51 M15 9.5 L15 9.51",
+   "tags": [
+    "hair",
+    "brush",
+    "groom",
+    "comb"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }

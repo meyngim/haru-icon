@@ -13308,6 +13308,150 @@
    "hint": "idle, swaying",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "kettle": {
+   "category": "Everyday",
+   "tags": [
+    "tea",
+    "boil",
+    "water",
+    "kitchen"
+   ],
+   "hint": "idle, boiling",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "blender": {
+   "category": "Everyday",
+   "tags": [
+    "smoothie",
+    "mix",
+    "kitchen",
+    "juice"
+   ],
+   "hint": "idle, blending",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "shark": {
+   "category": "Animals",
+   "tags": [
+    "sea",
+    "ocean",
+    "fin",
+    "fish"
+   ],
+   "hint": "idle, swimming",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "cow": {
+   "category": "Animals",
+   "tags": [
+    "farm",
+    "milk",
+    "animal",
+    "moo"
+   ],
+   "hint": "idle, chewing",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "gate": {
+   "category": "Places",
+   "tags": [
+    "garden",
+    "fence",
+    "entrance",
+    "yard"
+   ],
+   "hint": "idle, opening",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "sewing-machine": {
+   "category": "Tools and craft",
+   "tags": [
+    "sew",
+    "stitch",
+    "tailor",
+    "fabric"
+   ],
+   "hint": "idle, stitching",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "toilet-paper": {
+   "category": "Everyday",
+   "tags": [
+    "roll",
+    "bathroom",
+    "tissue",
+    "paper"
+   ],
+   "hint": "idle, unrolling",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "barbecue": {
+   "category": "Food and drink",
+   "tags": [
+    "grill",
+    "bbq",
+    "cookout",
+    "summer"
+   ],
+   "hint": "idle, grilling",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "binoculars": {
+   "category": "Tools and craft",
+   "tags": [
+    "look",
+    "zoom",
+    "watch",
+    "explore"
+   ],
+   "hint": "idle, looking",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "record-player": {
+   "category": "Media",
+   "tags": [
+    "vinyl",
+    "turntable",
+    "music",
+    "retro"
+   ],
+   "hint": "idle, spinning",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "plunger": {
+   "category": "Tools and craft",
+   "tags": [
+    "toilet",
+    "unclog",
+    "plumbing",
+    "bathroom"
+   ],
+   "hint": "idle, plunging",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "hairbrush": {
+   "category": "Everyday",
+   "tags": [
+    "hair",
+    "brush",
+    "groom",
+    "comb"
+   ],
+   "hint": "idle, brushing",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }
