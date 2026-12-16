@@ -14484,6 +14484,114 @@
    "hint": "idle, rolling",
    "gesture": "spin",
    "status": "draft"
+  },
+  "giraffe": {
+   "category": "Animals",
+   "tags": [
+    "safari",
+    "tall",
+    "neck",
+    "zoo"
+   ],
+   "hint": "idle, grazing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "camel": {
+   "category": "Animals",
+   "tags": [
+    "desert",
+    "humps",
+    "caravan",
+    "sand"
+   ],
+   "hint": "idle, plodding",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "caterpillar": {
+   "category": "Animals",
+   "tags": [
+    "bug",
+    "crawl",
+    "garden",
+    "larva"
+   ],
+   "hint": "idle, crawling",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "dragonfly": {
+   "category": "Animals",
+   "tags": [
+    "insect",
+    "wings",
+    "pond",
+    "summer"
+   ],
+   "hint": "idle, hovering",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "hedgehog": {
+   "category": "Animals",
+   "tags": [
+    "spiky",
+    "forest",
+    "garden",
+    "hog"
+   ],
+   "hint": "idle, sniffing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "birdbath": {
+   "category": "Nature",
+   "tags": [
+    "garden",
+    "bird",
+    "water",
+    "yard"
+   ],
+   "hint": "idle, splashing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "scroll": {
+   "category": "Science and school",
+   "tags": [
+    "paper",
+    "ancient",
+    "letter",
+    "document"
+   ],
+   "hint": "idle, unrolling",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "inkwell": {
+   "category": "Science and school",
+   "tags": [
+    "ink",
+    "quill",
+    "write",
+    "pen"
+   ],
+   "hint": "idle, writing",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "bunting": {
+   "category": "Everyday",
+   "tags": [
+    "party",
+    "flags",
+    "garland",
+    "festival"
+   ],
+   "hint": "idle, fluttering",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }
