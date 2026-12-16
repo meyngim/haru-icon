@@ -13752,6 +13752,126 @@
    "hint": "idle, steaming",
    "gesture": "rise",
    "status": "draft"
+  },
+  "arcade": {
+   "category": "Sports and games",
+   "tags": [
+    "game",
+    "retro",
+    "cabinet",
+    "play"
+   ],
+   "hint": "idle, playing",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "drone": {
+   "category": "Devices",
+   "tags": [
+    "quadcopter",
+    "fly",
+    "camera",
+    "aerial"
+   ],
+   "hint": "idle, hovering",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "easel": {
+   "category": "Tools and craft",
+   "tags": [
+    "art",
+    "paint",
+    "canvas",
+    "studio"
+   ],
+   "hint": "idle, painting",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "crayon": {
+   "category": "Tools and craft",
+   "tags": [
+    "draw",
+    "color",
+    "kids",
+    "art"
+   ],
+   "hint": "idle, drawing",
+   "gesture": "draw",
+   "status": "draft"
+  },
+  "glue": {
+   "category": "Tools and craft",
+   "tags": [
+    "craft",
+    "stick",
+    "school",
+    "bottle"
+   ],
+   "hint": "idle, squeezing",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "ruler-triangle": {
+   "category": "Science and school",
+   "tags": [
+    "set square",
+    "geometry",
+    "draw",
+    "measure"
+   ],
+   "hint": "idle, measuring",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "planet": {
+   "category": "Science and school",
+   "tags": [
+    "saturn",
+    "space",
+    "ring",
+    "astronomy"
+   ],
+   "hint": "idle, orbiting",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "ufo": {
+   "category": "Science and school",
+   "tags": [
+    "alien",
+    "space",
+    "saucer",
+    "sci-fi"
+   ],
+   "hint": "idle, hovering",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "cash-register": {
+   "category": "Money",
+   "tags": [
+    "checkout",
+    "shop",
+    "till",
+    "pay"
+   ],
+   "hint": "idle, ringing up",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "gold-bar": {
+   "category": "Money",
+   "tags": [
+    "gold",
+    "wealth",
+    "bank",
+    "treasure"
+   ],
+   "hint": "idle, shining",
+   "gesture": "blink",
+   "status": "draft"
   }
  }
 }

@@ -25989,6 +25989,234 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "arcade",
+   "group": "Sports and games",
+   "hint": "idle, playing",
+   "gesture": "beat",
+   "d": "M5 21 V3.5 H19 V21 M3.5 21 H20.5 M5 14.5 H19 M9 6.5 H15 A1 1 0 0 1 16 7.5 V10.5 A1 1 0 0 1 15 11.5 H9 A1 1 0 0 1 8 10.5 V7.5 A1 1 0 0 1 9 6.5 Z",
+   "dot": [
+    19,
+    3.5
+   ],
+   "part": "M9 17.5 V17.51 M12 17.5 V17.51 M15 17.5 V17.51",
+   "area": "M9 6.5 L15 6.5 C15.552 6.5 16 6.948 16 7.5 L16 10.5 C16 11.052 15.552 11.5 15 11.5 L9 11.5 C8.448 11.5 8 11.052 8 10.5 L8 7.5 C8 6.948 8.448 6.5 9 6.5 Z",
+   "tags": [
+    "game",
+    "retro",
+    "cabinet",
+    "play"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "drone",
+   "group": "Devices",
+   "hint": "idle, hovering",
+   "gesture": "fly",
+   "d": "M10.5 10 H13.5 A1.5 1.5 0 0 1 15 11.5 V12.5 A1.5 1.5 0 0 1 13.5 14 H10.5 A1.5 1.5 0 0 1 9 12.5 V11.5 A1.5 1.5 0 0 1 10.5 10 Z M9 10.5 L5.5 6.5 M15 10.5 L18.5 6.5 M9 13.5 L5.5 17.5 M15 13.5 L18.5 17.5 M2.5 6.5 A3 1 0 1 0 8.5 6.5 A3 1 0 1 0 2.5 6.5 Z M15.5 6.5 A3 1 0 1 0 21.5 6.5 A3 1 0 1 0 15.5 6.5 Z M2.5 17.5 A3 1 0 1 0 8.5 17.5 A3 1 0 1 0 2.5 17.5 Z M15.5 17.5 A3 1 0 1 0 21.5 17.5 A3 1 0 1 0 15.5 17.5 Z",
+   "dot": [
+    12,
+    10
+   ],
+   "area": "M10.5 10 L13.5 10 C14.328 10 15 10.672 15 11.5 L15 12.5 C15 13.328 14.328 14 13.5 14 L10.5 14 C9.672 14 9 13.328 9 12.5 L9 11.5 C9 10.672 9.672 10 10.5 10 Z M2.5 6.5 C2.5 7.052 3.843 7.5 5.5 7.5 C7.157 7.5 8.5 7.052 8.5 6.5 C8.5 5.948 7.157 5.5 5.5 5.5 C3.843 5.5 2.5 5.948 2.5 6.5 Z M15.5 6.5 C15.5 7.052 16.843 7.5 18.5 7.5 C20.157 7.5 21.5 7.052 21.5 6.5 C21.5 5.948 20.157 5.5 18.5 5.5 C16.843 5.5 15.5 5.948 15.5 6.5 Z M2.5 17.5 C2.5 18.052 3.843 18.5 5.5 18.5 C7.157 18.5 8.5 18.052 8.5 17.5 C8.5 16.948 7.157 16.5 5.5 16.5 C3.843 16.5 2.5 16.948 2.5 17.5 Z M15.5 17.5 C15.5 18.052 16.843 18.5 18.5 18.5 C20.157 18.5 21.5 18.052 21.5 17.5 C21.5 16.948 20.157 16.5 18.5 16.5 C16.843 16.5 15.5 16.948 15.5 17.5 Z",
+   "cross": "M9 10.5 L5.5 6.5 M15 10.5 L18.5 6.5 M9 13.5 L5.5 17.5 M15 13.5 L18.5 17.5",
+   "tags": [
+    "quadcopter",
+    "fly",
+    "camera",
+    "aerial"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "easel",
+   "group": "Tools and craft",
+   "hint": "idle, painting",
+   "gesture": "tilt",
+   "d": "M6 3 H18 A1 1 0 0 1 19 4 V12 A1 1 0 0 1 18 13 H6 A1 1 0 0 1 5 12 V4 A1 1 0 0 1 6 3 Z M8 13 L5.5 21.5 M16 13 L18.5 21.5 M12 13 V21.5 M5 16 H19 M8 10 L10.5 7 L13 9",
+   "dot": [
+    12,
+    21.5
+   ],
+   "area": "M6 3 L18 3 C18.552 3 19 3.448 19 4 L19 12 C19 12.552 18.552 13 18 13 L6 13 C5.448 13 5 12.552 5 12 L5 4 C5 3.448 5.448 3 6 3 Z",
+   "inner": "M8 10 L10.5 7 L13 9",
+   "tags": [
+    "art",
+    "paint",
+    "canvas",
+    "studio"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "crayon",
+   "group": "Tools and craft",
+   "hint": "idle, drawing",
+   "gesture": "draw",
+   "d": "M14.12 7.05 L18.72 5.28 L16.95 9.88 M14.12 7.05 L4.22 16.95 L7.05 19.78 L16.95 9.88 Z M11.93 9.24 L14.76 12.07 M7.05 14.12 L9.88 16.95",
+   "dot": [
+    18.72,
+    5.28
+   ],
+   "area": "M14.12 7.05 L4.22 16.95 L7.05 19.78 L16.95 9.88 Z",
+   "cross": "M11.93 9.24 L14.76 12.07 M7.05 14.12 L9.88 16.95",
+   "tags": [
+    "draw",
+    "color",
+    "kids",
+    "art"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "glue",
+   "group": "Tools and craft",
+   "hint": "idle, squeezing",
+   "gesture": "drop",
+   "d": "M9 9 H15 A2 2 0 0 1 17 11 V19 A2 2 0 0 1 15 21 H9 A2 2 0 0 1 7 19 V11 A2 2 0 0 1 9 9 Z M9.5 9 L10.5 5 H13.5 L14.5 9 M11.5 5 L12 2.5 L12.5 5 M7 14 H17",
+   "dot": [
+    12,
+    2.5
+   ],
+   "area": "M9 9 L15 9 C16.105 9 17 9.895 17 11 L17 19 C17 20.105 16.105 21 15 21 L9 21 C7.895 21 7 20.105 7 19 L7 11 C7 9.895 7.895 9 9 9 Z",
+   "inner": "M7 14 L17 14",
+   "tags": [
+    "craft",
+    "stick",
+    "school",
+    "bottle"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "ruler-triangle",
+   "group": "Science and school",
+   "hint": "idle, measuring",
+   "gesture": "tilt",
+   "d": "M4 20 V4 L20 20 Z M7.5 16.5 V12.5 L11.5 16.5 Z",
+   "dot": [
+    4,
+    4
+   ],
+   "area": "M4 20 L4 4 L20 20 Z",
+   "inner": "M7.5 16.5 L7.5 12.5 L11.5 16.5 Z",
+   "tags": [
+    "set square",
+    "geometry",
+    "draw",
+    "measure"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "planet",
+   "group": "Science and school",
+   "hint": "idle, orbiting",
+   "gesture": "spin",
+   "d": "M12 6.5 A5.5 5.5 0 1 1 12 17.5 A5.5 5.5 0 1 1 12 6.5 Z M2.6 15.42 A10 2.8 -20 1 0 21.4 8.58 A10 2.8 -20 1 0 2.6 15.42 Z",
+   "dot": [
+    5,
+    4.5
+   ],
+   "area": "M12 6.5 C15.038 6.5 17.5 8.962 17.5 12 C17.5 15.038 15.038 17.5 12 17.5 C8.962 17.5 6.5 15.038 6.5 12 C6.5 8.962 8.962 6.5 12 6.5 Z M2.6 15.42 C3.127 16.874 7.762 16.522 12.954 14.633 C18.145 12.745 21.927 10.034 21.4 8.58 C20.873 7.126 16.238 7.478 11.046 9.367 C5.855 11.255 2.073 13.966 2.6 15.42 Z",
+   "tags": [
+    "saturn",
+    "space",
+    "ring",
+    "astronomy"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "ufo",
+   "group": "Science and school",
+   "hint": "idle, hovering",
+   "gesture": "fly",
+   "d": "M8.5 10 A3.5 3.5 0 0 1 15.5 10 M3 12 A9 2.5 0 1 0 21 12 A9 2.5 0 1 0 3 12 Z M9 14.36 L6.5 20.5 M15 14.36 L17.5 20.5",
+   "dot": [
+    12,
+    6.5
+   ],
+   "area": "M3 12 C3 13.381 7.029 14.5 12 14.5 C16.971 14.5 21 13.381 21 12 C21 10.619 16.971 9.5 12 9.5 C7.029 9.5 3 10.619 3 12 Z",
+   "tags": [
+    "alien",
+    "space",
+    "saucer",
+    "sci-fi"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "cash-register",
+   "group": "Money",
+   "hint": "idle, ringing up",
+   "gesture": "pop",
+   "d": "M3 21 H21 L19.5 12 H4.5 Z M3.49 18.05 H20.51 M6 4 H11.5 A1 1 0 0 1 12.5 5 V7 A1 1 0 0 1 11.5 8 H6 A1 1 0 0 1 5 7 V5 A1 1 0 0 1 6 4 Z M9 8 V12 M15.5 12 V7 H19 V12",
+   "dot": [
+    19,
+    7
+   ],
+   "part": "M8.5 15 V15.01 M12 15 V15.01 M15.5 15 V15.01",
+   "area": "M3 21 L21 21 L19.5 12 L4.5 12 Z M6 4 L11.5 4 C12.052 4 12.5 4.448 12.5 5 L12.5 7 C12.5 7.552 12.052 8 11.5 8 L6 8 C5.448 8 5 7.552 5 7 L5 5 C5 4.448 5.448 4 6 4 Z",
+   "inner": "M3.49 18.05 L20.51 18.05 M8.5 15 L8.5 15.01 M12 15 L12 15.01 M15.5 15 L15.5 15.01",
+   "tags": [
+    "checkout",
+    "shop",
+    "till",
+    "pay"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "gold-bar",
+   "group": "Money",
+   "hint": "idle, shining",
+   "gesture": "blink",
+   "d": "M3 18 L5 12 H19 L21 18 Z M5 12 L7.5 8 H16.5 L19 12",
+   "dot": [
+    16.5,
+    8
+   ],
+   "area": "M3 18 L5 12 L19 12 L21 18 Z",
+   "tags": [
+    "gold",
+    "wealth",
+    "bank",
+    "treasure"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }
