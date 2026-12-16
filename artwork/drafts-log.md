@@ -10,3 +10,4 @@ BATCH 2026-12-16 16:11 UTC | added: whisk, ladle, grater, colander, corkscrew | 
 BATCH 2026-12-16 17:11 UTC | added: fire-truck, school-bus, pickup-truck, van, blimp, locomotive | dropped: tuk-tuk (reads as the van), forklift (unclear at 16px)
 BATCH 2026-12-16 18:11 UTC | added: excavator, caravan, charging-station, rocking-chair | dropped: tow-truck (reads as the pickup truck), cement-mixer (drum reads as a window), bulldozer (unclear at 16px), harp (reads as blinds), saxophone (reads as a hook), bookshelf (cluttered at 16px)
 BATCH 2026-12-16 19:11 UTC | added: fishing-rod, basketball-hoop, pool, house-fence | dropped: ping-pong (reads as a magnifier), soccer-goal (reads as a grid), punching-bag (reads as a capsule), helmet (too close to hard-hat), axe (reads as the pickaxe)
+BATCH 2026-12-16 20:11 UTC | added: pretzel, hoodie, skirt, high-heel, kimono, apron, shorts | dropped: sushi (reads as a loaf of bread at 16px)

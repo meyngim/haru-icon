@@ -14196,6 +14196,90 @@
    "hint": "idle, welcoming",
    "gesture": "rise",
    "status": "draft"
+  },
+  "pretzel": {
+   "category": "Food and drink",
+   "tags": [
+    "snack",
+    "bake",
+    "salty",
+    "knot"
+   ],
+   "hint": "idle, baking",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "hoodie": {
+   "category": "Everyday",
+   "tags": [
+    "sweatshirt",
+    "hood",
+    "clothes",
+    "casual"
+   ],
+   "hint": "idle, cozy",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "skirt": {
+   "category": "Everyday",
+   "tags": [
+    "clothes",
+    "dress",
+    "fashion",
+    "wear"
+   ],
+   "hint": "idle, swaying",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "high-heel": {
+   "category": "Everyday",
+   "tags": [
+    "shoe",
+    "fashion",
+    "heels",
+    "party"
+   ],
+   "hint": "idle, stepping",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "kimono": {
+   "category": "Everyday",
+   "tags": [
+    "robe",
+    "japan",
+    "clothes",
+    "traditional"
+   ],
+   "hint": "idle, swaying",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "apron": {
+   "category": "Everyday",
+   "tags": [
+    "kitchen",
+    "cook",
+    "chef",
+    "bake"
+   ],
+   "hint": "idle, cooking",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "shorts": {
+   "category": "Everyday",
+   "tags": [
+    "clothes",
+    "summer",
+    "pants",
+    "casual"
+   ],
+   "hint": "idle, relaxing",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }
