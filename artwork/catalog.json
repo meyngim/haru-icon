@@ -14592,6 +14592,54 @@
    "hint": "idle, fluttering",
    "gesture": "swing",
    "status": "draft"
+  },
+  "swing-set": {
+   "category": "Places",
+   "tags": [
+    "playground",
+    "swing",
+    "park",
+    "kids"
+   ],
+   "hint": "idle, swinging",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "shuttlecock": {
+   "category": "Sports and games",
+   "tags": [
+    "badminton",
+    "birdie",
+    "racket",
+    "sport"
+   ],
+   "hint": "idle, flying",
+   "gesture": "fly",
+   "status": "draft"
+  },
+  "hockey-stick": {
+   "category": "Sports and games",
+   "tags": [
+    "hockey",
+    "ice",
+    "puck",
+    "sport"
+   ],
+   "hint": "idle, shooting",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "baseball-bat": {
+   "category": "Sports and games",
+   "tags": [
+    "baseball",
+    "bat",
+    "swing",
+    "sport"
+   ],
+   "hint": "idle, swinging",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }
