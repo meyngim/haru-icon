@@ -15396,6 +15396,18 @@
    "hint": "idle, lifting",
    "gesture": "rise",
    "status": "draft"
+  },
+  "oak-leaf": {
+   "category": "Nature",
+   "tags": [
+    "oak",
+    "leaf",
+    "autumn",
+    "tree"
+   ],
+   "hint": "idle, rustling",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }
