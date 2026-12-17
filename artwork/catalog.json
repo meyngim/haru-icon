@@ -15084,6 +15084,66 @@
    "hint": "idle, cozy",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "folding-fan": {
+   "category": "Everyday",
+   "tags": [
+    "fan",
+    "japan",
+    "summer",
+    "paper"
+   ],
+   "hint": "idle, fanning",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "cherry-blossom": {
+   "category": "Nature",
+   "tags": [
+    "sakura",
+    "flower",
+    "spring",
+    "japan"
+   ],
+   "hint": "idle, blooming",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "maple-leaf": {
+   "category": "Nature",
+   "tags": [
+    "leaf",
+    "autumn",
+    "fall",
+    "tree"
+   ],
+   "hint": "idle, falling",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "ginkgo": {
+   "category": "Nature",
+   "tags": [
+    "leaf",
+    "autumn",
+    "tree",
+    "fan"
+   ],
+   "hint": "idle, falling",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "sake": {
+   "category": "Food and drink",
+   "tags": [
+    "rice wine",
+    "japan",
+    "bottle",
+    "drink"
+   ],
+   "hint": "idle, pouring",
+   "gesture": "tilt",
+   "status": "draft"
   }
  }
 }
