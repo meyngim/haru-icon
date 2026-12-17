@@ -14748,6 +14748,102 @@
    "hint": "idle, chiming",
    "gesture": "beat",
    "status": "draft"
+  },
+  "houseboat": {
+   "category": "Places",
+   "tags": [
+    "boat",
+    "home",
+    "river",
+    "canal"
+   ],
+   "hint": "idle, floating",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "a-frame": {
+   "category": "Places",
+   "tags": [
+    "cabin",
+    "home",
+    "mountain",
+    "retreat"
+   ],
+   "hint": "idle, settling",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "modern-house": {
+   "category": "Places",
+   "tags": [
+    "home",
+    "modern",
+    "flat roof",
+    "villa"
+   ],
+   "hint": "idle, settling",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "farmhouse": {
+   "category": "Places",
+   "tags": [
+    "farm",
+    "silo",
+    "country",
+    "barn"
+   ],
+   "hint": "idle, settling",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "market-stall": {
+   "category": "Places",
+   "tags": [
+    "stall",
+    "market",
+    "kiosk",
+    "vendor"
+   ],
+   "hint": "idle, selling",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "french-press": {
+   "category": "Food and drink",
+   "tags": [
+    "coffee",
+    "brew",
+    "press",
+    "plunger"
+   ],
+   "hint": "idle, pressing",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "moka-pot": {
+   "category": "Food and drink",
+   "tags": [
+    "coffee",
+    "espresso",
+    "stovetop",
+    "brew"
+   ],
+   "hint": "idle, brewing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "stand-mixer": {
+   "category": "Food and drink",
+   "tags": [
+    "mixer",
+    "bake",
+    "kitchen",
+    "whisk"
+   ],
+   "hint": "idle, mixing",
+   "gesture": "spin",
+   "status": "draft"
   }
  }
 }
