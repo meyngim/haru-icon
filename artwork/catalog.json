@@ -14844,6 +14844,78 @@
    "hint": "idle, mixing",
    "gesture": "spin",
    "status": "draft"
+  },
+  "candy-cane": {
+   "category": "Food and drink",
+   "tags": [
+    "christmas",
+    "sweet",
+    "candy",
+    "holiday"
+   ],
+   "hint": "idle, festive",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "ornament": {
+   "category": "Everyday",
+   "tags": [
+    "christmas",
+    "bauble",
+    "tree",
+    "decoration"
+   ],
+   "hint": "idle, swinging",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "gingerbread-man": {
+   "category": "Food and drink",
+   "tags": [
+    "cookie",
+    "christmas",
+    "bake",
+    "holiday"
+   ],
+   "hint": "idle, dancing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "lantern-chinese": {
+   "category": "Everyday",
+   "tags": [
+    "lantern",
+    "festival",
+    "new year",
+    "light"
+   ],
+   "hint": "idle, glowing",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "bonsai": {
+   "category": "Nature",
+   "tags": [
+    "tree",
+    "pot",
+    "zen",
+    "plant"
+   ],
+   "hint": "idle, growing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "motel": {
+   "category": "Places",
+   "tags": [
+    "hotel",
+    "roadside",
+    "stay",
+    "sign"
+   ],
+   "hint": "idle, glowing",
+   "gesture": "blink",
+   "status": "draft"
   }
  }
 }

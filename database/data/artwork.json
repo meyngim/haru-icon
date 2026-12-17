@@ -28004,6 +28004,142 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "candy-cane",
+   "group": "Food and drink",
+   "hint": "idle, festive",
+   "gesture": "swing",
+   "d": "M8 21 V8 A4.5 4.5 0 0 1 17 8 V10.5 H14 V8 A1.5 1.5 0 0 0 11 8 V21 Z M8 20 L11 18 M8 16.3 L11 14.3 M8 12.6 L11 10.6",
+   "dot": [
+    15.5,
+    10.5
+   ],
+   "area": "M8 21 L8 8 C8 5.515 10.015 3.5 12.5 3.5 C14.985 3.5 17 5.515 17 8 L17 10.5 L14 10.5 L14 8 C14 7.172 13.328 6.5 12.5 6.5 C11.672 6.5 11 7.172 11 8 L11 21 Z",
+   "cross": "M8 20 L11 18 M8 16.3 L11 14.3 M8 12.6 L11 10.6",
+   "tags": [
+    "christmas",
+    "sweet",
+    "candy",
+    "holiday"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "ornament",
+   "group": "Everyday",
+   "hint": "idle, swinging",
+   "gesture": "swing",
+   "d": "M12 6 A7.5 7.5 0 1 1 12 21 A7.5 7.5 0 1 1 12 6 Z M10 6 H14 V4 H13 V3 A1 1 0 0 0 11 3 V4 H10 Z M4.5 13.5 L7 11.5 L9.5 13.5 L12 11.5 L14.5 13.5 L17 11.5 L19.5 13.5",
+   "dot": [
+    12,
+    21
+   ],
+   "area": "M12 6 C16.142 6 19.5 9.358 19.5 13.5 C19.5 17.642 16.142 21 12 21 C7.858 21 4.5 17.642 4.5 13.5 C4.5 9.358 7.858 6 12 6 Z M10 6 L14 6 L14 4 L13 4 L13 3 C13 2.448 12.552 2 12 2 C11.448 2 11 2.448 11 3 L11 4 L10 4 Z",
+   "inner": "M4.5 13.5 L7 11.5 L9.5 13.5 L12 11.5 L14.5 13.5 L17 11.5 L19.5 13.5",
+   "tags": [
+    "christmas",
+    "bauble",
+    "tree",
+    "decoration"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "gingerbread-man",
+   "group": "Food and drink",
+   "hint": "idle, dancing",
+   "gesture": "wobble",
+   "d": "M12 2.5 A3 3 0 1 1 12 8.5 A3 3 0 1 1 12 2.5 Z M10.69 8.2 C8 9 4 8.5 3.5 10 C3 11.5 6 12 8.5 12.5 L8 15 L5.5 19.5 C5 21 7 21.8 8 20.5 L12 16.5 L16 20.5 C17 21.8 19 21 18.5 19.5 L16 15 L15.5 12.5 C18 12 21 11.5 20.5 10 C20 8.5 16 9 13.31 8.2",
+   "dot": [
+    12,
+    2.5
+   ],
+   "part": "M12 12 V12.01",
+   "area": "M12 2.5 C13.657 2.5 15 3.843 15 5.5 C15 7.157 13.657 8.5 12 8.5 C10.343 8.5 9 7.157 9 5.5 C9 3.843 10.343 2.5 12 2.5 Z",
+   "tags": [
+    "cookie",
+    "christmas",
+    "bake",
+    "holiday"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "lantern-chinese",
+   "group": "Everyday",
+   "hint": "idle, glowing",
+   "gesture": "swing",
+   "d": "M6 8 C4 12 4 14 6 17 H18 C20 14 20 12 18 8 Z M9 8 V5.5 H12 V2.5 V5.5 H15 V8 M12 17 V21.5 M8.8 8 C7.6 11 7.6 14 8.8 17 M15.2 8 C16.4 11 16.4 14 15.2 17",
+   "dot": [
+    12,
+    21.5
+   ],
+   "area": "M6 8 C4 12 4 14 6 17 L18 17 C20 14 20 12 18 8 Z",
+   "inner": "M8.8 8 C7.6 11 7.6 14 8.8 17 M15.2 8 C16.4 11 16.4 14 15.2 17",
+   "tags": [
+    "lantern",
+    "festival",
+    "new year",
+    "light"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "bonsai",
+   "group": "Nature",
+   "hint": "idle, growing",
+   "gesture": "rise",
+   "d": "M6 17 H18 L17 21 H7 Z M12 17 C12 14 10 13 10.5 11 M4 9 C4 6.5 9 6.5 10 8 C11 5.5 16 5 17 7.5 C20 7.5 20.5 10.5 18 11 H6 C4.5 11 4 10 4 9 Z",
+   "dot": [
+    12,
+    21
+   ],
+   "area": "M6 17 L18 17 L17 21 L7 21 Z M4 9 C4 6.5 9 6.5 10 8 C11 5.5 16 5 17 7.5 C20 7.5 20.5 10.5 18 11 L6 11 C4.5 11 4 10 4 9 Z",
+   "tags": [
+    "tree",
+    "pot",
+    "zen",
+    "plant"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "motel",
+   "group": "Places",
+   "hint": "idle, glowing",
+   "gesture": "blink",
+   "d": "M3 21 V12 H13 V21 M2 21 H22 M6 21 V16 H9 V21 M18.5 21 V10 M16.5 3 H20.5 A1 1 0 0 1 21.5 4 V9 A1 1 0 0 1 20.5 10 H16.5 A1 1 0 0 1 15.5 9 V4 A1 1 0 0 1 16.5 3 Z",
+   "dot": [
+    18.5,
+    3
+   ],
+   "area": "M16.5 3 L20.5 3 C21.052 3 21.5 3.448 21.5 4 L21.5 9 C21.5 9.552 21.052 10 20.5 10 L16.5 10 C15.948 10 15.5 9.552 15.5 9 L15.5 4 C15.5 3.448 15.948 3 16.5 3 Z",
+   "tags": [
+    "hotel",
+    "roadside",
+    "stay",
+    "sign"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }
