@@ -15180,6 +15180,42 @@
    "hint": "idle, rocking",
    "gesture": "swing",
    "status": "draft"
+  },
+  "food-truck": {
+   "category": "Navigation",
+   "tags": [
+    "food",
+    "truck",
+    "street food",
+    "vendor"
+   ],
+   "hint": "idle, serving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "capitol": {
+   "category": "Places",
+   "tags": [
+    "government",
+    "dome",
+    "parliament",
+    "civic"
+   ],
+   "hint": "idle, standing",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "first-aid-kit": {
+   "category": "Health",
+   "tags": [
+    "medical",
+    "emergency",
+    "kit",
+    "health"
+   ],
+   "hint": "idle, ready",
+   "gesture": "beat",
+   "status": "draft"
   }
  }
 }
