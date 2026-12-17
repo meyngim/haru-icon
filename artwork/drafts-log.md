@@ -30,3 +30,4 @@ BATCH 2026-12-17 12:11 UTC | added: rice-cooker, pinecone | dropped: fire-statio
 BATCH 2026-12-17 13:11 UTC | added: thermos, pancake | dropped: onigiri (reads as a tent), dumpling (reads as an eye), sushi (too busy), scarf (reads as a stool), coat-rack (reads as a tree)
 BATCH 2026-12-17 14:11 UTC | added: taco, top-hat, cowboy-hat, pudding | dropped: macaron (reads as a burger)
 BATCH 2026-12-17 15:11 UTC | added: baseball-cap | dropped: beret (reads as a cupcake), party-hat (reads as a traffic cone), witch-hat (reads as the letter A)
+BATCH 2026-12-17 16:11 UTC | added: tow-truck, tugboat | dropped: jeep (too close to the car icon), cement-mixer (drum crowds the wheels at 16px)

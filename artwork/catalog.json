@@ -15360,6 +15360,30 @@
    "hint": "idle, tipping",
    "gesture": "tilt",
    "status": "draft"
+  },
+  "tow-truck": {
+   "category": "Navigation",
+   "tags": [
+    "tow",
+    "truck",
+    "breakdown",
+    "roadside"
+   ],
+   "hint": "idle, towing",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "tugboat": {
+   "category": "Navigation",
+   "tags": [
+    "tugboat",
+    "boat",
+    "harbor",
+    "tow"
+   ],
+   "hint": "idle, bobbing",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }
