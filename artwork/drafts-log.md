@@ -25,3 +25,4 @@ BATCH 2026-12-17 07:11 UTC | added: folding-fan, cherry-blossom, maple-leaf, gin
 BATCH 2026-12-17 08:11 UTC | added: clover | dropped: rose (reads as a lollipop), monstera (reads as a brain), holly (reads as a bow), olive-branch (leaves too cramped at 16px), oak-leaf (near-duplicate of tree)
 BATCH 2026-12-17 09:11 UTC | added: nightstand, rocking-horse | dropped: pocket-watch (near-duplicate of stopwatch), armchair (near-duplicate of sofa), spinning-top (reads as a symbol), building-blocks (unclear at 16px)
 BATCH 2026-12-17 10:11 UTC | added: food-truck, capitol, first-aid-kit | dropped: monorail (reads as a robot face), theater (reads as a shop), tea-bag (reads as a perfume bottle), pepper-mill (reads as a chess pawn), egg-carton (reads as a basket)
+BATCH 2026-12-17 11:11 UTC | added: police-station, succulent, park-bench | dropped: ice-cream-truck (cone on the roof reads as a location pin)

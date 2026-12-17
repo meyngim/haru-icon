@@ -15216,6 +15216,42 @@
    "hint": "idle, ready",
    "gesture": "beat",
    "status": "draft"
+  },
+  "police-station": {
+   "category": "Places",
+   "tags": [
+    "police",
+    "station",
+    "safety",
+    "law"
+   ],
+   "hint": "idle, alert",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "succulent": {
+   "category": "Nature",
+   "tags": [
+    "plant",
+    "pot",
+    "houseplant",
+    "desert"
+   ],
+   "hint": "idle, growing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "park-bench": {
+   "category": "Places",
+   "tags": [
+    "bench",
+    "park",
+    "seat",
+    "rest"
+   ],
+   "hint": "idle, resting",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }
