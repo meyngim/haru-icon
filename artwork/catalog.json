@@ -15348,6 +15348,18 @@
    "hint": "idle, wobbly",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "baseball-cap": {
+   "category": "Everyday",
+   "tags": [
+    "cap",
+    "baseball",
+    "hat",
+    "sport"
+   ],
+   "hint": "idle, tipping",
+   "gesture": "tilt",
+   "status": "draft"
   }
  }
 }

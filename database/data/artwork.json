@@ -28937,6 +28937,29 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "baseball-cap",
+   "group": "Everyday",
+   "hint": "idle, tipping",
+   "gesture": "tilt",
+   "d": "M20 15 A7.5 7.5 0 0 0 5 15 H20 M7 15 Q2.5 15 2.5 17.5 H9.5 A2.5 2.5 0 0 0 12 15 M12.5 7.5 Q16 10.5 16 15 M12.5 7.5 V5.75",
+   "dot": [
+    12.5,
+    5.75
+   ],
+   "area": "M20 15 C20 10.858 16.642 7.5 12.5 7.5 C8.358 7.5 5 10.858 5 15 L20 15",
+   "inner": "M12.5 7.5 C14.833 9.5 16 12 16 15",
+   "tags": [
+    "cap",
+    "baseball",
+    "hat",
+    "sport"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }
