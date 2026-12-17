@@ -15156,6 +15156,30 @@
    "hint": "idle, swaying",
    "gesture": "swing",
    "status": "draft"
+  },
+  "nightstand": {
+   "category": "Everyday",
+   "tags": [
+    "bedside",
+    "table",
+    "lamp",
+    "bedroom"
+   ],
+   "hint": "idle, glowing",
+   "gesture": "blink",
+   "status": "draft"
+  },
+  "rocking-horse": {
+   "category": "Sports and games",
+   "tags": [
+    "toy",
+    "horse",
+    "kids",
+    "rock"
+   ],
+   "hint": "idle, rocking",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }
