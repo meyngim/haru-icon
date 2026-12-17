@@ -15252,6 +15252,30 @@
    "hint": "idle, resting",
    "gesture": "pop",
    "status": "draft"
+  },
+  "rice-cooker": {
+   "category": "Everyday",
+   "tags": [
+    "rice",
+    "cooker",
+    "kitchen",
+    "appliance"
+   ],
+   "hint": "idle, steaming",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "pinecone": {
+   "category": "Nature",
+   "tags": [
+    "pine",
+    "cone",
+    "forest",
+    "autumn"
+   ],
+   "hint": "idle, falling",
+   "gesture": "drop",
+   "status": "draft"
   }
  }
 }
