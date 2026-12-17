@@ -14640,6 +14640,114 @@
    "hint": "idle, swinging",
    "gesture": "swing",
    "status": "draft"
+  },
+  "garbage-truck": {
+   "category": "Navigation",
+   "tags": [
+    "trash",
+    "waste",
+    "recycle",
+    "collection"
+   ],
+   "hint": "idle, collecting",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "double-decker": {
+   "category": "Navigation",
+   "tags": [
+    "bus",
+    "london",
+    "tour",
+    "city"
+   ],
+   "hint": "idle, driving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "convertible": {
+   "category": "Navigation",
+   "tags": [
+    "car",
+    "open",
+    "roadtrip",
+    "summer"
+   ],
+   "hint": "idle, cruising",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "cruise-ship": {
+   "category": "Navigation",
+   "tags": [
+    "ship",
+    "ocean",
+    "travel",
+    "vacation"
+   ],
+   "hint": "idle, sailing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "speedboat": {
+   "category": "Navigation",
+   "tags": [
+    "boat",
+    "fast",
+    "water",
+    "motor"
+   ],
+   "hint": "idle, speeding",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "sleigh": {
+   "category": "Navigation",
+   "tags": [
+    "santa",
+    "snow",
+    "winter",
+    "sled"
+   ],
+   "hint": "idle, gliding",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "golf-cart": {
+   "category": "Sports and games",
+   "tags": [
+    "golf",
+    "cart",
+    "course",
+    "ride"
+   ],
+   "hint": "idle, driving",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "circus-tent": {
+   "category": "Places",
+   "tags": [
+    "circus",
+    "carnival",
+    "show",
+    "big top"
+   ],
+   "hint": "idle, festive",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "town-hall": {
+   "category": "Places",
+   "tags": [
+    "city",
+    "civic",
+    "government",
+    "hall"
+   ],
+   "hint": "idle, chiming",
+   "gesture": "beat",
+   "status": "draft"
   }
  }
 }
