@@ -14916,6 +14916,54 @@
    "hint": "idle, glowing",
    "gesture": "blink",
    "status": "draft"
+  },
+  "handheld-console": {
+   "category": "Devices",
+   "tags": [
+    "game",
+    "console",
+    "handheld",
+    "play"
+   ],
+   "hint": "idle, playing",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "locker": {
+   "category": "Science and school",
+   "tags": [
+    "school",
+    "gym",
+    "storage",
+    "lock"
+   ],
+   "hint": "idle, locking",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "compass-geometry": {
+   "category": "Science and school",
+   "tags": [
+    "geometry",
+    "draw",
+    "math",
+    "circle"
+   ],
+   "hint": "idle, drawing",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "lounger": {
+   "category": "Places",
+   "tags": [
+    "beach",
+    "pool",
+    "relax",
+    "sunbed"
+   ],
+   "hint": "idle, relaxing",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }
