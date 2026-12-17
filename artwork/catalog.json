@@ -15408,6 +15408,66 @@
    "hint": "idle, rustling",
    "gesture": "swing",
    "status": "draft"
+  },
+  "rolling-pin": {
+   "category": "Everyday",
+   "tags": [
+    "rolling pin",
+    "baking",
+    "dough",
+    "kitchen"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "teacup": {
+   "category": "Food and drink",
+   "tags": [
+    "tea",
+    "cup",
+    "saucer",
+    "drink"
+   ],
+   "hint": "idle, steaming",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "pitcher": {
+   "category": "Food and drink",
+   "tags": [
+    "pitcher",
+    "jug",
+    "water",
+    "pour"
+   ],
+   "hint": "idle, pouring",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "egg-carton": {
+   "category": "Food and drink",
+   "tags": [
+    "egg",
+    "carton",
+    "dozen",
+    "breakfast"
+   ],
+   "hint": "idle, fresh",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "baguette": {
+   "category": "Food and drink",
+   "tags": [
+    "baguette",
+    "bread",
+    "bakery",
+    "french"
+   ],
+   "hint": "idle, fresh",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }

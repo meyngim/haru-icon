@@ -33,3 +33,4 @@ BATCH 2026-12-17 15:11 UTC | added: baseball-cap | dropped: beret (reads as a cu
 BATCH 2026-12-17 16:11 UTC | added: tow-truck, tugboat | dropped: jeep (too close to the car icon), cement-mixer (drum crowds the wheels at 16px)
 BATCH 2026-12-17 17:11 UTC | added: forklift | dropped: bulldozer (blade and tracks muddle), rowboat (oar reads as a no symbol), stadium (reads as a drum)
 BATCH 2026-12-17 18:11 UTC | added: oak-leaf | dropped: monstera (reads as a ball), fern (too fussy at 16px), olive-branch (leaves blob together)
+BATCH 2026-12-17 19:11 UTC | added: rolling-pin, teacup, pitcher, egg-carton, baguette | dropped: safety-pin (coil and clasp unclear)

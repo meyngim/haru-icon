@@ -29049,6 +29049,117 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "rolling-pin",
+   "group": "Everyday",
+   "hint": "idle, rolling",
+   "gesture": "spin",
+   "d": "M9.40 17.00 L17.59 11.26 A2.6 2.6 0 0 0 14.60 7.00 L6.41 12.74 A2.6 2.6 0 0 0 9.40 17.00 Z M5.77 16.36 L3.81 17.74 M18.23 7.64 L20.19 6.26",
+   "dot": [
+    20.19,
+    6.26
+   ],
+   "area": "M9.4 17 L17.59 11.26 C18.766 10.434 19.051 8.811 18.225 7.635 C17.399 6.459 15.776 6.174 14.6 7 L6.41 12.74 C5.234 13.566 4.949 15.189 5.775 16.365 C6.601 17.541 8.224 17.826 9.4 17 Z",
+   "tags": [
+    "rolling pin",
+    "baking",
+    "dough",
+    "kitchen"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "teacup",
+   "group": "Food and drink",
+   "hint": "idle, steaming",
+   "gesture": "tilt",
+   "d": "M5 9 H17 V11 A6 6 0 0 1 11 17 A6 6 0 0 1 5 11 Z M17 10 H18 A2 2 0 0 1 18 14 H16.3 M3 19 Q11 22.5 19 19",
+   "dot": [
+    11,
+    9
+   ],
+   "area": "M5 9 L17 9 L17 11 C17 14.314 14.314 17 11 17 C7.686 17 5 14.314 5 11 Z",
+   "tags": [
+    "tea",
+    "cup",
+    "saucer",
+    "drink"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "pitcher",
+   "group": "Food and drink",
+   "hint": "idle, pouring",
+   "gesture": "tilt",
+   "d": "M8 4 H16 L15 8 C18 11 18 17 16 20.5 H8 C6 17 6 11 9 8 Z M8 4 L5.5 3.5 M16.4 9.5 H18 A2 2 0 0 1 20 11.5 V13.5 A2 2 0 0 1 18 15.5 H17.3",
+   "dot": [
+    12,
+    4
+   ],
+   "area": "M8 4 L16 4 L15 8 C18 11 18 17 16 20.5 L8 20.5 C6 17 6 11 9 8 Z",
+   "tags": [
+    "pitcher",
+    "jug",
+    "water",
+    "pour"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "egg-carton",
+   "group": "Food and drink",
+   "hint": "idle, fresh",
+   "gesture": "pop",
+   "d": "M2.5 14 H21.5 L20 19 A1 1 0 0 1 19 19.8 H5 A1 1 0 0 1 4 19 Z M4.5 14 C4.5 8.5 9.5 8.5 9.5 14 C9.5 8.5 14.5 8.5 14.5 14 C14.5 8.5 19.5 8.5 19.5 14",
+   "dot": [
+    12,
+    19.8
+   ],
+   "area": "M2.5 14 L21.5 14 L20 19 C19.904 19.473 19.483 19.81 19 19.8 L5 19.8 C4.517 19.81 4.096 19.473 4 19 Z",
+   "tags": [
+    "egg",
+    "carton",
+    "dozen",
+    "breakfast"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "baguette",
+   "group": "Food and drink",
+   "hint": "idle, fresh",
+   "gesture": "swing",
+   "d": "M7.62 20.62 L20.62 7.62 A3 3 0 0 0 16.38 3.38 L3.38 16.38 A3 3 0 0 0 7.62 20.62 Z M10.44 17.80 L7.90 11.86 M13.27 14.97 L10.73 9.03 M16.10 12.14 L13.56 6.20",
+   "dot": [
+    3.38,
+    20.62
+   ],
+   "area": "M7.62 20.62 L20.62 7.62 C21.721 6.438 21.689 4.596 20.546 3.454 C19.404 2.311 17.562 2.279 16.38 3.38 L3.38 16.38 C2.279 17.562 2.311 19.404 3.454 20.546 C4.596 21.689 6.438 21.721 7.62 20.62 Z",
+   "cross": "M10.44 17.8 L7.9 11.86 M13.27 14.97 L10.73 9.03 M16.1 12.14 L13.56 6.2",
+   "tags": [
+    "baguette",
+    "bread",
+    "bakery",
+    "french"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }
