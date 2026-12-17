@@ -35,3 +35,4 @@ BATCH 2026-12-17 17:11 UTC | added: forklift | dropped: bulldozer (blade and tra
 BATCH 2026-12-17 18:11 UTC | added: oak-leaf | dropped: monstera (reads as a ball), fern (too fussy at 16px), olive-branch (leaves blob together)
 BATCH 2026-12-17 19:11 UTC | added: rolling-pin, teacup, pitcher, egg-carton, baguette | dropped: safety-pin (coil and clasp unclear)
 BATCH 2026-12-17 20:11 UTC | added: measuring-cup | dropped: spatula (reads as a plug), pepper-mill (reads as a bottle), cookie-jar (reads as a camera), mop (reads as a stool)
+BATCH 2026-12-17 21:11 UTC | added: juice-box, trolleybus | dropped: sugar-bowl (reads as a pot), airport-tower (reads as a goblet)

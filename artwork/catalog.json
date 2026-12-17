@@ -15480,6 +15480,30 @@
    "hint": "idle, pouring",
    "gesture": "tilt",
    "status": "draft"
+  },
+  "juice-box": {
+   "category": "Food and drink",
+   "tags": [
+    "juice",
+    "box",
+    "drink",
+    "straw"
+   ],
+   "hint": "idle, sipping",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "trolleybus": {
+   "category": "Navigation",
+   "tags": [
+    "trolleybus",
+    "bus",
+    "electric",
+    "city"
+   ],
+   "hint": "idle, driving",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
