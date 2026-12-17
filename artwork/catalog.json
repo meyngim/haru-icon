@@ -15300,6 +15300,54 @@
    "hint": "idle, sizzling",
    "gesture": "drop",
    "status": "draft"
+  },
+  "taco": {
+   "category": "Food and drink",
+   "tags": [
+    "taco",
+    "mexican",
+    "food",
+    "lunch"
+   ],
+   "hint": "idle, tasty",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "top-hat": {
+   "category": "Everyday",
+   "tags": [
+    "top hat",
+    "hat",
+    "magic",
+    "formal"
+   ],
+   "hint": "idle, tipping",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "cowboy-hat": {
+   "category": "Everyday",
+   "tags": [
+    "cowboy",
+    "hat",
+    "western",
+    "ranch"
+   ],
+   "hint": "idle, tipping",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "pudding": {
+   "category": "Food and drink",
+   "tags": [
+    "pudding",
+    "flan",
+    "dessert",
+    "caramel"
+   ],
+   "hint": "idle, wobbly",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }
