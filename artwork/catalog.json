@@ -15504,6 +15504,30 @@
    "hint": "idle, driving",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "banjo": {
+   "category": "Media",
+   "tags": [
+    "banjo",
+    "music",
+    "folk",
+    "instrument"
+   ],
+   "hint": "idle, strumming",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "harmonica": {
+   "category": "Media",
+   "tags": [
+    "harmonica",
+    "music",
+    "blues",
+    "instrument"
+   ],
+   "hint": "idle, playing",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
