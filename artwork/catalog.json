@@ -15144,6 +15144,18 @@
    "hint": "idle, pouring",
    "gesture": "tilt",
    "status": "draft"
+  },
+  "clover": {
+   "category": "Nature",
+   "tags": [
+    "luck",
+    "four leaf",
+    "irish",
+    "green"
+   ],
+   "hint": "idle, swaying",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }
