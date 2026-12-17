@@ -29160,6 +29160,27 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "measuring-cup",
+   "group": "Everyday",
+   "hint": "idle, pouring",
+   "gesture": "tilt",
+   "d": "M5 6 L6 19 A2 2 0 0 0 8 21 H14 A2 2 0 0 0 16 19 L17 6 H5 L3.5 4.8 M16.8 8.5 H19 A1.5 1.5 0 0 1 20.5 10 V14.5 A1.5 1.5 0 0 1 19 16 H16.3 M5.5 10 H8.5 M5.8 13.5 H8.5 M6.1 17 H8.5",
+   "dot": [
+    11,
+    6
+   ],
+   "tags": [
+    "measuring",
+    "cup",
+    "baking",
+    "kitchen"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }

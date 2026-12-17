@@ -15468,6 +15468,18 @@
    "hint": "idle, fresh",
    "gesture": "swing",
    "status": "draft"
+  },
+  "measuring-cup": {
+   "category": "Everyday",
+   "tags": [
+    "measuring",
+    "cup",
+    "baking",
+    "kitchen"
+   ],
+   "hint": "idle, pouring",
+   "gesture": "tilt",
+   "status": "draft"
   }
  }
 }
