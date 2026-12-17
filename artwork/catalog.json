@@ -14964,6 +14964,102 @@
    "hint": "idle, relaxing",
    "gesture": "pop",
    "status": "draft"
+  },
+  "mallet": {
+   "category": "Tools and craft",
+   "tags": [
+    "hammer",
+    "wood",
+    "pound",
+    "tool"
+   ],
+   "hint": "idle, pounding",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "pitchfork": {
+   "category": "Nature",
+   "tags": [
+    "farm",
+    "hay",
+    "garden",
+    "fork"
+   ],
+   "hint": "idle, digging",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "sickle": {
+   "category": "Nature",
+   "tags": [
+    "harvest",
+    "farm",
+    "crop",
+    "blade"
+   ],
+   "hint": "idle, harvesting",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "paint-can": {
+   "category": "Tools and craft",
+   "tags": [
+    "paint",
+    "bucket",
+    "decorate",
+    "diy"
+   ],
+   "hint": "idle, dripping",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "screw": {
+   "category": "Tools and craft",
+   "tags": [
+    "hardware",
+    "fasten",
+    "thread",
+    "diy"
+   ],
+   "hint": "idle, turning",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "hook": {
+   "category": "Tools and craft",
+   "tags": [
+    "crane",
+    "lift",
+    "hang",
+    "cargo"
+   ],
+   "hint": "idle, lifting",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "pulley": {
+   "category": "Tools and craft",
+   "tags": [
+    "lift",
+    "rope",
+    "wheel",
+    "physics"
+   ],
+   "hint": "idle, lifting",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "safety-vest": {
+   "category": "Tools and craft",
+   "tags": [
+    "vest",
+    "construction",
+    "reflective",
+    "work"
+   ],
+   "hint": "idle, working",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }

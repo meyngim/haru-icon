@@ -28230,6 +28230,181 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "mallet",
+   "group": "Tools and craft",
+   "hint": "idle, pounding",
+   "gesture": "beat",
+   "d": "M6.5 4 H17.5 A2.5 2.5 0 0 1 20 6.5 V7.5 A2.5 2.5 0 0 1 17.5 10 H6.5 A2.5 2.5 0 0 1 4 7.5 V6.5 A2.5 2.5 0 0 1 6.5 4 Z M12 10 V21.5",
+   "dot": [
+    12,
+    21.5
+   ],
+   "area": "M6.5 4 L17.5 4 C18.881 4 20 5.119 20 6.5 L20 7.5 C20 8.881 18.881 10 17.5 10 L6.5 10 C5.119 10 4 8.881 4 7.5 L4 6.5 C4 5.119 5.119 4 6.5 4 Z",
+   "tags": [
+    "hammer",
+    "wood",
+    "pound",
+    "tool"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "pitchfork",
+   "group": "Nature",
+   "hint": "idle, digging",
+   "gesture": "drop",
+   "d": "M6 3 V9 A2 2 0 0 0 8 11 H16 A2 2 0 0 0 18 9 V3 M12 3 V21.5",
+   "dot": [
+    12,
+    21.5
+   ],
+   "tags": [
+    "farm",
+    "hay",
+    "garden",
+    "fork"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "sickle",
+   "group": "Nature",
+   "hint": "idle, harvesting",
+   "gesture": "swing",
+   "d": "M10 13.5 C7 11 7 7 11 6 C14 5 17 6 19 10 C20 7 17 3 12 3 C5 3 3 11 8 15 Z M9 14.5 L4.5 21",
+   "dot": [
+    4.5,
+    21
+   ],
+   "area": "M10 13.5 C7 11 7 7 11 6 C14 5 17 6 19 10 C20 7 17 3 12 3 C5 3 3 11 8 15 Z",
+   "tags": [
+    "harvest",
+    "farm",
+    "crop",
+    "blade"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "paint-can",
+   "group": "Tools and craft",
+   "hint": "idle, dripping",
+   "gesture": "drop",
+   "d": "M5 8 V19 A2 2 0 0 0 7 21 H17 A2 2 0 0 0 19 19 V8 M4 8 H20 M5 8 C5 2 19 2 19 8 M9 8 V12 A1 1 0 0 0 11 12 V8",
+   "dot": [
+    12,
+    21
+   ],
+   "tags": [
+    "paint",
+    "bucket",
+    "decorate",
+    "diy"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "screw",
+   "group": "Tools and craft",
+   "hint": "idle, turning",
+   "gesture": "spin",
+   "d": "M7 6 C7 3.5 17 3.5 17 6 Z M10 6 V17 L12 21 L14 17 V6 M10 10.6 L14 9.6 M10 13.8 L14 12.8 M10 17 L14 16",
+   "dot": [
+    12,
+    21
+   ],
+   "area": "M7 6 C7 3.5 17 3.5 17 6 Z",
+   "tags": [
+    "hardware",
+    "fasten",
+    "thread",
+    "diy"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "hook",
+   "group": "Tools and craft",
+   "hint": "idle, lifting",
+   "gesture": "swing",
+   "d": "M12 2 A1.5 1.5 0 1 1 12 5 A1.5 1.5 0 1 1 12 2 Z M12 5 V14 A4 4 0 1 1 4.5 15",
+   "dot": [
+    4.5,
+    15
+   ],
+   "area": "M12 2 C12.828 2 13.5 2.672 13.5 3.5 C13.5 4.328 12.828 5 12 5 C11.172 5 10.5 4.328 10.5 3.5 C10.5 2.672 11.172 2 12 2 Z",
+   "tags": [
+    "crane",
+    "lift",
+    "hang",
+    "cargo"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "pulley",
+   "group": "Tools and craft",
+   "hint": "idle, lifting",
+   "gesture": "spin",
+   "d": "M12 4.5 A4.5 4.5 0 1 1 12 13.5 A4.5 4.5 0 1 1 12 4.5 Z M12 2.5 V4.5 M7.5 9 V21.5 M16.5 9 V17 M15 17 H18 A1 1 0 0 1 19 18 V20.5 A1 1 0 0 1 18 21.5 H15 A1 1 0 0 1 14 20.5 V18 A1 1 0 0 1 15 17 Z",
+   "dot": [
+    12,
+    2.5
+   ],
+   "area": "M12 4.5 C14.485 4.5 16.5 6.515 16.5 9 C16.5 11.485 14.485 13.5 12 13.5 C9.515 13.5 7.5 11.485 7.5 9 C7.5 6.515 9.515 4.5 12 4.5 Z M15 17 L18 17 C18.552 17 19 17.448 19 18 L19 20.5 C19 21.052 18.552 21.5 18 21.5 L15 21.5 C14.448 21.5 14 21.052 14 20.5 L14 18 C14 17.448 14.448 17 15 17 Z",
+   "tags": [
+    "lift",
+    "rope",
+    "wheel",
+    "physics"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "safety-vest",
+   "group": "Tools and craft",
+   "hint": "idle, working",
+   "gesture": "pop",
+   "d": "M8.5 3 L4.5 6 V21 H19.5 V6 L15.5 3 L12 9 Z M4.5 14 H19.5 M4.5 17.5 H19.5 M12 9 V21",
+   "dot": [
+    12,
+    21
+   ],
+   "area": "M8.5 3 L4.5 6 L4.5 21 L19.5 21 L19.5 6 L15.5 3 L12 9 Z",
+   "inner": "M4.5 14 L19.5 14 M4.5 17.5 L19.5 17.5 M12 9 L12 21",
+   "tags": [
+    "vest",
+    "construction",
+    "reflective",
+    "work"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }
