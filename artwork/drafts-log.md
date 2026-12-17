@@ -27,3 +27,4 @@ BATCH 2026-12-17 09:11 UTC | added: nightstand, rocking-horse | dropped: pocket-
 BATCH 2026-12-17 10:11 UTC | added: food-truck, capitol, first-aid-kit | dropped: monorail (reads as a robot face), theater (reads as a shop), tea-bag (reads as a perfume bottle), pepper-mill (reads as a chess pawn), egg-carton (reads as a basket)
 BATCH 2026-12-17 11:11 UTC | added: police-station, succulent, park-bench | dropped: ice-cream-truck (cone on the roof reads as a location pin)
 BATCH 2026-12-17 12:11 UTC | added: rice-cooker, pinecone | dropped: fire-station (reads as a garage), phone-booth (reads as a window or cabinet), vending-machine (reads as a document or phone)
+BATCH 2026-12-17 13:11 UTC | added: thermos, pancake | dropped: onigiri (reads as a tent), dumpling (reads as an eye), sushi (too busy), scarf (reads as a stool), coat-rack (reads as a tree)

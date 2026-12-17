@@ -15276,6 +15276,30 @@
    "hint": "idle, falling",
    "gesture": "drop",
    "status": "draft"
+  },
+  "thermos": {
+   "category": "Everyday",
+   "tags": [
+    "thermos",
+    "flask",
+    "drink",
+    "warm"
+   ],
+   "hint": "idle, steaming",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "pancake": {
+   "category": "Food and drink",
+   "tags": [
+    "pancake",
+    "breakfast",
+    "stack",
+    "syrup"
+   ],
+   "hint": "idle, sizzling",
+   "gesture": "drop",
+   "status": "draft"
   }
  }
 }
