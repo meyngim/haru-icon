@@ -15528,6 +15528,18 @@
    "hint": "idle, playing",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "accordion": {
+   "category": "Media",
+   "tags": [
+    "accordion",
+    "music",
+    "folk",
+    "bellows"
+   ],
+   "hint": "idle, squeezing",
+   "gesture": "beat",
+   "status": "draft"
   }
  }
 }
