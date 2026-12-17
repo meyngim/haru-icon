@@ -15060,6 +15060,30 @@
    "hint": "idle, working",
    "gesture": "pop",
    "status": "draft"
+  },
+  "snow-globe": {
+   "category": "Everyday",
+   "tags": [
+    "winter",
+    "gift",
+    "snow",
+    "keepsake"
+   ],
+   "hint": "idle, snowing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "sweater": {
+   "category": "Everyday",
+   "tags": [
+    "jumper",
+    "winter",
+    "knit",
+    "cozy"
+   ],
+   "hint": "idle, cozy",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }
