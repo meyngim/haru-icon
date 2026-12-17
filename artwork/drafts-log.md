@@ -31,3 +31,4 @@ BATCH 2026-12-17 13:11 UTC | added: thermos, pancake | dropped: onigiri (reads a
 BATCH 2026-12-17 14:11 UTC | added: taco, top-hat, cowboy-hat, pudding | dropped: macaron (reads as a burger)
 BATCH 2026-12-17 15:11 UTC | added: baseball-cap | dropped: beret (reads as a cupcake), party-hat (reads as a traffic cone), witch-hat (reads as the letter A)
 BATCH 2026-12-17 16:11 UTC | added: tow-truck, tugboat | dropped: jeep (too close to the car icon), cement-mixer (drum crowds the wheels at 16px)
+BATCH 2026-12-17 17:11 UTC | added: forklift | dropped: bulldozer (blade and tracks muddle), rowboat (oar reads as a no symbol), stadium (reads as a drum)

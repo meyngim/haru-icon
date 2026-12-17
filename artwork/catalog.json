@@ -15384,6 +15384,18 @@
    "hint": "idle, bobbing",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "forklift": {
+   "category": "Navigation",
+   "tags": [
+    "forklift",
+    "warehouse",
+    "lift",
+    "cargo"
+   ],
+   "hint": "idle, lifting",
+   "gesture": "rise",
+   "status": "draft"
   }
  }
 }
