@@ -15804,6 +15804,18 @@
    "hint": "idle, ripening",
    "gesture": "pop",
    "status": "draft"
+  },
+  "parking-meter": {
+   "category": "Places",
+   "tags": [
+    "parking",
+    "meter",
+    "street",
+    "pay"
+   ],
+   "hint": "idle, ticking",
+   "gesture": "tilt",
+   "status": "draft"
   }
  }
 }
