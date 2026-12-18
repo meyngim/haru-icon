@@ -15756,6 +15756,30 @@
    "hint": "idle, spinning",
    "gesture": "spin",
    "status": "draft"
+  },
+  "chess-queen": {
+   "category": "Sports and games",
+   "tags": [
+    "chess",
+    "queen",
+    "crown",
+    "strategy"
+   ],
+   "hint": "idle, ruling",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "sand-bucket": {
+   "category": "Everyday",
+   "tags": [
+    "bucket",
+    "spade",
+    "beach",
+    "sand"
+   ],
+   "hint": "idle, digging",
+   "gesture": "tilt",
+   "status": "draft"
   }
  }
 }
