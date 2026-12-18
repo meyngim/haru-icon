@@ -15600,6 +15600,42 @@
    "hint": "idle, bouncing",
    "gesture": "drop",
    "status": "draft"
+  },
+  "stapler": {
+   "category": "Everyday",
+   "tags": [
+    "stapler",
+    "office",
+    "paper",
+    "staple"
+   ],
+   "hint": "idle, stapling",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "desk-globe": {
+   "category": "Science and school",
+   "tags": [
+    "globe",
+    "world",
+    "geography",
+    "desk"
+   ],
+   "hint": "idle, turning",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "abacus": {
+   "category": "Science and school",
+   "tags": [
+    "abacus",
+    "counting",
+    "math",
+    "school"
+   ],
+   "hint": "idle, counting",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
