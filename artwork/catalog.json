@@ -15816,6 +15816,42 @@
    "hint": "idle, ticking",
    "gesture": "tilt",
    "status": "draft"
+  },
+  "fishbowl": {
+   "category": "Animals",
+   "tags": [
+    "fishbowl",
+    "goldfish",
+    "pet",
+    "aquarium"
+   ],
+   "hint": "idle, swimming",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "harp": {
+   "category": "Media",
+   "tags": [
+    "harp",
+    "strings",
+    "music",
+    "instrument"
+   ],
+   "hint": "idle, plucking",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "bunk-bed": {
+   "category": "Everyday",
+   "tags": [
+    "bunk bed",
+    "bed",
+    "kids",
+    "dorm"
+   ],
+   "hint": "idle, sleeping",
+   "gesture": "drop",
+   "status": "draft"
   }
  }
 }

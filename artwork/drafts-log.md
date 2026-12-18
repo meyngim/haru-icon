@@ -50,3 +50,4 @@ BATCH 2026-12-18 08:11 UTC | added: chess-queen, sand-bucket | dropped: chess-bi
 BATCH 2026-12-18 09:11 UTC | added: (none) | dropped: axe (reads as a flag or the number 9), handsaw (weak silhouette), pliers (reads as scissors), trowel (reads as a key), clamp (reads as the letter G)
 BATCH 2026-12-18 10:11 UTC | added: grapes, peach | dropped: broccoli (reads as a tree), eggplant (weak silhouette), garlic (too close to the onion icon), drumstick (reads as a search icon)
 BATCH 2026-12-18 11:11 UTC | added: parking-meter | dropped: kiwi (reads as a button or reel), kayak (paddle tangles with hull, spacing), camper-van (reads as a taxi)
+BATCH 2026-12-18 12:11 UTC | added: fishbowl, harp, bunk-bed | dropped: doghouse (reads as the home icon), atm (reads as a printer; dot nicks a line), hammock (reads as a letter M at 16px), saxophone (reads as letters)

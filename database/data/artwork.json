@@ -29807,6 +29807,74 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "fishbowl",
+   "group": "Animals",
+   "hint": "idle, swimming",
+   "gesture": "wobble",
+   "d": "M9.04 5.5 A7.6 7.6 0 0 0 8.06 19 H15.94 A7.6 7.6 0 0 0 14.96 5.5 M5.25 9 H18.75 M8.5 13.5 Q11 11.25 13.5 13.5 Q11 15.75 8.5 13.5 Z M13.5 13.5 L15.5 12 V15 Z",
+   "dot": [
+    12,
+    9
+   ],
+   "area": "M8.5 13.5 C10.167 12 11.833 12 13.5 13.5 C11.833 15 10.167 15 8.5 13.5 Z M13.5 13.5 L15.5 12 L15.5 15 Z",
+   "tags": [
+    "fishbowl",
+    "goldfish",
+    "pet",
+    "aquarium"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "harp",
+   "group": "Media",
+   "hint": "idle, plucking",
+   "gesture": "swing",
+   "d": "M6 4 V20.5 H9 L19 6.5 Q13 1.5 6 4 Z M10 3.18 V19.1 M13 3.43 V14.9 M16 4.5 V10.7",
+   "dot": [
+    6,
+    20.5
+   ],
+   "area": "M6 4 L6 20.5 L9 20.5 L19 6.5 C15 3.167 10.667 2.333 6 4 Z",
+   "inner": "M10 3.18 L10 19.1 M13 3.43 L13 14.9",
+   "cross": "M16 4.5 L16 10.7",
+   "tags": [
+    "harp",
+    "strings",
+    "music",
+    "instrument"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "bunk-bed",
+   "group": "Everyday",
+   "hint": "idle, sleeping",
+   "gesture": "drop",
+   "d": "M4 3 V21 M20 3 V21 M4 7 H20 M4 10 H20 M4 16 H20 M4 19 H20 M8.5 4 H9.5 A1.5 1.5 0 0 1 11 5.5 V5.5 A1.5 1.5 0 0 1 9.5 7 H8.5 A1.5 1.5 0 0 1 7 5.5 V5.5 A1.5 1.5 0 0 1 8.5 4 Z M8.5 13 H9.5 A1.5 1.5 0 0 1 11 14.5 V14.5 A1.5 1.5 0 0 1 9.5 16 H8.5 A1.5 1.5 0 0 1 7 14.5 V14.5 A1.5 1.5 0 0 1 8.5 13 Z",
+   "dot": [
+    20,
+    3
+   ],
+   "area": "M8.5 4 L9.5 4 C10.328 4 11 4.672 11 5.5 L11 5.5 C11 6.328 10.328 7 9.5 7 L8.5 7 C7.672 7 7 6.328 7 5.5 L7 5.5 C7 4.672 7.672 4 8.5 4 Z M8.5 13 L9.5 13 C10.328 13 11 13.672 11 14.5 L11 14.5 C11 15.328 10.328 16 9.5 16 L8.5 16 C7.672 16 7 15.328 7 14.5 L7 14.5 C7 13.672 7.672 13 8.5 13 Z",
+   "tags": [
+    "bunk bed",
+    "bed",
+    "kids",
+    "dorm"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }
