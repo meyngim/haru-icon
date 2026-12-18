@@ -15996,6 +15996,66 @@
    "hint": "idle, inky",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "chess-pawn": {
+   "category": "Sports and games",
+   "tags": [
+    "chess",
+    "pawn",
+    "strategy",
+    "game"
+   ],
+   "hint": "idle, advancing",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "rotary-phone": {
+   "category": "Communication",
+   "tags": [
+    "rotary phone",
+    "telephone",
+    "vintage",
+    "call"
+   ],
+   "hint": "idle, ringing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "gramophone": {
+   "category": "Media",
+   "tags": [
+    "gramophone",
+    "phonograph",
+    "vintage",
+    "music"
+   ],
+   "hint": "idle, playing",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "boombox": {
+   "category": "Media",
+   "tags": [
+    "boombox",
+    "stereo",
+    "music",
+    "retro"
+   ],
+   "hint": "idle, bumping",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "film-camera": {
+   "category": "Media",
+   "tags": [
+    "film camera",
+    "movie",
+    "cinema",
+    "reels"
+   ],
+   "hint": "idle, rolling",
+   "gesture": "spin",
+   "status": "draft"
   }
  }
 }

@@ -58,3 +58,4 @@ BATCH 2026-12-18 16:11 UTC | added: tree-stump, fern | dropped: waterfall (reads
 BATCH 2026-12-18 17:11 UTC | added: log-cabin, tipi | dropped: gazebo (reads as the pagoda icon)
 BATCH 2026-12-18 18:11 UTC | added: flip-flops | dropped: tennis-racket (strings blur into a blob at 16px), scarf (reads as a gate or the letter T)
 BATCH 2026-12-18 19:11 UTC | added: dropper, ink-bottle | dropped: toothbrush (reads as a stapler), toothpaste (reads as a megaphone), bathroom-scale (reads as a face), clothesline (too small to read at 16px)
+BATCH 2026-12-18 20:11 UTC | added: chess-pawn, rotary-phone, gramophone, boombox, film-camera | dropped: none
