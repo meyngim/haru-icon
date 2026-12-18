@@ -53,3 +53,4 @@ BATCH 2026-12-18 11:11 UTC | added: parking-meter | dropped: kiwi (reads as a bu
 BATCH 2026-12-18 12:11 UTC | added: fishbowl, harp, bunk-bed | dropped: doghouse (reads as the home icon), atm (reads as a printer; dot nicks a line), hammock (reads as a letter M at 16px), saxophone (reads as letters)
 BATCH 2026-12-18 13:11 UTC | added: armchair, grandfather-clock | dropped: bookshelf (too busy at 16px), chandelier (reads as a trident), coat-rack (reads as a tree), curtains (reads as trousers)
 BATCH 2026-12-18 14:11 UTC | added: bulldozer | dropped: cement-mixer (reads as a car once the drum sits low enough), motorcycle (reads as a bicycle), fire-station (reads as a generic building)
+BATCH 2026-12-18 15:11 UTC | added: wok, spatula | dropped: cleaver (reads as a battery), pepper-mill (reads as a water bottle), cake-stand (reads as a mushroom at 16px)

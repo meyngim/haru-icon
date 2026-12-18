@@ -15888,6 +15888,30 @@
    "hint": "idle, pushing",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "wok": {
+   "category": "Food and drink",
+   "tags": [
+    "wok",
+    "stir fry",
+    "cooking",
+    "pan"
+   ],
+   "hint": "idle, sizzling",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "spatula": {
+   "category": "Food and drink",
+   "tags": [
+    "spatula",
+    "turner",
+    "cooking",
+    "flip"
+   ],
+   "hint": "idle, flipping",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }
