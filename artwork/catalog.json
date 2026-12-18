@@ -15636,6 +15636,30 @@
    "hint": "idle, counting",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "compass-rose": {
+   "category": "Navigation",
+   "tags": [
+    "compass rose",
+    "map",
+    "north",
+    "direction"
+   ],
+   "hint": "idle, turning",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "tape-dispenser": {
+   "category": "Everyday",
+   "tags": [
+    "tape",
+    "dispenser",
+    "office",
+    "sticky"
+   ],
+   "hint": "idle, pulling",
+   "gesture": "spin",
+   "status": "draft"
   }
  }
 }

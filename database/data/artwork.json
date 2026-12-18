@@ -29474,6 +29474,51 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "compass-rose",
+   "group": "Navigation",
+   "hint": "idle, turning",
+   "gesture": "spin",
+   "d": "M12 2 L14 10 L22 12 L14 14 L12 22 L10 14 L2 12 L10 10 Z M12 6.5 A5.5 5.5 0 1 1 12 17.5 A5.5 5.5 0 1 1 12 6.5 Z",
+   "dot": [
+    12,
+    2
+   ],
+   "area": "M12 2 L14 10 L22 12 L14 14 L12 22 L10 14 L2 12 L10 10 Z M12 6.5 C15.038 6.5 17.5 8.962 17.5 12 C17.5 15.038 15.038 17.5 12 17.5 C8.962 17.5 6.5 15.038 6.5 12 C6.5 8.962 8.962 6.5 12 6.5 Z",
+   "tags": [
+    "compass rose",
+    "map",
+    "north",
+    "direction"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "tape-dispenser",
+   "group": "Everyday",
+   "hint": "idle, pulling",
+   "gesture": "spin",
+   "d": "M10 4 A5.5 5.5 0 1 1 10 15 A5.5 5.5 0 1 1 10 4 Z M10 7 A2.5 2.5 0 1 1 10 12 A2.5 2.5 0 1 1 10 7 Z M2.5 21 V19.5 A1.5 1.5 0 0 1 4 18 H18 L21.5 14 V21 Z M15.5 9.5 L21.5 14",
+   "dot": [
+    21.5,
+    14
+   ],
+   "area": "M10 4 C13.038 4 15.5 6.462 15.5 9.5 C15.5 12.538 13.038 15 10 15 C6.962 15 4.5 12.538 4.5 9.5 C4.5 6.462 6.962 4 10 4 Z M2.5 21 L2.5 19.5 C2.5 18.672 3.172 18 4 18 L18 18 L21.5 14 L21.5 21 Z",
+   "inner": "M10 7 C11.381 7 12.5 8.119 12.5 9.5 C12.5 10.881 11.381 12 10 12 C8.619 12 7.5 10.881 7.5 9.5 C7.5 8.119 8.619 7 10 7 Z",
+   "tags": [
+    "tape",
+    "dispenser",
+    "office",
+    "sticky"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }
