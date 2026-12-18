@@ -16104,6 +16104,30 @@
    "hint": "idle, humming",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "garlic": {
+   "category": "Food and drink",
+   "tags": [
+    "garlic",
+    "clove",
+    "cooking",
+    "flavour"
+   ],
+   "hint": "idle, aromatic",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "radish": {
+   "category": "Food and drink",
+   "tags": [
+    "radish",
+    "vegetable",
+    "root",
+    "garden"
+   ],
+   "hint": "idle, crunchy",
+   "gesture": "rise",
+   "status": "draft"
   }
  }
 }
