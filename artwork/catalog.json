@@ -15852,6 +15852,30 @@
    "hint": "idle, sleeping",
    "gesture": "drop",
    "status": "draft"
+  },
+  "armchair": {
+   "category": "Everyday",
+   "tags": [
+    "armchair",
+    "seat",
+    "living room",
+    "furniture"
+   ],
+   "hint": "idle, cosy",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "grandfather-clock": {
+   "category": "Everyday",
+   "tags": [
+    "grandfather clock",
+    "pendulum",
+    "time",
+    "antique"
+   ],
+   "hint": "idle, ticking",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }
