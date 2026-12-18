@@ -15972,6 +15972,30 @@
    "hint": "idle, strolling",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "dropper": {
+   "category": "Health",
+   "tags": [
+    "dropper",
+    "pipette",
+    "dose",
+    "lab"
+   ],
+   "hint": "idle, dripping",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "ink-bottle": {
+   "category": "Tools and craft",
+   "tags": [
+    "ink",
+    "bottle",
+    "calligraphy",
+    "writing"
+   ],
+   "hint": "idle, inky",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }
