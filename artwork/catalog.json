@@ -15660,6 +15660,42 @@
    "hint": "idle, pulling",
    "gesture": "spin",
    "status": "draft"
+  },
+  "beehive": {
+   "category": "Nature",
+   "tags": [
+    "beehive",
+    "skep",
+    "honey",
+    "bees"
+   ],
+   "hint": "idle, buzzing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "iceberg": {
+   "category": "Nature",
+   "tags": [
+    "iceberg",
+    "ice",
+    "arctic",
+    "ocean"
+   ],
+   "hint": "idle, floating",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "comet": {
+   "category": "Weather",
+   "tags": [
+    "comet",
+    "space",
+    "sky",
+    "meteor"
+   ],
+   "hint": "idle, streaking",
+   "gesture": "fly",
+   "status": "draft"
   }
  }
 }
