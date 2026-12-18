@@ -15720,6 +15720,42 @@
    "hint": "idle, balancing",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "chess-rook": {
+   "category": "Sports and games",
+   "tags": [
+    "chess",
+    "rook",
+    "castle",
+    "strategy"
+   ],
+   "hint": "idle, guarding",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "chess-king": {
+   "category": "Sports and games",
+   "tags": [
+    "chess",
+    "king",
+    "crown",
+    "strategy"
+   ],
+   "hint": "idle, ruling",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "pinwheel": {
+   "category": "Sports and games",
+   "tags": [
+    "pinwheel",
+    "toy",
+    "wind",
+    "summer"
+   ],
+   "hint": "idle, spinning",
+   "gesture": "spin",
+   "status": "draft"
   }
  }
 }
