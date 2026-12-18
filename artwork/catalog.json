@@ -15876,6 +15876,18 @@
    "hint": "idle, ticking",
    "gesture": "swing",
    "status": "draft"
+  },
+  "bulldozer": {
+   "category": "Navigation",
+   "tags": [
+    "bulldozer",
+    "construction",
+    "earthmover",
+    "site"
+   ],
+   "hint": "idle, pushing",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
