@@ -16056,6 +16056,30 @@
    "hint": "idle, rolling",
    "gesture": "spin",
    "status": "draft"
+  },
+  "rubiks-cube": {
+   "category": "Sports and games",
+   "tags": [
+    "puzzle cube",
+    "cube",
+    "puzzle",
+    "toy"
+   ],
+   "hint": "idle, twisting",
+   "gesture": "spin",
+   "status": "draft"
+  },
+  "gong": {
+   "category": "Media",
+   "tags": [
+    "gong",
+    "percussion",
+    "temple",
+    "music"
+   ],
+   "hint": "idle, ringing",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }
