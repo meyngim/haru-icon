@@ -15564,6 +15564,42 @@
    "hint": "idle, typing",
    "gesture": "beat",
    "status": "draft"
+  },
+  "boxing-glove": {
+   "category": "Sports and games",
+   "tags": [
+    "boxing",
+    "glove",
+    "fight",
+    "sport"
+   ],
+   "hint": "idle, punching",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "yo-yo": {
+   "category": "Sports and games",
+   "tags": [
+    "yo-yo",
+    "toy",
+    "string",
+    "play"
+   ],
+   "hint": "idle, spinning",
+   "gesture": "drop",
+   "status": "draft"
+  },
+  "volleyball": {
+   "category": "Sports and games",
+   "tags": [
+    "volleyball",
+    "ball",
+    "beach",
+    "sport"
+   ],
+   "hint": "idle, bouncing",
+   "gesture": "drop",
+   "status": "draft"
   }
  }
 }
