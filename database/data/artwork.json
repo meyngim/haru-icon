@@ -29989,6 +29989,51 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "tree-stump",
+   "group": "Nature",
+   "hint": "idle, growing",
+   "gesture": "rise",
+   "d": "M5 8 A7 3.1 0 0 1 19 8 A7 3.1 0 0 1 5 8 Z M5 8 V15 Q5 19 2.5 20.5 H21.5 Q19 19 19 15 V8",
+   "dot": [
+    12,
+    20.5
+   ],
+   "part": "M12 8 V8.01",
+   "area": "M5 8 C5 6.288 8.134 4.9 12 4.9 C15.866 4.9 19 6.288 19 8 C19 9.712 15.866 11.1 12 11.1 C8.134 11.1 5 9.712 5 8 Z",
+   "inner": "M12 8 L12 8.01",
+   "tags": [
+    "tree stump",
+    "forest",
+    "wood",
+    "logging"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "fern",
+   "group": "Nature",
+   "hint": "idle, unfurling",
+   "gesture": "swing",
+   "d": "M12 21.5 L12 18 L7 15.67 L12 18 L12 16.25 L17 13.92 L12 16.25 L12 14.5 L7.5 12.4 L12 14.5 L12 12.75 L16.5 10.65 L12 12.75 L12 11 L8.2 9.23 L12 11 L12 9.25 L15.8 7.48 L12 9.25 L12 7.5 L9.2 6.19 L12 7.5 L12 5.75 L14.8 4.44 L12 5.75 L12 4.5",
+   "dot": [
+    12,
+    21.5
+   ],
+   "tags": [
+    "fern",
+    "frond",
+    "forest",
+    "plant"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }

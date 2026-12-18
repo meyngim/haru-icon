@@ -15912,6 +15912,30 @@
    "hint": "idle, flipping",
    "gesture": "swing",
    "status": "draft"
+  },
+  "tree-stump": {
+   "category": "Nature",
+   "tags": [
+    "tree stump",
+    "forest",
+    "wood",
+    "logging"
+   ],
+   "hint": "idle, growing",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "fern": {
+   "category": "Nature",
+   "tags": [
+    "fern",
+    "frond",
+    "forest",
+    "plant"
+   ],
+   "hint": "idle, unfurling",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }
