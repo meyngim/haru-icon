@@ -15552,6 +15552,18 @@
    "hint": "idle, snowy",
    "gesture": "rise",
    "status": "draft"
+  },
+  "typewriter": {
+   "category": "Devices",
+   "tags": [
+    "typewriter",
+    "writing",
+    "retro",
+    "keys"
+   ],
+   "hint": "idle, typing",
+   "gesture": "beat",
+   "status": "draft"
   }
  }
 }
