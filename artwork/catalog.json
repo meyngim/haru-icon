@@ -16080,6 +16080,30 @@
    "hint": "idle, ringing",
    "gesture": "swing",
    "status": "draft"
+  },
+  "cargo-ship": {
+   "category": "Navigation",
+   "tags": [
+    "cargo ship",
+    "freight",
+    "containers",
+    "port"
+   ],
+   "hint": "idle, sailing",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "pylon": {
+   "category": "Places",
+   "tags": [
+    "pylon",
+    "power line",
+    "electricity",
+    "grid"
+   ],
+   "hint": "idle, humming",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }

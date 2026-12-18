@@ -60,3 +60,4 @@ BATCH 2026-12-18 18:11 UTC | added: flip-flops | dropped: tennis-racket (strings
 BATCH 2026-12-18 19:11 UTC | added: dropper, ink-bottle | dropped: toothbrush (reads as a stapler), toothpaste (reads as a megaphone), bathroom-scale (reads as a face), clothesline (too small to read at 16px)
 BATCH 2026-12-18 20:11 UTC | added: chess-pawn, rotary-phone, gramophone, boombox, film-camera | dropped: none
 BATCH 2026-12-18 21:11 UTC | added: rubiks-cube, gong | dropped: jukebox (reads as a gravestone)
+BATCH 2026-12-18 22:11 UTC | added: cargo-ship, pylon | dropped: cooling-tower (reads as a vase at 16px), shipping-container (reads as a barcode or battery)
