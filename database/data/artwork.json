@@ -30034,6 +30034,48 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "log-cabin",
+   "group": "Places",
+   "hint": "idle, cosy",
+   "gesture": "wobble",
+   "d": "M2.5 11 L12 4 L21.5 11 M5 9.15 V21 M19 9.15 V21 M3.5 21 H20.5 M5 13.5 H19 M5 17 H10 M14 17 H19 M10 21 V16.5 H14 V21",
+   "dot": [
+    12,
+    4
+   ],
+   "tags": [
+    "log cabin",
+    "woods",
+    "cottage",
+    "retreat"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "name": "tipi",
+   "group": "Places",
+   "hint": "idle, breezy",
+   "gesture": "wobble",
+   "d": "M9.5 2.5 L20 21 M14.5 2.5 L4 21 M2.5 21 H21.5 M9.5 21 L12 15 L14.5 21",
+   "dot": [
+    9.5,
+    2.5
+   ],
+   "tags": [
+    "tipi",
+    "tepee",
+    "camp",
+    "tent"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }

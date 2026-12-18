@@ -15936,6 +15936,30 @@
    "hint": "idle, unfurling",
    "gesture": "swing",
    "status": "draft"
+  },
+  "log-cabin": {
+   "category": "Places",
+   "tags": [
+    "log cabin",
+    "woods",
+    "cottage",
+    "retreat"
+   ],
+   "hint": "idle, cosy",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "tipi": {
+   "category": "Places",
+   "tags": [
+    "tipi",
+    "tepee",
+    "camp",
+    "tent"
+   ],
+   "hint": "idle, breezy",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }

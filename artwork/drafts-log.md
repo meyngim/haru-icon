@@ -55,3 +55,4 @@ BATCH 2026-12-18 13:11 UTC | added: armchair, grandfather-clock | dropped: books
 BATCH 2026-12-18 14:11 UTC | added: bulldozer | dropped: cement-mixer (reads as a car once the drum sits low enough), motorcycle (reads as a bicycle), fire-station (reads as a generic building)
 BATCH 2026-12-18 15:11 UTC | added: wok, spatula | dropped: cleaver (reads as a battery), pepper-mill (reads as a water bottle), cake-stand (reads as a mushroom at 16px)
 BATCH 2026-12-18 16:11 UTC | added: tree-stump, fern | dropped: waterfall (reads as a comb or table), octopus (reads as the jellyfish icon)
+BATCH 2026-12-18 17:11 UTC | added: log-cabin, tipi | dropped: gazebo (reads as the pagoda icon)
