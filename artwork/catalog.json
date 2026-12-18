@@ -15780,6 +15780,30 @@
    "hint": "idle, digging",
    "gesture": "tilt",
    "status": "draft"
+  },
+  "grapes": {
+   "category": "Food and drink",
+   "tags": [
+    "grapes",
+    "fruit",
+    "vine",
+    "wine"
+   ],
+   "hint": "idle, ripening",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "peach": {
+   "category": "Food and drink",
+   "tags": [
+    "peach",
+    "fruit",
+    "summer",
+    "sweet"
+   ],
+   "hint": "idle, ripening",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }
