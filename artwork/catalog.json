@@ -15696,6 +15696,30 @@
    "hint": "idle, streaking",
    "gesture": "fly",
    "status": "draft"
+  },
+  "spiderweb": {
+   "category": "Animals",
+   "tags": [
+    "spider web",
+    "cobweb",
+    "halloween",
+    "net"
+   ],
+   "hint": "idle, trembling",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "cairn": {
+   "category": "Nature",
+   "tags": [
+    "cairn",
+    "stones",
+    "balance",
+    "zen"
+   ],
+   "hint": "idle, balancing",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }

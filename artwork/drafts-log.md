@@ -44,3 +44,4 @@ BATCH 2026-12-18 02:11 UTC | added: boxing-glove, yo-yo, volleyball | dropped: p
 BATCH 2026-12-18 03:11 UTC | added: stapler, desk-globe, abacus | dropped: pencil-sharpener (unclear), wax-seal (reads as a settings gear)
 BATCH 2026-12-18 04:11 UTC | added: compass-rose, tape-dispenser | dropped: pencil-case (reads as a wallet), fountain-pen (too close to pen-tool), postcard (already in the set)
 BATCH 2026-12-18 05:11 UTC | added: beehive, iceberg, comet | dropped: starfish (too close to the star icon), stump (reads as a bucket)
+BATCH 2026-12-18 06:11 UTC | added: spiderweb, cairn | dropped: coral (reads as an antler), aurora (unclear)
