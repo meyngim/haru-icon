@@ -29294,6 +29294,28 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "chalet",
+   "group": "Places",
+   "hint": "idle, snowy",
+   "gesture": "rise",
+   "d": "M2 11 L12 4 L22 11 M4.86 9 V21 H19.14 V9 M4.86 14 H19.14 M4.86 17 H19.14 M8 14 V17 M12 14 V17 M16 14 V17 M12 8 A1.5 1.5 0 1 1 12 11 A1.5 1.5 0 1 1 12 8 Z",
+   "dot": [
+    12,
+    4
+   ],
+   "area": "M12 8 C12.828 8 13.5 8.672 13.5 9.5 C13.5 10.328 12.828 11 12 11 C11.172 11 10.5 10.328 10.5 9.5 C10.5 8.672 11.172 8 12 8 Z",
+   "tags": [
+    "chalet",
+    "alpine",
+    "cabin",
+    "ski"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }

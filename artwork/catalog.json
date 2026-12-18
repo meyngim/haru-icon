@@ -15540,6 +15540,18 @@
    "hint": "idle, squeezing",
    "gesture": "beat",
    "status": "draft"
+  },
+  "chalet": {
+   "category": "Places",
+   "tags": [
+    "chalet",
+    "alpine",
+    "cabin",
+    "ski"
+   ],
+   "hint": "idle, snowy",
+   "gesture": "rise",
+   "status": "draft"
   }
  }
 }
