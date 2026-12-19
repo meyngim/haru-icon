@@ -72,3 +72,4 @@ BATCH 2026-12-19 06:11 UTC | added: viking-helmet | dropped: jester-hat (reads a
 BATCH 2026-12-19 07:11 UTC | added: pin-cushion | dropped: screwdriver (reads as a signpost), safety-pin (reads as a megaphone), thimble (reads as a gravestone)
 BATCH 2026-12-19 08:11 UTC | added: space-shuttle | dropped: race-car (reads as a pickup with a rack), unicycle (reads as a stopwatch)
 BATCH 2026-12-19 09:11 UTC | added: onigiri | dropped: sushi (reads as a bread loaf at small sizes), dumpling (reads as bread), dango (reads as a chain)
+BATCH 2026-12-19 10:11 UTC | added: curling-stone | dropped: boomerang (reads as the number 7), punching-bag (reads as a baby bottle), handheld-console (already exists)

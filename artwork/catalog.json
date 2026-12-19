@@ -16284,6 +16284,18 @@
    "hint": "idle, tasty",
    "gesture": "pop",
    "status": "draft"
+  },
+  "curling-stone": {
+   "category": "Sports and games",
+   "tags": [
+    "curling",
+    "stone",
+    "ice",
+    "winter sport"
+   ],
+   "hint": "idle, sliding",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
