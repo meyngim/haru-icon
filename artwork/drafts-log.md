@@ -66,3 +66,4 @@ BATCH 2026-12-19 00:11 UTC | added: none | dropped: asparagus (reads as a fence 
 BATCH 2026-12-19 01:11 UTC | added: cathedral, hangar, car-wash | dropped: prison (reads as a vent grille)
 BATCH 2026-12-19 02:11 UTC | added: skull | dropped: bird-nest (reads as lips), cattail (reads as settings sliders), toll-booth (reads as a hammer)
 BATCH 2026-12-19 03:11 UTC | added: jack-o-lantern, witch-hat, gingerbread | dropped: none
+BATCH 2026-12-19 04:11 UTC | added: none | dropped: sundial (reads as a plate or UFO), constellation (reads as a line chart), bunsen-burner (reads as a candle), test-tube-rack (reads as a comb)
