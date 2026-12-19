@@ -16248,6 +16248,18 @@
    "hint": "idle, bold",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "pin-cushion": {
+   "category": "Tools and craft",
+   "tags": [
+    "pin cushion",
+    "sewing",
+    "pins",
+    "craft"
+   ],
+   "hint": "idle, ready",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }
