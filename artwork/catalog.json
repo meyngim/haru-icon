@@ -16272,6 +16272,18 @@
    "hint": "idle, launching",
    "gesture": "rise",
    "status": "draft"
+  },
+  "onigiri": {
+   "category": "Food and drink",
+   "tags": [
+    "onigiri",
+    "rice ball",
+    "japanese",
+    "snack"
+   ],
+   "hint": "idle, tasty",
+   "gesture": "pop",
+   "status": "draft"
   }
  }
 }

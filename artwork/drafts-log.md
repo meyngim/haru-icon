@@ -71,3 +71,4 @@ BATCH 2026-12-19 05:11 UTC | added: party-hat, santa-hat | dropped: sombrero (re
 BATCH 2026-12-19 06:11 UTC | added: viking-helmet | dropped: jester-hat (reads as the crown icon), christmas-stocking (too close to the sock icon)
 BATCH 2026-12-19 07:11 UTC | added: pin-cushion | dropped: screwdriver (reads as a signpost), safety-pin (reads as a megaphone), thimble (reads as a gravestone)
 BATCH 2026-12-19 08:11 UTC | added: space-shuttle | dropped: race-car (reads as a pickup with a rack), unicycle (reads as a stopwatch)
+BATCH 2026-12-19 09:11 UTC | added: onigiri | dropped: sushi (reads as a bread loaf at small sizes), dumpling (reads as bread), dango (reads as a chain)
