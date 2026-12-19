@@ -30732,6 +30732,28 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "sandcastle",
+   "group": "Places",
+   "hint": "idle, flag",
+   "gesture": "swing",
+   "d": "M3 20.5 H21 M4 20.5 L4.5 14 H9.25 L9.5 9.5 H14.5 L14.75 14 H19.5 L20 20.5 M12 9.5 V3.5 L15.5 5 L12 6.5",
+   "dot": [
+    12,
+    20.5
+   ],
+   "tags": [
+    "sandcastle",
+    "beach",
+    "sand",
+    "summer",
+    "castle"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }

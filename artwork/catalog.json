@@ -16309,6 +16309,19 @@
    "hint": "idle, slide",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "sandcastle": {
+   "category": "Places",
+   "tags": [
+    "sandcastle",
+    "beach",
+    "sand",
+    "summer",
+    "castle"
+   ],
+   "hint": "idle, flag",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }
