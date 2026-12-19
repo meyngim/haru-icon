@@ -16212,6 +16212,30 @@
    "hint": "idle, festive",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "party-hat": {
+   "category": "Everyday",
+   "tags": [
+    "party hat",
+    "birthday",
+    "celebration",
+    "cone"
+   ],
+   "hint": "idle, celebrating",
+   "gesture": "pop",
+   "status": "draft"
+  },
+  "santa-hat": {
+   "category": "Everyday",
+   "tags": [
+    "santa hat",
+    "christmas",
+    "holiday",
+    "winter"
+   ],
+   "hint": "idle, jolly",
+   "gesture": "swing",
+   "status": "draft"
   }
  }
 }
