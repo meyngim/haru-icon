@@ -16164,6 +16164,18 @@
    "hint": "idle, rinsing",
    "gesture": "drop",
    "status": "draft"
+  },
+  "skull": {
+   "category": "Everyday",
+   "tags": [
+    "skull",
+    "halloween",
+    "pirate",
+    "spooky"
+   ],
+   "hint": "idle, spooky",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }

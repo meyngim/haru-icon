@@ -64,3 +64,4 @@ BATCH 2026-12-18 22:11 UTC | added: cargo-ship, pylon | dropped: cooling-tower (
 BATCH 2026-12-18 23:11 UTC | added: garlic, radish | dropped: pomegranate (crown too small; reads as a ring), peanut (reads as a chain link at 16px)
 BATCH 2026-12-19 00:11 UTC | added: none | dropped: asparagus (reads as a fence of arrows), eggplant (reads as a pear)
 BATCH 2026-12-19 01:11 UTC | added: cathedral, hangar, car-wash | dropped: prison (reads as a vent grille)
+BATCH 2026-12-19 02:11 UTC | added: skull | dropped: bird-nest (reads as lips), cattail (reads as settings sliders), toll-booth (reads as a hammer)
