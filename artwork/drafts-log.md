@@ -73,3 +73,4 @@ BATCH 2026-12-19 07:11 UTC | added: pin-cushion | dropped: screwdriver (reads as
 BATCH 2026-12-19 08:11 UTC | added: space-shuttle | dropped: race-car (reads as a pickup with a rack), unicycle (reads as a stopwatch)
 BATCH 2026-12-19 09:11 UTC | added: onigiri | dropped: sushi (reads as a bread loaf at small sizes), dumpling (reads as bread), dango (reads as a chain)
 BATCH 2026-12-19 10:11 UTC | added: curling-stone | dropped: boomerang (reads as the number 7), punching-bag (reads as a baby bottle), handheld-console (already exists)
+BATCH 2026-12-19 11:11 UTC | added: sled | dropped: wreath (reads as award rosette), tuk-tuk (reads as generic van), scoreboard (reads as robot face), trampoline (reads as stool or table), chairlift (chair reads as a box), jetpack (reads as glasses)

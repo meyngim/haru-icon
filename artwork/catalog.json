@@ -16296,6 +16296,19 @@
    "hint": "idle, sliding",
    "gesture": "nudge",
    "status": "draft"
+  },
+  "sled": {
+   "category": "Sports and games",
+   "tags": [
+    "sled",
+    "sledge",
+    "snow",
+    "winter",
+    "toboggan"
+   ],
+   "hint": "idle, slide",
+   "gesture": "nudge",
+   "status": "draft"
   }
  }
 }
