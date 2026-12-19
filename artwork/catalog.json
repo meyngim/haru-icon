@@ -16176,6 +16176,42 @@
    "hint": "idle, spooky",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "jack-o-lantern": {
+   "category": "Everyday",
+   "tags": [
+    "jack-o-lantern",
+    "halloween",
+    "pumpkin",
+    "carved"
+   ],
+   "hint": "idle, glowing",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "witch-hat": {
+   "category": "Everyday",
+   "tags": [
+    "witch hat",
+    "halloween",
+    "magic",
+    "costume"
+   ],
+   "hint": "idle, spooky",
+   "gesture": "wobble",
+   "status": "draft"
+  },
+  "gingerbread": {
+   "category": "Food and drink",
+   "tags": [
+    "gingerbread",
+    "cookie",
+    "holiday",
+    "baking"
+   ],
+   "hint": "idle, festive",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }
