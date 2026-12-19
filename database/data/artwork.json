@@ -30754,6 +30754,28 @@
    "note": null,
    "errors": [],
    "warnings": []
+  },
+  {
+   "name": "silo",
+   "group": "Places",
+   "hint": "idle, sway",
+   "gesture": "tilt",
+   "d": "M3 20.5 H21 M5 20.5 V8 A4 4 0 0 1 13 8 V20.5 M5 11.5 H13 M5 15 H13 M13 11.5 L17 8.5 L21 11.5 V20.5 M16 20.5 V17 H18 V20.5",
+   "dot": [
+    9,
+    20.5
+   ],
+   "tags": [
+    "silo",
+    "farm",
+    "grain",
+    "barn",
+    "countryside"
+   ],
+   "status": "draft",
+   "note": null,
+   "errors": [],
+   "warnings": []
   }
  ]
 }

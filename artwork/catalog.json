@@ -16322,6 +16322,19 @@
    "hint": "idle, flag",
    "gesture": "swing",
    "status": "draft"
+  },
+  "silo": {
+   "category": "Places",
+   "tags": [
+    "silo",
+    "farm",
+    "grain",
+    "barn",
+    "countryside"
+   ],
+   "hint": "idle, sway",
+   "gesture": "tilt",
+   "status": "draft"
   }
  }
 }
