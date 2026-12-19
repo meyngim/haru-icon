@@ -16260,6 +16260,18 @@
    "hint": "idle, ready",
    "gesture": "wobble",
    "status": "draft"
+  },
+  "space-shuttle": {
+   "category": "Navigation",
+   "tags": [
+    "space shuttle",
+    "orbiter",
+    "space",
+    "launch"
+   ],
+   "hint": "idle, launching",
+   "gesture": "rise",
+   "status": "draft"
   }
  }
 }
