@@ -16335,6 +16335,58 @@
    "hint": "idle, sway",
    "gesture": "tilt",
    "status": "draft"
+  },
+  "roller-skate": {
+   "category": "Sports and games",
+   "tags": [
+    "roller skate",
+    "skate",
+    "rink",
+    "retro",
+    "wheels"
+   ],
+   "hint": "idle, roll",
+   "gesture": "nudge",
+   "status": "draft"
+  },
+  "dump-truck": {
+   "category": "Navigation",
+   "tags": [
+    "dump truck",
+    "tipper",
+    "construction",
+    "truck",
+    "gravel"
+   ],
+   "hint": "idle, tip",
+   "gesture": "tilt",
+   "status": "draft"
+  },
+  "island": {
+   "category": "Places",
+   "tags": [
+    "island",
+    "beach",
+    "palm",
+    "tropical",
+    "holiday"
+   ],
+   "hint": "idle, sway",
+   "gesture": "swing",
+   "status": "draft"
+  },
+  "dart": {
+   "category": "Sports and games",
+   "tags": [
+    "dart",
+    "darts",
+    "throw",
+    "pub game",
+    "aim"
+   ],
+   "hint": "idle, throw",
+   "gesture": "fly",
+   "status": "draft"
   }
  }
 }
