@@ -16128,6 +16128,42 @@
    "hint": "idle, crunchy",
    "gesture": "rise",
    "status": "draft"
+  },
+  "cathedral": {
+   "category": "Places",
+   "tags": [
+    "cathedral",
+    "church",
+    "gothic",
+    "landmark"
+   ],
+   "hint": "idle, bells",
+   "gesture": "beat",
+   "status": "draft"
+  },
+  "hangar": {
+   "category": "Places",
+   "tags": [
+    "hangar",
+    "airport",
+    "aircraft",
+    "storage"
+   ],
+   "hint": "idle, open",
+   "gesture": "rise",
+   "status": "draft"
+  },
+  "car-wash": {
+   "category": "Places",
+   "tags": [
+    "car wash",
+    "clean",
+    "soap",
+    "vehicle"
+   ],
+   "hint": "idle, rinsing",
+   "gesture": "drop",
+   "status": "draft"
   }
  }
 }
