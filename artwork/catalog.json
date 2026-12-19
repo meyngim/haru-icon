@@ -16236,6 +16236,18 @@
    "hint": "idle, jolly",
    "gesture": "swing",
    "status": "draft"
+  },
+  "viking-helmet": {
+   "category": "Everyday",
+   "tags": [
+    "viking helmet",
+    "horns",
+    "norse",
+    "costume"
+   ],
+   "hint": "idle, bold",
+   "gesture": "wobble",
+   "status": "draft"
   }
  }
 }
