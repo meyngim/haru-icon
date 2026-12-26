@@ -1,4 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M12 3.5 C15.5 3.5 16.5 8 16 13 C15.7 16.5 14 19 12 19 C10 19 8.3 16.5 8 13 C7.5 8 8.5 3.5 12 3.5 Z M12 19 C8 19 5 15 4 10 C7 12 9 14 9.6 16.2 M12 19 C16 19 19 15 20 10 C17 12 15 14 14.4 16.2 M12 7 V14"/>
-  <circle id="dot" cx="12" cy="3.5" r="1.5" fill="#e4572e" stroke="none"/>
+  <path d="M12 21.5 C6.4 21.5 3 16.6 3.5 9.6 C7.6 11 10.8 13.8 12 17.8 C13.2 13.8 16.4 11 20.5 9.6 C21 16.6 17.6 21.5 12 21.5 Z"/>
+  <path d="M7.40 11.56 V7.6 C7.4 4.4 9.4 2.5 12 2.5 S16.6 4.4 16.6 7.6 V11.56"/>
+  <path d="M10.5 6.8 V6.81"/>
+  <path d="M13.5 6.8 V6.81"/>
+  <path d="M10.5 10 V10.01"/>
+  <path d="M13.5 10 V10.01"/>
+  <path id="area" d="M12 21.5 C6.4 21.5 3 16.6 3.5 9.6 C5 10.1 6.3 10.8 7.40 11.56 V7.6 C7.4 4.4 9.4 2.5 12 2.5 S16.6 4.4 16.6 7.6 V11.56 C17.7 10.8 19 10.1 20.5 9.6 C21 16.6 17.6 21.5 12 21.5 Z" fill="none" stroke="none"/>
+  <circle id="dot" cx="20.5" cy="9.6" r="1.5" fill="#e4572e" stroke="none"/>
 </svg>

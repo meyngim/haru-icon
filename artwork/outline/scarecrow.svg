@@ -1,5 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M12 8 V21.5 M3 11.1 H21 M8 11.1 L7 17 H17 L16 11.1 M8 4 H16 H14 A2 2 0 0 0 10 4"/>
-  <circle cx="12" cy="6" r="2"/>
-  <circle id="dot" cx="3" cy="11.1" r="1.5" fill="#e4572e" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-origin="12 21.75">
+  <path d="M7 6.25 H17"/>
+  <path d="M9 6.25 L10 2.75 L14.4 3.4 L15 6.25"/>
+  <path d="M8.75 6.25 V7.75 A3.25 3.25 0 0 0 15.25 7.75 V6.25"/>
+  <path d="M3.75 11 H20.25 V14.25 H16 L16.75 19 H7.25 L8 14.25 H3.75 Z"/>
+  <path d="M2 11.4 L3.75 12.6 L2 14.1"/>
+  <path d="M22 11.4 L20.25 12.6 L22 14.1"/>
+  <path d="M12 14.5 V14.51"/>
+  <path d="M12 19 V21.75"/>
+  <circle id="dot" cx="14.4" cy="3.4" r="1.5" fill="#e4572e" stroke="none"/>
 </svg>

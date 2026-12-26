@@ -1,4 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M3.5 12.5 L9 7.5 L14.5 12.5 M4.5 11.59 V21 H13.5 V11.59 M7.5 21 V17 H10.5 V21 M16.5 21 V15 M20 21 V15 M13.5 16 H21.5 M13.5 19 H21.5"/>
-  <circle id="dot" cx="9" cy="7.5" r="1.5" fill="#e4572e" stroke="none"/>
+  <path d="M3.5 9.4 L12 2.5 L16.5 6.15 V3.25 V6.15 L20.5 9.4"/>
+  <path d="M6 7.4 V15.5"/>
+  <path d="M18 7.4 V15.5"/>
+  <path d="M2 15.5 H22"/>
+  <path d="M2 19 H22"/>
+  <path d="M3 13 V21.5"/>
+  <path d="M9 13 V21.5"/>
+  <path d="M15 13 V21.5"/>
+  <path d="M21 13 V21.5"/>
+  <path d="M12 8.4 V9.9"/>
+  <path id="area" d="M6 7.4 L12 2.5 L18 7.4 V15.5 H22 V19 H2 V15.5 H6 Z" fill="none" stroke="none"/>
+  <circle id="dot" cx="12" cy="2.5" r="1.5" fill="#e4572e" stroke="none"/>
 </svg>

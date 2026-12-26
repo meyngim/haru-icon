@@ -1,6 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M5 17.5 H3 V12.5 H21 V17.5 H19 M9 17.5 H15 M15 12.5 L13.5 8.5 M8 12.5 V9.5"/>
-  <circle cx="7" cy="17.5" r="2"/>
-  <circle cx="17" cy="17.5" r="2"/>
-  <circle id="dot" cx="13.5" cy="8.5" r="1.5" fill="#e4572e" stroke="none"/>
+  <path d="M4.2 17 H3.75 A1.5 1.5 0 0 1 2.25 15.5 V13 C2.25 11.8 3 11 4.25 11 H14.75 C18.2 11.2 21.75 12.4 21.75 15 V15.5 A1.5 1.5 0 0 1 20.25 17 H19.5"/>
+  <path d="M9 17 H14.7"/>
+  <path d="M6.6 14.9 A2.4 2.4 0 1 1 6.6 19.7 A2.4 2.4 0 1 1 6.6 14.9 Z"/>
+  <path d="M17.1 14.9 A2.4 2.4 0 1 1 17.1 19.7 A2.4 2.4 0 1 1 17.1 14.9 Z"/>
+  <path d="M14.75 11 L12.1 6"/>
+  <path d="M6 11 V8.5 A1.6 1.6 0 0 1 9.2 8.5 V11"/>
+  <path d="M11.4 14 H12.4"/>
+  <path id="area" d="M4.2 17 H3.75 A1.5 1.5 0 0 1 2.25 15.5 V13 C2.25 11.8 3 11 4.25 11 H14.75 C18.2 11.2 21.75 12.4 21.75 15 V15.5 A1.5 1.5 0 0 1 20.25 17 H19.5 A2.4 2.4 0 0 0 14.7 17 H9 A2.4 2.4 0 0 0 4.2 17 Z M6 11 V8.5 A1.6 1.6 0 0 1 9.2 8.5 V11 Z M6.6 14.9 A2.4 2.4 0 1 1 6.6 19.7 A2.4 2.4 0 1 1 6.6 14.9 Z M17.1 14.9 A2.4 2.4 0 1 1 17.1 19.7 A2.4 2.4 0 1 1 17.1 14.9 Z" fill="none" stroke="none"/>
+  <circle id="dot" cx="12.1" cy="6" r="1.5" fill="#e4572e" stroke="none"/>
 </svg>

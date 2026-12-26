@@ -1,7 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M2.5 21 V10 L5.5 6.5 L8.5 10 L12 6 L15.5 10 L18.5 6.5 L21.5 10 V21 M8.5 10 V21 M15.5 10 V21 M2.5 21 H21.5"/>
-  <path id="part" d="M5.5 13.5 V13.51"/>
-  <path id="part" d="M12 13.5 V13.51"/>
-  <path id="part" d="M18.5 13.5 V13.51"/>
-  <circle id="dot" cx="12" cy="6" r="1.5" fill="#e4572e" stroke="none"/>
+  <path d="M2 10.75 L7.25 6 L12 10.3 L16.75 6 L22 10.75"/>
+  <path d="M2.75 10.1 V20.75"/>
+  <path d="M12 10.3 V20.75"/>
+  <path d="M21.25 10.1 V20.75"/>
+  <path d="M2 20.75 H22"/>
+  <path d="M5.8 20.75 V16.25 A1.45 1.45 0 0 1 8.7 16.25 V20.75"/>
+  <path d="M15.3 20.75 V16.25 A1.45 1.45 0 0 1 18.2 16.25 V20.75"/>
+  <path d="M7.25 11 V11.01"/>
+  <path d="M16.75 11 V11.01"/>
+  <path d="M9.5 8 V4.25"/>
+  <path d="M19 8 V4.25"/>
+  <path id="area" d="M2.75 10.1 L7.25 6 L12 10.3 L16.75 6 L21.25 10.1 V20.75 H2.75 Z" fill="none" stroke="none"/>
+  <circle id="dot" cx="19" cy="4.25" r="1.5" fill="#e4572e" stroke="none"/>
 </svg>

@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M4.5 19.5 L14.8 9.2"/>
-  <circle cx="16.3" cy="7.7" r="2.2"/>
-  <circle id="dot" cx="4.5" cy="19.5" r="1.5" fill="#e4572e" stroke="none"/>
+  <path d="M2.75 21.25 L13.6 10.6"/>
+  <path d="M11 14.9 C7.8 13.2 7.2 9.4 9.6 6.4 C10.2 7.6 11.2 8 12.2 7.6 C11.6 5.4 12.8 3.4 15.2 2.2 C15.8 5.2 21.5 6.2 21.5 11 C21.5 14.6 18.8 16.8 15.6 16.8 C13.8 16.8 12.2 16.2 11 14.9"/>
+  <path d="M15.11 9.69 A0.5 1 45 1 1 13.69 11.11 A0.5 1 45 1 1 15.11 9.69 Z"/>
+  <path id="area" d="M11 14.9 C7.8 13.2 7.2 9.4 9.6 6.4 C10.2 7.6 11.2 8 12.2 7.6 C11.6 5.4 12.8 3.4 15.2 2.2 C15.8 5.2 21.5 6.2 21.5 11 C21.5 14.6 18.8 16.8 15.6 16.8 C13.8 16.8 12.2 16.2 11 14.9 Z" fill="none" stroke="none"/>
+  <circle id="dot" cx="15.2" cy="2.2" r="1.5" fill="#e4572e" stroke="none"/>
 </svg>
