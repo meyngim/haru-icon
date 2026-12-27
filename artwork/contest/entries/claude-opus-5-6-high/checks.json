@@ -1,0 +1,161 @@
+{
+    "bell": {
+        "errors": [],
+        "warnings": []
+    },
+    "camera": {
+        "errors": [],
+        "warnings": []
+    },
+    "shopping-bag": {
+        "errors": [],
+        "warnings": []
+    },
+    "envelope": {
+        "errors": [],
+        "warnings": [
+            "The dot's cut-out removes about 9.25px of line; move it to a quieter spot"
+        ]
+    },
+    "key": {
+        "errors": [],
+        "warnings": []
+    },
+    "calendar": {
+        "errors": [],
+        "warnings": []
+    },
+    "teapot": {
+        "errors": [],
+        "warnings": [
+            "In Bold two parts are 2.75px apart (centre to centre); keep 3px so the 2.0 lines do not merge"
+        ]
+    },
+    "desk-lamp": {
+        "errors": [],
+        "warnings": [
+            "The dot's cut-out removes about 11.5px of line; move it to a quieter spot"
+        ]
+    },
+    "umbrella": {
+        "errors": [],
+        "warnings": []
+    },
+    "backpack": {
+        "errors": [],
+        "warnings": []
+    },
+    "guitar": {
+        "errors": [],
+        "warnings": [
+            "In Bold two parts are 2.991px apart (centre to centre); keep 3px so the 2.0 lines do not merge"
+        ]
+    },
+    "hourglass": {
+        "errors": [],
+        "warnings": [
+            "The dot's cut-out removes about 17.5px of line; move it to a quieter spot"
+        ]
+    },
+    "pineapple": {
+        "errors": [],
+        "warnings": []
+    },
+    "taco": {
+        "errors": [],
+        "warnings": []
+    },
+    "coffee-cup": {
+        "errors": [],
+        "warnings": []
+    },
+    "ice-cream": {
+        "errors": [],
+        "warnings": []
+    },
+    "cat": {
+        "errors": [],
+        "warnings": []
+    },
+    "elephant": {
+        "errors": [],
+        "warnings": [
+            "In Bold two parts are 2.837px apart (centre to centre); keep 3px so the 2.0 lines do not merge"
+        ]
+    },
+    "owl": {
+        "errors": [],
+        "warnings": [
+            "In Bold two parts are 2.929px apart (centre to centre); keep 3px so the 2.0 lines do not merge"
+        ]
+    },
+    "turtle": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 1px apart (centre to centre); under 2.5px they merge at 16px",
+            "In Bold two parts are 1px apart (centre to centre); keep 3px so the 2.0 lines do not merge"
+        ]
+    },
+    "bicycle": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 1.138px apart (centre to centre); under 2.5px they merge at 16px",
+            "Two parts are 1.365px apart (centre to centre); under 2.5px they merge at 16px",
+            "In Bold two parts are 1.138px apart (centre to centre); keep 3px so the 2.0 lines do not merge"
+        ]
+    },
+    "rocket": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 2.25px apart (centre to centre); under 2.5px they merge at 16px",
+            "In Bold two parts are 2.25px apart (centre to centre); keep 3px so the 2.0 lines do not merge"
+        ]
+    },
+    "sailboat": {
+        "errors": [],
+        "warnings": []
+    },
+    "helicopter": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 1.002px apart (centre to centre); under 2.5px they merge at 16px",
+            "In Bold two parts are 1.002px apart (centre to centre); keep 3px so the 2.0 lines do not merge"
+        ]
+    },
+    "cactus": {
+        "errors": [],
+        "warnings": []
+    },
+    "mushroom": {
+        "errors": [],
+        "warnings": [
+            "In Bold two parts are 2.861px apart (centre to centre); keep 3px so the 2.0 lines do not merge"
+        ]
+    },
+    "volcano": {
+        "errors": [],
+        "warnings": []
+    },
+    "lighthouse": {
+        "errors": [],
+        "warnings": []
+    },
+    "windmill": {
+        "errors": [],
+        "warnings": [
+            "The dot's cut-out removes about 15px of line; move it to a quieter spot",
+            "Two parts are 0.99px apart (centre to centre); under 2.5px they merge at 16px",
+            "Two parts are 2.444px apart (centre to centre); under 2.5px they merge at 16px",
+            "Two parts are 2.446px apart (centre to centre); under 2.5px they merge at 16px",
+            "In Bold two parts are 0.99px apart (centre to centre); keep 3px so the 2.0 lines do not merge"
+        ]
+    },
+    "treehouse": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 1px apart (centre to centre); under 2.5px they merge at 16px",
+            "Two parts are 2px apart (centre to centre); under 2.5px they merge at 16px",
+            "In Bold two parts are 1px apart (centre to centre); keep 3px so the 2.0 lines do not merge"
+        ]
+    }
+}
