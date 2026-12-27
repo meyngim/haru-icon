@@ -48,9 +48,9 @@ class ContestTest extends TestCase
     public function test_contest_is_hidden_outside_local(): void
     {
         $this->get('/contest')->assertNotFound();
-        $this->post('/contest/stars', ['entrant' => 'deepseek', 'icon' => 'bell', 'stars' => 5])->assertNotFound();
-        $this->post('/contest/entrants/deepseek/answer', ['text' => $this->svg('bell')])->assertNotFound();
-        $this->assertFileDoesNotExist($this->dir.'/entries/deepseek/bell.svg');
+        $this->post('/contest/stars', ['entrant' => 'deepseek', 'icon' => 'cat-sleeping', 'stars' => 5])->assertNotFound();
+        $this->post('/contest/entrants/deepseek/answer', ['text' => $this->svg('cat-sleeping')])->assertNotFound();
+        $this->assertFileDoesNotExist($this->dir.'/entries/deepseek/cat-sleeping.svg');
     }
 
     public function test_page_shows_the_prompt_icons_and_empty_entrants(): void
@@ -59,10 +59,10 @@ class ContestTest extends TestCase
 
         $this->get('/contest')->assertOk()->assertInertia(fn (Assert $page) => $page
             ->component('Contest/Index')
-            ->where('prompt', fn (string $p) => str_contains($p, 'Start with bell.'))
+            ->where('prompt', fn (string $p) => str_contains($p, 'Start with cat-sleeping.'))
             ->has('icons', 30)
-            ->where('icons.0', ['name' => 'bell', 'group' => 'Everyday'])
-            ->where('icons.29.name', 'treehouse')
+            ->where('icons.0', ['name' => 'cat-sleeping', 'group' => 'Cats'])
+            ->where('icons.29.name', 'dog-howling')
             ->has('entrants.0', fn (Assert $e) => $e->hasAll(['slug', 'name', 'entries'])->etc())
             ->has('scores.stars')
             ->has('scores.best')
@@ -78,15 +78,15 @@ class ContestTest extends TestCase
 
     public function test_a_pasted_answer_is_split_by_name(): void
     {
-        $text = "Here you go.\n\n```svg\n".$this->svg('bell')."\n```\n\n"
-            ."### 2. Camera\n```svg\n".str_replace(' data-name="camera"', '', $this->svg('camera'))."\n```\n"
-            ."shopping-bag.svg\n".str_replace(' data-name="shopping-bag"', '', $this->svg('shopping-bag'))."\n"
-            ."**4. Envelope**\n".str_replace(' data-name="envelope"', '', $this->svg('envelope'))."\n"
+        $text = "Here you go.\n\n```svg\n".$this->svg('cat-sleeping')."\n```\n\n"
+            ."### 2. Cat stretching\n```svg\n".str_replace(' data-name="cat-stretching"', '', $this->svg('cat-stretching'))."\n```\n"
+            ."cat-walking.svg\n".str_replace(' data-name="cat-walking"', '', $this->svg('cat-walking'))."\n"
+            ."**4. Cat pouncing**\n".str_replace(' data-name="cat-pouncing"', '', $this->svg('cat-pouncing'))."\n"
             .$this->svg('dragon')."\n"
             .'<svg viewBox="0 0 24 24"><path d="M1 1 H2"/></svg>';
 
         $this->assertSame(
-            ['bell', 'camera', 'shopping-bag', 'envelope', 'dragon', null],
+            ['cat-sleeping', 'cat-stretching', 'cat-walking', 'cat-pouncing', 'dragon', null],
             array_column(Contest::splitAnswer($text), 'name'),
         );
     }
@@ -95,40 +95,40 @@ class ContestTest extends TestCase
     {
         $this->asLocal();
 
-        $text = $this->svg('bell').$this->svg('key').$this->svg('dragon').$this->svg('cat', '<text>no shapes</text>');
+        $text = $this->svg('cat-sleeping').$this->svg('cat-playing').$this->svg('dragon').$this->svg('elephant-walking', '<text>no shapes</text>');
         $this->post('/contest/entrants/deepseek/answer', ['text' => $text])
             ->assertRedirect()
-            ->assertSessionHas('contest.result', fn (array $r) => $r['saved'] === ['bell', 'key']
+            ->assertSessionHas('contest.result', fn (array $r) => $r['saved'] === ['cat-sleeping', 'cat-playing']
                 && $r['unknown'] === ['dragon']
-                && $r['invalid'][0]['name'] === 'cat'
+                && $r['invalid'][0]['name'] === 'elephant-walking'
                 && count($r['missing']) === 28
-                && ! in_array('bell', $r['missing'], true));
+                && ! in_array('cat-sleeping', $r['missing'], true));
 
-        $this->assertFileExists($this->dir.'/entries/deepseek/bell.svg');
+        $this->assertFileExists($this->dir.'/entries/deepseek/cat-sleeping.svg');
         $this->assertFileExists($this->dir.'/entries/deepseek/checks.json');
 
         $this->get('/contest')->assertInertia(fn (Assert $page) => $page
             ->where('entrants.3.slug', 'deepseek')
-            ->has('entrants.3.entries.bell.shapes', 2)
-            ->has('entrants.3.entries.bell.notes')
-            ->has('entrants.3.entries.key')
+            ->has('entrants.3.entries.cat-sleeping.shapes', 2)
+            ->has('entrants.3.entries.cat-sleeping.notes')
+            ->has('entrants.3.entries.cat-playing')
         );
     }
 
     public function test_a_repeated_icon_asks_before_it_replaces(): void
     {
         $this->asLocal();
-        $this->post('/contest/entrants/deepseek/answer', ['text' => $this->svg('bell')]);
-        $first = (string) file_get_contents($this->dir.'/entries/deepseek/bell.svg');
+        $this->post('/contest/entrants/deepseek/answer', ['text' => $this->svg('cat-sleeping')]);
+        $first = (string) file_get_contents($this->dir.'/entries/deepseek/cat-sleeping.svg');
 
-        $newer = $this->svg('bell', '<circle cx="12" cy="12" r="8"/><circle id="dot" cx="12" cy="4" r="1.5"/>');
+        $newer = $this->svg('cat-sleeping', '<circle cx="12" cy="12" r="8"/><circle id="dot" cx="12" cy="4" r="1.5"/>');
         $this->post('/contest/entrants/deepseek/answer', ['text' => $newer])
-            ->assertSessionHas('contest.result', fn (array $r) => $r['confirm'] === ['bell'] && $r['saved'] === []);
-        $this->assertSame($first, file_get_contents($this->dir.'/entries/deepseek/bell.svg'));
+            ->assertSessionHas('contest.result', fn (array $r) => $r['confirm'] === ['cat-sleeping'] && $r['saved'] === []);
+        $this->assertSame($first, file_get_contents($this->dir.'/entries/deepseek/cat-sleeping.svg'));
 
         $this->post('/contest/entrants/deepseek/answer', ['text' => $newer, 'replace' => true])
-            ->assertSessionHas('contest.result', fn (array $r) => $r['replaced'] === ['bell']);
-        $this->assertStringContainsString('<circle cx="12" cy="12" r="8"/>', (string) file_get_contents($this->dir.'/entries/deepseek/bell.svg'));
+            ->assertSessionHas('contest.result', fn (array $r) => $r['replaced'] === ['cat-sleeping']);
+        $this->assertStringContainsString('<circle cx="12" cy="12" r="8"/>', (string) file_get_contents($this->dir.'/entries/deepseek/cat-sleeping.svg'));
     }
 
     public function test_unsafe_svg_is_rebuilt_from_the_allowlist(): void
@@ -162,20 +162,20 @@ class ContestTest extends TestCase
     {
         $this->asLocal();
 
-        $this->post('/contest/stars', ['entrant' => 'deepseek', 'icon' => 'bell', 'stars' => 4])->assertRedirect();
-        $this->post('/contest/stars', ['entrant' => 'kimi', 'icon' => 'bell', 'stars' => 2])->assertRedirect();
-        $this->post('/contest/stars', ['entrant' => 'kimi', 'icon' => 'bell', 'stars' => 0])->assertRedirect();
-        $this->post('/contest/best', ['icon' => 'bell', 'entrant' => 'deepseek'])->assertRedirect();
-        $this->post('/contest/stars', ['entrant' => 'deepseek', 'icon' => 'bell', 'stars' => 6])->assertSessionHasErrors('stars');
-        $this->post('/contest/stars', ['entrant' => 'nobody', 'icon' => 'bell', 'stars' => 3])->assertNotFound();
+        $this->post('/contest/stars', ['entrant' => 'deepseek', 'icon' => 'cat-sleeping', 'stars' => 4])->assertRedirect();
+        $this->post('/contest/stars', ['entrant' => 'kimi', 'icon' => 'cat-sleeping', 'stars' => 2])->assertRedirect();
+        $this->post('/contest/stars', ['entrant' => 'kimi', 'icon' => 'cat-sleeping', 'stars' => 0])->assertRedirect();
+        $this->post('/contest/best', ['icon' => 'cat-sleeping', 'entrant' => 'deepseek'])->assertRedirect();
+        $this->post('/contest/stars', ['entrant' => 'deepseek', 'icon' => 'cat-sleeping', 'stars' => 6])->assertSessionHasErrors('stars');
+        $this->post('/contest/stars', ['entrant' => 'nobody', 'icon' => 'cat-sleeping', 'stars' => 3])->assertNotFound();
 
         $saved = json_decode((string) file_get_contents($this->dir.'/scores.json'), true);
-        $this->assertSame(['deepseek' => ['bell' => 4]], $saved['stars']);
-        $this->assertSame(['bell' => 'deepseek'], $saved['best']);
+        $this->assertSame(['deepseek' => ['cat-sleeping' => 4]], $saved['stars']);
+        $this->assertSame(['cat-sleeping' => 'deepseek'], $saved['best']);
 
         $this->get('/contest')->assertInertia(fn (Assert $page) => $page
-            ->where('scores.stars.deepseek.bell', 4)
-            ->where('scores.best.bell', 'deepseek')
+            ->where('scores.stars.deepseek.cat-sleeping', 4)
+            ->where('scores.best.cat-sleeping', 'deepseek')
         );
     }
 
@@ -185,8 +185,8 @@ class ContestTest extends TestCase
 
         $this->post('/contest/entrants', ['name' => 'Test Model 2'])->assertRedirect();
         $this->put('/contest/entrants/test-model-2', ['name' => 'Renamed'])->assertRedirect();
-        $this->post('/contest/entrants/test-model-2/answer', ['text' => $this->svg('bell')]);
-        $this->post('/contest/stars', ['entrant' => 'test-model-2', 'icon' => 'bell', 'stars' => 5]);
+        $this->post('/contest/entrants/test-model-2/answer', ['text' => $this->svg('cat-sleeping')]);
+        $this->post('/contest/stars', ['entrant' => 'test-model-2', 'icon' => 'cat-sleeping', 'stars' => 5]);
 
         $config = json_decode((string) file_get_contents($this->dir.'/contest.json'), true);
         $this->assertSame(['slug' => 'test-model-2', 'name' => 'Renamed'], end($config['entrants']));

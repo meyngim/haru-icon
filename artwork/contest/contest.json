@@ -1,125 +1,125 @@
 {
-    "seed": "haru-contest-1",
+    "seed": "haru-contest-2",
     "icons": [
         {
-            "name": "bell",
-            "group": "Everyday"
+            "name": "cat-sleeping",
+            "group": "Cats"
         },
         {
-            "name": "camera",
-            "group": "Everyday"
+            "name": "cat-stretching",
+            "group": "Cats"
         },
         {
-            "name": "shopping-bag",
-            "group": "Everyday"
+            "name": "cat-walking",
+            "group": "Cats"
         },
         {
-            "name": "envelope",
-            "group": "Everyday"
+            "name": "cat-pouncing",
+            "group": "Cats"
         },
         {
-            "name": "key",
-            "group": "Everyday"
+            "name": "cat-playing",
+            "group": "Cats"
         },
         {
-            "name": "calendar",
-            "group": "Everyday"
+            "name": "cat-grooming",
+            "group": "Cats"
         },
         {
-            "name": "teapot",
-            "group": "Objects"
+            "name": "elephant-walking",
+            "group": "Elephants"
         },
         {
-            "name": "desk-lamp",
-            "group": "Objects"
+            "name": "elephant-trumpeting",
+            "group": "Elephants"
         },
         {
-            "name": "umbrella",
-            "group": "Objects"
+            "name": "elephant-spraying",
+            "group": "Elephants"
         },
         {
-            "name": "backpack",
-            "group": "Objects"
+            "name": "elephant-sitting",
+            "group": "Elephants"
         },
         {
-            "name": "guitar",
-            "group": "Objects"
+            "name": "elephant-carrying",
+            "group": "Elephants"
         },
         {
-            "name": "hourglass",
-            "group": "Objects"
+            "name": "elephant-balancing",
+            "group": "Elephants"
         },
         {
-            "name": "pineapple",
-            "group": "Food"
+            "name": "home-open-door",
+            "group": "Homes"
         },
         {
-            "name": "taco",
-            "group": "Food"
+            "name": "home-chimney-smoke",
+            "group": "Homes"
         },
         {
-            "name": "coffee-cup",
-            "group": "Food"
+            "name": "home-on-stilts",
+            "group": "Homes"
         },
         {
-            "name": "ice-cream",
-            "group": "Food"
+            "name": "home-modern",
+            "group": "Homes"
         },
         {
-            "name": "cat",
-            "group": "Animals"
+            "name": "home-townhouse",
+            "group": "Homes"
         },
         {
-            "name": "elephant",
-            "group": "Animals"
+            "name": "home-under-construction",
+            "group": "Homes"
         },
         {
-            "name": "owl",
-            "group": "Animals"
+            "name": "sports-car",
+            "group": "Vehicles"
         },
         {
-            "name": "turtle",
-            "group": "Animals"
+            "name": "camper-van",
+            "group": "Vehicles"
         },
         {
-            "name": "bicycle",
-            "group": "Transport"
+            "name": "tuk-tuk",
+            "group": "Vehicles"
         },
         {
-            "name": "rocket",
-            "group": "Transport"
+            "name": "scooter",
+            "group": "Vehicles"
         },
         {
-            "name": "sailboat",
-            "group": "Transport"
+            "name": "pickup-truck",
+            "group": "Vehicles"
         },
         {
-            "name": "helicopter",
-            "group": "Transport"
+            "name": "steam-train",
+            "group": "Vehicles"
         },
         {
-            "name": "cactus",
-            "group": "Nature"
+            "name": "dog-running",
+            "group": "Dogs"
         },
         {
-            "name": "mushroom",
-            "group": "Nature"
+            "name": "dog-sleeping",
+            "group": "Dogs"
         },
         {
-            "name": "volcano",
-            "group": "Nature"
+            "name": "dog-begging",
+            "group": "Dogs"
         },
         {
-            "name": "lighthouse",
-            "group": "Places"
+            "name": "dog-fetching",
+            "group": "Dogs"
         },
         {
-            "name": "windmill",
-            "group": "Places"
+            "name": "dog-digging",
+            "group": "Dogs"
         },
         {
-            "name": "treehouse",
-            "group": "Places"
+            "name": "dog-howling",
+            "group": "Dogs"
         }
     ],
     "entrants": [

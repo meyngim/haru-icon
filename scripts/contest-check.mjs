@@ -11,11 +11,14 @@ let input = '';
 process.stdin.setEncoding('utf8');
 for await (const chunk of process.stdin) input += chunk;
 
+// The contest is outline only: no signal dot and no Bold style, so notes about those don't apply.
+const applies = (note) => !/^No signal dot/.test(note) && !/\bBold\b/.test(note);
+
 const out = {};
 for (const [name, svg] of Object.entries(JSON.parse(input || '{}'))) {
   try {
     const { errors, warnings } = checkIcon(name, META, readArtwork(String(svg)), [CATEGORY]);
-    out[name] = { errors, warnings };
+    out[name] = { errors: errors.filter(applies), warnings: warnings.filter(applies) };
   } catch (e) {
     out[name] = { errors: [e instanceof Error ? e.message : String(e)], warnings: [] };
   }

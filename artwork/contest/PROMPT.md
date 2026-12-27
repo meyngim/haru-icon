@@ -1,43 +1,78 @@
-# Haruicon icon contest
+# Haruicon icon contest, round 2
 
-You are competing against other AI models. Each one gets this same brief and draws the same 30 icons. One person, the maker of Haruicon, will compare them side by side and pick the best. Beauty, clarity and consistency win.
+You are competing against other AI models. Each one gets this same brief and draws the same 30 icons. One person, the maker of Haruicon, will compare them side by side and pick the best.
 
-Draw all 30 icons by yourself, one by one, as hand-written SVG. Do not use tools, code or an icon library. Do not copy or trace any existing icon set, logo or character. Every drawing must be your own.
+This round is hard on purpose. There are only 5 subjects, and each one comes back 6 times in a different pose or design. A simple symbol is not enough: you have to show a real body, real weight and real movement with a few clean lines.
 
-## The look
+Draw all 30 icons by yourself, one by one, as hand-written SVG. Do not use tools, code or an icon library to draw. Do not copy or trace any existing icon set, logo or character. Every drawing must be your own.
 
-Modern, friendly and precise. Simple enough to read at 16px, with one thoughtful detail that makes it feel special at 48px. The 30 icons must look like one family drawn by one hand.
+## How you are judged
 
-## Rules for every icon
+1. **Action:** a stranger can tell what is happening in one second, without reading the name.
+2. **Anatomy and structure:** legs, joints, heads, wheels and roofs are in the right place and in proportion.
+3. **Same character:** the 6 cats are clearly one cat, the 6 elephants one elephant and the 6 dogs one dog. Head shape, ears, tail and body stay the same from pose to pose.
+4. **Difference:** within a group, no two icons share the same outline.
+5. **Beauty:** smooth, confident curves, good balance, and one small detail that gives it life.
+6. **Family:** all 30 look drawn by one hand.
+
+## The style: outline only
 
 1. `viewBox="0 0 24 24"`. Keep every line centre between 2 and 22 on both axes.
-2. Lines only: `stroke="currentColor"`, `stroke-width="1.5"`, round caps, round joins, `fill="none"`.
-3. Fill the space well. Most icons span 16 to 20 units on their longest side, and sit visually centred.
-4. Size guides: round objects about 18 across, square objects 16 x 16, tall ones 14 x 18, wide ones 18 x 14.
-5. Leave at least 3 units between the centres of lines that do not touch, so nothing merges when small.
-6. Soft corners: radius 2 on large shapes, 1.5 on smaller ones, 1 on tiny ones. Sharp corners only where the real object is sharp.
-7. Use smooth curves with few points. Lines that should meet must meet exactly. No wobbles and no stray ends.
-8. A small round detail, like an eye, is a zero-length line: `<path d="M9 10 V10.01"/>`.
-9. Allowed shapes: `path`, `line`, `polyline`, `polygon`, `circle`, `ellipse`, `rect`. No groups, transforms, gradients, text, styles or scripts.
-10. The signal dot: every icon has exactly one, `<circle id="dot" cx=".." cy=".." r="1.5" fill="#e4572e" stroke="none"/>`. Its centre sits exactly on one of your lines, at a point that means something, like the clapper of a bell or the tip of a rocket. Prefer the upper right. The icon must still look complete if the dot is removed.
+2. Lines only: `stroke="currentColor"`, `stroke-width="1.5"`, round caps, round joins, `fill="none"`. No fills, no second colour, no accent dot, no shading.
+3. Fill the space well. Every icon spans 17 to 20 units on its longest side and sits visually centred.
+4. Leave about 3 units between the centres of lines that do not touch, so nothing merges at 16px.
+5. Soft corners: radius 2 on large shapes, 1.5 on smaller ones, 1 on tiny ones. Sharp corners only where the real object is sharp.
+6. Use smooth curves with few points. Lines that should meet must meet exactly. No wobbles and no stray ends.
+7. A small round detail, like an eye, is a zero-length line: `<path d="M9 10 V10.01"/>`.
+8. Allowed shapes: `path`, `line`, `polyline`, `polygon`, `circle`, `ellipse`, `rect`. No groups, transforms, gradients, text, styles or scripts.
 
 ## The 30 icons
 
-Use exactly these names, in this order.
+Use exactly these names, in this order. Draw the whole body or the whole object every time, never only a head. You choose the angle, but a side view usually reads best.
 
-Everyday: 1. bell, 2. camera, 3. shopping-bag, 4. envelope, 5. key, 6. calendar
-Objects: 7. teapot, 8. desk-lamp, 9. umbrella, 10. backpack, 11. guitar, 12. hourglass
-Food: 13. pineapple, 14. taco, 15. coffee-cup, 16. ice-cream
-Animals: 17. cat, 18. elephant, 19. owl, 20. turtle
-Transport: 21. bicycle, 22. rocket, 23. sailboat, 24. helicopter
-Nature: 25. cactus, 26. mushroom, 27. volcano
-Places: 28. lighthouse, 29. windmill, 30. treehouse
+**Cats.** One slim cat with pointed ears and a long tail.
+1. `cat-sleeping`: curled up asleep, tail wrapped around the body.
+2. `cat-stretching`: front legs reaching forward, chest low, back end and tail high.
+3. `cat-walking`: mid-step, tail up.
+4. `cat-pouncing`: in the air, front paws reaching out.
+5. `cat-playing`: batting a ball of yarn with one paw.
+6. `cat-grooming`: sitting and licking a raised front paw.
 
-Draw the whole object unless a part reads better. Choose the angle that makes it easiest to recognise.
+**Elephants.** One round, heavy elephant with a big ear and a long trunk.
+7. `elephant-walking`: mid-step, trunk hanging in a relaxed curve.
+8. `elephant-trumpeting`: head up, trunk raised high.
+9. `elephant-spraying`: spraying water over its own back with its trunk.
+10. `elephant-sitting`: sitting on its bottom, front legs up or resting.
+11. `elephant-carrying`: carrying a log with its trunk.
+12. `elephant-balancing`: standing on top of a ball.
+
+**Homes.** Six different buildings, each one a home that someone lives in.
+13. `home-open-door`: a small house with its front door swung open.
+14. `home-chimney-smoke`: a cottage with smoke curling from the chimney.
+15. `home-on-stilts`: a wooden house raised on posts, with stairs or a ladder.
+16. `home-modern`: a flat-roofed modern house built from two stacked blocks.
+17. `home-townhouse`: a tall, narrow city house with a balcony.
+18. `home-under-construction`: a half-built house with a crane or scaffolding.
+
+**Vehicles.** Six different vehicles, all in side view, and all moving the same way.
+19. `sports-car`: low and fast.
+20. `camper-van`: a rounded van with its roof popped up.
+21. `tuk-tuk`: a three-wheeled taxi with a canopy.
+22. `scooter`: a classic step-through motor scooter.
+23. `pickup-truck`: with something loaded in the back.
+24. `steam-train`: a locomotive with a puff of steam.
+
+**Dogs.** One sturdy dog with floppy ears and a short tail. It must not look like the cat.
+25. `dog-running`: at full speed, all four legs stretched out.
+26. `dog-sleeping`: lying flat, chin on its front paws.
+27. `dog-begging`: sitting up on its back legs, front paws raised.
+28. `dog-fetching`: trotting back with a stick in its mouth.
+29. `dog-digging`: front paws in a hole, bottom up, dirt flying.
+30. `dog-howling`: sitting, head thrown back.
 
 ## Before you answer
 
-Check each icon in your head: would a stranger name it in one second at 16px? Are the proportions right? Do the lines meet? Does it match the other 29? Redraw any icon that fails.
+Plan the cat, the elephant and the dog first: decide the head, ears, body and tail once, then pose them. Then check each icon in your head. Is the action clear at 16px? Would the legs hold the body up? Do the lines meet? Is it different from the other 5 in its group? Redraw any icon that fails.
 
 ## Answer format
 
@@ -49,8 +84,7 @@ This example shows the format only. It is not in the contest:
 <svg xmlns="http://www.w3.org/2000/svg" data-name="flag" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
   <path d="M6 3 V21"/>
   <path d="M6 4.5 H18.5 L15.75 9 L18.5 13.5 H6"/>
-  <circle id="dot" cx="18.5" cy="4.5" r="1.5" fill="#e4572e" stroke="none"/>
 </svg>
 ```
 
-Start with bell.
+Start with cat-sleeping.
