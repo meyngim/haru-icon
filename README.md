@@ -72,6 +72,12 @@ Flutter: `HaruiconIcon(Haruicon.bell, variant: HaruiconVariant.filled)`. Static 
 
 Motion is in `icons/motion.json`; each icon picks a gesture from it.
 
+## AI icon contest
+
+[/contest](http://127.0.0.1:8000/contest) (only when `APP_ENV=local`) compares how different AI models draw the same 30 icons. Copy the prompt, give it to each model, and paste its whole reply under that model: every `<svg>` is read by its `data-name`, rebuilt from an allowlist of shapes, and checked by the artwork rules (notes only, they never block). Then judge with stars, a best pick per icon, and **Hide names** for a blind look.
+
+Everything lives in `artwork/contest`: `PROMPT.md`, `contest.json` (the 30 icons and the entrants), `entries/<model>/<icon>.svg` and `scores.json`. None of it goes into the catalog, the site's icons or the packages.
+
 ## Planned: the haruicon CLI
 
 `npx haruicon add <name>` will copy one icon's component into a project, with no package to install. The site already shows the command, marked "Soon", next to the React install and import lines. It will be built once the library has enough icons, and it is not published yet.

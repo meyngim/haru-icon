@@ -1,4 +1,4 @@
-import { Head, usePage } from '@inertiajs/react';
+import { Head, Link, usePage } from '@inertiajs/react';
 import { Haruicon, defaultVariant, strokeFor, variants, type HaruiconState } from '@haruicon/react';
 import { useDeferredValue, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import CopyButton from '@/components/CopyButton';
@@ -320,6 +320,9 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
             ))}
           </div>
           <p className="mt-2 px-3 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">Only on your machine. Ship a draft with the artwork script&rsquo;s <code className="font-mono text-[11px]">--set</code> command (README, step 5).</p>
+          <Link href="/contest" className="link mt-2 block px-3 text-xs">
+            AI icon contest
+          </Link>
         </Section>
       ) : null}
 

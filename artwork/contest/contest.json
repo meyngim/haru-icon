@@ -1,0 +1,159 @@
+{
+    "seed": "haru-contest-1",
+    "icons": [
+        {
+            "name": "bell",
+            "group": "Everyday"
+        },
+        {
+            "name": "camera",
+            "group": "Everyday"
+        },
+        {
+            "name": "shopping-bag",
+            "group": "Everyday"
+        },
+        {
+            "name": "envelope",
+            "group": "Everyday"
+        },
+        {
+            "name": "key",
+            "group": "Everyday"
+        },
+        {
+            "name": "calendar",
+            "group": "Everyday"
+        },
+        {
+            "name": "teapot",
+            "group": "Objects"
+        },
+        {
+            "name": "desk-lamp",
+            "group": "Objects"
+        },
+        {
+            "name": "umbrella",
+            "group": "Objects"
+        },
+        {
+            "name": "backpack",
+            "group": "Objects"
+        },
+        {
+            "name": "guitar",
+            "group": "Objects"
+        },
+        {
+            "name": "hourglass",
+            "group": "Objects"
+        },
+        {
+            "name": "pineapple",
+            "group": "Food"
+        },
+        {
+            "name": "taco",
+            "group": "Food"
+        },
+        {
+            "name": "coffee-cup",
+            "group": "Food"
+        },
+        {
+            "name": "ice-cream",
+            "group": "Food"
+        },
+        {
+            "name": "cat",
+            "group": "Animals"
+        },
+        {
+            "name": "elephant",
+            "group": "Animals"
+        },
+        {
+            "name": "owl",
+            "group": "Animals"
+        },
+        {
+            "name": "turtle",
+            "group": "Animals"
+        },
+        {
+            "name": "bicycle",
+            "group": "Transport"
+        },
+        {
+            "name": "rocket",
+            "group": "Transport"
+        },
+        {
+            "name": "sailboat",
+            "group": "Transport"
+        },
+        {
+            "name": "helicopter",
+            "group": "Transport"
+        },
+        {
+            "name": "cactus",
+            "group": "Nature"
+        },
+        {
+            "name": "mushroom",
+            "group": "Nature"
+        },
+        {
+            "name": "volcano",
+            "group": "Nature"
+        },
+        {
+            "name": "lighthouse",
+            "group": "Places"
+        },
+        {
+            "name": "windmill",
+            "group": "Places"
+        },
+        {
+            "name": "treehouse",
+            "group": "Places"
+        }
+    ],
+    "entrants": [
+        {
+            "slug": "claude-opus-5-6-high",
+            "name": "Claude Opus 5.6 (High)"
+        },
+        {
+            "slug": "astra-6-3-high",
+            "name": "Astra 6.3 (High)"
+        },
+        {
+            "slug": "gemini-carbon",
+            "name": "Gemini Carbon"
+        },
+        {
+            "slug": "deepseek",
+            "name": "DeepSeek"
+        },
+        {
+            "slug": "amazon-argo",
+            "name": "Amazon Argo"
+        },
+        {
+            "slug": "muse-spark-1-3",
+            "name": "Muse Spark 1.3"
+        },
+        {
+            "slug": "kimi",
+            "name": "Kimi"
+        },
+        {
+            "slug": "grok",
+            "name": "Grok"
+        }
+    ]
+}

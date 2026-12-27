@@ -12,6 +12,7 @@ Right now the site is the core product: browse and preview every icon. There are
 | `GET /icons` | Browse: search, group, state, size, stroke, accent |
 | `GET /icons/{name}` | Detail: large preview, every state, colour/stroke/size, React / Flutter / SVG code, SVG and PNG download, related icons |
 | `GET /up` | Health check |
+| `GET /contest` | AI icon contest, **local only** (404 unless `APP_ENV=local`): the prompt with a Copy button, each model's 30 drawings by model or by icon, paste box per model, stars, best pick, hide names. Files in `artwork/contest`, never in the library |
 
 ## Shareable links
 
