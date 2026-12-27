@@ -163,8 +163,8 @@ class ContestTest extends TestCase
         $this->asLocal();
 
         $this->post('/contest/stars', ['entrant' => 'deepseek', 'icon' => 'bell', 'stars' => 4])->assertRedirect();
-        $this->post('/contest/stars', ['entrant' => 'grok', 'icon' => 'bell', 'stars' => 2])->assertRedirect();
-        $this->post('/contest/stars', ['entrant' => 'grok', 'icon' => 'bell', 'stars' => 0])->assertRedirect();
+        $this->post('/contest/stars', ['entrant' => 'kimi', 'icon' => 'bell', 'stars' => 2])->assertRedirect();
+        $this->post('/contest/stars', ['entrant' => 'kimi', 'icon' => 'bell', 'stars' => 0])->assertRedirect();
         $this->post('/contest/best', ['icon' => 'bell', 'entrant' => 'deepseek'])->assertRedirect();
         $this->post('/contest/stars', ['entrant' => 'deepseek', 'icon' => 'bell', 'stars' => 6])->assertSessionHasErrors('stars');
         $this->post('/contest/stars', ['entrant' => 'nobody', 'icon' => 'bell', 'stars' => 3])->assertNotFound();

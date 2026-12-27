@@ -490,7 +490,8 @@ export default function ContestIndex({ prompt, seed, icons, entrants, scores, re
             })}
           </div>
         ) : (
-          <div className="mt-4 overflow-x-auto">
+          // Wider than the page column, so every model fits side by side; scrolls sideways if not.
+          <div className="relative left-1/2 mt-4 w-screen -translate-x-1/2 overflow-x-auto px-4 sm:px-6">
             <table className="w-full border-separate border-spacing-2">
               <thead>
                 <tr>
