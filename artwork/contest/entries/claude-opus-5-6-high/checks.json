@@ -1,0 +1,169 @@
+{
+    "cat-sleeping": {
+        "errors": [],
+        "warnings": []
+    },
+    "cat-stretching": {
+        "errors": [],
+        "warnings": []
+    },
+    "cat-walking": {
+        "errors": [],
+        "warnings": []
+    },
+    "cat-pouncing": {
+        "errors": [],
+        "warnings": []
+    },
+    "cat-playing": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 1.99px apart (centre to centre); under 2.5px they merge at 16px",
+            "Two parts are 0.906px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "cat-grooming": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 1.134px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "elephant-walking": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 2.427px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "elephant-trumpeting": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 2.159px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "elephant-spraying": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 2.374px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "elephant-sitting": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 1.988px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "elephant-carrying": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 2.064px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "elephant-balancing": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 2.25px apart (centre to centre); under 2.5px they merge at 16px",
+            "Two parts are 2.052px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "home-open-door": {
+        "errors": [],
+        "warnings": []
+    },
+    "home-chimney-smoke": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 2.25px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "home-on-stilts": {
+        "errors": [],
+        "warnings": []
+    },
+    "home-modern": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 0.5px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "home-townhouse": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 0.75px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "home-under-construction": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 2px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "sports-car": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 0.6px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "camper-van": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 2px apart (centre to centre); under 2.5px they merge at 16px",
+            "Two parts are 1.288px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "tuk-tuk": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 1.877px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "scooter": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 1.502px apart (centre to centre); under 2.5px they merge at 16px",
+            "Two parts are 1.887px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "pickup-truck": {
+        "errors": [],
+        "warnings": []
+    },
+    "steam-train": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 2.287px apart (centre to centre); under 2.5px they merge at 16px",
+            "Two parts are 1.405px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "dog-running": {
+        "errors": [],
+        "warnings": []
+    },
+    "dog-sleeping": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 1.975px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "dog-begging": {
+        "errors": [],
+        "warnings": []
+    },
+    "dog-fetching": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 1.553px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "dog-digging": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 2.147px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    },
+    "dog-howling": {
+        "errors": [],
+        "warnings": [
+            "Two parts are 2.249px apart (centre to centre); under 2.5px they merge at 16px"
+        ]
+    }
+}
