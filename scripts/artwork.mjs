@@ -10,7 +10,7 @@
 //                                and optionally <path id="area"> (the solid region for filled styles)
 // Writes:
 //   icons/icons.json             approved icons only; scripts/build.mjs makes every output from it
-//   database/data/artwork.json   every icon with its status and check results, for /studio
+//   database/data/artwork.json   every icon with its status and check results, for local review on /icons
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
 import { deriveStyles, subpaths } from './lib/styles.mjs';
 import { basename, dirname, join } from 'node:path';
@@ -266,7 +266,7 @@ function main() {
   const check = args.includes('--check');
   const catalog = JSON.parse(readFileSync(join(root, 'artwork/catalog.json'), 'utf8'));
 
-  // --set <name> --status <status> [--note <text>]: review an icon (used by /studio), then rebuild.
+  // --set <name> --status <status> [--note <text>]: review an icon, then rebuild.
   const set = args.indexOf('--set');
   if (set !== -1) {
     const name = args[set + 1];

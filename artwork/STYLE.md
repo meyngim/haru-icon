@@ -1,6 +1,6 @@
 # Haruicon artwork style
 
-Every icon follows these rules, so 50 or 5,000 icons read as one family. `npm run icons:lint` checks the measurable ones; `/studio` is where a person checks the rest.
+Every icon follows these rules, so 50 or 5,000 icons read as one family. `npm run icons:lint` checks the measurable ones; a person checks the rest on /icons with the local **Review** filter.
 
 ## Grid
 
@@ -66,7 +66,7 @@ Every icon is drawn once, as the outline with its signal dot. The six styles are
 | `duotone` | The outline over the shape filled with the line colour at 22%. |
 | `glass` | The outline over an accent tint (50% to 10%) with a white sheen at the top. |
 
-The build finds the outer shape from the closed subpaths. When the outline is open (a bell's mouth, a pin's tip, a user's shoulders), draw the shape to fill as `<path id="area" d="…" fill="none" stroke="none"/>`. It is never stroked, so keep it on the outline's centre line. Icons with no closed shape at all (arrows, menu, loader) stay as lines in every style. Check the **Styles** row in /studio at 16 and 24px before approving: details inside a small shape should still read when cut out of the fill.
+The build finds the outer shape from the closed subpaths. When the outline is open (a bell's mouth, a pin's tip, a user's shoulders), draw the shape to fill as `<path id="area" d="…" fill="none" stroke="none"/>`. It is never stroked, so keep it on the outline's centre line. Icons with no closed shape at all (arrows, menu, loader) stay as lines in every style. Check every style on /icons (**Review: Drafts**) at 24px before approving: details inside a small shape should still read when cut out of the fill.
 
 A **track** is a faint guide behind the line, like the full circle under the loader's arc: `<circle id="track" …/>` or `<path id="track" d="…"/>`. Every style draws it in the line colour at 20% opacity; it never moves on its own (the draw gesture reveals only the line). Use it only where the gap in the drawing is the point, so the icon still reads when it is still.
 

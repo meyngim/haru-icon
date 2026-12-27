@@ -319,7 +319,7 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
               </button>
             ))}
           </div>
-          <p className="mt-2 px-3 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">Only on your machine. Approve drafts in the studio to ship them.</p>
+          <p className="mt-2 px-3 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">Only on your machine. Ship a draft with the artwork script&rsquo;s <code className="font-mono text-[11px]">--set</code> command (README, step 5).</p>
         </Section>
       ) : null}
 
@@ -622,8 +622,7 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
               accent={accent}
               strokeWidth={stroke}
               state={state}
-              detailHref={current.status && current.status !== 'approved' ? `/studio?icon=${current.name}` : `/icons/${current.name}${look}`}
-              detailLabel={current.status && current.status !== 'approved' ? 'Review and approve in the studio' : undefined}
+              detailHref={current.status && current.status !== 'approved' ? undefined : `/icons/${current.name}${look}`}
               onClose={() => setDetails(false)}
             />
           </div>

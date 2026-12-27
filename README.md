@@ -66,9 +66,9 @@ Flutter: `HaruiconIcon(Haruicon.bell, variant: HaruiconVariant.filled)`. Static 
    If the outline is open (a bell, a pin, a user), add `<path id="area" d="…" fill="none" stroke="none"/>` with the closed shape to fill. The filled, duotone and glass styles use it; closed outlines need nothing extra.
 2. Add it to `artwork/catalog.json` with `"status": "draft"`, a category, tags, a hint and a gesture.
 3. `npm run icons:lint` checks every drawing against the style rules.
-4. `npm run icons:build`, then open [/studio](http://127.0.0.1:8000/studio) (only when `APP_ENV=local`). It shows the icon large on the grid with keylines, at 16 to 48px in light and dark, in all five states and six styles, next to its neighbours, with the checker's notes. **Approve** puts it on the site and in the packages; **Needs work** keeps it out, with your note.
-   Without the studio: `node scripts/artwork.mjs --set <name> --status approved`, then `node scripts/build.mjs` and `php artisan db:seed --class=IconSeeder`.
-5. Videos: `cd video && npm install && node render.mjs --icons name`
+4. `npm run icons:build`, `php artisan db:seed --class=IconSeeder`, then open [/icons](http://127.0.0.1:8000/icons) and pick **Drafts** or **All** under **Review** in the sidebar (only when `APP_ENV=local`) to see the drafts next to the shipped icons, in every style and state.
+5. To ship it: `node scripts/artwork.mjs --set <name> --status approved` (or `--status needs-work --note "…"` to keep it out), then `node scripts/build.mjs` and `php artisan db:seed --class=IconSeeder`.
+6. Videos: `cd video && npm install && node render.mjs --icons name`
 
 Motion is in `icons/motion.json`; each icon picks a gesture from it.
 

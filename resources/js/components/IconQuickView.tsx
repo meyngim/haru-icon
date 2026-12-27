@@ -17,7 +17,8 @@ interface Props {
   strokeWidth: number;
   /** State the page shows; the panel starts there. */
   state: HaruiconState;
-  detailHref: string;
+  /** Link at the bottom, to the icon's own page. Left out for drafts, which have no page yet. */
+  detailHref?: string;
   /** Text of the link at the bottom. */
   detailLabel?: string;
   onClose: () => void;
@@ -120,10 +121,14 @@ export default function IconQuickView({ icon, variant, accent, strokeWidth, stat
         ]}
       />
 
-      <Link href={detailHref} className="link inline-flex items-center gap-1 text-sm">
-        {detailLabel}
-        <Haruicon name="arrow-right" size={16} variant="outline" trigger="none" />
-      </Link>
+      {detailHref ? (
+        <Link href={detailHref} className="link inline-flex items-center gap-1 text-sm">
+          {detailLabel}
+          <Haruicon name="arrow-right" size={16} variant="outline" trigger="none" />
+        </Link>
+      ) : (
+        <p className="text-sm text-zinc-500 dark:text-zinc-400">Draft: not on the site yet, so it has no page of its own.</p>
+      )}
     </section>
   );
 }

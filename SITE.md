@@ -12,8 +12,6 @@ Right now the site is the core product: browse and preview every icon. There are
 | `GET /icons` | Browse: search, group, state, size, stroke, accent |
 | `GET /icons/{name}` | Detail: large preview, every state, colour/stroke/size, React / Flutter / SVG code, SVG and PNG download, related icons |
 | `GET /up` | Health check |
-| `GET /studio` | Artwork review, **local only** (404 unless `APP_ENV=local`): every icon in any status, grid and keylines, sizes, states, checker notes, neighbours |
-| `POST /studio/{name}` | Saves a review (`status`: draft, approved, needs-work; optional `note`), rebuilds and reseeds. Local only |
 
 ## Shareable links
 
