@@ -1,28 +1,35 @@
 import { Head, Link, usePage } from '@inertiajs/react';
 import { Haruicon, defaultVariant, strokeFor, variants, type HaruiconState } from '@haruicon/react';
-import { useDeferredValue, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import CopyButton from '@/components/CopyButton';
 import IconGlyph from '@/components/IconGlyph';
 import IconQuickView from '@/components/IconQuickView';
+import IconTile from '@/components/IconTile';
 import Layout from '@/components/Layout';
 import StateSwitcher from '@/components/StateSwitcher';
 import UseCommands from '@/components/UseCommands';
 import { ACCENT, downloadText, svgFor } from '@/lib/icons';
 import { buildQuery, currentQuery, readColor, readNumber, readState, useSyncedUrl } from '@/lib/query';
+import { useTrash } from '@/lib/trash';
 import { VARIANT_LABEL, VARIANT_NOTE, readVariant, useVariant } from '@/lib/variant';
-import type { IconData } from '@/types';
+import type { IconData, IconTrash } from '@/types';
 
 interface Props {
   icons: IconData[];
   /** Icons waiting for review. Only sent on a developer's machine (APP_ENV=local). */
   drafts?: IconData[] | null;
+  /** Turns on the delete buttons. Only sent on the developer's own machine. */
+  trash?: IconTrash | null;
 }
 
-type Review = 'approved' | 'all' | 'drafts';
+const NONE: IconData[] = [];
+
+type Review = 'approved' | 'all' | 'drafts' | 'deleted';
 const REVIEWS: { value: Review; label: string }[] = [
   { value: 'approved', label: 'Shipped' },
   { value: 'all', label: 'All' },
   { value: 'drafts', label: 'Drafts' },
+  { value: 'deleted', label: 'Deleted' },
 ];
 
 const SIZE = 32;
@@ -156,14 +163,29 @@ function ResetGlyph() {
   );
 }
 
-export default function IconsIndex({ icons: shipped, drafts }: Props) {
+export default function IconsIndex({ icons: sentShipped, drafts: sentDrafts, trash }: Props) {
   const initial = currentQuery(usePage().url);
+  const bin = useTrash(trash, sentShipped, sentDrafts ?? NONE);
+  const { shipped, deleted, gone, undo } = bin;
+  const drafts = sentDrafts ? bin.drafts : null;
   // Local review: drafts can be shown next to, or instead of, the shipped icons.
   const [review, setReview] = useState<Review>(() => {
     const r = initial.get('review');
-    return drafts && (r === 'all' || r === 'drafts') ? r : 'approved';
+    return (drafts && (r === 'all' || r === 'drafts')) || (trash && r === 'deleted') ? r : 'approved';
   });
-  const icons = useMemo(() => (!drafts || review === 'approved' ? shipped : review === 'drafts' ? drafts : [...shipped, ...drafts]), [shipped, drafts, review]);
+  // Icons deleted on this visit keep their place in the grid, as an undo button; they are not counted.
+  const icons = useMemo(
+    () => (review === 'deleted' ? deleted : !drafts || review === 'approved' ? shipped : review === 'drafts' ? drafts : [...shipped, ...drafts]),
+    [shipped, drafts, deleted, review],
+  );
+  const isGone = useCallback((name: string) => review === 'deleted' || gone.has(name), [review, gone]);
+  const left = (list: IconData[]) => list.reduce((n, i) => (gone.has(i.name) ? n : n + 1), 0);
+  const reviewCount: Record<Review, number> = {
+    approved: left(shipped),
+    all: left(shipped) + left(drafts ?? NONE),
+    drafts: left(drafts ?? NONE),
+    deleted: deleted.length,
+  };
   const groups = useMemo(() => Array.from(new Set(icons.map((i) => i.group))), [icons]);
 
   const [query, setQuery] = useState(initial.get('q') ?? '');
@@ -234,10 +256,12 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
   const shown = useMemo(() => found.filter((i) => group === null || i.group === group), [found, group]);
   const counts = useMemo(() => {
     const c = new Map<string, number>();
-    for (const i of found) c.set(i.group, (c.get(i.group) ?? 0) + 1);
+    for (const i of found) if (review === 'deleted' || !gone.has(i.name)) c.set(i.group, (c.get(i.group) ?? 0) + 1);
     return c;
-  }, [found]);
-  const current = selected ? (icons.find((i) => i.name === selected) ?? null) : null;
+  }, [found, gone, review]);
+  const total = Array.from(counts.values()).reduce((a, b) => a + b, 0);
+  const shownCount = group === null ? total : (counts.get(group) ?? 0);
+  const current = selected && !isGone(selected) ? (icons.find((i) => i.name === selected) ?? null) : null;
 
   const look = buildQuery({ style: variant, accent }, { style: defaultVariant, accent: ACCENT });
   useSyncedUrl(
@@ -249,13 +273,15 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
   );
 
 
-  // "/" jumps to the search box. Escape closes the menu, then the full panel, then the picked icon.
+  // "/" jumps to the search box. Ctrl+Z or Cmd+Z brings the last deleted icon back. Escape closes the menu, then the full panel, then the picked icon.
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
       const typing = (e.target as HTMLElement | null)?.closest('input, textarea, select');
       if (e.key === '/' && !typing && !e.metaKey && !e.ctrlKey && !e.altKey) {
         e.preventDefault();
         searchRef.current?.focus();
+      } else if (e.key.toLowerCase() === 'z' && (e.metaKey || e.ctrlKey) && !e.shiftKey && !e.altKey && !typing) {
+        if (undo()) e.preventDefault();
       } else if (e.key === 'Escape' && !typing) {
         if (menuOpen) setMenuOpen(false);
         else if (details) setDetails(false);
@@ -264,16 +290,12 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
     }
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [menuOpen, details, selected]);
+  }, [menuOpen, details, selected, undo]);
 
-  function pick(name: string) {
-    if (selected === name) {
-      setSelected(null);
-      setDetails(false);
-    } else {
-      setSelected(name);
-    }
-  }
+  const pick = useCallback((name: string) => {
+    setSelected((was) => (was === name ? null : name));
+    setDetails(false);
+  }, []);
 
   function pickState(next: HaruiconState) {
     setState(next);
@@ -302,8 +324,8 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
     <div className="space-y-3">
       {drafts ? (
         <Section id="side-review" title="Review" summary={REVIEWS.find((r) => r.value === review)?.label} changed={review !== 'approved'} open={folds.isOpen('side-review')} onToggle={() => folds.toggle('side-review')}>
-          <div role="group" aria-label="Which icons" className="flex gap-1 px-3">
-            {REVIEWS.map((r) => (
+          <div role="group" aria-label="Which icons" className="grid grid-cols-2 gap-1 px-3">
+            {REVIEWS.filter((r) => r.value !== 'deleted' || bin.enabled).map((r) => (
               <button
                 key={r.value}
                 type="button"
@@ -312,14 +334,25 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
                   setReview(r.value);
                   setGroup(null);
                 }}
-                className={`flex-1 rounded-md px-2 py-1 text-xs text-zinc-600 ring-1 ring-zinc-200 hover:text-zinc-900 dark:text-zinc-400 dark:ring-zinc-800 dark:hover:text-zinc-100 ${PRESSED}`}
+                className={`rounded-md px-2 py-1 text-xs whitespace-nowrap text-zinc-600 ring-1 ring-zinc-200 hover:text-zinc-900 dark:text-zinc-400 dark:ring-zinc-800 dark:hover:text-zinc-100 ${PRESSED}`}
               >
                 {r.label}
-                <span className="ml-1 text-zinc-400 tabular-nums dark:text-zinc-500">{r.value === 'approved' ? shipped.length : r.value === 'drafts' ? drafts.length : shipped.length + drafts.length}</span>
+                <span className="ml-1 text-zinc-400 tabular-nums dark:text-zinc-500">{reviewCount[r.value]}</span>
               </button>
             ))}
           </div>
           <p className="mt-2 px-3 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">Only on your machine. Ship a draft with the artwork script&rsquo;s <code className="font-mono text-[11px]">--set</code> command (README, step 5).</p>
+          {bin.enabled ? (
+            <p className="mt-2 px-3 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
+              The x on an icon deletes it. Click its empty place, or press Ctrl+Z or Cmd+Z, to bring it back.
+              {deleted.length ? (
+                <>
+                  {' '}
+                  When you are done, run <code className="font-mono text-[11px]">npm run icons:build</code> before you commit.
+                </>
+              ) : null}
+            </p>
+          ) : null}
           <Link href="/contest" className="link mt-2 block px-3 text-xs">
             AI icon contest
           </Link>
@@ -348,7 +381,7 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
 
       <Section id="side-category" title="Category" summary={group ?? 'All icons'} changed={group !== null} open={folds.isOpen('side-category')} onToggle={() => folds.toggle('side-category')}>
         <div role="group" aria-label="Category" className="space-y-px">
-          <ListButton pressed={group === null} onClick={() => setGroup(null)} count={found.length}>
+          <ListButton pressed={group === null} onClick={() => setGroup(null)} count={total}>
             All icons
           </ListButton>
           {groups.map((g) => (
@@ -510,7 +543,7 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
                 id="icon-search"
                 type="search"
                 className="field h-10 pr-10 pl-9"
-                placeholder={`Search ${icons.length} icons`}
+                placeholder={`Search ${reviewCount[review]} icons`}
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 autoComplete="off"
@@ -535,12 +568,20 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
           </div>
 
           <p className="mt-1 mb-3 text-sm text-zinc-500 dark:text-zinc-400" aria-live="polite">
-            <span className="font-medium text-zinc-900 dark:text-zinc-100">{group ?? 'All icons'}</span> &middot; {shown.length}
-            {shown.length === 1 ? ' icon' : ' icons'} in {VARIANT_LABEL[variant]}
+            <span className="font-medium text-zinc-900 dark:text-zinc-100">{group ?? 'All icons'}</span> &middot; {shownCount}
+            {shownCount === 1 ? ' icon' : ' icons'} in {VARIANT_LABEL[variant]}
             {state !== 'idle' ? <span className="capitalize"> &middot; {state}</span> : null}
           </p>
 
-          {shown.length === 0 ? (
+          {bin.enabled ? (
+            <p className="sr-only" role="status">
+              {bin.said}
+            </p>
+          ) : null}
+
+          {review === 'deleted' && deleted.length === 0 ? (
+            <p className="py-16 text-center text-zinc-500 dark:text-zinc-400">No deleted icons.</p>
+          ) : shown.length === 0 ? (
             <div className="py-16 text-center text-zinc-500 dark:text-zinc-400">
               <p>No icons match &ldquo;{query}&rdquo;{group ? ` in ${group}` : ''}.</p>
               <button type="button" className="mt-3 link" onClick={clearFilters}>
@@ -550,23 +591,37 @@ export default function IconsIndex({ icons: shipped, drafts }: Props) {
           ) : (
             <ul className="grid gap-2" style={columns}>
               {shown.map((icon) => (
-                <li key={icon.name}>
-                  <button
-                    type="button"
-                    onClick={() => pick(icon.name)}
-                    aria-pressed={selected === icon.name}
-                    aria-label={icon.name}
-                    title={icon.name}
-                    className="haru-group relative grid aspect-square w-full place-items-center rounded-xl border border-zinc-200 bg-white transition-colors hover:border-zinc-400 aria-pressed:border-accent aria-pressed:ring-2 aria-pressed:ring-accent/25 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-zinc-600"
-                  >
-                    <IconGlyph key={replay} icon={icon} state={state} size={size} strokeWidth={stroke} variant={variant} trigger="group" accent={accent} />
-                    {review === 'all' && icon.status && icon.status !== 'approved' ? <span className="absolute top-1.5 left-1.5 rounded px-1 text-[9px] leading-4 font-medium tracking-wide text-zinc-400 uppercase ring-1 ring-zinc-200 dark:text-zinc-500 dark:ring-zinc-700">draft</span> : null}
-                  </button>
-                </li>
+                <IconTile
+                  key={icon.name}
+                  icon={icon}
+                  picked={selected === icon.name}
+                  onPick={pick}
+                  state={state}
+                  replay={replay}
+                  size={size}
+                  stroke={stroke}
+                  variant={variant}
+                  accent={accent}
+                  showDraft={review === 'all' && !!icon.status && icon.status !== 'approved'}
+                  gone={isGone(icon.name)}
+                  locked={bin.locked.has(icon.name)}
+                  onDelete={bin.enabled ? bin.remove : undefined}
+                  onRestore={bin.restore}
+                />
               ))}
             </ul>
           )}
         </div>
+
+        {/* A delete or undo that did not work, over the grid so it is seen wherever the page is scrolled. */}
+        {bin.problem ? (
+          <div role="alert" className="card absolute top-16 left-1/2 z-30 flex w-max max-w-[90%] -translate-x-1/2 items-center gap-3 py-2 pr-2 pl-4 text-sm shadow-[0_12px_40px_rgba(0,0,0,0.16)] dark:shadow-[0_12px_40px_rgba(0,0,0,0.5)]">
+            {bin.problem}
+            <button type="button" onClick={bin.clearProblem} className="rounded-lg px-2 py-1 text-xs text-zinc-500 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-zinc-100">
+              OK
+            </button>
+          </div>
+        ) : null}
 
         {/* The picked icon: a bar across the bottom of the grid with the quick actions. It sizes to the
             grid's width (not the window's), so it lines up with the tiles beside a sidebar or rail. */}

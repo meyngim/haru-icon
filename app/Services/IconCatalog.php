@@ -41,25 +41,36 @@ class IconCatalog
             if (($icon['status'] ?? null) === 'approved' || ! empty($icon['errors'])) {
                 continue;
             }
-            $out[] = [
-                'name' => $icon['name'],
-                'group' => $icon['group'],
-                'hint' => $icon['hint'] ?? 'idle, active',
-                'gesture' => $icon['gesture'],
-                'loop' => $icon['loop'] ?? null,
-                'origin' => $icon['origin'] ?? null,
-                'd' => $icon['d'],
-                'dot' => $icon['dot'],
-                'part' => $icon['part'] ?? null,
-                'track' => $icon['track'] ?? null,
-                'area' => $icon['area'] ?? null,
-                'inner' => $icon['inner'] ?? null,
-                'cross' => $icon['cross'] ?? null,
-                'status' => $icon['status'],
-            ];
+            $out[] = $this->presentArtwork($icon);
         }
 
         return $out;
+    }
+
+    /**
+     * The props for one entry of the artwork data, with its review status.
+     *
+     * @param  array<string, mixed>  $icon
+     * @return array<string, mixed>
+     */
+    public function presentArtwork(array $icon): array
+    {
+        return [
+            'name' => $icon['name'],
+            'group' => $icon['group'],
+            'hint' => $icon['hint'] ?? 'idle, active',
+            'gesture' => $icon['gesture'],
+            'loop' => $icon['loop'] ?? null,
+            'origin' => $icon['origin'] ?? null,
+            'd' => $icon['d'],
+            'dot' => $icon['dot'],
+            'part' => $icon['part'] ?? null,
+            'track' => $icon['track'] ?? null,
+            'area' => $icon['area'] ?? null,
+            'inner' => $icon['inner'] ?? null,
+            'cross' => $icon['cross'] ?? null,
+            'status' => $icon['status'],
+        ];
     }
 
     /**

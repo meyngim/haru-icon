@@ -11,6 +11,7 @@ Right now the site is the core product: browse and preview every icon. There are
 | `GET /` | Home: a live wall of every icon that plays each state, how it works, install |
 | `GET /icons` | Browse: search, group, state, size, stroke, accent |
 | `GET /icons/{name}` | Detail: large preview, every state, colour/stroke/size, React / Flutter / SVG code, SVG and PNG download, related icons |
+| `DELETE /icons/{name}`, `POST /icons/{name}/restore` | Delete an icon while reviewing, and undo it. **Own machine only** (404 unless `APP_ENV=local` and the browser is on the same machine) |
 | `GET /up` | Health check |
 | `GET /contest` | AI icon contest, **local only** (404 unless `APP_ENV=local`): the prompt with a Copy button, each model's 30 drawings by model or by icon, paste box per model, stars, best pick, hide names. Files in `artwork/contest`, never in the library |
 

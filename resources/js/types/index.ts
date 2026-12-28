@@ -27,6 +27,14 @@ export interface IconData {
   status?: 'draft' | 'needs-work' | 'approved';
 }
 
+/** Deleting icons, only on the developer's own machine. */
+export interface IconTrash {
+  /** Icons deleted so far, the last one first. Their status is the one they had. */
+  deleted: IconData[];
+  /** Names the site itself uses, so they can't be deleted. */
+  locked: string[];
+}
+
 export const STATES: readonly HaruiconState[] = ['idle', 'active', 'loading', 'success', 'error'];
 
 export const STATE_NOTES: Record<HaruiconState, string> = {

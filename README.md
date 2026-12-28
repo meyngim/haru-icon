@@ -72,6 +72,21 @@ Flutter: `HaruiconIcon(Haruicon.bell, variant: HaruiconVariant.filled)`. Static 
 
 Motion is in `icons/motion.json`; each icon picks a gesture from it.
 
+## Delete icons while reviewing
+
+On [/icons](http://127.0.0.1:8000/icons), every icon has an **x** in its corner, in Shipped, Drafts and All (only when `APP_ENV=local`, in a browser on the same machine). It removes the drawing and its `catalog.json` entry at once. To undo, click the icon's empty place, press Ctrl+Z or Cmd+Z, or open **Deleted** under **Review**. Deleted icons wait in `storage/app/private/deleted-icons`, which is not in git, so they can still come back after a reload or a commit.
+
+An icon with a dimmed x is used by the site itself, the docs or the Flutter tests (`IconTrash::IN_USE`) and stays.
+
+When you are done, rebuild the packages and commit:
+
+```
+npm run icons:build
+git add artwork/outline artwork/catalog.json database/data icons packages svg
+git commit -m "Remove icons after review"
+git push
+```
+
 ## AI icon contest
 
 [/contest](http://127.0.0.1:8000/contest) (only when `APP_ENV=local`) compares how different AI models draw the same 30 icons. Copy the prompt, give it to each model, and paste its whole reply under that model: every `<svg>` is read by its `data-name`, rebuilt from an allowlist of shapes, and checked by the artwork rules (notes only, they never block). Then judge with stars, a best pick per icon, and **Hide names** for a blind look.
